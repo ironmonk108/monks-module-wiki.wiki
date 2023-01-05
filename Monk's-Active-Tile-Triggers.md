@@ -41,7 +41,7 @@ This module deserves it's own section here; it allows for actions to target mult
 
 These modules don't directly add additional functions to MATT, but they can still be useful for various reasons.
 
-* [[Director|https://foundryvtt.com/packages/director]] adds a dashboard for quickly adding or removing Tags, showing or hiding tiles, or triggering tiles based on various hooks.
+* [[Director|https://foundryvtt.com/packages/director]] adds a dashboard for quickly adding or removing Tags, showing or hiding tiles, triggering tiles based on various hooks, and adds a UI for creating [[Sequencer|https://foundryvtt.com/packages/sequencer]] macros.
 * [[Find the Culprit|https://foundryvtt.com/packages/find-the-culprit/]] This doesn't interact with MATT in any way, but its still probably the most useful module for troubleshooting.
 * [[Pushable Tokens|https://foundryvtt.com/packages/pushable]] This module allows your players to push or pull tokens onto MATT tiles to create puzzles.
 * [[Token Attacher|https://foundryvtt.com/packages/token-attacher/]] allows you to attach anything on the canvas to a single token, save that token to an actor, and then you can drag & drop that token onto the scene with new copies of all the attached objects. Check out Baileywiki's video [[here|https://www.youtube.com/watch?v=b3wh5n_kMrI]].
@@ -50,13 +50,13 @@ These modules don't directly add additional functions to MATT, but they can stil
 
 ## Core Actions
 
-* [[Activate/Deactivate|MATT-Activate/Deactivate]]
+* [[Activate/Deactivate|MATT-Activate/Deactivate]] <sup>GM</sup>
 * [[Active Effect|MATT-Active Effect]]
 * [[Add Item|MATT-Add Item]]
 * [[Add to Combat|MATT-Add to Combat]]
-* [[Alter|MATT-Alter]]
+* [[Alter|MATT-Alter]] <sup>GM</sup>
 * [[Attack|MATT-Attack]]
-* [[Change Permissions|MATT-Change Permissions]]
+* [[Change Permissions|MATT-Change Permissions]] <sup>GM</sup>
 * [[Change Scene|MATT-Change Scene]]
 * [[Change Wall/Door|MATT-Change Wall/Door]]
 * [[Chat Message|MATT-Chat Message]] - this action has additional functionality with the [[Polyglot|https://foundryvtt.com/packages/polyglot]] module.
@@ -71,7 +71,7 @@ These modules don't directly add additional functions to MATT, but they can stil
 * [[Open an Actor Sheet|MATT-Open an Actor Sheet]]
 * [[Pan Canvas|MATT-Pan Canvas]]
 * [[Pause Game|MATT-Pause Game]]
-* [[Play Animation|MATT-Play Animation]]
+* [[Play Animation|MATT-Play Animation]] <sup>GM</sup>
 * [[Play Sound File|MATT-Play Sound File]]
 * [[Playlist|MATT-Playlist]]
 * [[Preload Scene|MATT-Preload Scene]]
@@ -86,10 +86,10 @@ These modules don't directly add additional functions to MATT, but they can stil
 * [[Scrolling Text|MATT-Scrolling Text]]
 * [[Send Notification|MATT-Send Notification]]
 * [[Show Dialog|MATT-Show Dialog]]
-* [[Show/Hide|MATT-Show/Hide]]
+* [[Show/Hide|MATT-Show/Hide]] <sup>GM</sup>
 * [[Stop Token Movement|MATT-Stop Token Movement]]
 * [[Stop Sounds|MATT-Stop Sounds]]
-* [[Switch Tile Image|MATT-Switch Tile Image]]
+* [[Switch Tile Image|MATT-Switch Tile Image]] <sup>GM</sup>
 * [[Target|MATT-Target]]
 * [[Teleport|MATT-Teleport]]
 * [[Trigger Tile|MATT-Trigger Tile]]
