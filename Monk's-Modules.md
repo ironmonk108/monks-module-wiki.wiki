@@ -1,1 +1,4 @@
-Welcome to the wiki for Monk's various modules.
+Welcome to Monk's Module Wiki.
+
+## [[Monk's Active Tile Triggers]]
+## [[Monk's Enhanced Journal]]
