@@ -1,4 +1,3 @@
-
 # [[Monk's Active Tile Triggers|https://foundryvtt.com/packages/monks-active-tiles]]
 
 A module for doing things as simple as setting up simple triggers to pause the game if your players try to run around when you're not looking at that part of the map, or creating an interactive and immersive environment for your players.
@@ -37,12 +36,12 @@ This module deserves it's own section here; it allows for actions to target mult
 * Having it installed adds the [[Use Tagger|MATT-Use Tagger]] targeting option to most actions.
 * In a tile's action list, a directly targeted entitie's ID will be replaced with the first Tag on that entity.
 
-# Other Module Interactions
+# Other Modules
 
 These modules don't directly add additional functions to MATT, but they can still be useful for various reasons.
 
 * [[Director|https://foundryvtt.com/packages/director]] adds a dashboard for quickly adding or removing Tags, showing or hiding tiles, triggering tiles based on various hooks, and adds a UI for creating [[Sequencer|https://foundryvtt.com/packages/sequencer]] macros.
-* [[Find the Culprit|https://foundryvtt.com/packages/find-the-culprit/]] This doesn't interact with MATT in any way, but its still probably the most useful module for troubleshooting.
+* [[Find the Culprit|https://foundryvtt.com/packages/find-the-culprit/]] This doesn't interact with MATT in any way, but its still probably the most useful module in Foundry for troubleshooting.
 * [[Pushable Tokens|https://foundryvtt.com/packages/pushable]] This module allows your players to push or pull tokens onto MATT tiles to create puzzles.
 * [[Token Attacher|https://foundryvtt.com/packages/token-attacher/]] allows you to attach anything on the canvas to a single token, save that token to an actor, and then you can drag & drop that token onto the scene with new copies of all the attached objects. Check out Baileywiki's video [[here|https://www.youtube.com/watch?v=b3wh5n_kMrI]].
 
