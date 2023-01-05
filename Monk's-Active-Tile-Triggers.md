@@ -1,6 +1,6 @@
 # [[Monk's Active Tile Triggers|https://foundryvtt.com/packages/monks-active-tiles]]
 
-A module for doing things as simple as setting up simple triggers to pause the game if your players try to run around when you're not looking at that part of the map, or creating an interactive and immersive environment for your players.
+Also known MATT; a module for doing things as simple as setting up simple triggers to pause the game if your players try to run around when you're not looking, or creating an interactive and immersive environment for your players.
 
 # Installation
 
@@ -34,7 +34,7 @@ Currently in no particular order.
 This module deserves it's own section here; it allows for actions to target multiple entities at once without having to duplicate and manually target each one.
 
 * Having it installed adds the [[Use Tagger|MATT-Use Tagger]] targeting option to most actions.
-* In a tile's action list, a directly targeted entitie's ID will be replaced with the first Tag on that entity.
+* In a tile's action list, a directly targeted entity's ID will be replaced with the first Tag on that entity.
 
 # Other Modules
 
