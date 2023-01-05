@@ -28,7 +28,23 @@ Currently in no particular order.
 7. [[Triggering a Tile via Door|MATT-Triggering a Tile via Door]]
 8. [[Triggering a Tile via Journal|MATT-Triggering a Tile via Journal]]
 9. [[MATT Module Settings]]
-10. [[Infinite Loops]]
+10. [[Infinite Loops|MATT-Infinite Loops]]
+
+# [[Tagger|https://foundryvtt.com/packages/tagger]]
+
+This module deserves it's own section here; it allows for actions to target multiple entities at once without having to duplicate and manually target each one.
+
+* Having it installed adds the [[Use Tagger|MATT-Use Tagger]] targeting option to most actions.
+* In a tile's action list, a directly targeted entitie's ID will be replaced with the first Tag on that entity.
+
+# Other Module Interactions
+
+These modules don't directly add additional functions to MATT, but they can still be useful for various reasons.
+
+* [[Director|https://foundryvtt.com/packages/director]] adds a dashboard for quickly adding or removing Tags, showing or hiding tiles, or triggering tiles based on various hooks.
+* [[Find the Culprit|https://foundryvtt.com/packages/find-the-culprit/]] This doesn't interact with MATT in any way, but its still probably the most useful module for troubleshooting.
+* [[Pushable Tokens|https://foundryvtt.com/packages/pushable]] This module allows your players to push or pull tokens onto MATT tiles to create puzzles.
+* [[Token Attacher|https://foundryvtt.com/packages/token-attacher/]] allows you to attach anything on the canvas to a single token, save that token to an actor, and then you can drag & drop that token onto the scene with new copies of all the attached objects. Check out Baileywiki's video [[here|https://www.youtube.com/watch?v=b3wh5n_kMrI]].
 
 # Action List
 
