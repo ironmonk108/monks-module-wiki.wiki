@@ -1,0 +1,136 @@
+https://github.com/ironmonk88/monks-active-tiles/
+
+# Monk's Active Tile Triggers
+
+A module for doing things as simple as setting up simple triggers to pause the game if your players try to run around when you're not looking at that part of the map, or creating an interactive and immersive environment for your players.
+
+# Installation
+
+Install the module via Foundry's Add-on Modules screen.
+
+# Action List
+
+## Core Actions
+
+* [[Activate/Deactivate|MATT-Activate/Deactivate]]
+* [[Active Effect|MATT-Active Effect]]
+* [[Add Item|MATT-Add Item]]
+* [[Add to Combat|MATT-Add to Combat]]
+* [[Alter|MATT-Alter]]
+* [[Attack|MATT-Attack]]
+* [[Change Permissions|MATT-Change Permissions]]
+* [[Change Scene|MATT-Change Scene]]
+* [[Change Wall/Door|MATT-Change Wall/Door]]
+* [[Chat Message|MATT-Chat Message]] - this action has additional functionality with the [[Polyglot|https://foundryvtt.com/packages/polyglot]] module.
+* [[Create Journal Note|MATT-Create Journal]]
+* [[Create Token|MATT-Create Token]]
+* [[Delete Entities|MATT-Delete Entities]]
+* [[Elevation|MATT-Elevation]]
+* [[Global Volume|MATT-Global Volume]]
+* [[Hurt/Heal|MATT-Hurt/Heal]]
+* [[Move|MATT-Move]]
+* [[Open a Journal|MATT-Open a Journal]]
+* [[Open an Actor Sheet|MATT-Open an Actor Sheet]]
+* [[Pan Canvas|MATT-Pan Canvas]]
+* [[Pause Game|MATT-Pause Game]]
+* [[Play Animation|MATT-Play Animation]]
+* [[Play Sound File|MATT-Play Sound File]]
+* [[Playlist|MATT-Playlist]]
+* [[Preload Scene|MATT-Preload Scene]]
+* [[Remove Item|MATT-Remove Item]]
+* [[Reset Fog of War|MATT-Reset Fog of War]]
+* [[Reset Tile Trigger History|MATT-Reset Tile Trigger History]]
+* [[Roll Table|MATT-Roll Table]]
+* [[Rotation|MATT-Rotation]]
+* [[Run Macro|MATT-Run Macro]]
+* [[Scene Background|MATT-Scene Background]]
+* [[Scene Lighting|MATT-Scene Lighting]]
+* [[Scrolling Text|MATT-Scrolling Text]]
+* [[Send Notification|MATT-Send Notification]]
+* [[Show Dialog|MATT-Show Dialog]]
+* [[Show/Hide|MATT-Show/Hide]]
+* [[Stop Token Movement|MATT-Stop Token Movement]]
+* [[Stop Sounds|MATT-Stop Sounds]]
+* [[Switch Tile Image|MATT-Switch Tile Image]]
+* [[Target|MATT-Target]]
+* [[Teleport|MATT-Teleport]]
+* [[Trigger Tile|MATT-Trigger Tile]]
+* [[Write to Journal|MATT-Write to Journal]]
+
+## Filters
+
+* [[Check Entity Count|MATT-Check Entity Count]]
+* [[Check Tile Trigger Count|MATT-Check Tile Trigger Count]]
+* [[Filter by Attributes|MATT-Filter by Attributes]]
+* [[Filter by Condition|MATT-Filter by Condition]]
+* [[Filter by Items in Inventory|MATT-Filter by Items in Inventory]]
+* [[Filter by Token Trigger Count|MATT-Filter by Token Trigger Count]]
+* [[Filter Tokens by Distance|MATT-Filter Tokens by Distance]]
+* [[Position in the List|MATT-Position in the List]]
+* [[Redirect Request Results|MATT-Redirect Request Results]]
+
+## Logic
+
+* [[Delay Actions|MATT-Delay Actions]]
+* [[Jump to Landing|MATT-Jump to Landing]]
+* [[Landing|MATT-Landing]]
+* [[Redirect Based on Player Type|MATT-Redirect Based on Player Type]]
+* [[Run All Batch Actions|MATT-Run All Batch Actions]]
+* [[Stop Remaining Actions|MATT-Stop All Remaining Actions]]
+
+## Additional Module Integrations
+
+These all require their respective module to be installed and active in order to use these functions.
+
+### [[Forge Compendium Browser|https://foundryvtt.com/packages/forge-compendium-browser]] Additions. Only available on [[Forge|https://forge-vtt.com/]].
+
+* [[Open Book|MATT-Open Book]]
+
+### [[Forien's Quest Log|https://foundryvtt.com/packages/forien-quest-log]] Additions
+
+* [[Open FQL Quest|MATT-Open FQL Quest]]
+* [[Open FQL Quest Log|MATT-Open FQL Quest Log]]
+
+### ~~[[Kandashi's Fluid Canvas|https://foundryvtt.com/packages/kandashis-fluid-canvas]]~~ This module has not been updated for Foundry V10.
+
+* ~~[[Execute Effect|MATT-Execute Effect]]~~
+
+### [[Tagger|https://foundryvtt.com/packages/tagger]] Additions
+
+* [[Add Tag|MATT-Add Tag]]
+
+### [[Party Inventory|https://foundryvtt.com/packages/party-inventory]] Additions
+
+* [[Open Party Inventory|MATT-Open Party Inventory]]
+
+### [[DFreds Convenient Effects|https://foundryvtt.com/packages/dfreds-convenient-effects]]
+
+* [[Convenient Effect|MATT-Convenient Effect]]
+* [[Filter by Convenient Effect|MATT-Filter by Convenient Effect]]
+
+### [[Confetti|https://foundryvtt.com/packages/confetti]]
+
+* [[Shoot Confetti|MATT-Shoot Confetti]]
+
+### [[FX Master|https://foundryvtt.com/packages/fxmaster]] Additions
+
+* [[Clear All Effects|MATT-Clear All Effects]]
+* [[Weather Effects|MATT-Weather Effects]]
+
+### [[Monk's Enhanced Journal|https://foundryvtt.com/packages/monks-enhanced-journal]]
+
+* [[Change Quest Status|MATT-Change Quest Status]]
+* [[Select Monsters From Encounter|MATT-Select Monsters From Encounter]]
+* [[Start Encounter|MATT-Start Encounter]]
+
+### [[Monk's Little Details|https://foundryvtt.com/packages/monks-little-details]] Additions
+
+* [[Chat Timer|MATT-Chat Timer]]
+* [[Player Actor Sound|MATT-Player Actor Sound]]
+
+### [[Monk's Token Bar|https://foundryvtt.com/packages/monks-tokenbar]] Additions
+
+* [[Assign XP|MATT-Assign XP]]
+* [[Change Movement Mode|MATT-Change Movement Mode]]
+* [[Request Contested Roll|MATT-Request Contested Roll]]
+* [[Request Roll|MATT-Request Roll]]
