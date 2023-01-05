@@ -24,7 +24,7 @@ Use this to target the tile itself.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to target all entities of a valid type with a matching Tag.
+Use this to target all entities of a valid type with a matching Tag; eee ``Select Entity`` above.
 
 # State
 * Deactivate
