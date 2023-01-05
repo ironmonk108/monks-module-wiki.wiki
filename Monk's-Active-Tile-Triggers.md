@@ -163,6 +163,9 @@ These all require their respective module to be installed and active in order to
 ### [[Monk's Little Details|https://foundryvtt.com/packages/monks-little-details]] Additions
 
 * [[Chat Timer|MATT-Chat Timer]]
+
+### [[Monk's Sound Enhancements|https://foundryvtt.com/packages/monks-sound-enhancements]] Additions
+
 * [[Player Actor Sound|MATT-Player Actor Sound]]
 
 ### [[Monk's Token Bar|https://foundryvtt.com/packages/monks-tokenbar]] Additions
