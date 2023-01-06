@@ -1,0 +1,76 @@
+# Chat Message
+
+Sends a pre-written message to the chat window.
+
+## Flavor 
+
+Text that appears above the main body of text.
+
+## Text
+
+Main body of text to be shown.
+
+### Handlebar Expressions
+
+Both the flavor & text fields accept handlebar expressions, which can be used to customize the message based on existing data.
+
+* ``{{actor.name}}`` Sends the name of the actor of the current token to the message.
+* ``{{scene.name}}`` Sends the name of the scene to the message.
+* ``{{token.name}}`` Sends the name of the current token to the message.
+* ``{{user.name}}`` Sends the name of the current user to the message.
+* ``{{value.items.0.name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the message.
+
+### HTML
+
+Both the flavor & text fields accept HTML formatting.
+
+* ``<p>`` Add this to the start of a text block to have it appear on its own line.
+
+## Speaker
+
+### Select Entity
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+The following entity types are able to be targeted.
+
+* [[Tokens]] 
+
+### Triggering Token
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
+
+Use this to select the triggering token as the action's target.
+
+### Current Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+Use this to target the current tokens as the action's target.
+
+## In Character
+
+Out of character uses your player color; in character is gray.
+
+## Chat Bubble
+
+Displays a chat bubble of the entered text (not ``Flavor Text``) next to the selected token.
+
+## For
+
+This sets the privacy level of the chat message.
+
+* Everyone
+* GM Only
+* Token Owner
+
+## Language
+
+Having [[Polyglot|https://foundryvtt.com/packages/polyglot]] installed and active adds this dropdown; it will be populated by a list of languages in your world's settings. Leave it blank to have it visible regardless of language.
+
+## Notes
+
+* This action continues to store its text information when swapped into another action, even if that action does not contain a text field. It's recommended just deleting this action instead if you need to replace it with something else to help keep data sizes down.
+
+## Page Last Updated
+MATT 10.10
