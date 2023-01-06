@@ -60,6 +60,8 @@ The text field here accepts custom HTML formatting that will be used when writin
 
 ## Notes 
 
+
+* This action continues to store its text information when swapped into another action, even if that action does not contain a text field. It's recommended just deleting this action instead if you need to replace it with something else to help keep data sizes down.
 * Prior to MATT 10.8, this action required Monk's Enhanced Journals. It was moved to core MATT as it technically didn't require any code provided by MEJ. The old action provided by MEJ is still in the code as a separate action, and will no be getting updated. You will need to convert the old ones over to the core MATT action manually.
 
 ## Last Updated
