@@ -10,6 +10,8 @@ Ambient sounds are placed on the canvas on the sounds layer.
 
 ### Tile Sounds
 
+Sounds being played via a tile's [[Play Sound File|MATT-Play Sound File]] action.
+
 #### Select Entity
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
