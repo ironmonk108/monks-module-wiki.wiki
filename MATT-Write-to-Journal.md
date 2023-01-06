@@ -48,7 +48,7 @@ The text field here accepts handlebar expressions, which can be used to customiz
 
 The text field here accepts custom HTML formatting that will be used when writing to the journal.
 
-* ``<p> Add this to the start of the text field to have each write be on its own line.
+* ``<p>`` Add this to the start of the text field to have each write be on its own line.
 
 ## Write
 
