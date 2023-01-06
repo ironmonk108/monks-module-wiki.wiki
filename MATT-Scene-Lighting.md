@@ -4,16 +4,16 @@
 
 This action controls the scene lighting.
 
-# Darkness Level
+## Darkness Level
 
 Use the slider to select the scene lighting from bright (0) to fully dark (1).
 
-# Speed
+## Speed
 
 How fast the change in lighting occurs.
 
-# Notes
+## Notes
 
-# Last Updated
+## Last Updated
 
 MATT 10.10
