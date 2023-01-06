@@ -15,7 +15,11 @@ Use this to target a playlist or a specific track from the directory or within a
 
 ## Volume
 
+Use the slider to control the volume.
+
 ## Loop
+
+Check this to have the track loop once it has finished.
 
 ## Notes
 
