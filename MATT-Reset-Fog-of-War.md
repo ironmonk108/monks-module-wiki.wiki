@@ -6,6 +6,6 @@ Resets the fog of war on the current scene.
 
 * There is currently no way to reset it for only one player.
 
-## Last Updated
+## Page Last Updated
 
 MATT 10.10
