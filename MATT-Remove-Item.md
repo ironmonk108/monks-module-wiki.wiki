@@ -49,7 +49,7 @@ Enter the name of the item to be removed. Capitalization matters.
 
 ## Quantity 
 
-How many of the item to be removed. This is separate instances of that item, not that item's quantity field.
+How many of the item to be removed. This will remove separate instances of that item, not subtract from item's quantity field.
 
 ## Notes
 
