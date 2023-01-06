@@ -66,6 +66,8 @@ To do this, add this action following a [[Roll Table|MATT-Roll-Table]] action. I
 
 To do this, add this action following a [[Roll Table|MATT-Roll-Table]] action. If the table's results are text entries formatted ``{"gp":"4d20"}``, they will be added as currency. D&D 5E
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0364325481461d0583cbc05932319978b5a02fe1/MATT/Actions/Add_Item/Add_Current_Item_From_Roll_Table.png]]
+
 ## Quantity
 
 Set to blank to use the item's original quantity. If the item is a type that has no quantity field, such as Features or Backgrounds, this field needs to be left blank.
