@@ -16,7 +16,7 @@ The text field here accepts handlebar expressions, which can be used to customiz
 * ``{{token.name}}`` Sends the name of the current token to the message.
 * ``{{actor.name}}`` Sends the name of the actor of the current token to the message.
 * ``{{scene.name}}`` Sends the name of the scene to the message.
-* ``{{user.name}}`` Sends the name of the triggering user to the scene.
+* ``{{user.name}}`` Sends the name of the current user to the message.
 * ``{{value.items.0.name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the message.
 
 ## Type
