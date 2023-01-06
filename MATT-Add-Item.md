@@ -60,6 +60,8 @@ Adds any items from the current action collection to the selected tokens.
 
 To do this, add this action following a [[Roll Table|MATT-Roll-Table]] action. If the table's results are items, they will be added to the collection and distributed.
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/eacdad20d8b760ff7d482642b891c5c5a9662eb8/MATT/Actions/Add_Item/Add_Current_Item_From_Roll_Table.png]]
+
 #### Currency From Roll Table
 
 To do this, add this action following a [[Roll Table|MATT-Roll-Table]] action. If the table's results are text entries formatted ``{"gp":"4d20"}``, they will be added as currency. D&D 5E
