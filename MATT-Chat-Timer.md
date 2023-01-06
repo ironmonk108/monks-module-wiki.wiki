@@ -21,7 +21,7 @@ Displays flavor text above the timer, and once more above the ``Follow-Up`` if i
 
 ## Follow-Up
 
-Optional. Displays a message when the timer is done.
+Displays a message when the timer is done.
 
 ## Notes
 
