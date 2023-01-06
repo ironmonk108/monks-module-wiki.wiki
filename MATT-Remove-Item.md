@@ -1,3 +1,5 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/d5352a9fa14be4b0a972a2b5267a888df68f3964/MATT/Actions/Remove_Item/Remove_Item_Example.gif]]
+
 # Remove Item
 
 Removes any item with the entered name from the selected tokens.
