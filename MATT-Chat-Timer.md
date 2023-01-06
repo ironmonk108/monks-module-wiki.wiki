@@ -17,11 +17,11 @@ Who can see the chat message.
 
 ## Flavor
 
-Displays flavor text above the timer, and once more above the ``Follow-Up``.
+Displays flavor text above the timer, and once more above the ``Follow-Up`` if its used.
 
 ## Follow-Up
 
-Displays a message when the timer is done.
+Optional. Displays a message when the timer is done.
 
 ## Notes
 
