@@ -14,6 +14,6 @@ Pauses or unpauses the game.
 
 * Unpausing the game requires a Gamemaster level user logged in.
 
-## Last Updated
+## Page Last Updated
 
 MATT 10.10
