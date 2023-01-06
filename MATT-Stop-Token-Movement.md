@@ -2,7 +2,7 @@
 
 # Stop Token Movement
 
-Stops token movement when the tile is triggered.
+Stops token movement when the tile is triggered from a token entering it.
 
 ## Snap to Grid
 
