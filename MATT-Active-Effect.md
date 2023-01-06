@@ -4,7 +4,7 @@
 
 This action is used to add or remove conditions on tokens.
 
-# Select Entity
+## Select Entity
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
@@ -12,31 +12,31 @@ The following entity types are able to be targeted.
 
 * [[Tokens]] <sup>Tagger</sup>
 
-# Triggering Token
+### Triggering Token
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
 
 Use this to select the triggering token as the action's target
 
-# Tokens Within Triggering Tile
+### Tokens Within Triggering Tile
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Tokens_Within_Tile.png]]
 
 Use this to select all tokens within the triggering tile as the action's target.
 
-# Player Tokens
+### Player Tokens
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
 
 Use this to select all player tokens on the scene as the action's target.
 
-## Current Tokens
+### Current Tokens
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to target the current tokens as the action's target.
 
-## [[Use Tagger|MATT-Use Tagger]]
+### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
@@ -50,26 +50,26 @@ Below is an example of 1080 linked tokens, resulting in 1,166,400 condition togg
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d04a75ae8182cf3e0c862214ebdc8e49cc6e7b8f/MATT/Actions/Active_Effect/Active_Effect_Mishap.gif]]
 
-# Effect
+## Effect
 
 The dropdown will be populated with all effect currently in you world's system.
 
-# Add Effect
+## Add Effect
 
 * Add
 * Remove
 * Toggle
 
-## Alter Effect 
+### Alter Effect 
 
 This field replaces the ``Add Effect`` dropdown if the selected effect is set up to use incrementing levels.
 
 Use + or - to increase or decrease the level of the effect. [[Space is Important|MATT-Space is Important]].
 
-# Notes
+## Notes
 
 * This action is not batchable.
 * If this action is targeting an effect that gets deleted or replaced in your system, it will display as ``Unknown Effect`` in the action list & action configuration window.
 
-# Last Updated
+## Last Updated
 MATT 10.10
