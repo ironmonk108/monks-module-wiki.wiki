@@ -25,7 +25,7 @@ Displays a message when the timer is done.
 
 ## Notes
 
-* Requires [[Monk's Little Details|https://foundryvtt.com/packages/monks-little-details]] to be installed and active.
+* Requires [[Monk's Little Details]] to be installed and active.
 
 ## Page Last Updated
 MATT 10.10
