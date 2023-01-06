@@ -54,5 +54,5 @@ Check this to automatically start the combat.
 
 ## Notes
 
-## Last Updated
+## Page Last Updated
 MATT 10.10
