@@ -24,5 +24,5 @@ If this is not checked, it will only change the scene for the current player or 
 
 * Activating a scene requires a Gamemaster level user logged in.
 
-## Last Updated
+## Page Last Updated
 MATT 10.10
