@@ -18,5 +18,5 @@ The dropdown will be populated with a list of all scenes currently in your Found
 
 * This action will display a loading progress bar on the select player's screen.
 
-## Last Updated
+## Page Last Updated
 MATT 10.10
