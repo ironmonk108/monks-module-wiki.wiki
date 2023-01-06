@@ -1,0 +1,64 @@
+# Write to Journal
+
+Adds text to a journal entry.
+
+## [[Select Entity|MATT-Select Entity]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+The following entity types are able to be targeted.
+
+* [[Journals]] in the directory or within a compendium.
+
+### Player Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
+
+### Current Action Collection
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+## Page
+
+The dropdown will be populated with a list of pages if targeting a multi-page journal.
+
+## Create Page if Not Found
+
+Check this to create a new page. Requires the ``New Page Name`` to be filled out.
+
+### New Page Name
+
+Name of the page to be created.
+
+## Text
+
+The text to be added to the journal
+
+### Handle Expressions
+
+The text field here accepts handlebar expressions, which can be used to customize the message based on existing data.
+
+* ``{{token.name}}`` Sends the name of the current token to the journal.
+* ``{{actor.name}}`` Sends the name of the actor of the current token to the journal.
+* ``{{scene.name}}`` Sends the name of the scene to the journal.
+* ``{{user.name}}`` Sends the name of the current user to the journal.
+* ``{{value.items.0.name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the journal.
+
+### Custom HTML
+
+The text field here accepts custom HTML formatting that will be used when writing to the journal.
+
+* ``<p> Add this to the start of the text field to have each write be on its own line.
+
+## Write
+
+* Append
+* Prepend
+* Overwrite
+
+## Notes 
+
+* Prior to MATT 10.8, this action required Monk's Enhanced Journals. It was moved to core MATT as it technically didn't require any code provided by MEJ. The old action provided by MEJ is still in the code as a separate action, and will no be getting updated. You will need to convert the old ones over to the core MATT action manually.
+
+## Last Updated
+MATT 10.10
