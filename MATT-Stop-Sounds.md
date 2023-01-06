@@ -6,7 +6,7 @@ Stops the selected sound type.
 
 ### Ambient Sounds
 
-Ambient sounds are
+Ambient sounds are placed on the canvas on the sounds layer.
 
 ### Tile Sounds
 
@@ -16,7 +16,7 @@ Ambient sounds are
 
 The following entity types are able to be targeted.
 
-* [[Sounds]]
+* [[Tiles]]
 
 #### This Tile
 
