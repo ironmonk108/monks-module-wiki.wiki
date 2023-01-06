@@ -1,4 +1,8 @@
-# Monk's Little Details
+# [[Monk's Little Details|https://foundryvtt.com/packages/monks-little-details]]
+
+# Installation
+
+Install the module via Foundry's Add-on Modules screen.
 
 ## Chat Timer
 
