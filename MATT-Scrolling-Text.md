@@ -1,0 +1,87 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/a5ffb84c7d9ddd1d15120f8740c558d75cfc3e8e/MATT/Actions/Scrolling_Text/Scrolling_Text_Example.gif]]
+
+# Scrolling Text
+
+## Text
+
+This field is for the text that will be displayhed.
+
+### Handlebar Expressions
+
+This field accepts handlebar expressions, which can be used to customize the message based on existing data.
+
+* ``{{actor.name}}`` Sends the name of the actor of the current token to the message.
+* ``{{scene.name}}`` Sends the name of the scene to the message.
+* ``{{token.name}}`` Sends the name of the current token to the message.
+* ``{{user.name}}`` Sends the name of the current user to the message.
+* ``{{value.items.0.name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the message.
+
+# Active Effect
+
+This action is used to add or remove conditions on tokens.
+
+## Select Entity
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+The following entity types are able to be targeted.
+
+* [[Tokens]] <sup>Tagger</sup>
+
+### Triggering Token
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
+
+Use this to select the triggering token as the action's target
+
+### Tokens Within Triggering Tile
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Tokens_Within_Tile.png]]
+
+Use this to select all tokens within the triggering tile as the action's target.
+
+### Player Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
+
+Use this to select all player tokens on the scene as the action's target.
+
+### Current Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+Use this to target the current tokens as the action's target.
+
+### [[Use Tagger|MATT-Use Tagger]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+
+## For
+
+Who will see the scrolling text.
+
+* Everyone
+* GM Only
+* Token Owner
+
+## Duration
+
+How long the text takes to move and fade out.
+
+## Anchor
+
+Starting point of the text.
+
+## Direction
+
+Direction the text will scroll to.
+
+## Notes
+
+* This action continues to store its text information when swapped into another action, even if that action does not contain a text field. It's recommended just deleting this action instead if you need to replace it with something else to help keep data sizes down.
+* This action requires the core Foundry setting "Scrolling Status Text" to be enabled.
+
+## Page Last Updated
+MATT 10.10
