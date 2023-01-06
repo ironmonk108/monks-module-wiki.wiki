@@ -13,4 +13,4 @@ Allows ``/timer`` to be used as a chat command; this will produce a countdown ti
 * ``/timer 5 (Followup)`` will add follow up text that appears when the timer ends.
 * ``/timer 5 Flavor (Followup)`` will add both sets of text to the timer. Flavor text will appear once when the timer starts and again when the follow up appears.
 
-This also adds the [[Chat Timer|MATT-Chat Timer]] action to Monk's Active Tile Triggers.
+This also adds the [[Chat Timer|MATT-Chat Timer]] action to [[Monk's Active Tile Triggers]].
