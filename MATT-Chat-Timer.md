@@ -5,7 +5,7 @@
 Creates a chat message containing a timer.
 
 ## Duration
-How long the timer lasts for.
+How long the timer lasts for. A postive number will produce a timer that counts up, while using a negative number will result in a timer that counts down.
 
 ## For
  
