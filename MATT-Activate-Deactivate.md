@@ -4,7 +4,7 @@
 
 This action is used to turn on/turn off [[lights|Lights]], [[sounds|Sounds]], and [[tiles|Tiles]].
 
-# [[Select Entity|MATT-Select Entity]]
+## [[Select Entity|MATT-Select Entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
@@ -14,25 +14,25 @@ The following entity types are able to be targeted.
 * [[Sounds]] <sup>Tagger</sup>
 * [[Tiles]] <sup>Tagger</sup>
 
-## This Tile
+### This Tile
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/This_Tile.png]]
 
 Use this to target the tile itself.
 
-## [[Use Tagger|MATT-Use Tagger]]
+### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
 Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
 
-# State
+## State
 * Deactivate
 * Activate
 * Toggle
 * From Previous Action
 
-# Notes
+## Notes
 
 * This action only triggers when a Gamemaster-level user is logged in.
 * Deactivating a tile will stop any queued actions from that tile from occurring. 
@@ -40,5 +40,5 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e3c14f8f39ccc81061468d4ec77b0c5c7a5b9c1b/MATT/Actions/Activate_Deactivate/Deactivate_Red_Line_Example.png]]
 
-# Last Updated
+## Last Updated
 MATT 10.10
