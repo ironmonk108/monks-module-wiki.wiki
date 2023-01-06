@@ -1,3 +1,5 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/f0adf9e78b2da4e873e77e0694b978af86048fa3/MATT/Actions/Chat_Message/Chat_Message_Text_Comparison.png]]
+
 # Chat Message
 
 Sends a pre-written message to the chat window.
