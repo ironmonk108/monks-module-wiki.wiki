@@ -1,0 +1,28 @@
+# Change Scene
+
+This action is used to move to another scene.
+
+## Scene
+
+The dropdown list will populated with a list of scenes in your current Foundry world, along with Active Scene and Current Scene Collection.
+
+### Active Scene
+
+Changes the scene to the currently activated scene.
+
+### Current Scene Collection
+
+Use Current Scene Collection with this action following a [[Roll Table|MaTT-Roll Table]] action to use the result if its a scene.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/3c73acbb85d20dbb3dc38e6f7ca8aa2e0aa6258e/MATT/Actions/Change_Scene/Change_Scenes_from_Roll_Table.png]]
+
+## Activate
+
+If this is not checked, it will only change the scene for the current player or players. If it is checked, the scene will be activated and all users will be moved to that scene.
+
+## Notes
+
+* Activating a scene requires a Gamemaster level user logged in.
+
+## Last Updated
+MATT 10.10
