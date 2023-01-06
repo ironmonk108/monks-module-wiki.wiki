@@ -4,16 +4,16 @@
 
 Pauses or unpauses the game.
 
-# State
+## State
 
 * Pause
 * Unpause
 * Toggle
 
-# Notes
+## Notes
 
 * Unpausing the game requires a Gamemaster level user logged in.
 
-# Last Updated
+## Last Updated
 
 MATT 10.10
