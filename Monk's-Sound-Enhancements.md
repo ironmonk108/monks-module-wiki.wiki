@@ -7,3 +7,5 @@
 Adds a new button in actor sheets next to the name. Clicking this will bring up a new window to configure a specific sound for that actor. Once the sound is configured there, it can be played from that menu or from the right-click menu on that actor's tokens.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/ecf3ef504bcba4887e5c41782c916e498119d318/Monks_Sound_Enhancement/Actor_Sound/Actor_Sound_Token_Menu.png]]
+
+This also adds the [[Play Actor Sound|MATT-Play Actor Sound]] action to [[Monk's Active Tile Triggers]].
