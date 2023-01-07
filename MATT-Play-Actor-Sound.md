@@ -1,4 +1,4 @@
-# Player Actor Sound
+# Play Actor Sound
 
 Plays the sound added to the originating actor of the selected tokens. This is accessed via this button added by [[Monk's Sound Enhancements]].
 
