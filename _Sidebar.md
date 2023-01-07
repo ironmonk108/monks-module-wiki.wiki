@@ -2,3 +2,4 @@
   * [[Sample Tiles|MATT-Sample Tiles]]
 * [[Monk's Enhanced Journals]]
 * [[Monk's Little Details]]
+* [[Monk's Sound Enhancements]]
