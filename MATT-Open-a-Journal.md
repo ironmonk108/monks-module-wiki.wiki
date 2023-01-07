@@ -38,6 +38,8 @@ If the journal is one with multiple pages, the dropdown will be populated with t
 
 Checks whether the selected users have permission to view the sheet, and limits the action to only those with with permission.
 
+[[https://foundryvtt.com/article/users/]] More information on permission levels here.
+
 ## Use Monk's Enhanced Journal
 
 If the journal is of a type added by [[Monk's Enhanced Journals]], check this box or it will open it in the default journal UI, which will cause viewing problems.
