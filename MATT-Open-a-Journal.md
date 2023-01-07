@@ -1,3 +1,5 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7f782722217b95f114ecdadf74df1b488bab6b6e/MATT/Actions/Open_a_Journal/Open_a_Journal_Example.gif]]
+
 # Open a Journal
 
 Opens a journal for the selected players.
