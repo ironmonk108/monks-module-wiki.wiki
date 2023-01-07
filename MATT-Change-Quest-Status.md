@@ -10,6 +10,14 @@ The following entity types are able to be targeted.
 
 * [[Journals]] in the directory or within a compendium.
 
+### Current Journal Collection
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+By adding this action following a [[Roll Table|MATT-Roll Table]] action, if the table's results are quest journals, they will updated.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/8b199836f222cdbb8672443dc557308048e298ca/Monks_Enhanced_Journal/Quest/Change_Quest_Status_from_Roll_Table.png]]
+
 ## Status
 
 * Unavailable
