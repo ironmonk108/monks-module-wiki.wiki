@@ -13,7 +13,7 @@ When triggered, shoots confetti across the canvas, accompanied by a popping soun
 ## Notes
 
 * Requires [[Confetti|https://foundryvtt.com/packages/confetti]] to be installed and active.
-* It is not recommended for rapid, repeated use on busy scenes.
+* It is not recommended to do rapid, repeated use on busy scenes.
 
 ## Page Last Updated
 MATT 10.10
