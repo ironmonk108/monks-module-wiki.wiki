@@ -1,5 +1,13 @@
 # [[Monk's Sound Enhancements|https://foundryvtt.com/packages/monks-sound-enhancements]]
 
+Monk's Sound Enhancements adds various sound related features and enhancements to Foundry.
+
+# Installation
+
+Install the module via Foundry's Add-on Modules screen.
+
+# Features
+
 ## Actor Sounds
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/29b8b7467fcfec232ae7a84d8bb8ca67217cfe0f/Monks_Sound_Enhancement/Actor_Sound/Actor_Sound.png]]
