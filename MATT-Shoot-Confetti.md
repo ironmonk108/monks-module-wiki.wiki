@@ -1,4 +1,4 @@
-[[https://github.com/ironmonk88/monks-module-wiki/blob/8263ae7a0e609158fbecb2f0708dcc6b0802143a/MATT/Actions_Other_Modules/Shoot_Confetti/Shoot_Confetti_Example.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/a26a25dbff75684a352c170f669aae33132729f4/MATT/Actions_Other_Modules/Shoot_Confetti/Shoot_Confetti/Shoot_Confetti_Example.gif]]
 
 # Confetti
 
