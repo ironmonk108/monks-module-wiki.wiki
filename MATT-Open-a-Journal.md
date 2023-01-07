@@ -1,0 +1,46 @@
+# Open a Journal
+
+Opens a journal for the selected players.
+
+## Select Entity
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+The following entity types are able to be targeted.
+
+* [[Journals]] in the directory or within a compendium.
+
+### Player Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
+
+* This will open the oldest (no way to check this, sorry) journal that the selected player has ownership of.
+* It does nothing for the GM (they own everything).
+
+
+### Current Journal Collection
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+By adding this action following a [[Roll Table|MATT-Roll Table]] action, if the table's results are journals, they will opened.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/2770fb1e42122134ef3be7eaa1aff2b360d563ce/MATT/Actions/Open_a_Journal/Open_Current_Journal_from_Rolltable.png]]
+
+## Page
+
+If the journal is one with multiple pages, the dropdown will be populated with the page names. Only works with journals directly targeted with ``Select Entity``.
+
+### Subsection
+
+## Check Permission
+
+Checks whether the selected users have permission to view the sheet, and limits the action to only those with with permission.
+
+## Use Monk's Enhanced Journal
+
+If the journal is of a type added by [[Monk's Enhanced Journals]], check this box or it will open it in the default journal UI, which will cause viewing problems.
+
+## Notes
+
+## Page Last Updated
+MATT 10.10
