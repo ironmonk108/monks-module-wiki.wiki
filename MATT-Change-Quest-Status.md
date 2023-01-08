@@ -29,3 +29,7 @@ By adding this action following a [[Roll Table|MATT-Roll Table]] action, if the 
 
 * Requires [[Monk's Enhanced Journals]] to be installed and active.
 * You can target non-Quest journals with this, but it won't do anything.
+
+## Page Last Updated
+MATT 10.10
+MEJ 10.9
