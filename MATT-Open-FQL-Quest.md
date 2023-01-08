@@ -2,6 +2,8 @@
 
 # Open FQL Quest
 
+Opens the selected FQL Quest.
+
 ## Quest
 
 The dropdown will be populated with a list of all FQL Quests in your Foundry world.
