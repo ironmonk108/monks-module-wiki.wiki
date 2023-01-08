@@ -1,6 +1,3 @@
-![Active_Effect_Example](https://user-images.githubusercontent.com/99844555/211211569-35447eda-d59a-43b9-9de7-10dc5f129fe2.gif)
-
-
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/Actions/Active_Effect/Active_Effect_Example.gif]]
 
 # Active Effect
