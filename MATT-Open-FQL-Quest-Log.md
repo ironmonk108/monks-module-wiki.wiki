@@ -1,4 +1,4 @@
-!(MATT/Actions_Other_Modules/Open_FQL_Quest_Log/Open_FQL_Quest_Log_Example.gif)
+![Open_FQL_Quest_Log_Example](MATT/Actions_Other_Modules/Open_FQL_Quest_Log/Open_FQL_Quest_Log_Example.gif)
 
 # Open FQL Quest Log
 
