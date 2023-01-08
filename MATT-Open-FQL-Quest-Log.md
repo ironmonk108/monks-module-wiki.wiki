@@ -1,4 +1,4 @@
-![Open_FQL_Quest_Log_Example](MATT/Actions_Other_Modules/Open_FQL_Quest_Log/Open_FQL_Quest_Log_Example.gif)
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e9058e63a55e9a2137fb73dabce9b59800b773d2/MATT/Actions_Other_Modules/Open_FQL_Quest_Log/Open_FQL_Quest_Log_Example.gif]]
 
 # Open FQL Quest Log
 
