@@ -24,7 +24,7 @@ If you want to split a wall into two parts, enable this in the module setting, t
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/83c8c67ea31b2b722d51e81e9e915ee666e7a115/Monks_Wall_Enhancement/Join_Points_Example.gif]]
 
-While having some wall segments selected, it will go through the points and find ones that are close to each other, and match them up. If you have snap to grid on it won't join points; to use this feature you need to be holding down the shift key.
+While having some wall segments selected, it will go through the points and find ones that are close to each other, and match them up. If you have snap to grid on it won't join points; to use this feature you need to be holding down the shift key. Tolerance can be adjusted in the module settings.
 
 ### Condense Wall Types
 
@@ -45,6 +45,8 @@ Toggle this setting on and when you draw a wall you can draw it like you would a
 Holding down the CTRL key while Right Clicking a door will toggle it from being a secret door to a regular door.
 
 This can be used in conjunction with [[Monk's Active Tile Triggers]] to quickly trigger a [[door|MATT-Triggering a Tile Via Door]] whenever it's state changes to ``secret``.
+
+This option can be disabled in the module settings.
 
 ### Convert Drawing to Walls
 
@@ -80,7 +82,9 @@ Closes all the doors on the scene.
 # Bug Reporting
 
 I'm sure there are lots of issues with it.  It's very much a work in progress.
+
 Please feel free to contact me on discord if you have any questions or concerns. ironmonk88#4075
+
 Submitting a ticket on Wall Enhancement's [[GitHub|https://github.com/ironmonk88/monks-wall-enhancement]] is also acceptable.
 
 ## Support
