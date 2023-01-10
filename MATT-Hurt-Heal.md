@@ -1,6 +1,5 @@
-[[https://github.com/ironmonk88/monks-module-wiki/blob/f92f7a9c07156792834edf350e27db233d7aa7eb/MATT/Actions/Add_to_Combat/Add_to_Combat_Example.gif]]
 
-# Add to Combat
+# Hurt / Heal
 
 This action is used to hurt or heal tokens.
 
