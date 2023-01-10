@@ -93,7 +93,7 @@ I'm sure there are lots of issues with it.  It's very much a work in progress.
 
 Please feel free to contact me on discord if you have any questions or concerns. ironmonk88#4075
 
-Submitting a ticket on Wall Enhancement's [[GitHub|https://github.com/ironmonk88/monks-wall-enhancement]] is also an option.
+If submitting a ticket, please do so on Wall Enhancement's [[GitHub|https://github.com/ironmonk88/monks-wall-enhancement]].
 
 ## Support
 
