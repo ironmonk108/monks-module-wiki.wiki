@@ -48,8 +48,8 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 * Accepts Foundry's advanced dice modifiers.
  * https://foundryvtt.com/article/dice-modifiers/
  * https://foundryvtt.com/article/dice-advanced/
- * //@@-Math.floor({{entity.actor.data.data.attributes.hp.value}}/2)@@// for taking away half of their current hp (v9-v10 D&D 5E formula).
- * //-[[(floor(1d8/2))]]// for half damage rounded down. Replace **floor** with **ceil** to round up.
+ * ``-Math.floor({{entity.actor.data.data.attributes.hp.value}}/2)`` for taking away half of their current hp (v9-v10 D&D 5E formula).
+ * ``-[[(floor(1d8/2))]]`` for half damage rounded down. Replace ``floor`` with ``ceil`` to round up.
 
 ## Notes
 * There is currently no way to use damage types. I recommend following Tyreal74's guide on setting up a [[[https://github.com/Tyreal74/FoundryStuff/wiki/Creating-Traps-with-Monks-Active-Tile-Triggers#creating-ranged-traps-with-sequencer-for-animations| Trap NPC]]] Actor with a properly set up [[MATT-Attack]]
