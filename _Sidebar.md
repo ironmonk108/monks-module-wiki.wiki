@@ -3,3 +3,4 @@
 * [[Monk's Enhanced Journals]]
 * [[Monk's Little Details]]
 * [[Monk's Sound Enhancements]]
+* [[Monk's Wall Enhancement]]
