@@ -52,7 +52,7 @@ Toggle this setting on and when you draw a wall you can draw it like you would a
 
 Holding down the CTRL key while Right Clicking a door will toggle it from being a secret door to a regular door.
 
-This can be used in conjunction with [[Monk's Active Tile Triggers]] to quickly trigger a [[tile|MATT-Triggering a Tile Via Door]] whenever it's associated door's state changes to ``secret``.
+This can be used in conjunction with [[Monk's Active Tile Triggers]] to quickly trigger a [[door|MATT-Triggering a Tile Via Door]] whenever it's state changes to ``secret``.
 
 This option can enabled or disabled in the module settings.
 
