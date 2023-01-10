@@ -36,7 +36,9 @@ This option can enabled or disabled in the module settings.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/83c8c67ea31b2b722d51e81e9e915ee666e7a115/Monks_Wall_Enhancement/Condense_Walls_Example.gif]]
 
-A setting that can enabled in the module settings, it condenses the wall types down to one button to select your wall type.
+If enabled, this condenses the wall types down to one button that expands to select your wall type.
+
+This option can enabled or disabled in the module settings.
 
 ### Freehand Wall Drawing
 
