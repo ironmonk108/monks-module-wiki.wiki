@@ -68,7 +68,7 @@ When changing a scene's grid or canvas size, this adds a prompt asking if you wa
 
 ### Clearer Wall Icons
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/ff589e5389aef6a7acdc011e93790a533492eaa4/Monks_Wall_Enhancement/New_Walls_Icons.webp]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/51dea14ad889c028fd8b5cc5923e3b3f9b8e6bb3/Monks_Wall_Enhancement/New_Walls_Icons.png]]
 
 Replaces the default wall names and icons with ones intended to be more clear; ``invisible walls`` becomes ``windows``, ``ethereal walls`` becomes ``curtains``.
 
