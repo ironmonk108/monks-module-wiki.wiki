@@ -36,7 +36,7 @@ Adds the Sounds tab to the playlist configuration window. This is helpful when v
 
 Please feel free to contact me on discord if you have any questions or concerns. ironmonk88#4075
 
-If submitting a ticket, please do so on Sound Enhancement's [[GitHub|https://github.com/ironmonk88/monks-sound-enhancements].
+If submitting a ticket, please do so on Sound Enhancement's [[GitHub|https://github.com/ironmonk88/monks-sound-enhancements]].
 
 # Support
 
