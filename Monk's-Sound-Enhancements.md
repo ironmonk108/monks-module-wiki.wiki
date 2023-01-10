@@ -22,6 +22,8 @@ This also adds the [[Play Actor Sound|MATT-Play Actor Sound]] action to [[Monk's
 
 ### Sounds Tab
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/c3974346e9eab235f4af0dc30f272530c896c289/Monks_Sound_Enhancement/Sounds_Tab.png]]
+
 Adds the Sounds tab to the playlist configuration window. This is helpful when viewing a playlist that is in a compendium as you can now see what sounds are associated with the playlist before importing it.
 
 * The play button allows you to preview the sound without having to broadcast it to your players through the Playlist interface.
