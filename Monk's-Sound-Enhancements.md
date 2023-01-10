@@ -17,3 +17,30 @@ Adds a new button in actor sheets next to the name. Clicking this will bring up 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/ecf3ef504bcba4887e5c41782c916e498119d318/Monks_Sound_Enhancement/Actor_Sound/Actor_Sound_Token_Menu.png]]
 
 This also adds the [[Play Actor Sound|MATT-Play Actor Sound]] action to [[Monk's Active Tile Triggers]].
+
+## Playlist Features
+
+### Sounds Tab
+
+Adds the Sounds tab to the playlist configuration window. This is helpful when viewing a playlist that is in a compendium as you can now see what sounds are associated with the playlist before importing it.
+
+* The play button allows you to preview the sound without having to broadcast it to your players through the Playlist interface.
+* You can now drag & drop individual sound tracks between playlists, or from a playlist within a compendium to an active playlist.
+* The checkboxes can be used to import the playlist from a compendium with only the checked tracks instead of having to import the entire playlist.
+ * The checkboxes can also be used in the right-click context menu to bulk delete tracks.
+* If you are editing a sound file, dragging another sound file onto the sound config dialog will update all the information with the dropped sound information.
+
+# Bug Reporting
+
+Please feel free to contact me on discord if you have any questions or concerns. ironmonk88#4075
+
+If submitting a ticket, please do so on Sound Enhancement's [[GitHub|https://github.com/ironmonk88/monks-sound-enhancements].
+
+# Support
+
+If you feel like being generous, stop by my <a href="https://www.patreon.com/ironmonk">patreon</a>.  Not necessary but definitely appreciated.
+
+# License
+This Foundry VTT module, writen by Ironmonk, is licensed under [GNU GPLv3.0](https://www.gnu.org/licenses/gpl-3.0.en.html), supplemented by [Commons Clause](https://commonsclause.com/).
+
+This work is licensed under Foundry Virtual Tabletop <a href="https://foundryvtt.com/article/license/">EULA - Limited License Agreement for module development from May 29, 2020.</a>
