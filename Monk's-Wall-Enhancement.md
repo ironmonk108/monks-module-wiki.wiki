@@ -1,7 +1,4 @@
-# Monk's Wall Enhancement
-
-This module adds various wall related improvements and functions.
-
+# [[Monk's Wall Enhancement|https://foundryvtt.com/packages/monks-wall-enhancement]]
 # Installation
 
 Install the module via Foundry's Add-on Modules screen.
