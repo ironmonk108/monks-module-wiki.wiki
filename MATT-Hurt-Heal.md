@@ -1,3 +1,4 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/a2e2f983a784d9e8ba892da1da3b012a7be3828a/MATT/Actions/Hurt_Heal/Hurt_Heal_Example.gif]]
 
 # Hurt / Heal
 
