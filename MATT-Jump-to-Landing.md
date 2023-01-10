@@ -18,5 +18,7 @@ Limits the jump to the landing to ``X`` loops, then removes down the action list
 
 ## Notes
 
+* ##Warning##: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry.
+
 ## Page Last Updated
 MATT 10.10
