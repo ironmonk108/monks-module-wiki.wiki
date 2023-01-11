@@ -12,6 +12,8 @@ Enter the name of a [[Landing|MATT-Landing]] here that Player level users will j
 
 ## Notes
 
+* **Warning**: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
+
 ## Page Last Updated
 
 MATT 10.10
