@@ -1,0 +1,54 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/37f4b57acdda5ab6d1114b03cdf7679f754c58ed/MATT/Actions_Other_Modules/Select_Monsters_from_Encounter/Select_Encounter_Example.gif]]
+
+# Start Encounter
+
+This action acts as a combination of [[Create Token|MATT-Create Token]], [[Select Monsters From Encounter|MATT-Select Monsters From Encounter]], and optionally, [[Add to Combat|MATT-Add to Combat]].
+
+## Select Entity
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+The following entity types are able to be targeted.
+
+* [[Journals]] in the directory or within a compendium.
+
+### Current Journals
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+Using this action following a [[Roll Table|MATT-Roll Table]] action, if the table's result is an Encounter, it will be selected.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/f6ab6f62619939aa642cea1f004cbd53843659ec/MATT/Actions_Other_Modules/Start_Encounter/Start_Encounter_from_Roll_Table.png]]
+
+## Select Coordinates
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+You can select a specific location on the game canvas, or select the following entity types on the canvas to use them as the location.
+
+* [[Tiles]] _Tagger_
+* [[Tokens]] _Tagger_
+
+#### Please Select Location
+
+You can double-click this field to bring up the location details window. You can manually enter coordinates or entity IDs here.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/f6ab6f62619939aa642cea1f004cbd53843659ec/MATT/Location_Details/Location_Details.png]]
+
+### Current Location
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+### [[Use Tagger|MATT-Use Tagger]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above. If multiple entities with the same Tag exist, the created tokens will be randomly divided up between them.
+
+## Notes
+
+You can target non-Encounter journals with this, but it won't do anything.
+
+## Page Last Updated
+
+MATT 10.11
