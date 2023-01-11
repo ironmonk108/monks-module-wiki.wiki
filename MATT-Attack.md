@@ -1,0 +1,61 @@
+# Attack
+
+## Select Entity
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+The following entity types are able to be targeted.
+
+* [[Tokens]]
+
+### Triggering Token
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
+
+Use this to select the triggering token as the action's target.
+
+### Tokens Within Triggering Tile
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Tokens_Within_Tile.png]]
+
+Use this to select all tokens within the triggering tile as the action's target.
+
+### Player Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
+
+Use this to select all player tokens on the scene as the action's target.
+
+### Current Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+Use this to target the current tokens as the action's target.
+
+## Select Actor
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+Use this to select the entity performing the attack.
+
+* [[Actors]] in the directory or within a compendium.
+* [[Tokens]]
+
+## Attack
+
+The dropdown list will be populated with a list of all valid items on the actor or token.
+
+* ``D&D 5th Edition`` The action must be one of the following types: ``Weapon``, ``Spell``, or ``Consumable``.
+
+## [[Roll Modes|https://foundryvtt.com/article/dice/]]
+
+Who can see the roll.
+
+## Display as Roll Message
+
+For ``D&D 5th Edition`` only. This setting is used with [[MIDI-Quality of Life|https://foundryvtt.com/packages/midi-qol]] module; if you want the attack to run using your MIDI settings, turn this on.
+
+## Notes
+
+* This action probably will not work in [[Sandbox System Builder|https://foundryvtt.com/packages/sandbox]]
+* If you're using ``D&D 5th Edition``, running MIDI QoL, and this action fails, its because MIDI is checking weapon range. Disable it in MIDI's settings or place a token belonging to the attacker on the scene within the expected attack range.
