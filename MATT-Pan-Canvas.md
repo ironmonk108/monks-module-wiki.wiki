@@ -1,6 +1,6 @@
-# Start Encounter
+# Pan Canvas
 
-This action acts as a combination of [[Create Token|MATT-Create Token]], [[Select Monsters From Encounter|MATT-Select Monsters From Encounter]], and optionally, [[Add to Combat|MATT-Add to Combat]].
+When triggered, this will change the canvas view for the selected players.
 
 ## Select Entity
 
