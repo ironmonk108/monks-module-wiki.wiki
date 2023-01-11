@@ -39,6 +39,10 @@ You can double-click this field to bring up the location details window. You can
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
+Using this action following a [[Roll Table|MATT-Roll Table]] action, if the table's result is text entries properly formatted to coordinates, the tokens will be created at those coordinates. ``{"x": 100, "y": 100}`` will create the tokens at 100, 100 on the canvas for example.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/6de756b98c000d9becd1c3f4e6dbb6b78b12acdd/MATT/Actions_Other_Modules/Start_Encounter/Start_Encounter_Current_Location.png]]
+
 ### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
