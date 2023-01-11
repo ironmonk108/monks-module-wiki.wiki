@@ -35,7 +35,7 @@ Use this to target the current actors as the action's target.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+Opens the actor sheets of all tokens with a Tag matching your Use Tagger settings.
 
 ## Show To
 
