@@ -45,7 +45,7 @@ Opens the actor sheets of all tokens with a Tag matching your Use Tagger setting
 * Triggering Player
 
 ## Notes
-* This action does check for permissions when run.
+* The sheets being opened are subject to Foundry's permission levels.
   * ``None`` Can't open the sheet.
   * ``Limited`` Opens the sheet's background.
   * ``Observer`` Opens the full sheet. Unable to edit.
