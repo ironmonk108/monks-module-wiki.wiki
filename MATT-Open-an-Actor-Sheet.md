@@ -1,3 +1,5 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/2d151c0edb4339db2b787547783733e4860bb702/MATT/Actions/Open_an_Actor_Sheet/Open_an_Actor_Sheet_Example.gif]]
+
 # Open an Actor Sheet
 
 Opens the actor sheet of the targeted tokens or actors.
@@ -10,12 +12,6 @@ Use this to directly target an actor or token.
 
 * [[Actors]] in the directory or within a compendium.
 * [[Tokens]] <sup>Tagger</sup>
-
-### Triggering Token
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
-
-Opens the sheet of the triggering token.
 
 ### Tokens Within Triggering Tile
 
@@ -54,7 +50,6 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
   * ``Limited`` Opens the sheet's background.
   * ``Observer`` Opens the full sheet. Unable to edit.
   * ``Owner`` Full permissions for the sheet.
-
 
 ## Page Last Updated
 
