@@ -60,8 +60,8 @@ The dropdown will be populated with all convenient effects currently in you worl
 
 ## Notes
 
-* Since [[DFreds Convenient Effects|https://foundryvtt.com/packages/dfreds-convenient-effects]] is for D&D 5th Edition only, so is this action.
-* This action is not batchable.
+* Requires [[DFreds Convenient Effects|https://foundryvtt.com/packages/dfreds-convenient-effects]] installed and active.
+  * Since [[DFreds Convenient Effects|https://foundryvtt.com/packages/dfreds-convenient-effects]] is for D&D 5th Edition only, so is this action.
 * If this action is targeting an effect that gets deleted or replaced in your system, it will display as ``Unknown Effect`` in the action list & action configuration window.
 
 ## Page Last Updated
