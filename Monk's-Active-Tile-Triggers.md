@@ -85,6 +85,7 @@ These modules don't directly add additional functions to MATT, but they can stil
 * [[Scrolling Text|MATT-Scrolling Text]]
 * [[Send Notification|MATT-Send Notification]]
 * [[Show Dialog|MATT-Show Dialog]]
+* [[Show Image|MATT-Show Image]]
 * [[Show/Hide|MATT-Show/Hide]] <sup>GM</sup>
 * [[Stop Token Movement|MATT-Stop Token Movement]]
 * [[Stop Sounds|MATT-Stop Sounds]]
@@ -106,7 +107,7 @@ These modules don't directly add additional functions to MATT, but they can stil
 * [[Position in the List|MATT-Position in the List]]
 * [[Redirect Request Results|MATT-Redirect Request Results]]
 
-## Logic
+## Action Flow
 
 * [[Delay Actions|MATT-Delay Actions]]
 * [[Jump to Landing|MATT-Jump to Landing]]
