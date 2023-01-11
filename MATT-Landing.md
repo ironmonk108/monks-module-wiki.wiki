@@ -9,6 +9,10 @@ This is used in conjunction with other actions for various results, or on its ow
 
 ### Using Landings
 
+Landings are inserted in the action list above the actions intended to be run as part of that action thread.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/8c01dafe07e030cab2e75897929e63dc23458c88/MATT/Logic/Landing/Landing_Example_01.png]]
+
 ## Name
 
 Capitalization, spaces, symbols; all need to match any other actions referencing this landing.
@@ -19,7 +23,9 @@ Capitalization, spaces, symbols; all need to match any other actions referencing
 
 By naming a landing with an underscore ``_`` and certain parameters, when the tile is triggered, it will automatically go to the first automatic landing it finds that is valid and start the action thread there.
 
-For example, having ``_enter`` at the start of the tile with a ``_player`` later, a player triggering the tile via enter will always start at the ``_enter`` landing in the actions.
+For example, having ``_enter`` at the start of the tile with only an ``On enter`` trigger, with a ``_player`` landing, a player triggering the tile via enter will always start at the ``_enter`` landing in the action list and never at the ``_player`` landing.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/8c01dafe07e030cab2e75897929e63dc23458c88/MATT/Logic/Landing/Automatic_Landing_Example_01.png]]
 
 #### Trigger Method Landings
 
@@ -80,7 +86,7 @@ These are used with Door triggers for different actions based on how the door wa
   * Always place this in the action list after ``_doorlock``, or it will go to this one first, since it technically contains "doorlock".
   * Currently has a conflict with Arm's Reach.
 
-++ Stop When Reached in Code
+## Stop When Reached in Code
 
 Checking the box will set a stop once the landing is reached via normal action sequencing; any actions following it will not be activated. This will display a black square in the action list after the landing name.
 * If the landing is jumped to via a redirect, the block will not take effect as that is where you're telling the action thread to resume from.
