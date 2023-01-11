@@ -1,0 +1,51 @@
+# Play Sound File
+
+Plays the selected sound file when triggered.
+
+## Sound File
+
+Use the file browser to select a sound file from within your Foundry directory.
+
+* This action accepts Foundry's Wildcard system. Set up your sound files in a folder with them named with ``water1.mp3``, ``water2.mp3``. etc and then just run the play sound with ``water*.mp3``.
+* You are able to use links from Syrinscape API in the path field.
+
+## For
+
+Who hears the sound
+
+* Everyone
+* GM
+* Triggering Player
+* Token Owner
+
+## Volume
+
+Use the slider to adjust the volume when played. 
+* Sounds played by the action are classed as ``Ambient Sounds`` and are adjusted by that slider in the global volume controls.
+
+## Loop
+
+Loops the playing sound.
+
+If a tile is playing a looping sound, a new section is added to the tile configuration window on the Actions tab; you can stop any playing sounds from that tile here.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/56d6c982e9a7d77080d04b27a43a207459616a64/MATT/Actions/Play_Sound_File/Play_Sound_File_Looping_Sound.png]]
+
+If you delete a tile with a looped sound while it is playing, you'll need to stop it with via a [[Stop Sounds|MATT-Stop Sounds]] action on another tile; or just reload Foundry.
+
+## Fade 
+
+Fade duration
+
+## Restrict to Scene
+
+Check this to restrict it to the scene it was triggered on.
+
+## Prevent Sound From Starting if Already Playing
+
+Check this to keep sounds from building up and overlapping if that sound file is already being played.
+
+## Notes
+
+## Page Last Updated
+MATT 10.11
