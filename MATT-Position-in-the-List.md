@@ -10,7 +10,7 @@
 
 The following entity types are able to be targeted.
 
-* [[Actors
+* [[Actors]]
 * [[Drawings]] <sup>Tagger</sup>
 * [[Journals]]
 * [[Lights]] <sup>Tagger</sup>
