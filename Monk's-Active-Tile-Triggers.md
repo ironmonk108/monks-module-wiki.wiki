@@ -34,7 +34,7 @@ Currently in no particular order.
 This module deserves it's own section here; it allows for actions to target multiple entities at once without having to duplicate and manually target each one.
 
 * Having it installed adds the [[Use Tagger|MATT-Use Tagger]] targeting option to most actions.
-* In a tile's action list, a directly targeted entity's ID will be replaced with the first Tag on that entity.
+* In a tile's action list, a directly targeted entity's ID will be replaced with the first Tag on that entity to make identification easier.
 
 # Other Modules
 
@@ -46,6 +46,8 @@ These modules don't directly add additional functions to MATT, but they can stil
 * [[Token Attacher|https://foundryvtt.com/packages/token-attacher/]] allows you to attach anything on the canvas to a single token, save that token to an actor, and then you can drag & drop that token onto the scene with new copies of all the attached objects. Check out Baileywiki's video [[here|https://www.youtube.com/watch?v=b3wh5n_kMrI]].
 
 # Action List
+
+The action list is extremely long and can be scrolled through.
 
 ## Core Actions
 
