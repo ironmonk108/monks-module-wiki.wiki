@@ -8,9 +8,22 @@ Plays or stops tracks from your playlist.
 
 Use this to target a playlist or a specific track from the directory or within a compendium.
 
+## Current Playlist Collection
+
+To do this, add this action following a [[Roll Table|MATT-Roll Table]] action. If the table's result is a playlist, it will be played
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cd143c33c3c4215709e66edb74ebd946f831d82/MATT/Actions/Playlist/Playlist_from_Roll_Table.png]]
+
+## Currently Playing
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/515845067543491b89ebe540a4e9fef41371a9cc/MATT/MATT_Targeting/Currently_Playing.png]]
+
+Use this to control the currently active playlist.
+
 ## Play
 
 * Play
+* Pause
 * Stop
 
 ## Volume
@@ -25,4 +38,4 @@ Check this to have the track loop once it has finished.
 
 ## Page Last Updated
 
-MATT 10.10
+MATT 10.11
