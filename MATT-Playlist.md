@@ -10,7 +10,7 @@ Use this to target a playlist or a specific track from the directory or within a
 
 ## Current Playlist Collection
 
-To do this, add this action following a [[Roll Table|MATT-Roll Table]] action. If the table's result is a playlist, it will be played
+Using this action following a [[Roll Table|MATT-Roll Table]] action, if the table's result is a playlist, it will be played.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cd143c33c3c4215709e66edb74ebd946f831d82/MATT/Actions/Playlist/Playlist_from_Roll_Table.png]]
 
