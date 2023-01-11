@@ -1,0 +1,89 @@
+# Landing
+
+This is used in conjunction with other actions for various results, on 
+
+* You can use this action on it's own as a simple label for different sections of the action thread.
+* [[Jump to Landing|MATT-Jump to Landing]] can be used to jump to different sections of the action thread, or to create [[infinite loops|MATT-Infinite Loops]].
+* [[Redirect Request Results|MATT-Redirect Request Results]] redirects tokens to different action threads based on the results of a [[requested roll|MATT-Request Roll]].
+* Lastly, used as ``Auto-Landings`` to have the tile action sequence start at a particular spot based on certain parameters. See ``Automatic Landings`` below.
+
+### Using Landings
+
+## Name
+
+### Automatic Landings
+
+By naming a landing with an underscore ``_`` and certain parameters, when the tile is triggered, it will automatically go to the first automatic landing it finds that is valid and start the action thread there.
+
+For example, having ``_enter`` at the start of the tile with a ``_player`` later, a player triggering the tile via enter will always start at the ``_enter`` landing in the actions.
+
+#### Trigger Method Landings
+
+In combination with the various [[triggers|MATT-Tile Triggers]], these can be used to have different sets of actions for different trigger methods.
+
+* ``_enter``
+* ``_exit``
+* ``_movement``
+* ``_stop``
+* ``_elevation``
+* ``_rotation``
+* ``_click``
+* ``_rightclick``
+* ``_dblclick``
+* ``_create``
+* ``_hoverin``
+* ``_hoverout``
+* ``_combatstart``
+* ``_round``
+* ``_turn``
+* ``_turnend``
+* ``_combatend``
+* ``_ready``
+* ``_manual``
+* ``_door`` There really isn't any valid reason to use this one that I can think of; use the specific Door Trigger landings below.
+
+#### Direction Based Landings
+
+The direction the token moving within the tile from will be tracked & will automatically start at the appropriate auto-landing.
+* You should always order these in the same order as below; diagonals will not work otherwise.
+
+* ``_up-left``
+* ``_up-right``
+* ``_up``
+* ``_down-left``
+* ``_down-right``
+* ``_down``
+* ``_left``
+* ``_right``
+
+#### User Based Landings
+
+These are either based on the user's permission level, or their user-name.
+
+* ``_gm`` Any GM level user triggering it will start here.
+* ``_player`` Any player level user triggering it will start here.
+* ``_Joe Smith`` Naming an landing ``_Joe Smith`` will automatically run the code from that point when the user Joe Smith activates the Tile.
+
+#### [[Door Trigger|MATT-Triggering a Tile via Door]] Landings
+
+These are used with Door triggers for different actions based on how the door was interacted with.
+
+* ``_dooropen`` Whenever the door state is changed to opened, run the code from this point.
+* ``_doorclose`` Whenever the door state is changed to closed, run the code from this point.
+* ``_doorlock`` Whenever the door state is changed to locked, run the code from this point.
+* ``_doorsecret`` Whenever the door state is changed to secret, run the code from this point.
+* ``_doorchecklock`` Whenever the locked door has an attempt to open it, run the code from this point.
+ * Always place this in the action list after ``_doorlock``, or it will go to this one first, since it technically contains "doorlock".
+ * Currently has a conflict with Arm's Reach.
+
+++ Stop When Reached in Code
+
+Checking the box will set a stop once the landing is reached via normal action sequencing; any actions following it will not be activated. This will display a black square in the action list after the landing name.
+* If the landing is jumped to via a redirect, the block will not take effect as that is where you're telling the action thread to resume from.
+
+## Notes
+
+* Formerly known as "anchors" prior to release 1.0.85. You may still see these in older videos & instructions.
+
+## Page Last Updated
+MATT 10.10
