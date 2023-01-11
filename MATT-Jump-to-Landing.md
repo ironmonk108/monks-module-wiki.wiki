@@ -14,7 +14,7 @@ This action accepts ``{{value.text.[0]}}``; this can be used with this action fo
 
 ## Limit
 
-Limits the jump to the landing to ``X`` loops, then removes down the action list after that amount is reached.
+Limits the jump to the landing to ``X`` loops, then continues down the action list after that amount is reached.
 
 ## Notes
 
