@@ -34,7 +34,7 @@ The name of the Tag to be modified.
 
 ### Handlebar Expressions
 
-This action accepts handlebar expressions, which can be used to modify the Tag.
+This action accepts handlebar expressions, which can be used as or to modify the Tag.
 
 * ``{tile.id}}`` Uses the ID of the triggered tile as the Tag.
 
