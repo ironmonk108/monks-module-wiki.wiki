@@ -1,4 +1,4 @@
-# Add Tag
+# Alter Tag
 
 This actions adds a [[Tagger|https://foundryvtt.com/packages/tagger]] Tag to the selected entities.
 
@@ -36,7 +36,7 @@ The name of the Tag to be modified.
 
 This action accepts handlebar expressions, which can be used as or to modify the Tag.
 
-* ``{tile.id}}`` Uses the ID of the triggered tile as the Tag.
+* ``{tile._id}}`` Uses the ID of the triggered tile as the Tag.
 
 ## State
 
