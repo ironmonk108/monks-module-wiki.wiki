@@ -1,3 +1,5 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/f1c54dc554ac4f903d312f8e2e6e20552c70e8d0/MATT/Actions_Other_Modules/Convenient_Effect/Convenient_Effect_Example.gif]]
+
 # Convenient Effect
 
 This action is used to add or remove [[DFreds Convenient Effects|https://foundryvtt.com/packages/dfreds-convenient-effects]].
