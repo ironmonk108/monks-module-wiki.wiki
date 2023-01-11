@@ -45,7 +45,7 @@ Use this to select the entity performing the attack.
 
 The dropdown list will be populated with a list of all valid items on the actor or token.
 
-* ``D&D 5th Edition`` The action must be one of the following types: ``Weapon``, ``Spell``, or ``Consumable``.
+* D&D 5th Edition: The action must be one of the following types: ``Weapon``, ``Spell``, or ``Consumable``.
 
 ## [[Roll Modes|https://foundryvtt.com/article/dice/]]
 
@@ -53,9 +53,9 @@ Who can see the roll.
 
 ## Display as Roll Message
 
-For ``D&D 5th Edition`` only. This setting is used with [[MIDI-Quality of Life|https://foundryvtt.com/packages/midi-qol]] module; if you want the attack to run using your MIDI settings, turn this on.
+For D&D 5th Edition only. This setting is used with [[MIDI-Quality of Life|https://foundryvtt.com/packages/midi-qol]] module; if you want the attack to run using your MIDI settings, turn this on.
 
 ## Notes
 
 * This action probably will not work in [[Sandbox System Builder|https://foundryvtt.com/packages/sandbox]]
-* If you're using ``D&D 5th Edition``, running MIDI QoL, and this action fails, its because MIDI is checking weapon range. Disable it in MIDI's settings or place a token belonging to the attacker on the scene within the expected attack range.
+* If you're using D&D 5th Edition, running MIDI QoL, and this action fails, its because MIDI is checking weapon range. Disable it in MIDI's settings or place a token belonging to the attacker on the scene within the expected attack range.
