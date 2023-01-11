@@ -1,4 +1,4 @@
-[[https://github.com/ironmonk88/monks-module-wiki/blob/d2900d49c10dd3940657a2fc732d881ea56bc676/MATT/Actions/Pause%20Game/Pause_Game_Example.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/d2900d49c10dd3940657a2fc732d881ea56bc676/MATT/Actions/Pause_Game/Pause_Game_Example.gif]]
 
 # Pause Game
 
