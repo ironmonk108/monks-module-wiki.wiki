@@ -77,8 +77,8 @@ These are used with Door triggers for different actions based on how the door wa
 * ``_doorlock`` Whenever the door state is changed to locked, run the code from this point.
 * ``_doorsecret`` Whenever the door state is changed to secret, run the code from this point.
 * ``_doorchecklock`` Whenever the locked door has an attempt to open it, run the code from this point.
- * Always place this in the action list after ``_doorlock``, or it will go to this one first, since it technically contains "doorlock".
- * Currently has a conflict with Arm's Reach.
+  * Always place this in the action list after ``_doorlock``, or it will go to this one first, since it technically contains "doorlock".
+  * Currently has a conflict with Arm's Reach.
 
 ++ Stop When Reached in Code
 
