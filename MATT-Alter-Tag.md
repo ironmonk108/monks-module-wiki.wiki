@@ -47,6 +47,7 @@ This action accepts handlebar expressions, which can be used to modify the Tag.
 ## Notes
 
 * Requires [[Tagger|https://foundryvtt.com/packages/tagger]] to be installed and active.
+* This action was ``Add Tag`` prior to MATT 10.11.
 
 ## Page Last Updated
 MATT 10.11
