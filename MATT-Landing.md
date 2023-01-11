@@ -7,7 +7,7 @@ This is used in conjunction with other actions for various results, or on its ow
 * [[Redirect Request Results|MATT-Redirect Request Results]] redirects tokens to different action threads based on the results of a [[requested roll|MATT-Request Roll]].
 * Lastly, these can be used as ``Auto-Landings`` to have the tile action sequence start at a particular spot based on certain parameters. See ``Automatic Landings`` below.
 
-### Using Landings
+### Placing Landings
 
 Landings are inserted in the action list above the actions intended to be run as part of that action thread.
 
