@@ -1,0 +1,41 @@
+# Roll Table
+
+Rolls from the selected table when triggered. 
+
+## [[Roll Modes|https://foundryvtt.com/article/dice/]]
+
+Who can see the roll.
+
+## Select Roll Table
+
+The dropdown list will be populated with all the tables in your current world and from within any active compendiums.
+
+## Quantity
+
+How many times to roll. Leave it blank to use the table's quantity.
+
+* **Warning** Currently, when setting this to blank, it will be set back to 1 the next time this action is configured and must be set to blank again.
+
+## Add Chat Message
+
+Creates a chat card with the roll table results.
+
+## Reset When All Used
+
+Cleare the ``Drawn Status`` from the table's contents when all results have been used. Displays a warning if the setting is off and all results have been drawn.
+
+## Roll Dice if Required
+
+Rolls any dice required in the results of a roll table roll.
+
+Example of an [[Add Item|MATT-Add Item]] that adds the rolled currency.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/f3e7b90a5f763905df86b898d9d2da1873c65781/MATT/Actions/Add_Item/Add_Currency_From_Roll_Table.png]]
+
+## Notes
+
+* By following this action, many other actions can use ``Current Action Collection`` as their target to use the result of the roll table. 
+
+## Page Last Updated
+
+MATT 10.11
