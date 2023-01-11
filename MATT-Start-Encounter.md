@@ -43,7 +43,7 @@ You can double-click this field to bring up the location details window. You can
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above. If multiple entities with the same Tag exist, the created tokens will be randomly divided up between them.
+Use this to create the tokens at a Tagged entity of a valid type, see``Select Entity`` above. If multiple entities with the same Tag exist, the created tokens will be randomly divided up between them.
 
 ## Start Combat
 
