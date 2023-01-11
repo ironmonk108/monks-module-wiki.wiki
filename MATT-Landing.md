@@ -13,7 +13,7 @@ This is used in conjunction with other actions for various results, or on its ow
 
 Capitalization, spaces, symbols; all need to match any other actions referencing this landing.
 
-* IE; "landing1" is not the same as "Landing 1".
+* ``landing1`` is not the same as ``Landing 1``.
 
 ### Automatic Landings
 
