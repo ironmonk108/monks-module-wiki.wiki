@@ -7,6 +7,19 @@ This is used in conjunction with other actions for various results, or on its ow
 * [[Redirect Request Results|MATT-Redirect Request Results]] redirects tokens to different action threads based on the results of a [[requested roll|MATT-Request Roll]].
 * Lastly, these can be used as ``Auto-Landings`` to have the tile action sequence start at a particular spot based on certain parameters. See ``Automatic Landings`` below.
 
+The following actions require landings to be set up.
+
+* [[Jump to Landing|MATT-Jump to Landing]]
+* [[Redirect Based on Player Type|MATT-Redirect Based on Player Type]]
+* [[Redirect Request Results|MATT-Redirect Request Results]]
+* [[Show Dialog|MATT-Show Dialog]]
+
+The following options optionally require landings to be set up.
+
+* [[Check Entity Count|MATT-Check Entity Count]]
+* [[Check Tile Trigger Count|MATT-Check Tile Trigger Count]]
+* [[Trigger Tile|MATT-Trigger Tile]]
+
 ### Placing Landings
 
 Landings are inserted in the action list above the actions intended to be run as part of that action thread.
