@@ -10,16 +10,7 @@
 
 The following entity types are able to be targeted.
 
-* [[Actors]]
-* [[Drawings]] <sup>Tagger</sup>
-* [[Journals]]
-* [[Lights]] <sup>Tagger</sup>
-* [[Macros]]
-* [[Scenes]]
-* [[Sounds]] <sup>Tagger</sup>
-* [[Tiles]] <sup>Tagger</sup>
 * [[Tokens]] <sup>Tagger</sup>
-* [[Walls]] <sup>Tagger</sup>
 
 ### Triggering Token
 
@@ -39,11 +30,19 @@ Use this to select all tokens within the triggering tile as the action's target.
 
 Use this to select all player tokens on the scene as the action's target.
 
-### Current Tokens
+### Current Action Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to target the current tokens as the action's target.
+* [[Actors]] 
+* [[Drawings]]
+* [[Items]]
+* [[Journals]]
+* [[Macros]]
+* [[Scenes]]
+* [[Tiles]
+* [[Tokens]]
+* [[Walls]]
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
