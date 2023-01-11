@@ -134,7 +134,7 @@ These all require their respective module to be installed and active in order to
 
 ### [[Tagger|https://foundryvtt.com/packages/tagger]] Additions
 
-* [[Add Tag|MATT-Add Tag]]
+* [[Alter Tag|MATT-Add Tag]]
 
 ### [[Party Inventory|https://foundryvtt.com/packages/party-inventory]] Additions
 
