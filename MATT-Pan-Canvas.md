@@ -2,22 +2,6 @@
 
 When triggered, this will change the canvas view for the selected players.
 
-## Select Entity
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
-
-The following entity types are able to be targeted.
-
-* [[Journals]] in the directory or within a compendium.
-
-### Current Journals
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
-
-Using this action following a [[Roll Table|MATT-Roll Table]] action, if the table's result is an Encounter, it will be selected.
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/f6ab6f62619939aa642cea1f004cbd53843659ec/MATT/Actions_Other_Modules/Start_Encounter/Start_Encounter_from_Roll_Table.png]]
-
 ## Select Coordinates
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
