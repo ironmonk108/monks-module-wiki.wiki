@@ -33,11 +33,11 @@ Use this to select all tokens within the triggering tile as the action's target.
 
 Use this to select all player tokens on the scene as the action's target.
 
-### Current Tokens
+### Current Action Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to target the current tokens as the action's target.
+Use this to target the current action collection.
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
