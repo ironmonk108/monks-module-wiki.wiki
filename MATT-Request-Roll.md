@@ -52,6 +52,13 @@ The target number the roll needs to meet or beat to succeed.
 
 Flavor text that appears at the top of the chat card.
 
+### Handlebar Expressions
+
+This text field accepts handlebar expressions, which can be used to customize the message based on existing data.
+
+* ``{{token.name}}`` Sends the name of the current token to the message.
+* ``{{user.name}}`` Sends the name of the current user to the message.
+
 ## [[Roll Modes|https://foundryvtt.com/article/dice/]]
 
 Who can see the roll.
