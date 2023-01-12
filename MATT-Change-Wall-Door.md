@@ -1,0 +1,44 @@
+# Change Wall/Door
+
+Changes door states.
+
+## Select Entity
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+The following entity types are able to be targeted.
+
+* [[Walls]] (only walls that are doors) <sup>Tagger</sup>
+
+### Current Walls Collection
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+### [[Use Tagger|MATT-Use Tagger]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+
+## State
+
+Leave this blank to not change this status.
+
+* Open
+* Closed
+* Locked
+* Toggle
+
+## Type
+
+Leave this blank to not change this status.
+
+* Door
+* Secret
+* Toggle
+
+## Notes
+* Despite the name, it can't currently target regular walls.
+
+## Page Last Updated
+MATT 10.11
