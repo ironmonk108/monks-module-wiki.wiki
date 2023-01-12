@@ -1,0 +1,104 @@
+# Request Contested Roll
+
+Requests a contested roll between two tokens.
+
+## Select Entity #1
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+The following entity types are able to be targeted.
+
+* [[Tokens]] <sup>Tagger</sup>
+
+### Triggering Token
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
+
+Use this to select the triggering token as the action's target
+
+### Tokens Within Triggering Tile
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Tokens_Within_Tile.png]]
+
+Use this to select all tokens within the triggering tile as the action's target.
+
+### Player Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
+
+Use this to select all player tokens on the scene as the action's target.
+
+### Current Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+Use this to target the current tokens as the action's target.
+
+## Request #1
+
+The drop-down will be populated with a list of rolls available in your system, along with basic dice rolls.
+
+## Select Entity #2
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+The following entity types are able to be targeted.
+
+* [[Tokens]] <sup>Tagger</sup>
+
+### Triggering Token
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
+
+Use this to select the triggering token as the action's target
+
+### Tokens Within Triggering Tile
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Tokens_Within_Tile.png]]
+
+Use this to select all tokens within the triggering tile as the action's target.
+
+### Player Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
+
+Use this to select all player tokens on the scene as the action's target.
+
+## Request #2
+
+The drop-down will be populated with a list of rolls available in your system, along with basic dice rolls.
+
+## Flavor Text
+
+Flavor text that appears at the top of the chat card.
+
+## [[Roll Modes|https://foundryvtt.com/article/dice/]]
+
+Who can see the roll.
+
+## Bypass Dialog
+
+if this is checked, it skips the Tokenbar dialog box.
+
+## Auto-Roll
+
+If this is checked, the dice automatically roll when the request is run.
+
+## Continue With
+
+Which tokens continue down the action thread.
+
+* All Tokens
+  * By using this action with this setting and following it with a [[Redirect Request Results|MATT-Redirect Request Results]] action, you can set up one action thread for tokens that succeed and another action thread for tokens that fail.
+* Tokens That Fail
+* Tokens That Succeed
+
+## Notes
+
+* This action probably will not work in [[Sandbox System Builder|https://foundryvtt.com/packages/sandbox]]
+* **I have not confirmed this is still needed** 
+  * If on Pathfinder 2E, the "Show Roll Dialogs" setting can override auto roll settings from the tile. You need to uncheck it. This window is found by clicking "PF2e Player Settings" in the Game Settings tab.
+
+## Page Last Updated
+
+MATT 10.11
