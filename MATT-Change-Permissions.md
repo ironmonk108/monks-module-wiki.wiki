@@ -15,6 +15,7 @@ The following entity types are able to be targeted.
   * Requires [[Monk's Scene Navigation]] installed.
   * ``None`` or ``Observer`` levels only.
 * [[Tokens]] <sup>Tagger</sup>
+  * Targeting an unlinked token on the canvas will only change ownership of that specific token; it will not extend to the originating actor within the directory.
 
 
 ### Current Action Collection
@@ -28,8 +29,6 @@ Use this to change the permission level for the Current Action Collection.
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
 Use this to change permissions for all entities of a valid type with a matching Tag; see ``Select Entity`` above.
-
-* Targeting an unlinked token on the canvas will only change ownership of that specific token; it will not extend to the originating actor within the directory.
 
 ## Change For
 
