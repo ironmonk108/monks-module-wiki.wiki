@@ -8,7 +8,7 @@ Requests a contested roll between two tokens.
 
 The following entity types are able to be targeted.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens]]
 
 ### Triggering Token
 
@@ -44,7 +44,7 @@ The drop-down will be populated with a list of rolls available in your system, a
 
 The following entity types are able to be targeted.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens]]
 
 ### Triggering Token
 
