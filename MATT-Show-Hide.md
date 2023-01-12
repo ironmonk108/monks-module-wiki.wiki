@@ -1,3 +1,5 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9abab48eb727c9d6bc8476810472ab3bd91dfc32/MATT/Actions/Show_Hide/Show_Hide_Example.gif]]
+
 # Show/Hide
 
 Changes visibility of the selected entities.
