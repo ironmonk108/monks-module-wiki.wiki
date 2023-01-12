@@ -17,7 +17,7 @@ The following entity types are able to be targeted.
 * [[Tokens]] <sup>Tagger</sup>
 
 
-### Current Action Collect
+### Current Action Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
