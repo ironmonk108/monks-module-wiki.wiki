@@ -1,0 +1,53 @@
+# Change Permission
+
+Changes [[permission|https://foundryvtt.com/article/users/]] levels of the selected entity.
+
+## Select Entity
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+The following entity types are able to be targeted.
+
+* [[Actors]] in the directory or within a compendium
+* [[Items]] in the directory or within a compendium
+* [[Journals]] in the directory.
+* [[Scenes]] in the directory.
+  * Requires [[Monk's Scene Navigation]] installed.
+  * ``None`` or ``Observer`` levels only.
+* [[Tokens]] <sup>Tagger</sup>
+
+
+### Current Action Collect
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+Use this to change the permission level for the Current Action Collection.
+
+### [[Use Tagger|MATT-Use Tagger]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+Use this to change permissions for all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+
+* Targeting an unlinked token on the canvas will only change ownership of that specific token; it will not extend to the originating actor within the directory.
+
+## Change For
+
+* Everyone
+* Triggering Player
+
+## Permission
+
+* Default
+* None
+* Limited
+* Observer
+* Owner
+
+## Notes
+
+* This action only triggers when a Gamemaster-level user is logged in.
+* While Roll Tables, Decks, and Macros all have permissions levels, this action is currently not able to target them.
+
+## Page Last Updated
+MATT 10.11
