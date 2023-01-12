@@ -85,7 +85,7 @@ Which tokens continue down the action thread.
 * Requires [[Monk's Tokenbar]] to be installed and active.
 * This action probably will not work in [[Sandbox System Builder|https://foundryvtt.com/packages/sandbox]]
 * **I have not confirmed this is still needed** 
-  * If on Pathfinder 2E, the "Show Roll Dialogs" setting can override auto roll settings from the tile. You need to uncheck it. This window is found by clicking "PF2e Player Settings" in the Game Settings tab.
+  * If on Pathfinder 2E, the "Preview D20 Rolls" setting can override auto roll settings from the tile. You need to uncheck it. This window is found by clicking "PF2e Player Settings" in the Game Settings tab.
 
 ## Page Last Updated
 
