@@ -9,6 +9,7 @@ Creates one or more tokens at the selected locations.
 The following entity types are able to be targeted.
 
 * [[Actors]] in the directory or within a compendium.
+* [[Journals]] (MEJ [[Encounters|MEJ-Encounter]]) in the directory or within a compendium.
 
 ### Player Tokens
 
