@@ -44,7 +44,7 @@ The tile is triggered whenever a token is created within the tile.
 
 **Warning**: I personally recommend against having this trigger on any tile that creates tokens. See [[infinite loops|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash, you may be in trouble.
 
-**Warning**: This action doesn't respect the game paused settings, and can be triggered regardless of whether its allowed.
+**Warning**: This trigger method doesn't respect the game paused settings, and can be triggered regardless of whether its allowed.
 
 ## Hover In
 
