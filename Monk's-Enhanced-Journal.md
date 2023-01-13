@@ -16,6 +16,8 @@ This can be toggled in the module settings.
 
 ### Quick Open Last Journal
 
+### Show Permissions
+
 ### Tabs Bar
 
 ### New Journal Types
