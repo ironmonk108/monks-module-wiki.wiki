@@ -14,7 +14,7 @@ The following entity types are able to be targeted.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-To do this, add this action following a [[Roll Table|MATT-Roll-Table]] action. If the table's results are journals, their note will be created.
+To do this, add this action following a [[Roll Table|MATT-Roll-Table]] action. If the table's result is a journal, that will be the note created.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/ae86a4b66524f36269c878692110ba39909d5f93/MATT/Actions/Create_Journal_Note/Create_Journal_Note_from_Roll_Table.png]]
 
