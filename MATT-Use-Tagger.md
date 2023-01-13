@@ -1,0 +1,35 @@
+# Use Tagger
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/70433ca61af707f17ceec3c3ac04a913e2cc5709/MATT/Use_Tagger/Use_Tagger.png]]
+
+Allows the inputting of [[Tagger|https://foundryvtt.com/packages/tagger]] Tags as the target of actions. Any entities of valid types with matching Tags will be affected.
+
+## Enter Tag Tag
+
+Type your tags here; separate multiples using commas.
+
+## Match
+
+* ``Any Term`` It will target any entity with just one of the specified tags.
+* ``Every Term`` It will target any entity that has all of those tags.
+* ``Exactly Those Terms`` It will target any entity that has all of those tags, and no other tags.
+
+## Scene
+
+The dropdown list will be populated with all the scenes currently in your world, along with Active Scene & All Scenes.
+
+### Active Scene
+
+It will search the current scene the tile is on for entities that match your input.
+
+This does not mean the currently Activated Scene; the name here is a bit of a misnomer.
+
+### All Scenes
+
+It will attempt to search all scenes for entities that match your input.
+
+## Notes
+
+## Page Last Updated
+
+MATT 10.11
