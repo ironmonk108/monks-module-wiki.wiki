@@ -12,7 +12,7 @@ Install the module via Foundry's Add-on Modules screen.
 * Actions with text fields, such as Chat Message & Notification continue to store their text data when swapped into another action. While not a big deal, this could still add up in your data. I recommend just deleting these actions if you decide you need to replace them with a different one.
 * You can duplicate actions in the list by right clicking on them.
 * When setting up complex tiles involving landings & redirects, it is recommended to add "feedback" actions; IE, a chat message to show where the thread went. This makes it much easier to diagnose problems. You'll see these in some of the [[Sample Tiles|MATT-Sample Tiles]].
-* There is no limit on the number of actions per tile; though the more you add, the more it may affect performance. Our currently known record is 600 separate actions on one tile.
+* There is no limit on the number of actions per tile; though the more you add, the more data it adds to your tile and scene. Our currently known record is 600 separate actions on one tile.
 
 # Starting Area
 
