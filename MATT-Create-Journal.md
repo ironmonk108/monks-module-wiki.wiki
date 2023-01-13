@@ -1,0 +1,45 @@
+# Create Journal Note
+
+Creates a journal note at the selected location.
+
+## Select Entity
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+The following entity types are able to be targeted.
+
+* [[Journals]] in the directory or within a compendium.
+
+### Current Journal
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+
+## Select Coordinates
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+You can select a specific location on the game canvas, or select the following entity types on the canvas to use them as the location.
+
+* [[Tiles]] <sup>Tagger</sup>
+* [[Tokens]] <sup>Tagger</sup>
+
+#### Please Select Location
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/bdbea6d5d0329e8a7b00a322c1e0696ae2d83c92/MATT/Location_Details/Select_Location.png]]
+
+You can double-click this field to bring up the location details window. You can manually enter coordinates or entity IDs here.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/bdbea6d5d0329e8a7b00a322c1e0696ae2d83c92/MATT/Location_Details/Location_Details_Move.png]]
+
+## Entry Icon
+
+Icon to be used for the created note.
+
+## Snap to Grid
+
+## Notes
+
+## Page Last Updated
+
+MATT 10.11
