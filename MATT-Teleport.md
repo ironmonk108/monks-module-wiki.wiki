@@ -104,7 +104,7 @@ Overrides the default teleport wash color for this tile. Leave it blank to use t
 
 ## Notes
 
-* Cross-scene teleporting requires a GM level user to be logged in.
+* Cross-scene teleporting requires a Gamemaster level user to be logged in.
 
 ## Page Last Updated
 
