@@ -27,7 +27,8 @@ Currently in no particular order.
 7. [[Triggering a Tile via Door|MATT-Triggering a Tile via Door]]
 8. [[Triggering a Tile via Journal|MATT-Triggering a Tile via Journal]]
 9. [[MATT Module Settings]]
-10. [[Infinite Loops|MATT-Infinite Loops]]
+10. [[Trigger Methods|MATT-Trigger Methods]]
+11. [[Infinite Loops|MATT-Infinite Loops]]
 
 # [[Tagger|https://foundryvtt.com/packages/tagger]]
 
