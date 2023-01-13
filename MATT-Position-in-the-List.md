@@ -40,7 +40,7 @@ Use this to select all player tokens on the scene as the action's target.
 * [[Journals]]
 * [[Macros]]
 * [[Scenes]]
-* [[Tiles]
+* [[Tiles]]
 * [[Tokens]]
 * [[Walls]]
 
