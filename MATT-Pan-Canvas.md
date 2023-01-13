@@ -13,6 +13,8 @@ You can select a specific location on the game canvas, or select the following e
 
 #### Please Select Location
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/1ec449767b72d24a3e80a8c4a6e0e842543aaf5d/MATT/Location_Details/Select_Location.png]]
+
 You can double-click this field to bring up the location details window. You can manually enter coordinates or entity IDs here.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7be1be5cd4c66d1141b0068bfa9341b108355a6a/MATT/Location_Details/Location_Details_Pan_Canvas.png]]
