@@ -1,0 +1,94 @@
+# Trigger Methods
+
+## Enter
+
+This triggers when a token enters the tile.
+
+This does NOT include the triggering token when used with "Tokens Within Tile" as your first action's target unless you add a small [[delay|MATT-Delay]] before the first action.
+
+## Exit
+
+This triggers when a token exits the tile.
+
+## Movement
+
+This is triggered by any token entering, moving within, or exiting the tile.
+
+## Stop Within Tile
+
+This is triggered when a token stops within a tile.
+
+## Elevation Change
+
+This will trigger when a token within the tile changes elevation.
+
+## Rotation
+
+This will trigger when a token within the tile is rotated.
+
+## Click
+
+The tile is triggered from a user clicking within the tile.
+
+## Right-Click
+
+The tile is triggered from a user right-clicking within the tile.
+
+## Double-Click
+
+The tile is triggered from a user double-clicking within the tile.
+
+## Token Create
+
+The tile is triggered whenever a token is created within the tile.
+
+**Warning**: I personally recommend against having this trigger on any tile that creates tokens. See [[infinite loops|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash, you may be in trouble.
+
+**Warning**: This action doesn't respect the game paused settings, and can be triggered regardless of whether its allowed.
+
+## Hover In
+
+Any mouse-over entering triggers the tile.
+
+## Hover Out
+
+Any mouse-over exiting triggers the tile.
+
+## Combat Start
+
+Combat starting within the scene triggers the tile.
+
+## Combat Round
+
+This triggers the tile every time a new combat round starts.
+
+## Combat Turn Start
+
+This triggers the tile every time a new turn starts during a combat encounter.
+
+## Combat Turn End
+
+This triggers the tile every time a turn ends during a combat encounter.
+
+## Combat End
+
+This triggers a tile after combat is ended.
+
+## Scene Change
+
+Runs the tile actions when the scene is loaded.
+
+**Warning**: I personally recommend against having this trigger on any tile that runs an [[infinite loop|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash, you may be in trouble.
+
+## Manually Activate
+
+This can be triggered in several ways.
+
+* By right-clicking the tile and clicking the button that looks like a power button.
+* Via another tile's [[Trigger Tile|MATT-Trigger Tile]] action.
+* Via a [[door trigger|MATT-Triggering a Tile via Door]].
+* Via a [[journal trigger|MATT-Triggering a Tile via Journal]].
+
+## Door Trigger 
+
+This one is specifically used with the ``Tiles Under Door`` targeting option of [[door triggers|MATT-Triggering a Tile via Door]].
