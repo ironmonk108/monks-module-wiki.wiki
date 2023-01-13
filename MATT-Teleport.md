@@ -78,6 +78,8 @@ This field only appears if a tile is directly targeted or a Tag is being used. I
 
 ## Snap to Grid
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/13fcef3d1668c071adb7f7b638d4e260899d4aaf/MATT/Snap_to_Grid.png]]
+
 ## Animate Canvas Pan
 
 If the destination is on the same scene, this will pan the canvas to the destination.
