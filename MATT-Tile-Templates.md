@@ -27,6 +27,8 @@ Here you can right-click to import, export, or delete templates; or drag and dro
 
 Drag the template from the window to the canvas.
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/a15daa5044f729a2eae9a2773364ecfd590fc7ed/MATT/Tile_Templates_Guide/Tile_Template_Example.gif]]
+
 ## Notes
 
 * Saving a template saves all flags & attributes on the tile.
