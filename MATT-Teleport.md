@@ -53,6 +53,12 @@ You can double-click this field to bring up the location details window. You can
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/1ec449767b72d24a3e80a8c4a6e0e842543aaf5d/MATT/Location_Details/Location_Details_Teleport.png]]
 
+##### X & Y
+
+* Use ``+ 100`` etc to teleport the token relative to it's current position; [[Space is Important|MATT-Space is Important]].
+  * Both fields need to filled out, even if its just ``+ 0``.
+  * You can use dice notation to move a random amount.
+
 ### Current Location
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
