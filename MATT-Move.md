@@ -1,6 +1,6 @@
 # Move
 
-Teleports the selected entities.
+Moves the selected entities.
 
 ## Select Entity
 
