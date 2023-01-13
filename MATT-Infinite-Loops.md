@@ -1,6 +1,6 @@
 # Infinite Loops
 
-## Do Not Do This
+## Do Not Do This!
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/74aef2bf1126fcda856c1cb6a7f514d149eae240/MATT/Infinite_Loops/Infinite_Loops_01.png]]
 
@@ -22,3 +22,7 @@ Several sample tiles such as the lighthouse or clock use infinite loops; you nee
 
 * Deactivate the tile; either by right-clicking and doing it manually, or with another tile using the [[Activate/Deactivate|MATT Activate Deactivate]] action.
 * Another tile can use [[Stop Remaining Actions|MATT-Stop Remaining Actions]] targeting the looping tile; this may have some timing issues depending on where in the loop the stop is triggered.
+
+## Page Last Updated
+
+MATT 10.11
