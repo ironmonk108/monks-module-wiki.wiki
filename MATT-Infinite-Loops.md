@@ -1,0 +1,24 @@
+# Infinite Loops
+
+## Do Not Do This
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/74aef2bf1126fcda856c1cb6a7f514d149eae240/MATT/Infinite_Loops/Infinite_Loops_01.png]]
+
+Above is a theoretical (by which I mean I'm not testing it) tile setup that will crash your Foundry instantly upon loading in. It makes use of the [[Landing|MATT-Landing]] and [[Jump to Landing|MATT-Jump to Landing]] actions, and is triggered on ``Scene Change``.
+
+In order to fix this, you would have to set your Foundry to [[safe mode|https://foundryvtt.com/article/game-worlds/]] and delete the tile.
+
+## Also Don't Do This
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/74aef2bf1126fcda856c1cb6a7f514d149eae240/MATT/Infinite_Loops/Infinite_Loops_Zombie_Apocalypse_Example.gif]]
+
+Example of a tile that [[creates tokens|MATT-Create Token]] within itself, which triggers on ``Token Creation`` to create another token, resulting in ~~a zombie apocalypse~~ your Foundry data going crazy.
+
+## Using Infinite Loops
+
+Several sample tiles such as the lighthouse or clock use infinite loops; you need to make sure there's enough actions & delay involved in the loop so it isn't trying to run everything all at once. There isn't a magic number, but usually a 0.2 second delay will be enough; this can vary depending on your PC/hosting method processing power.
+
+## Interrupting Infinite Loops
+
+* Deactivate the tile; either by right-clicking and doing it manually, or with another tile using the [[Activate/Deactivate|MATT Activate Deactivate]] action.
+* Another tile can use [[Stop Remaining Actions|MATT-Stop Remaining Actions]] targeting the looping tile; this may have some timing issues depending on where in the loop the stop is triggered.
