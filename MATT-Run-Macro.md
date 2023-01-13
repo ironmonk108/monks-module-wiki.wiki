@@ -8,7 +8,7 @@ Runs macros.
 
 Use this to target a specific entity; the following types can be targeted.
 
-* [[[Macros]]] in the directory or within a compendium.
+* [[Macros]] in the directory or within a compendium.
 
 ### Current Macro Collection
 
