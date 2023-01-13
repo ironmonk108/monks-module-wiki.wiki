@@ -62,7 +62,7 @@ The action list is extremely long and can be scrolled through.
 * [[Change Scene|MATT-Change Scene]]
 * [[Change Wall/Door|MATT-Change Wall/Door]]
 * [[Chat Message|MATT-Chat Message]] - this action has additional functionality with the [[Polyglot|https://foundryvtt.com/packages/polyglot]] module.
-* [[Create Journal Note|MATT-Create Journal]]
+* [[Create Journal Note|MATT-Create Journal Note]]
 * [[Create Token|MATT-Create Token]]
 * [[Delete Entities|MATT-Delete Entities]]
 * [[Elevation|MATT-Elevation]]
