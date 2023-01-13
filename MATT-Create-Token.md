@@ -70,6 +70,10 @@ Creates the token at an entity with the designated Tag. If there are multiple en
 
 If checked, tokens will be created hidden from players.
 
+## Avoid Other Tokens at Destination
+
+Prevents tokens from stacking atop each other. This can place tokens through walls if there is no other available space.
+
 ## Page Last Updated
 
 MATT 10.11
