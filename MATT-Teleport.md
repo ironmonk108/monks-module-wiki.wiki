@@ -10,8 +10,7 @@ Teleports the selected tokens. If this targets a player owned token and the dest
 
 The following entity types are able to be targeted.
 
-* [[Tiles]] <sup>Tagger</sup>
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens]]
 
 ### Triggering Token
 
@@ -43,8 +42,8 @@ Use this to target the current tokens as the action's target.
 
 You can select a specific location on the game canvas, or select the following entity types on the canvas to use them as the location.
 
-* [[Tiles]]
-* [[Tokens]]
+* [[Tiles]] <sup>Tagger</sup>
+* [[Tokens]] <sup>Tagger</sup>
 
 #### Please Select Location
 
