@@ -8,3 +8,4 @@ The following pages/sections could use a more in-depth explanation. I'm not 100%
   * Delay actions
   * Redirects
   * Request Rolls
+  * Run Batch
