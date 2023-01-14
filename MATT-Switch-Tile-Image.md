@@ -1,0 +1,67 @@
+# Switch Tile Image
+
+Switches the current image on the tile to another of it's stored images.
+
+## [[Select Entity|MATT-Select Entity]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+The following entity types are able to be targeted.
+
+* [[Tiles]] <sup>Tagger</sup>
+
+### This Tile
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/This_Tile.png]]
+
+Use this to target the tile itself.
+
+### [[Use Tagger|MATT-Use Tagger]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+
+## Change To
+* Any number corresponding to an image from the images tab of the targeted tile.
+* next
+* previous
+* first
+* last
+* random
+
+## Transition
+An effect to be applied during the image swap. 
+
+**Warning**: Due to V10's canvas changes, these currently still have a number of bugs that cannot be resolved until Foundry fixes a few bugs of their own.
+
+* None
+* Blur
+* Fade
+* Slide Left
+* Slide Up
+* Slide Right
+* Slide Down
+* Slide Random
+* Bump Left
+* Bump Up
+* Bump Right
+* Bump Down
+* Bump Random
+
+## Duration
+
+How long it takes to complete one loop of the transition effect, in seconds.
+
+## Loops
+
+How many times to repeat the transition effect. When using //next, previous, or random,// it will switch images for each loop performed.
+
+## Notes
+
+* This action only triggers when a Gamemaster-level user is logged in.
+* Alternate images are not preloaded. The tile image may temporarily vanish from user's screens whenever a new image is loading depending on their download speed.
+* A second image transition cannot be loaded until a previous one has finished. You may need to delay any subsequent image transitions if you have multiple happening in rapid succession on a tile.
+
+## Page Last Updated
+MATT 10.11
