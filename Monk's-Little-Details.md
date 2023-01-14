@@ -10,6 +10,8 @@ Install the module via Foundry's Add-on Modules screen.
 
 When an NPC is killed, replaces the skull with a bloodsplat and an optional token fading.
 
+Bloodsplat color can adjusted globally in the module settings, and individually on the token configuration window. Use ``transparent`` to hide the bloodsplat on a specific token.
+
 The bloodsplats and fade can be both be toggled in the module settings.
 
 ## Chat Timer
