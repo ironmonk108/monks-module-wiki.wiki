@@ -23,7 +23,7 @@ Currently in no particular order.
 3. [[Tile Configuration Window]]
 4. [[MATT Targeting]]
 5. [[Space is Important|MATT-Space is Important]]
-6. [[Token Sizes & Tiles|MATT-Token Sizes & Tiles]]
+6. [[Token Sizes and Tiles|MATT-Token Sizes and Tiles]]
 7. [[Triggering a Tile via Door|MATT-Triggering a Tile via Door]]
 8. [[Triggering a Tile via Journal|MATT-Triggering a Tile via Journal]]
 9. [[MATT Module Settings]]
