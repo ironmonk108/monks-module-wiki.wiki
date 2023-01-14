@@ -4,7 +4,29 @@
 
 Install the module via Foundry's Add-on Modules screen.
 
-## Bloodsplats
+## System Changes & Options
+
+### Use D&D 5th Edition Invisible Icon
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/2e8a6753b60ae857723067922d7c36e5c096dbd7/Monks_Little_Details/Swapped_Invisible_Icon/Swapped_Invisible_Icon.png]]
+
+On the token HUD's show/hide button, this replaces core Foundry's cloaked figure icon with the same icon used for D&D 5th Edition's ``Invisible`` condition.
+
+This can be toggled in the module settings.
+
+## Combat Tracker Features
+
+### Show Combat Challenge Rating (D&D 5th Edition)
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/d857d5b44bea4221429ab81f23590823a94a0a4c/Monks_Little_Details/Show_Combat_CR/Show_Combat_CR.png]]
+
+Displays an approximate challenge rating at the top of the combat tracker.
+
+This feature can be toggled in the module settings.
+
+## Additional Features
+
+### Bloodsplats
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/bc63ce96552782f4f75401c895a46a9586693b86/Monks_Little_Details/Bloodsplats/Bloodsplats_Example.gif]]
 
@@ -14,7 +36,7 @@ Bloodsplat color can adjusted globally in the module settings, and individually 
 
 The bloodsplats and fade can be both be toggled in the module settings.
 
-## Chat Timer
+### Chat Timer
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/195b4b03f5e611f49658ff89973f98b0b2c5d9f0/Monks_Little_Details/Chat_Timer/Chat_Timer_Example.gif]]
 
@@ -29,16 +51,11 @@ Allows ``/timer`` to be used as a chat command; this will produce a countdown ti
 
 This also adds the [[Chat Timer|MATT-Chat Timer]] action to [[Monk's Active Tile Triggers]].
 
-## Gamemaster Teleport Tokens
+### Gamemaster Teleport Tokens
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/8d2cad868d8660426fb55978df498fd6aa7d632b/Monks_Little_Details/GM_Teleport_Tokens/GM_Teleport_Tokens.gif]]
 
 Adds a hotkey (default `M`) so the Gamemaster can teleport tokens around the scene without revealing the fog of war between.
 
-## Show Combat Challenge Rating (D&D 5th Edition)
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/d857d5b44bea4221429ab81f23590823a94a0a4c/Monks_Little_Details/Show_Combat_CR/Show_Combat_CR.png]]
 
-Displays an approximate challenge rating at the top of the combat tracker.
-
-This feature can be toggled in the module settings.
