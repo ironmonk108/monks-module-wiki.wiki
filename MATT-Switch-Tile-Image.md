@@ -57,7 +57,7 @@ How long it takes to complete one loop of the transition effect, in seconds.
 
 ## Loops
 
-How many times to repeat the transition effect. When using //next, previous, or random,// it will switch images for each loop performed.
+How many times to repeat the transition effect. When using `next`, `previous`, or `random`, it will switch images for each loop performed.
 
 ## Notes
 
