@@ -18,3 +18,17 @@ Allows ``/timer`` to be used as a chat command; this will produce a countdown ti
 * ``/timer 5 Flavor (Followup)`` will add both sets of text to the timer. Flavor text will appear once when the timer starts and again when the follow up appears.
 
 This also adds the [[Chat Timer|MATT-Chat Timer]] action to [[Monk's Active Tile Triggers]].
+
+## Gamemaster Teleport Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/8d2cad868d8660426fb55978df498fd6aa7d632b/Monks_Little_Details/GM_Teleport_Tokens/GM_Teleport_Tokens.gif]]
+
+Adds a hotkey (default `M`) so the Gamemaster can teleport tokens around the scene without revealing the fog of war between.
+
+## Show Combat Challenge Rating (D&D 5th Edition)
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/d857d5b44bea4221429ab81f23590823a94a0a4c/Monks_Little_Details/Show_Combat_CR/Show_Combat_CR.png]]
+
+Displays an approximate challenge rating at the top of the combat tracker.
+
+This feature can be toggled in the module settings.
