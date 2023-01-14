@@ -2,7 +2,7 @@
 
 # Show Dialog
 
-When triggered, prompts the token owner with a dialog box; following their input, the tile will jump to the appropriate [[landing|MATT-Landing]]
+When triggered, prompts the selected user with a dialog box; following their input, the tile will jump to the appropriate [[landing|MATT-Landing]]
 Hitting the X to close the window is the same as hitting "No".
 
 ## Dialog Type
