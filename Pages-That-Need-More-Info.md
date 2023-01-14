@@ -9,3 +9,4 @@ The following pages/sections could use a more in-depth explanation. I'm not 100%
   * Redirects
   * Request Rolls
   * Run Batch
+* Detailed API for writing macros would probably help all the questions.
