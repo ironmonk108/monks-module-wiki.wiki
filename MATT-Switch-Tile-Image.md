@@ -36,7 +36,7 @@ An effect to be applied during the image swap.
 **Warning**: Due to V10's canvas changes, these currently still have a number of bugs that cannot be resolved until Foundry fixes a few bugs of their own.
 
 * None
-* Blur
+* Blur (Blur's effect extends beyond its tile border)
 * Fade
 * Slide Left
 * Slide Up
@@ -48,6 +48,8 @@ An effect to be applied during the image swap.
 * Bump Right
 * Bump Down
 * Bump Random
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/b7189c936d866dafc1d311ec57515cd937382590/MATT/Actions/Switch_Tile_Image/Switch_Tile_Image_Transitions.gif]]
 
 ## Duration
 
