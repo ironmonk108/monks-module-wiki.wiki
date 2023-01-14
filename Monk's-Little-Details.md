@@ -4,6 +4,14 @@
 
 Install the module via Foundry's Add-on Modules screen.
 
+## Bloodsplats
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/bc63ce96552782f4f75401c895a46a9586693b86/Monks_Little_Details/Bloodsplats/Bloodsplats_Example.gif]]
+
+When an NPC is killed, replaces the skull with a bloodsplat and an optional token fading.
+
+The bloodsplats and fade can be both be toggled in the module settings.
+
 ## Chat Timer
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/195b4b03f5e611f49658ff89973f98b0b2c5d9f0/Monks_Little_Details/Chat_Timer/Chat_Timer_Example.gif]]
