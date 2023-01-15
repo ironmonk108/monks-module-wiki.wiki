@@ -4,6 +4,8 @@
 
 ### Bookmarks Bar
 
+### Dynamic Fonts
+
 ### Find Note
 
 ### Forward & Backwards Buttons
@@ -24,6 +26,8 @@ This can be toggled in the module settings.
 
 ### Actor Entry
 
+### Right-Click Context Menu
+
 ## Enhanced Journal Tabs
 
 These additional tabs are available for various types of journal types, with the ``Notes`` tab being available for all types.
@@ -33,10 +37,15 @@ These additional tabs are available for various types of journal types, with the
 #### [[Relationships|MEJ-Relationships]]
 
 ### New Journal Types
+
+Monk's Enhanced Journals adds the following types of journals; these are in addition to the core journal types and do not replace them.
+
+These journal types can be converted to another type by clicking the clipboard icon in the upper-right; any shared fields will have their data transferred, and unshared data will remain but will be hidden.
+
 #### [[Checklist|MEJ-Checklist]]
 #### [[Encounter|MEJ-Encounter]]
 #### [[Event|MEJ-Event]]
-#### [[Journal Entry|MEJ-Journal Entry]]
+#### [[Journal Entry|MEJ-Journal Entry]] (Single page)
 #### [[Loot|MEJ-Loot]]
 #### [[Organization|MEJ-Organization]]
 #### [[Person|MEJ-Person]]
