@@ -26,10 +26,9 @@ This can be toggled in the module settings.
 
 These additional tabs are available for various types of journal types, with the ``Notes`` tab being available for all types.
 
-#### [[MEJ-Details]]
-#### [[MEJ-Notes]]
-#### [[MEJ-Relationships]]
-
+#### [[Details|MEJ-Details]]
+#### [[Notes|MEJ-Notes]]
+#### [[Relationships|MEJ-Relationships]]
 
 ### New Journal Types
 #### [[Checklist|MEJ-Checklist]]
