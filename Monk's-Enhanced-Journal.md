@@ -28,7 +28,15 @@ This can be toggled in the module settings.
 
 ### Right-Click Context Menu
 
-## Enhanced Journal Tabs
+### [[Monk's Active Tile Triggers]] Integration
+
+Having Enhanced Journal installed adds new functionality related to the new journal types to MATT.
+
+* [[Change Quest Status|MATT-Change Quest Status]]
+* [[Select Monsters From Encounter|MATT-Select Monsters From Encounter]]
+* [[Start Encounter|MATT-Start Encounter]]
+
+### Enhanced Journal Tabs
 
 These additional tabs are available for various types of journal types, with the ``Notes`` tab being available for all types.
 
