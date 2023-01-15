@@ -28,9 +28,9 @@ This can be toggled in the module settings.
 
 ### Right-Click Context Menu
 
-### [[Monk's Active Tile Triggers]] Integration
+### Monk's Active Tile Triggers Integration
 
-Having Enhanced Journal installed adds new functionality related to the new journal types to MATT.
+Having Enhanced Journal installed adds new functionality related to the new journal types to [[MATT|Monk's Active Tile Triggers]].
 
 * [[Change Quest Status|MATT-Change Quest Status]]
 * [[Select Monsters From Encounter|MATT-Select Monsters From Encounter]]
