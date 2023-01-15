@@ -6,6 +6,14 @@ Install the module via Foundry's Add-on Modules screen.
 
 ## System Changes & Options
 
+These all modify core Foundry features or UI.
+
+### Swap Target & Settings Buttons
+
+Moves the target button on the token HUD to the middle and the settings button to the bottom.
+
+This can be toggled in the module settings.
+
 ### Altered Token Statuses
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/866188e245f7768e85da0cf119bc837837014b9b/Monks_Little_Details/Altered_Token_HUD_Statuses/Altered_Token_HUD_Statuses.png]]
@@ -14,7 +22,7 @@ This features adds names to the statuses so you don't need to remember what stat
 
 This can be toggled in the module settings.
 
-### Add D&D Status (D&D 5th Edition)
+### Add D&D Statuses (D&D 5th Edition)
 
 This features adds more conditions commonly used in D&D 5th Edition to the status effects.
 
