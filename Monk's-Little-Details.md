@@ -12,7 +12,7 @@ Install the module via Foundry's Add-on Modules screen.
 
 This features adds names to the statuses so you don't need to remember what status is what. It also adds a ``Clear All`` button at the top that will remove all statuses from that token.
 
-This features can be toggled in the module settings.
+This can be toggled in the module settings.
 
 ### Use D&D 5th Edition Invisible Icon
 
