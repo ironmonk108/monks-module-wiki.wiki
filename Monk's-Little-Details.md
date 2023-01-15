@@ -14,6 +14,12 @@ This features adds names to the statuses so you don't need to remember what stat
 
 This can be toggled in the module settings.
 
+### Add D&D Status (D&D 5th Edition)
+
+This features adds more conditions commonly used in D&D 5th Edition to the status effects.
+
+This can be toggled in the module settings.
+
 ### Use D&D 5th Edition Invisible Icon
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/2e8a6753b60ae857723067922d7c36e5c096dbd7/Monks_Little_Details/Swapped_Invisible_Icon/Swapped_Invisible_Icon.png]]
