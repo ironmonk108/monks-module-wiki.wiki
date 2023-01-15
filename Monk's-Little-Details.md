@@ -10,6 +10,8 @@ These all modify core Foundry features or UI.
 
 ### Swap Target & Settings Buttons
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/bc6e3350800272489d987fe166276a5a08fdbab7/Monks_Little_Details/Swap_Buttons/Swap_Buttons.png]]
+
 Moves the target button on the token HUD to the middle and the settings button to the bottom.
 
 This can be toggled in the module settings.
