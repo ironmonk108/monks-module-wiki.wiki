@@ -22,6 +22,8 @@ This can be toggled in the module settings.
 
 ### Bookmark Bar
 
+### Actor Entry
+
 ## Enhanced Journal Tabs
 
 These additional tabs are available for various types of journal types, with the ``Notes`` tab being available for all types.
