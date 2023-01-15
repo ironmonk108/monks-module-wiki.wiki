@@ -6,6 +6,14 @@ Install the module via Foundry's Add-on Modules screen.
 
 ## System Changes & Options
 
+### Altered Token Statuses
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/866188e245f7768e85da0cf119bc837837014b9b/Monks_Little_Details/Altered_Token_HUD_Statuses/Altered_Token_HUD_Statuses.png]]
+
+This features adds names to the statuses so you don't need to remember what status is what. It also adds a ``Clear All`` button at the top that will remove all statuses from that token.
+
+This features can be toggled in the module settings.
+
 ### Use D&D 5th Edition Invisible Icon
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/2e8a6753b60ae857723067922d7c36e5c096dbd7/Monks_Little_Details/Swapped_Invisible_Icon/Swapped_Invisible_Icon.png]]
