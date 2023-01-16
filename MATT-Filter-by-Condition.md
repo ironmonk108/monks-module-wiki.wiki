@@ -40,7 +40,7 @@ Use this to target the current tokens as the action's target.
 
 ## Effect 
 
-The dropdown will be populated with all effect currently in you world's system.
+The dropdown will be populated with all effects currently in you world's system.
 
 ## Notes
 
