@@ -60,7 +60,7 @@ Use this to target the current tokens as the action's target.
 
 * A section of filters must be following in the action list by a [[Check Entity Count|MATT-Check Entity Count]].
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/952f3b1b501f77318339a8ac21589a26a44e6f63/MATT/Filters/Filter_by_Items_in_Inventory/Filter_by_Items_Example.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9e22c5ab3147428b6fb0eee0054ce075a8de65d1/MATT/Filters/Filter_by_Distance/Filter_by_Distance_Example.png]]
 
 ## Page Last Updated
 
