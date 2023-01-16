@@ -1,4 +1,4 @@
-# Multiple Document Selection
+# [[Multiple Document Selection|https://foundryvtt.com/packages/multiple-document-selection]]
 
 A Foundry VTT module that allows you to select multiple items on a sidebar; so you can mass move, export, or delete documents.
 
@@ -13,7 +13,6 @@ Right-clicking on an unselected entry will cancel the multiple selection, as wil
 ### Monk's Active Tile Triggers Integration
 
 This feature now works in [[MATT's|Monk's Active Tile Triggers]] tile template [[directory|MATT-Tile Templates]].
-
 
 # Bug Reporting
 
