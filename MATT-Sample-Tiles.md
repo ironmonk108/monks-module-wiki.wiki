@@ -46,5 +46,5 @@ Only including commonly asked for filters here.
 | [[Name Filter\|ST-Name Filter]] | | | |
 | [[Passive Skill Filter\|ST-Passive Skill Filter]] | | | |
 | [[Size Based Filter\|ST-Size Based Filter]] | D&D 5E | | |
-| [[Tag Filter\|ST-Tag Filter]] | | [[Tagger|https://foundryvtt.com/packages/tagger]] | |
+| [[Tag Filter\|ST-Tag Filter]] | | [[Tagger\|https://foundryvtt.com/packages/tagger]] | |
 
