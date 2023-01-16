@@ -8,7 +8,7 @@ We're always updating HP. So I added a window that makes it easier to do that.
 
 ### Display
 
-* A single selected token will show the token name and current hp. Multiple selected tokens will show the number of tokens selected.
+* A single selected token will show the token name and current hp. Having multiple tokens selected will show the number of tokens selected.
 * If a player has no token selected and only owns one token, it will default to showing the owned token.
 
 When the window is visible can be modified in the system setting. It can also be toggled using the med-kit button on the token tools sidebar. 
