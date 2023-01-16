@@ -8,18 +8,19 @@ Below is a table describing how each journal can relate to the other journals:
  | Quest | x |  | | x | x | x | | x | x | x | x | |
  | Shop| x |  | | x | x | x | | x | x | x | x | |
 
+
+***
+
 *** Adding a Relationship
 1. Select the Journal
 
-![image](https://user-images.githubusercontent.com/98988680/212759460-881d64cc-3b1e-4c93-bf7d-68b1f8b6ab0b.png)
+[[https://i.imgur.com/kkDON4A.png]]
 
 2. Drag the journal onto the other journal from the side bar
 
-![image](https://user-images.githubusercontent.com/98988680/212759538-2ea55a04-08ba-4228-a4f3-e91ae6c3159a.png)
-
 3. Type in the details of the relationship and decide if it should be hidden from players by clicking the eye with the slash. 
 
-![image](https://user-images.githubusercontent.com/98988680/212759702-757dd255-d9ca-4741-b5f7-6085828ceb64.png)
+[[https://i.imgur.com/tCcY6Az.png]]
 
 /*You can open the journal from the relationship by double clicking the name in the entry.*/
  
