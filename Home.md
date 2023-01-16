@@ -16,4 +16,6 @@ Welcome to Monk's Module Wiki.
 ## [[Monk's Wall Enhancement]]
 ## [[Multiple Document Selection]]
 
+Please note, the Core Foundry page is not part of Monk's modules, and is only here to make cross-referencing things easier.
+
 ## [[Core Foundry]]
