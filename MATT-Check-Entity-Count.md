@@ -40,11 +40,12 @@ The following entity types are able to be targeted.
 * Current [[Macros]] Collection
 * Current [[Scenes]] Collection
 * Current [[Tiles]] Collection
-  * This is **not** [[filtering|MATT-Filter by Attributes]] a tile by attributes.
+  * This is **not** used when [[filtering|MATT-Filter by Attributes]] a tile by attributes.
 * Current [[Tokens]] Collection 
   * 90% of the time, `Current Tokens`` is what you'll want to leave this on.
-  * Due some coding limitations, this is also used when [[filtering|MATT-Filter by Attributes]] a tile by attributes.
-* Current [[Walls]] Collection This one can be used with [[door triggers|MATT-Triggering a Tile via Door]] for various effects.
+  * Due to some coding limitations, this is also used when [[filtering|MATT-Filter by Attributes]] a tile by attributes.
+* Current [[Walls]] Collection 
+  * This one can be used with [[door triggers|MATT-Triggering a Tile via Door]] for various effects.
 
 ### Use Tagger
 
