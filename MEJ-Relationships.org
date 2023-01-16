@@ -3,7 +3,7 @@ Below is a table describing how each journal can relate to the other journals:
  | Journal Type| Supports Relationships | Checklist  |Journal Entry |Loot Entry | Organization | Person | Picture | Place | Point of Interest | Quest | Shop | Slide Show |
  | Organization| x |  | | x | x | x | | x | x | x | x | |
  | Person| x |  | |x | x | x | | x | x | x | x | |
- | Place| x |  | | x | x | | | x | x | x | x | |
+ | Place| x |  | | x | x |x | | x | x | x | x | |
  | Point of Interest| x |  | | x | x | x | | x | x | x | x | |
  | Quest | x |  | | x | x | x | | x | x | x | x | |
  | Shop| x |  | | x | x | x | | x | x | x | x | |
