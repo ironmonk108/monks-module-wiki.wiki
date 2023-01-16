@@ -1,4 +1,5 @@
 * I'm going to start appending any module specific pages with their ``abbreviation-`` ; to differentiate between MATT's page for those actions and any pages we may add for the original module in the future.
+  * example: Like `[[MATT-Roll Table]]` to differentiate from `[[Core-Roll Table]]` if we make a page just about roll tables
   * If its core Foundry, use ``Core-``.
   * If its a sample tile for MATT, use ``ST-``.
 * Asset folders are organized by module. If its an action added by a Monk module, I'm going to add the files under that module's folder. If its a 3rd party module, I'm organizing them in MATT's ``Actions_Other_Modules`` folder.
