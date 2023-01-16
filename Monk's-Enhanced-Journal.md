@@ -20,6 +20,10 @@ This can be toggled in the module settings.
 
 ### Show Player Permissions
 
+### Inline Roll Requests
+
+This feature requires [[Monk's Tokenbar]] installed and active.
+
 ### Tabs Bar
 
 ### Bookmark Bar
