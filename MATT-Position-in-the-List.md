@@ -1,8 +1,6 @@
 # Position in the List
 
-> It's supposed to work with things like tagger or tokens within the tile. Or results from a macro. Essentially things where you're guaranteed to have a list. -IronMonk88
-
-> I still haven't figured this out. I think it involves roll tables. -Crow
+This action is used to limit the current entities in an action thread.
 
 ## [[Select Entity|MATT-Select Entity]]
 
