@@ -21,7 +21,7 @@ Below is a table describing how each journal can relate to the other journals:
 
 ![image](https://user-images.githubusercontent.com/98988680/212759702-757dd255-d9ca-4741-b5f7-6085828ceb64.png)
 
-***you can open the journal from the relationship by double clicking the name in the entry.***
+/*You can open the journal from the relationship by double clicking the name in the entry.*/
  
  
 
