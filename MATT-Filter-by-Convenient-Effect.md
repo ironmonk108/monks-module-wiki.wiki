@@ -44,7 +44,7 @@ The dropdown will be populated with all Convenient Effects currently in you worl
 
 ## Notes
 
-* Requires [[[DFreds Convenient Effects|https://foundryvtt.com/packages/dfreds-convenient-effects]] to be installed and active.
+* Requires [[DFreds Convenient Effects|https://foundryvtt.com/packages/dfreds-convenient-effects]] to be installed and active.
 * A section of filters must be following in the action list by a [[Check Entity Count|MATT-Check Entity Count]].
 
 ## Page Last Updated
