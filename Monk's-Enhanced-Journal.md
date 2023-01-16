@@ -1,4 +1,4 @@
-# Monk's Enhanced Journals
+# [[Monk's Enhanced Journals|https://foundryvtt.com/packages/monks-enhanced-journal]]
 
 ## Features
 
