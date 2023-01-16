@@ -3,22 +3,21 @@ The Details Tab provides a list of characteristics you may fill out for each cha
 ### Setting Custom Fields
 1. Go to the Settings Tab on Core Foundry
 
-![image](https://user-images.githubusercontent.com/98988680/212750840-9a760852-97ad-44ad-8446-a0b9b9a64a3c.png)
+![image](https://user-images.githubusercontent.com/98988680/212753694-cdd943a7-3b7e-4c9c-a690-88f042bfdea2.png)
 
 2. Go to the MEJ Settings
 3. Select Edit Person or Edit Place Attributes 
 
-![image](https://user-images.githubusercontent.com/98988680/212751067-825429ad-21e1-42d1-8eea-e4e12358270c.png)
+![image](https://user-images.githubusercontent.com/98988680/212753814-905ec7d9-3662-4c9b-ba38-bede1cc8a524.png)
 
 _**You can also adjust the order in which the attributes appear by clicking the 3 lines to the left of the field code**_
 
 4. Click Add and type in the attribute code as ""CustomField" **no quotations** and the name as whatever you want it to be. Again for illistrative purposes I used "Custom Field" without quotations. Select whether its a hidden field or a multi line paragraph by selecting the checkboxes next to the name. 
 
-![image](https://user-images.githubusercontent.com/98988680/212751735-951d3d90-fef1-49e0-aadb-eee338726158.png)
+![image](https://user-images.githubusercontent.com/98988680/212753901-883c2582-920d-4be3-9e4c-d9893e4d16f8.png)
 
 5. Return to a place Journal and the new field will be present. 
-![image](https://user-images.githubusercontent.com/98988680/212752010-9ec17320-dc84-43f9-86e1-8c8ab35dab56.png)
-
+![image](https://user-images.githubusercontent.com/98988680/212753990-e3ad052e-7d33-4d77-9dfc-1c93374cb0fc.png)
 ***
 
 
@@ -26,4 +25,5 @@ _**You can also adjust the order in which the attributes appear by clicking the 
 You can click on the journal settings within the journal to show or hide fields on any person or place journal providing additional customization on individual entries. 
 First click the settings gear on the individual journal. 
 Next click or unclick any fields you want to show. 
-![image](https://user-images.githubusercontent.com/98988680/212750665-e2bf036b-3960-4ed3-9486-023b0d57c0bc.png)
+
+![image](https://user-images.githubusercontent.com/98988680/212754089-668bee68-fcbf-46a4-b309-744ac149eda3.png)
