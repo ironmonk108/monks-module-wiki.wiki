@@ -23,6 +23,7 @@ When the window is visible can be modified in the system setting. It can also be
 ### Up & Down Arrows
 
 * Adjusts the token's HP by the amount entered in the field.
+* Optionally, and must be enabled in the module settings; you can double-click the respective arrows to completely heal or completely drain the token's HP if you are unable to right-click the skull or heart buttons.
 
 ### Heart Button
 * Single click this to fully heal the token. If enabled in the module settings, this will also clear any death saves.
