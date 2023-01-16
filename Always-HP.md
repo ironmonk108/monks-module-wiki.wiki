@@ -15,12 +15,12 @@ When the window is visible can be modified in the system setting. It can also be
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d0f15ea35516f293981e6e24ff3e66333d80cf9c/Always_HP/Always_HP_Toggle.png]]
 
-#### Skull Button
+### Skull Button
 * Single click this to set the token's HP to 0. If enabled in the module settings, this will also mark the token defeated.
 * Shift-click this to mark the token defeated without adjusting HP.
 * Right-click this to set HP to 0 without marking the token defeated.
 
-#### Up & Down Arrows
+### Up & Down Arrows
 
 * Adjusts the token's HP by the amount entered in the field.
 
