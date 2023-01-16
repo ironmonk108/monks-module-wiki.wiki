@@ -1,0 +1,58 @@
+# Triggering a Tile Via Door
+
+By going to the `Triggers` tab of a door's configuration window, you can set up that door to trigger tiles when its interacted with.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/b7613f9fca1e74d3eaedfcb15484a05ffe4836e4/MATT/Triggering_Tile_via_Door/Door_Config_Trigger_Tab.png]]
+
+## Select Entity
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+Clicking this button will swap you to the tile layer; from here, click the tile you wish to have triggered on the selected door changes.
+
+## [[Use Tagger]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+Enter the name of a Tag as the target; it works with Tagger's Wildcard system for prefabs.
+
+## Use Tiles Under Door
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
+
+Any tiles touching the door with the [[Door Trigger|https://github.com/ironmonk88/monks-module-wiki/wiki/MATT-Trigger-Methods#door-trigger]] trigger method will be triggered. This will include a tile next to it when using things exactly on the grid, so adjust accordingly.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/b7613f9fca1e74d3eaedfcb15484a05ffe4836e4/MATT/Triggering_Tile_via_Door/Tiles_Under_Door.gif]]
+
+## Door Changes
+
+Check the various boxes to control when the door triggers the tile.
+
+### On Open Door
+
+The tile will trigger whenever the door is opened.
+
+### On Close Door
+
+The tile will trigger whenever the door is closed.
+
+### On Lock Door
+
+The tile will trigger whenever the door is locked.
+
+### On Check Lock
+
+The tile will trigger whenever an attempt is made to open the door while locked.
+
+This currently has a conflict with the Arms Reach module.
+
+### On Secret Door
+
+Whenever the door is changed to the "Secret" state, the tile will trigger.
+
+If you have [[Monk's Wall Enhancement]] installed, you can use "Ctrl right-click" on a closed door to change it to a secret door.
+
+## Notes
+
+* The core setting `Left-Click to Release Objects` may interfere with these triggers.
+* The MATT setting `Allow Door Click-Through` may interfere with these triggers.
