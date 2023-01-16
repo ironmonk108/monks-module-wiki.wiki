@@ -91,13 +91,17 @@ Closes all the doors on the scene.
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
 
-If submitting a ticket, please do so on Wall Enhancement's [[GitHub|https://github.com/ironmonk88/monks-wall-enhancement]].
+If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/monks-wall-enhancement]].
 
-## Support
+# Support
 
-If you feel like being generous, stop by my <a href="https://www.patreon.com/ironmonk">patreon</a>.  Not necessary but definitely appreciated.
+If you feel like being generous, stop by my <a href="https://www.patreon.com/ironmonk">patreon</a>.
 
-## License
-This Foundry VTT module, writen by Ironmonk, is licensed under [GNU GPLv3.0](https://www.gnu.org/licenses/gpl-3.0.en.html), supplemented by [Commons Clause](https://commonsclause.com/).
+Or [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R6R7BH5MT)
 
-This work is licensed under Foundry Virtual Tabletop <a href="https://foundryvtt.com/article/license/">EULA - Limited License Agreement for module development from May 29, 2020.</a>
+Not necessary but definitely appreciated.
+
+# License
+This Foundry VTT module, written by Ironmonk, is licensed under [GNU GPLv3.0](https://www.gnu.org/licenses/gpl-3.0.en.html), supplemented by [Commons Clause](https://commonsclause.com/).
+
+This work is licensed under Foundry Virtual Tabletop [EULA - Limited License Agreement for module development v 0.1.6](http://foundryvtt.com/pages/license.html).
