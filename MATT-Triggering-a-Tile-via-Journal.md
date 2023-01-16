@@ -8,10 +8,12 @@ After saving, it will display like this.
 
 ## Currently Viewed Scene
 
-Get the tile's ID and use the following `@Tile[Tile.tileIDhere]{Tile Trigger}` within the journal to trigger a tile on the current scene.
+To trigger a tile on your currently viewed scene, use `@Tile[Tile.tileIDhere]{Tile Trigger}` and replace `tileIDhere with the ID of the tile to be triggered.
 
 To get the tile ID, click the little book icon in the upper left of the tile configuration window).
 
 ## Different Scene
 
-If you're trying to trigger a tile on a scene other than the currently viewed one, use `@Tile[Scene.sceneIDhere.Tile.tileIDhere]{Tile Trigger}` instead; you need to replace the scene's ID with the scene that has the tile you want triggered.
+If you're trying to trigger a tile on a scene other than the currently viewed one, use `@Tile[Scene.sceneIDhere.Tile.tileIDhere]{Tile Trigger}` instead; you need to ``sceneIDhere` with the ID of the scene that has the tile you want triggered.
+
+To get the scene ID, click the little book icon in the upper left of the scene configuration window).
