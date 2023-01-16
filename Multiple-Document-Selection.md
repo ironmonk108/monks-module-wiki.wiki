@@ -2,7 +2,11 @@
 
 A Foundry VTT module that allows you to select multiple items on a sidebar; so you can mass move, export, or delete documents.
 
-## Usage & Current Features
+# Installation
+
+Install the module via Foundry's Add-on Modules screen.
+
+# Usage & Current Features
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e6630f9bca06bc7a35818f889f9a6f4ebbccbadf/Multiple_Document_Selection/Multiple_Document_Select_Example.gif]]
 
