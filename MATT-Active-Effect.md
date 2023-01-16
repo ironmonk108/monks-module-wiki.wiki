@@ -52,7 +52,7 @@ Below is an example of 1080 linked tokens, resulting in 1,166,400 condition togg
 
 ## Effect
 
-The dropdown will be populated with all effect currently in you world's system.
+The dropdown will be populated with all effects currently in you world's system.
 
 ## Add Effect
 
