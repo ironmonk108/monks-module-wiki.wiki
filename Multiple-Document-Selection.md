@@ -19,7 +19,7 @@ This feature now works in [[MATT's|Monk's Active Tile Triggers]] tile template [
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
 
-If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/monks-wall-enhancement]].
+If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/multiple-document-selection]].
 
 # Support
 
