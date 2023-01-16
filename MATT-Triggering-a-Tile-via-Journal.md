@@ -4,7 +4,7 @@
 
 After saving, it will display like this.
 
-[https://github.com/ironmonk88/monks-module-wiki/blob/eea78300766792dacfc39282e88d84e37dc411ff/MATT/Triggering_Tile_via_Journal/Trigger_Tile_via_Journal_02.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/eea78300766792dacfc39282e88d84e37dc411ff/MATT/Triggering_Tile_via_Journal/Trigger_Tile_via_Journal_02.png]]
 
 ## Currently Viewed Scene
 
