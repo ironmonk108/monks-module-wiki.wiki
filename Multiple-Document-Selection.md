@@ -8,7 +8,7 @@ A Foundry VTT module that allows you to select multiple items on a sidebar; so y
 
 Long-press on a directory item to enter into selection mode. Clicking on additional items will add them to the group selection. Right-click on a selected document will bring up a context menu for group actions. Clicking on an already selected document will remove it.
 
-Right clicking on an unselected entry will cancel the multiple selection, as will changing to a different sidebar tab.
+Right-clicking on an unselected entry will cancel the multiple selection, as will changing to a different sidebar tab.
 
 ### Monk's Active Tile Triggers Integration
 
