@@ -44,19 +44,67 @@ This field accepts HTML that can be used to customize the dialog and display mor
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/74fde4338081c9ba4aa4e405cfb8f13294fc3ca6/MATT/Actions/Show_Dialog/Show_Dialog_01.png]]
 
-[[Example 01 HTML|https://github.com/ironmonk88/monks-module-wiki/blob/b92cc7e67bd954abe5850ca4b34de96e5c91470c/MATT/Actions/Show_Dialog/Custom_HTML/Show_Dialog_Example_001]]
+<details><summary>Click here to view HTML</summary>
+<p>
+
+```ruby
+   <form>
+  Choose your favorite dessert:
+<input type="hidden" id="dialog-redirect" name="goto" />
+  <button type="button" onclick="$('#dialog-redirect').val('Cake');">Cake</button>
+  <button type="button" onclick="$('#dialog-redirect').val('Pie');">Pie</button>
+</form>
+```
+
+</p>
+</details>
 
 #### Example 02
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/c4c9f59f3ad576490c8828ada7e48108518775aa/MATT/Actions/Show_Dialog/Show_Dialog_02.png]]
 
-[[Example 01 HTML|https://github.com/ironmonk88/monks-module-wiki/blob/c4c9f59f3ad576490c8828ada7e48108518775aa/MATT/Actions/Show_Dialog/Custom_HTML/Show_Dialog_Example_002]]
+<details><summary>Click here to view HTML</summary>
+<p>
+
+```ruby
+   <form>
+  Choose your favorite anchor:
+<input type="radio" name="goto" value="anchor1" />
+<label>Anchor1</label><br>
+<input type="radio" name="goto" value="anchor2" />
+<label>Anchor2</label><br>
+<input type="radio" name="goto" value="anchor3" />
+<label>Anchor3</label><br>
+</form>
+```
+
+</p>
+</details>
 
 #### Example 03
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/c4c9f59f3ad576490c8828ada7e48108518775aa/MATT/Actions/Show_Dialog/Show_Dialog_03.png]]
 
-[[Example 01 HTML|https://github.com/ironmonk88/monks-module-wiki/blob/442dd5c0aa78ebda6250b7ebe103936d1517060a/MATT/Actions/Show_Dialog/Custom_HTML/Show_Dialog_Example_003]]
+<details><summary>Click here to view HTML</summary>
+<p>
+
+```ruby
+   <form>
+  Choose your favorite dessert:
+<input type="hidden" id="dialog-redirect" name="goto" />
+    <div class="flexrow">
+        <div class="flexcol" style="background-color:#FFB695;">
+  <button type="button" onclick="$('#dialog-redirect').val('Cake');">Cake</button>
+  <button type="button" onclick="$('#dialog-redirect').val('Ice Cream');">Ice Cream</button>
+        </div>
+        <div class="flexcol" style="background-color:#96D1CD;">
+  <button type="button" onclick="$('#dialog-redirect').val('Pie');">Pie</button>
+ <button type="button" onclick="$('#dialog-redirect').val('Cookies');">Cookies</button>
+</form>
+```
+
+</p>
+</details>
 
 ## For
 
