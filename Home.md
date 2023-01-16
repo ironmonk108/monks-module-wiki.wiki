@@ -15,3 +15,5 @@ Welcome to Monk's Module Wiki.
 ## [[Monk's Tokenbar]]
 ## [[Monk's Wall Enhancement]]
 ## [[Multiple Document Selection]]
+
+## [[Core Foundry]]
