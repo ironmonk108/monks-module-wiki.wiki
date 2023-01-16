@@ -11,13 +11,22 @@
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[Boss Music\|ST-Boss Music]] | | | |
+| [[Chess Piece Capture\|ST-Chess Piece Capture]] | | | |
 | [[Clock\|ST-Clock]] | | | |
+| [[Countdown Drawing\|ST-Countdown Drawing]] | | | |
+| [[\|ST-]] | | | |
 | [[Elevation Toggle\|ST-Elevation Toggle]] | | | |
 | [[Lighthouse\|ST-Lighthouse]] | | | |
 | [[Light Switch\|ST-Light Switch]] | | | |
+| [[Password Input\|ST-Password Input]] | | | |
+| [[Phase Selector\|ST-Phase Selector]] | | | |
+| [[Pressure Plate\|ST-Pressure Plate]] | | | |
+| [[Random NPC Chatter\|ST-Random NPC Chatter]] | | | |
 | [[Reset Scene\|ST-Reset Scene]] | | | |
 | [[Stop Right There\|ST-Stop Right There]] | | | |
+| [[Tiered Difficulty Check\|ST-Tiered Difficulty Check]] | | | |
 | [[Tooltip on Hover\|ST-Tooltip on Hover]] | | | |
+| [[UI Button\|ST-UI Button]] | | | |
 
 ## Door Triggers
 
@@ -37,5 +46,5 @@ Only including commonly asked for filters here.
 | [[Name Filter\|ST-Name Filter]] | | | |
 | [[Passive Skill Filter\|ST-Passive Skill Filter]] | | | |
 | [[Size Based Filter\|ST-Size Based Filter]] | D&D 5E | | |
-| [[Tag Filter\|ST-Tag Filter]] | | | |
+| [[Tag Filter\|ST-Tag Filter]] | | [[Tagger|https://foundryvtt.com/packages/tagger]] | |
 
