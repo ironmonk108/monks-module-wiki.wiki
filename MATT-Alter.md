@@ -1,5 +1,7 @@
 # Alter
 
+Alters the attributes of the selected entities.
+
 ## Select Entity
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
