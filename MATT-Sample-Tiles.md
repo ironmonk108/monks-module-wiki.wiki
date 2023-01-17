@@ -13,8 +13,9 @@
 | [[Boss Music\|ST-Boss Music]] | | | |
 | [[Chess Piece Capture\|ST-Chess Piece Capture]] | | | |
 | [[Clock\|ST-Clock]] | | | |
+| [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]] | | | |
+| [[Color Selctor (Hexcode)\|ST-Color Selctor (Hexcode)]] | | | |
 | [[Countdown Drawing\|ST-Countdown Drawing]] | | | |
-| [[\|ST-]] | | | |
 | [[Elevation Toggle\|ST-Elevation Toggle]] | | | |
 | [[Lighthouse\|ST-Lighthouse]] | | | |
 | [[Light Switch\|ST-Light Switch]] | | | |
