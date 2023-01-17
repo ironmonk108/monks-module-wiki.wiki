@@ -18,7 +18,7 @@ You need to click this button to save the tile settings. Closing the window with
 
 Please note that a tile being triggered while it's configuration window is being modified will result in the tile actions being run using it's last saved state, and any unsaved changes made will be lost.
 
-# Basic Tab
+# Basic, Overhead, and Animation Tabs
 
 See [[https://foundryvtt.com/article/tiles/]].
 
