@@ -38,6 +38,12 @@ Changes the images displayed for filepickers & compendiums to contain the image 
 
 Changes scene compendiums to match the scene directory styling; the wider image will more closely match the scene preview from the directory.
 
+### Highlight Status Effects
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/cb8841c5badcaa81661457d05966dd1ce3573924/Monks_Little_Details/Highlight_Status_Effects/Highlight_Status_Effects.png]]
+
+Highlights status effects in the token HUD; if you use colored status effect images you may want to disable this in the module settings.
+
 ### Sort Status Effects
 
 Allows you to sort status effects alphabetically in the token HUD in rows, columns, or leave in the default unsorted state.
@@ -50,12 +56,6 @@ Moves the target button on the token HUD to the middle and the settings button t
 
 This can be toggled in the module settings.
 
-### View Compendium Scene
-
-Clicking the name of a scene in a compendium will open a preview window of that scene's artwork.
-
-This can be toggled in the module settings.
-
 ### Use D&D 5th Edition Invisible Icon
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/2e8a6753b60ae857723067922d7c36e5c096dbd7/Monks_Little_Details/Swapped_Invisible_Icon/Swapped_Invisible_Icon.png]]
@@ -64,11 +64,11 @@ On the token HUD's show/hide button, this replaces core Foundry's cloaked figure
 
 This can be toggled in the module settings.
 
-### Highlight Status Effects
+### View Compendium Scene
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/cb8841c5badcaa81661457d05966dd1ce3573924/Monks_Little_Details/Highlight_Status_Effects/Highlight_Status_Effects.png]]
+Clicking the name of a scene in a compendium will open a preview window of that scene's artwork.
 
-Highlights status effects in the token HUD; if you use colored status effect images you may want to disable this in the module settings.
+This can be toggled in the module settings.
 
 ## Combat Tracker Features
 
