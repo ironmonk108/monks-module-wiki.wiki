@@ -53,7 +53,7 @@ Use this to reset history for all player tokens on the scene.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to target the current tokens as the action's target.
+Use this to reset history for the current tokens. If used by the GM with no token selected, it will reset all history.
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
