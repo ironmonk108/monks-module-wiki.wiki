@@ -2,6 +2,18 @@
 
 # Basic Settings
 
+## Entity ID
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7bbf3ac25834b8dcf522408a8af55a29cab39d45/MATT/Tile_Configuration_Window/Entity_ID_Button.png]]
+
+Shows the tile's ID when mouse-overed; click it to copy the ID to your clipboard.
+
+## Update Tile
+
+You need to click this button to save the tile settings. Closing the window without using this will revert it back to it's previous state.
+
+Please note that a tile being triggered while it's configuration window is being modified will result in the tile actions being run using it's last saved state, and any unsaved changes made will be lost.
+
 # Triggers Tab
 
 ## Setup Tab
