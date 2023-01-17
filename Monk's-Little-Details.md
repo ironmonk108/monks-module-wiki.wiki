@@ -8,6 +8,20 @@ Install the module via Foundry's Add-on Modules screen.
 
 These all modify core Foundry features or UI.
 
+### Add D&D Statuses (D&D 5th Edition)
+
+This features adds more conditions commonly used in D&D 5th Edition to the status effects.
+
+This can be toggled in the module settings.
+
+### Altered Token Statuses
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/866188e245f7768e85da0cf119bc837837014b9b/Monks_Little_Details/Altered_Token_HUD_Statuses/Altered_Token_HUD_Statuses.png]]
+
+This features adds names to the statuses so you don't need to remember what status is what. It also adds a ``Clear All`` button at the top that will remove all statuses from that token.
+
+This can be toggled in the module settings.
+
 ### Core CSS Changes
 
 This can be toggled in the module settings.
@@ -24,6 +38,10 @@ Changes the images displayed for filepickers & compendiums to contain the image 
 
 Changes scene compendiums to match the scene directory styling; the wider image will more closely match the scene preview from the directory.
 
+### Sort Status Effects
+
+Allows you to sort status effects alphabetically in the token HUD in rows, columns, or leave in the default unsorted state.
+
 ### Swap Target & Settings Buttons
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/bc6e3350800272489d987fe166276a5a08fdbab7/Monks_Little_Details/Swap_Buttons/Swap_Buttons.png]]
@@ -32,17 +50,9 @@ Moves the target button on the token HUD to the middle and the settings button t
 
 This can be toggled in the module settings.
 
-### Altered Token Statuses
+### View Compendium Scene
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/866188e245f7768e85da0cf119bc837837014b9b/Monks_Little_Details/Altered_Token_HUD_Statuses/Altered_Token_HUD_Statuses.png]]
-
-This features adds names to the statuses so you don't need to remember what status is what. It also adds a ``Clear All`` button at the top that will remove all statuses from that token.
-
-This can be toggled in the module settings.
-
-### Add D&D Statuses (D&D 5th Edition)
-
-This features adds more conditions commonly used in D&D 5th Edition to the status effects.
+Clicking the name of a scene in a compendium will open a preview window of that scene's artwork.
 
 This can be toggled in the module settings.
 
