@@ -42,7 +42,7 @@ Similar to Restricted Tokens, but this option is based on who is currently contr
 
 ### When
 
-See [[Trigger Methods|MATT-Trigger Methods]]
+See [[Trigger Methods|MATT-Trigger Methods]]. Clicking the box will bring up a dropdown with all the trigger methods; clicking `X` will remove an already added trigger from the tile.
 
 ### Allow When Paused
 
