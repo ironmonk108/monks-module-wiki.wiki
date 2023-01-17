@@ -62,6 +62,18 @@ Highlights status effects in the token HUD; if you use colored status effect ima
 
 ## Combat Tracker Features
 
+### Automatically Mark Defeated
+
+This feature automatically marks tokens defeated when their HP either reaches 0 or goes negative while the combat tracker is active.
+
+The types of tokens this applies to can be modified in the module settings, or disabled entirely.
+
+### Prevent Spell Changes
+
+This prevents prepared spells from being changed while a token is in the combat tracker.
+
+This feature can be toggled in the module settings.
+
 ### Show Combat Challenge Rating (D&D 5th Edition)
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d857d5b44bea4221429ab81f23590823a94a0a4c/Monks_Little_Details/Show_Combat_CR/Show_Combat_CR.png]]
