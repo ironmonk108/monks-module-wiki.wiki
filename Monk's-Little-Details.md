@@ -50,6 +50,29 @@ Changes scene compendiums to match the scene directory styling; the wider image 
 
 Highlights status effects in the token HUD; if you use colored status effect images you may want to disable this in the module settings.
 
+### Macro Tabs
+
+Hitting the `Tab` key in the macro editor will add an indent instead of tabbing to the next field.
+
+This feature can be toggled in the module settings.
+
+### Module Management Changes
+
+Adds coloring to denote module dependency and availability; and allows clicking on dependencies to scroll to them in the module list.
+
+### Reposition the Collapsed Sidebar Button
+
+Moves the sidebar button when collapsed so it's always in the same general location as it's un-collapsed location.
+
+This feature can be toggled in the module settings.
+
+### Right-Click to Open Last Actor
+
+Right-clicking the actor directory will provide slightly different functionality depending on the permission level of the user, instead of popping out the actor directory.
+
+* Gamemaster: Opens the last opened actor sheet.
+* Player: Opens the character sheet of their assigned actor.
+
 ### Sort Status Effects
 
 Allows you to sort status effects alphabetically in the token HUD in rows, columns, or leave in the default unsorted state.
@@ -59,6 +82,12 @@ Allows you to sort status effects alphabetically in the token HUD in rows, colum
 [[https://github.com/ironmonk88/monks-module-wiki/blob/bc6e3350800272489d987fe166276a5a08fdbab7/Monks_Little_Details/Swap_Buttons/Swap_Buttons.png]]
 
 Moves the target button on the token HUD to the middle and the settings button to the bottom.
+
+This can be toggled in the module settings.
+
+### Tool Layer Hotkeys
+
+Adds configurable hotkeys to quickly swap between tools.
 
 This can be toggled in the module settings.
 
@@ -148,7 +177,7 @@ Adds a hotkey (default `M`) so the Gamemaster can teleport tokens around the sce
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/f03b0c1a4cb105b424c5d2ae75256462b3b1b59f/Monks_Little_Details/Scene_Palette/Scene_Palette_Example.gif]]
 
-Adds this button to the scene configuration window; when it runs, it will the top 5 most dominant colors of that scene and let you set the scene's background color to one of those. This may take several seconds depending on the size of the scene.
+Adds this button to the scene configuration window; when it runs, it will pick the top 5 most dominant colors of that scene and let you set the scene's background color to one of those. This may take several seconds depending on the size of the scene.
 
 This feature can be toggled in the module settings.
 
