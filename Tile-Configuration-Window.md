@@ -62,6 +62,26 @@ Your results may vary depending on the complexity of the tile image. Make you su
 
 Type ``CONFIG.debug.tiletriggers = true`` into the console to see your trigger borders around tiles; please note this does not account for tile rotation or tile scale changes, and you will only see the border as though the tile is at 0 rotation with a 1-1 scale.
 
+### Hoverover Pointer
+
+Changes the appearance of the mouse cursor when hovering over the tile to indicate interactivity. Left side is off, right side is on. Warning, this currently does not respect fog of war, and the icon will change even when the player is not able to view the tile. This may lead to your players finding things before they should.
+
+It respects the user level of a tile; So if it's a tile that can only be triggered by a GM, the hoverover will only show for the GM.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9ab8a4c29a49af3f4c7e8bbc7caed90a480f3dd3/MATT/Tile_Configuration_Window/Hoverover_Pointer.png]]
+
+### Once Per Token
+
+Check this to have a tile only trigger once per token. Requires Tile History to be turned on. For more advanced functions, use [[Filter by Token Trigger Count|MATT-Filter by Token Trigger Count]].
+
+### Min. Required to Trigger
+
+How many times the tile has to be triggered before it runs through its actions. Requires Tile History to be turned on. For more advanced functions, use [[Check Tile Trigger Count|MATT-Check Tile Trigger Count]]
+
+### % Chance to Trigger
+
+Use this slider to select the percentage chance for the tile to be triggered.
+
 ## Images Tab
 
 
