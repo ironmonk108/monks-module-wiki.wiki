@@ -70,6 +70,9 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 
 ## Notes
 
+* This action only triggers when a Gamemaster-level user is logged in.
+* This action probably will not work in [[Sandbox System Builder|https://foundryvtt.com/packages/sandbox]].
+
 ## Page Last Updated
 
 MATT 10.11
