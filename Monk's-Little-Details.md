@@ -8,6 +8,22 @@ Install the module via Foundry's Add-on Modules screen.
 
 These all modify core Foundry features or UI.
 
+### Core CSS Changes
+
+This can be toggled in the module settings.
+
+#### Image Changes
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/599d62ab9fef74b43d1eebd2e36e1563ca9521d0/Monks_Little_Details/Core_CSS_Changes/Core_CSS_Changes_Compendium.png]]
+
+Changes the images displayed for filepickers & compendiums to contain the image instead of cropping them.
+
+#### Scene Compendium Changes
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/599d62ab9fef74b43d1eebd2e36e1563ca9521d0/Monks_Little_Details/Core_CSS_Changes/Core_CSS_Changes__Scenes_Compendium.png]]
+
+Changes scene compendiums to match the scene directory styling; the wider image will more closely match the scene preview from the directory.
+
 ### Swap Target & Settings Buttons
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/bc6e3350800272489d987fe166276a5a08fdbab7/Monks_Little_Details/Swap_Buttons/Swap_Buttons.png]]
@@ -37,6 +53,12 @@ This can be toggled in the module settings.
 On the token HUD's show/hide button, this replaces core Foundry's cloaked figure icon with the same icon used for D&D 5th Edition's ``Invisible`` condition.
 
 This can be toggled in the module settings.
+
+### Highlight Status Effects
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/cb8841c5badcaa81661457d05966dd1ce3573924/Monks_Little_Details/Highlight_Status_Effects/Highlight_Status_Effects.png]]
+
+Highlights status effects in the token HUD; if you use colored status effect images you may want to disable this in the module settings.
 
 ## Combat Tracker Features
 
