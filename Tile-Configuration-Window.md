@@ -84,6 +84,22 @@ Use this slider to select the percentage chance for the tile to be triggered.
 
 ## Images Tab
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/f17f9b5b70b330a758f7ae2daebdec44be0da7e6/MATT/Tile_Configuration_Window/Images_Tab.png]]
+
+This tab is used with the [[Switch Tile Image|MATT-Switch Tile Image]] action.
+
+### Shown Image #
+
+The currently shown image. This will replace the default image filepath with the filepath of the matching image found here.
+
+### Add Image
+
+Clicking this will bring up the file browser; you can select any image found within your Foundry data.
+* This accepts [Wildcard](https://foundryvtt.com/article/tokens/) filepaths. Just replace the file name with * ; make sure you leave the file extension on at the end.
+
+### Images List
+
+All the images added to the tile will be shown here.
 
 ## Page Last Updated
 MATT 10.11
