@@ -59,7 +59,7 @@ For D&D 5th Edition only. This setting is used with [[MIDI-Quality of Life|https
 
 ## Notes
 
-* This action probably will not work in [[Sandbox System Builder|https://foundryvtt.com/packages/sandbox]]
+* This action probably will not work in [[Sandbox System Builder|https://foundryvtt.com/packages/sandbox]].
 * If you're using D&D 5th Edition, running MIDI QoL, and this action fails, its because MIDI is checking weapon range. Disable it in MIDI's settings or place a token belonging to the attacker on the scene within the expected attack range.
 
 ## Page Last Updated
