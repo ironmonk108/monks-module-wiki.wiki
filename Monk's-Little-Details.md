@@ -32,6 +32,12 @@ This can be toggled in the module settings.
 
 Changes the images displayed for filepickers & compendiums to contain the image instead of cropping them.
 
+### Move Pause Icon
+
+Moves the game paused icon to the center of the screen in an attempt to increase visibility and decrease the rate of the question "Why can't I move?".
+
+This can be toggled in the module settings.
+
 #### Scene Compendium Changes
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/599d62ab9fef74b43d1eebd2e36e1563ca9521d0/Monks_Little_Details/Core_CSS_Changes/Core_CSS_Changes__Scenes_Compendium.png]]
@@ -71,6 +77,8 @@ Clicking the name of a scene in a compendium will open a preview window of that 
 This can be toggled in the module settings.
 
 ## Combat Tracker Features
+
+This section includes features that either change the combat tracker or apply while the tracker is active.
 
 ### Automatically Mark Defeated
 
@@ -118,6 +126,17 @@ Allows ``/timer`` to be used as a chat command; this will produce a countdown ti
 * ``/timer 5 Flavor (Followup)`` will add both sets of text to the timer. Flavor text will appear once when the timer starts and again when the follow up appears.
 
 This also adds the [[Chat Timer|MATT-Chat Timer]] action to [[Monk's Active Tile Triggers]].
+
+### Find My Token
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9234745de69af8859b20d53fe8d33045a5516af8/Monks_Little_Details/Find_My_Token/Find_My_Token.png]]
+
+Adds a button on the token tools side; clicking the button works slightly differently depending on the permission level of the user.
+
+* Gamemaster: Cycles the GM's currently selected token through all tokens on the scene.
+* Player: Selects their currently assigned token and pans the canvas to it. 
+
+This feature can be toggled in the module settings.
 
 ### Gamemaster Teleport Tokens
 
