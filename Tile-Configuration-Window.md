@@ -24,6 +24,44 @@ The history log window. It will track who, when, and how the tile was triggered.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9ab8a4c29a49af3f4c7e8bbc7caed90a480f3dd3/MATT/Tile_Configuration_Window/Tile_History_Window.png]]
 
+### Restricted Tokens
+
+This drop down selection controls what type of tokens can trigger the tile. This is based on whether a Player User has ownership of the actor & its associated token.
+
+* Allow All Tokens
+* Only Player Tokens
+* Only GM Tokens
+
+### Controlled By
+
+Similar to Restricted Tokens, but this option is based on who is currently controlling/moving the token when it triggers the tile.
+
+* Anyone
+* Player Only
+* GM Only
+
+### When
+
+See [[Trigger Methods|MATT-Trigger Methods]]
+
+### Allow When Paused
+
+Check this to allow the tile to be triggered even while the game is paused despite what the global MATT setting is currently set to.
+
+* `On Token Create` trigger method is an exception to this setting, and always triggers regardless of the settings.
+
+### Trigger Using Image Instead of Border
+
+Check this to use the tile's image border as the trigger zone instead of the tile boundaries. This allows you to have oddly shaped tile triggers now, or even tile triggers that extend past the tile borders if you modify the tile's scale.
+
+Your results may vary depending on the complexity of the tile image. Make you sure you test it first; extremely complex images like the castle above may have some problems with this setting.
+
+#### Image Debugging
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9ab8a4c29a49af3f4c7e8bbc7caed90a480f3dd3/MATT/Tile_Configuration_Window/Use_Image_Instead_of_Border.png]]
+
+Type ``CONFIG.debug.tiletriggers = true`` into the console to see your trigger borders around tiles; please note this does not account for tile rotation or tile scale changes, and you will only see the border as though the tile is at 0 rotation with a 1-1 scale.
+
 ## Images Tab
 
 
