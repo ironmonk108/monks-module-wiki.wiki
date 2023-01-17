@@ -146,7 +146,9 @@ Adds a hotkey (default `M`) so the Gamemaster can teleport tokens around the sce
 
 ### Scene Palette
 
-Adds this button to the scene configuration window; when it runs, it will the top 5 most dominant colors of that scene and let you set the scene's background color to one of those.
+[[https://github.com/ironmonk88/monks-module-wiki/blob/f03b0c1a4cb105b424c5d2ae75256462b3b1b59f/Monks_Little_Details/Scene_Palette/Scene_Palette_Example.gif]]
+
+Adds this button to the scene configuration window; when it runs, it will the top 5 most dominant colors of that scene and let you set the scene's background color to one of those. This may take several seconds depending on the size of the scene.
 
 This feature can be toggled in the module settings.
 
