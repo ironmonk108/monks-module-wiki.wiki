@@ -82,6 +82,18 @@ How many times the tile has to be triggered before it runs through its actions. 
 
 Use this slider to select the percentage chance for the tile to be triggered.
 
+## Actions Tab
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/b0907d446d90b09d632ddad047ca7d6f56012c04/MATT/Tile_Configuration_Window/Actions_Tab.png]]
+
+### Add
+
+Click this button to bring up the action selection window.
+
+### Actions List
+
+All actions on the tile will be found here; you can right-click on an action to either duplicate it or delete it.
+
 ## Images Tab
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/f17f9b5b70b330a758f7ae2daebdec44be0da7e6/MATT/Tile_Configuration_Window/Images_Tab.png]]
@@ -90,7 +102,7 @@ This tab is used with the [[Switch Tile Image|MATT-Switch Tile Image]] action.
 
 ### Shown Image #
 
-The currently shown image. This will replace the default image filepath with the filepath of the matching image found here.
+The currently shown image. This will replace the tile's default image filepath with the filepath of the matching image found here.
 
 ### Add Image
 
