@@ -4,7 +4,7 @@
 
 This triggers when a token enters the tile.
 
-This does NOT include the triggering token when used with "Tokens Within Tile" as your first action's target unless you add a small [[delay|MATT-Delay]] before the first action.
+This does NOT include the triggering token when used with "Tokens Within Tile" as your first action's target unless you add a small [[delay|MATT-Delay Actions]] before the first action.
 
 ## Exit
 
