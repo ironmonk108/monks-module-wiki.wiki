@@ -60,9 +60,8 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 
 ## Value
 
-* Generally, you will need to include an ``=`` as your operator.
+* Generally, you will need to include an ``=`` as your operator. [[Space is Important|MATT-Space is Important]].
 * You can use ``[[1d6]]`` to do a roll for a random value.
-* [[Space is Important|MATT-Space is Important]].
 * You can do complex formula in the value field.
   * You can reference other attributes in the formula; you will need the full datapath for the referenced attribute.
 * Use `"{{value.text.[0]}}"` to use the result from a previous [[Roll Table|MATT-Roll Table]] action as the value.
