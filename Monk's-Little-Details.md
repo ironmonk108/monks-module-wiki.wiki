@@ -144,6 +144,12 @@ This feature can be toggled in the module settings.
 
 Adds a hotkey (default `M`) so the Gamemaster can teleport tokens around the scene without revealing the fog of war between.
 
+### Scene Palette
+
+Adds this button to the scene configuration window; when it runs, it will the top 5 most dominant colors of that scene and let you set the scene's background color to one of those.
+
+This feature can be toggled in the module settings.
+
 # Bug Reporting
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
