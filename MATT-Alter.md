@@ -65,7 +65,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 * You can do complex formula in the value field.
   * You can reference other attributes in the formula; you will need the full datapath for the referenced attribute.
 * Use `"{{value.text.[0]}}"` to use the result from a previous [[Roll Table|MATT-Roll Table]] action as the value.
-  * If altering a drawing with text & special characters, use triple handlebars on each side like this; ``{{{value.text.[0]}}}``.
+  * If altering a drawing with text & special characters, use triple handlebars on each side like this; ``"{{{value.text.[0]}}}"``.
 * For arrays, enter them as ``= #,#,#,#,`` no spaces.
 
 ## Notes
