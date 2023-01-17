@@ -1,0 +1,74 @@
+# Alter
+
+## Select Entity
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+The following entity types are able to be targeted.
+
+* [[Actors]]
+* [[Drawings]] <sup>Tagger</sup>
+* [[Lights]] <sup>Tagger</sup>
+* [[Notes]] <sup>Tagger</sup>
+* [[Scenes]]
+* [[Sounds]] <sup>Tagger</sup>
+* [[Tiles]] <sup>Tagger</sup>
+* [[Tokens]] <sup>Tagger</sup>
+* [[Walls]] <sup>Tagger</sup>
+
+### This Tile
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/This_Tile.png]]
+
+Use this to alter the tile itself.
+
+### Triggering Token
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
+
+Use this to alter the triggering token.
+
+### Tokens Within Triggering Tile
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Tokens_Within_Tile.png]]
+
+Use this to alter all tokens within the triggering tile.
+
+### Player Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
+
+Use this to alter all player tokens on the scene.
+
+### Current Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+Use this to alter the current tokens.
+
+### Use Tagger
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+Use this to alter all Tagged entities that are a valid target and possess the attribute being altered.
+
+## Attribute
+
+Put the **exact** name of the attribute to be used here. Capitalization matters.
+
+## Value
+
+* Generally, you will need to include an ``=`` as your operator.
+* You can use ``[[1d6]]`` to do a roll for a random value.
+* [[Space is Important|MATT-Space is Important]].
+* You can do complex formula in the value field.
+  * You can reference other attributes in the formula; you will need the full datapath for the referenced attribute.
+* Use `"{{value.text.[0]}}"` to use the result from a previous [[Roll Table|MATT-Roll Table]] action as the value.
+  * If altering a drawing with text & special characters, use triple handlebars on each side like this; ``{{{value.text.[0]}}}``.
+* For arrays, enter them as ``= #,#,#,#,`` no spaces.
+
+## Notes
+
+## Page Last Updated
+
+MATT 10.11
