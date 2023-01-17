@@ -42,7 +42,7 @@ Use this to target the current tokens as the action's target.
 
 Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
 
-* Targeting a Tag that results in multiple instances of the same sound will result in the sound increasing. 
+* Targeting a Tag that results in multiple instances of the same sound will result in the sound volume increasing. 
 * Targeting a Tag that results in multiple different sounds will queue the sounds in timestamp order of token creation.
 
 ## Notes
