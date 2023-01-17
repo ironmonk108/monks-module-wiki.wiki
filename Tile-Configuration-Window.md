@@ -7,13 +7,15 @@
 
 This button will regardless of which tab you're currently on; Click this button on the tile configuration window AFTER saving the tile and re-opening it. You will asked to name the template, and then the tile's data will be saved to the [[Tile Templates|MATT-Tile Templates]] directory.
 
-# Basic Settings
-
 ## Entity ID
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7bbf3ac25834b8dcf522408a8af55a29cab39d45/MATT/Tile_Configuration_Window/Entity_ID_Button.png]]
 
 Shows the tile's ID when mouse-overed; click it to copy the ID to your clipboard.
+
+# Basic Settings
+
+See [[https://foundryvtt.com/article/tiles/]].
 
 ## Update Tile
 
