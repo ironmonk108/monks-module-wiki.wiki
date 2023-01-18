@@ -17,7 +17,7 @@
     + [Reposition the Collapsed Sidebar Button](#reposition-the-collapsed-sidebar-button)
     + [Right-Click to Open Last Actor](#right-click-to-open-last-actor)
     + [Sort Status Effects](#sort-status-effects)
-    + [Swap Target & Settings Buttons](#swap-target---settings-buttons)
+    + [Swap Target and Settings Buttons](#swap-target-and-settings-buttons)
     + [Tool Layer Hotkeys](#tool-layer-hotkeys)
     + [Use D&D 5th Edition Invisible Icon](#use-d-d-5th-edition-invisible-icon)
     + [View Compendium Scene](#view-compendium-scene)
@@ -121,7 +121,7 @@ Right-clicking the actor directory will provide slightly different functionality
 
 Allows you to sort status effects alphabetically in the token HUD in rows, columns, or leave in the default unsorted state.
 
-### Swap Target & Settings Buttons
+### Swap Target and Settings Buttons
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/bc6e3350800272489d987fe166276a5a08fdbab7/Monks_Little_Details/Swap_Buttons/Swap_Buttons.png]]
 
