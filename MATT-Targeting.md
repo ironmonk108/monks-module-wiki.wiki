@@ -6,7 +6,7 @@ Most actions have multiple of the following targets; depending on the action, th
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/49d77f237239ba70a95c4126c3c8050acf21c0d8/MATT/MATT_Targeting/Select_Entity.png]]
 
-Used by almost all actions, once you click this button, the tile & action windows will minimize, allowing you select a target. If you want to select a token, you will have to swap to the token layer. Same goes for tiles, lights, sound, & [[terrain|Enhanced Terrain Layer]. Some action types also allow you select an entity within the various directories (scenes, actors, etc), or within a compendium.
+Used by almost all actions, once you click this button, the tile & action windows will minimize, allowing you select a target. If you want to select a token, you will have to swap to the token layer. Same goes for tiles, lights, sound, & [[terrain|Enhanced Terrain Layer]]. Some action types also allow you select an entity within the various directories (scenes, actors, etc), or within a compendium.
 
 ## This Tile
 
