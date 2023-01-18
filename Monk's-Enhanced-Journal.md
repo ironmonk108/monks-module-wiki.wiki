@@ -3,6 +3,11 @@
 ## Features
 ### Bookmarks Bar
 ### Dynamic Fonts
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9c021548364ad3816400e1685462b8f1b1b9d8e0/Monks_Enhanced_Journal/Dynamic_Fonts/Dynamic_Fonts.png]]
+
+To use fonts that scale with Foundry's core font sizes, you will need to format them as `dynamic fonts` in the menu.
+
 ### Find Note
 ### Forward & Backwards Buttons
 ### Hide Inline Links
@@ -27,7 +32,7 @@ Having Enhanced Journal installed adds new functionality related to the new jour
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b352ff133ff20c98fb569d6d69265c6036b01619/Monks_Enhanced_Journal/Right_Click_Context_Menu/Right_Click_Context_Menu.png]]
 
-By selecting a section of text within an Enhanced Journal, you can right-click that text to either send it to the chat window as a chat message, or extract it to a new journal entry. Extracting it will create a new journal named `Extracted Journal Entry` along with a copy of all the selected text.
+By selecting a section of text within an Enhanced Journal, you can right-click that text to either send it to the chat window as a chat message, or extract it to a new journal entry. Extracting it will create a new journal named `Extracted Journal Entry` along with of all of the extracted text.
 
 ### Quick Open Last Journal
 
