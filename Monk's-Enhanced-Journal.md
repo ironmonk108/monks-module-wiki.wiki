@@ -33,9 +33,13 @@ Having Enhanced Journal installed adds new functionality related to the new jour
 
 ### Show Player Permissions
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e0c50843d666b19a1dd8dce5f6887d1ee166fb80/Monks_Enhanced_Journal/Show_Player_Permissions/Show_Player_Permissions_01.png]]
+
+Adds icons in the journals directory & on journal sub-pages indicating which players can view that journal; the icons will use the first letter of the user's name and their player color. The group icon represents a journal that has had it's global permission level adjusted.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/740f7a50e00fdc6301c14c6e59a5e3373e9b4c3f/Monks_Enhanced_Journal/Show_Player_Permissions/Show_Player_Permissions_02.png]]
+
 ### Tabs Bar
-
-
 
 ### Enhanced Journal Tabs
 
