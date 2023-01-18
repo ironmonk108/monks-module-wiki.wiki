@@ -193,6 +193,8 @@ Displays an approximate challenge rating at the top of the combat tracker.
 
 ## New Features
 
+Brand new features that don't modify existing Foundry functions or require combat.
+
 ### Bloodsplats
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/bc63ce96552782f4f75401c895a46a9586693b86/Monks_Little_Details/Bloodsplats/Bloodsplats_Example.gif]]
