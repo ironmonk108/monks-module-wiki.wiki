@@ -32,8 +32,8 @@
         * [Remember Previous Targets](#remember-previous-targets)
       - [Combat Round Messages](#combat-round-messages)
       - [Pan to Combatant](#pan-to-combatant)
+      - [Show Token Start](#show-token-start)
     + [Prevent Spell Changes](#prevent-spell-changes)
-    + [Show Token Start](#show-token-start)
     + [Show Combat Challenge Rating](#show-combat-challenge-rating)
   * [New Features](#new-features)
     + [Bloodsplats](#bloodsplats)
@@ -175,15 +175,15 @@ Clears a player's targets when their turn ends.
 
 If enabled, the GM's screen will pan to each combatant as their turn starts.
 
-### Prevent Spell Changes
-
-This prevents prepared spells from being changed while a token is in the combat tracker.
-
 ### Show Token Start
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/a4b12581482df3edf89672b5805e3df62d340fb5/Monks_Little_Details/Show_Token_Start/Show_Token_Start.gif]]
 
 When enabled, this will leave a "ghost" behind where the token started their turn. The ghost will disappear when their turn ends.
+
+### Prevent Spell Changes
+
+This prevents prepared spells from being changed while a token is in the combat tracker.
 
 ### Show Combat Challenge Rating
 
