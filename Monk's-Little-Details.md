@@ -1,6 +1,5 @@
 <details><summary>Table of Contents</summary>
 <p>
-
 - [[[Monk's Little Details|https://foundryvtt.com/packages/monks-little-details]]](#--monk-s-little-details-https---foundryvttcom-packages-monks-little-details--)
 - [Installation](#installation)
 - [Usage & Features](#usage---features)
@@ -24,8 +23,6 @@
   * [Combat Features](#combat-features)
     + [Automatically Mark Defeated](#automatically-mark-defeated)
     + [Combat Token Highlight](#combat-token-highlight)
-    + [Prevent Spell Changes](#prevent-spell-changes)
-    + [Show Combat Challenge Rating](#show-combat-challenge-rating)
     + [Combat Turn Features](#combat-turn-features)
       - [Show Next Up/Your Turn Notification](#show-next-up-your-turn-notification)
       - [Large Size](#large-size)
@@ -33,8 +30,10 @@
       - [Automatically Clear Targets](#automatically-clear-targets)
         * [Remember Previous Targets](#remember-previous-targets)
       - [Combat Round Messages](#combat-round-messages)
-      - [Show Token Start](#show-token-start)
       - [Pan to Combatant](#pan-to-combatant)
+    + [Prevent Spell Changes](#prevent-spell-changes)
+      - [Show Token Start](#show-token-start)
+    + [Show Combat Challenge Rating](#show-combat-challenge-rating)
   * [New Features](#new-features)
     + [Bloodsplats](#bloodsplats)
     + [Chat Timer](#chat-timer)
