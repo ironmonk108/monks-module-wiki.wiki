@@ -1,14 +1,10 @@
 # [[Monk's Enhanced Journals|https://foundryvtt.com/packages/monks-enhanced-journal]]
 
 ## Features
-### Actor Entry
 ### Bookmarks Bar
 ### Dynamic Fonts
-
 ### Find Note
-
 ### Forward & Backwards Buttons
-
 ### Hide Inline Links
 
 Hides inline links to any documents the viewing player doesn't have access to.
@@ -29,7 +25,13 @@ Having Enhanced Journal installed adds new functionality related to the new jour
 
 ### Right-Click Context Menu
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/b352ff133ff20c98fb569d6d69265c6036b01619/Monks_Enhanced_Journal/Right_Click_Context_Menu/Right_Click_Context_Menu.png]]
+
+By selecting a section of text within an Enhanced Journal, you can right-click that text to either send it to the chat window as a chat message, or extract it to a new journal entry. Extracting it will create a new journal named `Extracted Journal Entry` along with a copy of all the selected text.
+
 ### Quick Open Last Journal
+
+Changes the action of right-clicking on the journal directory tab; now it will open the last viewed journal.
 
 ### Show Player Permissions
 
@@ -41,13 +43,11 @@ Adds icons in the journals directory & on journal sub-pages indicating which pla
 
 ### Tabs Bar
 
-### Enhanced Journal Tabs
+Adds tabs across the top of the journal window; opening a blank tab with the `+` button will make the next journal you open from the directory open in that tab.
 
-These additional tabs are available for various types of journal types, with the ``Notes`` tab being available for all types.
+#### Actor Tab
 
-#### [[Details|MEJ-Details]]
-#### [[Notes|MEJ-Notes]]
-#### [[Relationships|MEJ-Relationships]]
+By dragging an actor onto a blank tab, it will add that actor to the journal window if you need to reference it during encounters.
 
 ### New Journal Types
 
@@ -68,6 +68,14 @@ These journal types can be converted to another type by clicking the clipboard i
 #### [[Quest|MEJ-Quest]]
 #### [[Shop|MEJ-Shop]]
 #### [[Slideshow|MEJ-Slideshow]]
+
+#### Enhanced Journal Tabs
+
+These additional tabs are available for various journal types, with the ``Notes`` tab being available for all types.
+
+#### [[Details|MEJ-Details]]
+#### [[Notes|MEJ-Notes]]
+#### [[Relationships|MEJ-Relationships]]
 
 # Bug Reporting
 
