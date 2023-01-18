@@ -1,9 +1,8 @@
 # [[Monk's Enhanced Journals|https://foundryvtt.com/packages/monks-enhanced-journal]]
 
 ## Features
-
+### Actor Entry
 ### Bookmarks Bar
-
 ### Dynamic Fonts
 
 ### Find Note
@@ -16,29 +15,27 @@ Hides inline links to any documents the viewing player doesn't have access to.
 
 This can be toggled in the module settings.
 
-### Quick Open Last Journal
-
-### Show Player Permissions
-
 ### Inline Roll Requests
 
 This feature requires [[Monk's Tokenbar]] installed and active.
 
-### Tabs Bar
-
-### Bookmark Bar
-
-### Actor Entry
-
-### Right-Click Context Menu
-
 ### Monk's Active Tile Triggers Integration
 
-Having Enhanced Journal installed adds new functionality related to the new journal types to [[MATT|Monk's Active Tile Triggers]].
+Having Enhanced Journal installed adds new functionality related to the new journal types to [[MATT|Monk's Active Tile Triggers]], as well as the ability to [[trigger a tile via journal|MATT-Trigger Tile via Journal]].
 
 * [[Change Quest Status|MATT-Change Quest Status]]
 * [[Select Monsters From Encounter|MATT-Select Monsters From Encounter]]
 * [[Start Encounter|MATT-Start Encounter]]
+
+### Right-Click Context Menu
+
+### Quick Open Last Journal
+
+### Show Player Permissions
+
+### Tabs Bar
+
+
 
 ### Enhanced Journal Tabs
 
