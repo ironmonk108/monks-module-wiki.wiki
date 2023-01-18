@@ -5,7 +5,7 @@
 - [Installation](#installation)
 - [Usage & Features](#usage---features)
   * [System Changes & Options](#system-changes---options)
-    + [Add D&D Statuses (D&D 5th Edition)](#add-d-d-statuses--d-d-5th-edition-)
+    + [Add D&D Statuses](#add-d-d-statuses)
     + [Altered Token Statuses](#altered-token-statuses)
     + [Core CSS Changes](#core-css-changes)
       - [Image Changes](#image-changes)
@@ -15,17 +15,17 @@
     + [Module Management Changes](#module-management-changes)
     + [Move Pause Icon](#move-pause-icon)
     + [Reposition the Collapsed Sidebar Button](#reposition-the-collapsed-sidebar-button)
-    + [Right-Click to Open Last Actor](#right-click-to-open-last-actor)
+    + [Right Click to Open Last Actor](#right-click-to-open-last-actor)
     + [Sort Status Effects](#sort-status-effects)
     + [Swap Target and Settings Buttons](#swap-target-and-settings-buttons)
     + [Tool Layer Hotkeys](#tool-layer-hotkeys)
-    + [Use D&D 5th Edition Invisible Icon](#use-d-d-5th-edition-invisible-icon)
+    + [Use DnD 5th Edition Invisible Icon](#use-dnd-5th-edition-invisible-icon)
     + [View Compendium Scene](#view-compendium-scene)
   * [Combat Features](#combat-features)
     + [Automatically Mark Defeated](#automatically-mark-defeated)
     + [Combat Token Highlight](#combat-token-highlight)
     + [Prevent Spell Changes](#prevent-spell-changes)
-    + [Show Combat Challenge Rating (D&D 5th Edition)](#show-combat-challenge-rating--d-d-5th-edition-)
+    + [Show Combat Challenge Rating](#show-combat-challenge-rating)
     + [Combat Turn Features](#combat-turn-features)
       - [Show Next Up/Your Turn Notification](#show-next-up-your-turn-notification)
       - [Large Size](#large-size)
@@ -64,7 +64,7 @@ This module contains a great many features; all them can toggled or modified in 
 
 These all modify core Foundry features or UI.
 
-### Add D&D Statuses (D&D 5th Edition)
+### Add D&D Statuses
 
 This features adds more conditions commonly used in D&D 5th Edition to the status effects.
 
@@ -110,7 +110,7 @@ Moves the game paused icon to the center of the screen in an attempt to increase
 
 Moves the sidebar button when collapsed so it's always in the same general location as it's un-collapsed location.
 
-### Right-Click to Open Last Actor
+### Right Click to Open Last Actor
 
 Right-clicking the actor directory will provide slightly different functionality depending on the permission level of the user, instead of popping out the actor directory.
 
@@ -131,7 +131,7 @@ Moves the target button on the token HUD to the middle and the settings button t
 
 Adds configurable hotkeys to quickly swap between tools.
 
-### Use D&D 5th Edition Invisible Icon
+### Use DnD 5th Edition Invisible Icon
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/2e8a6753b60ae857723067922d7c36e5c096dbd7/Monks_Little_Details/Swapped_Invisible_Icon/Swapped_Invisible_Icon.png]]
 
@@ -157,7 +157,7 @@ The types of tokens this applies to can be modified in the module settings, or d
 
 This prevents prepared spells from being changed while a token is in the combat tracker.
 
-### Show Combat Challenge Rating (D&D 5th Edition)
+### Show Combat Challenge Rating
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d857d5b44bea4221429ab81f23590823a94a0a4c/Monks_Little_Details/Show_Combat_CR/Show_Combat_CR.png]]
 
