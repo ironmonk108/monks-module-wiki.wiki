@@ -33,7 +33,7 @@
       - [Combat Round Messages](#combat-round-messages)
       - [Pan to Combatant](#pan-to-combatant)
     + [Prevent Spell Changes](#prevent-spell-changes)
-      - [Show Token Start](#show-token-start)
+    + [Show Token Start](#show-token-start)
     + [Show Combat Challenge Rating](#show-combat-challenge-rating)
   * [New Features](#new-features)
     + [Bloodsplats](#bloodsplats)
