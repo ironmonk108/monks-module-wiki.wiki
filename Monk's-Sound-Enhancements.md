@@ -20,6 +20,12 @@ This also adds the [[Play Actor Sound|MATT-Play Actor Sound]] action to [[Monk's
 
 ## Playlist Features
 
+### Hide Track Name
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/cda0fd9f0a95da98c3e6034aef6f9289a24f92c6/Monks_Sound_Enhancement/Hide_Track_Name/Hide_Track_Name.png]]
+
+By right-clicking a track to open it's configuration, you can check `Hide Name`; doing so will hide the name from players when its playing.
+
 ### Sounds Tab
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/c3974346e9eab235f4af0dc30f272530c896c289/Monks_Sound_Enhancement/Sounds_Tab.png]]
