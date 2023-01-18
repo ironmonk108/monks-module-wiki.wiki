@@ -175,7 +175,7 @@ Clears a player's targets when their turn ends.
 
 If enabled, the GM's screen will pan to each combatant as their turn starts.
 
-### Show Token Start
+#### Show Token Start
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/a4b12581482df3edf89672b5805e3df62d340fb5/Monks_Little_Details/Show_Token_Start/Show_Token_Start.gif]]
 
