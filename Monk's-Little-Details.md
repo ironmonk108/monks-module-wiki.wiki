@@ -1,8 +1,64 @@
+<details><summary>Table of Contents</summary>
+<p>
+
+- [[[Monk's Little Details|https://foundryvtt.com/packages/monks-little-details]]](#--monk-s-little-details-https---foundryvttcom-packages-monks-little-details--)
+- [Installation](#installation)
+- [Usage & Features](#usage---features)
+  * [System Changes & Options](#system-changes---options)
+    + [Add D&D Statuses (D&D 5th Edition)](#add-d-d-statuses--d-d-5th-edition-)
+    + [Altered Token Statuses](#altered-token-statuses)
+    + [Core CSS Changes](#core-css-changes)
+      - [Image Changes](#image-changes)
+      - [Scene Compendium Changes](#scene-compendium-changes)
+    + [Highlight Status Effects](#highlight-status-effects)
+    + [Macro Tabs](#macro-tabs)
+    + [Module Management Changes](#module-management-changes)
+    + [Move Pause Icon](#move-pause-icon)
+    + [Reposition the Collapsed Sidebar Button](#reposition-the-collapsed-sidebar-button)
+    + [Right-Click to Open Last Actor](#right-click-to-open-last-actor)
+    + [Sort Status Effects](#sort-status-effects)
+    + [Swap Target & Settings Buttons](#swap-target---settings-buttons)
+    + [Tool Layer Hotkeys](#tool-layer-hotkeys)
+    + [Use D&D 5th Edition Invisible Icon](#use-d-d-5th-edition-invisible-icon)
+    + [View Compendium Scene](#view-compendium-scene)
+  * [Combat Features](#combat-features)
+    + [Automatically Mark Defeated](#automatically-mark-defeated)
+    + [Combat Token Highlight](#combat-token-highlight)
+    + [Prevent Spell Changes](#prevent-spell-changes)
+    + [Show Combat Challenge Rating (D&D 5th Edition)](#show-combat-challenge-rating--d-d-5th-edition-)
+    + [Combat Turn Features](#combat-turn-features)
+      - [Show Next Up/Your Turn Notification](#show-next-up-your-turn-notification)
+      - [Large Size](#large-size)
+      - [Next Turn/Current Turn/New Round Sounds](#next-turn-current-turn-new-round-sounds)
+      - [Automatically Clear Targets](#automatically-clear-targets)
+        * [Remember Previous Targets](#remember-previous-targets)
+      - [Combat Round Messages](#combat-round-messages)
+      - [Show Token Start](#show-token-start)
+      - [Pan to Combatant](#pan-to-combatant)
+  * [Additional Features](#additional-features)
+    + [Bloodsplats](#bloodsplats)
+    + [Chat Timer](#chat-timer)
+    + [Find My Token](#find-my-token)
+    + [Gamemaster Teleport Tokens](#gamemaster-teleport-tokens)
+    + [Scene Palette](#scene-palette)
+- [Bug Reporting](#bug-reporting)
+- [Support](#support)
+- [License](#license)
+
+</p>
+</details>
+
 # [[Monk's Little Details|https://foundryvtt.com/packages/monks-little-details]]
+
+A module that provides a lot of tiny quality-of-life changes.
 
 # Installation
 
 Install the module via Foundry's Add-on Modules screen.
+
+# Usage & Features
+
+This module contains a great many features; all them can toggled or modified in the module settings.
 
 ## System Changes & Options
 
@@ -12,31 +68,19 @@ These all modify core Foundry features or UI.
 
 This features adds more conditions commonly used in D&D 5th Edition to the status effects.
 
-This can be toggled in the module settings.
-
 ### Altered Token Statuses
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/866188e245f7768e85da0cf119bc837837014b9b/Monks_Little_Details/Altered_Token_HUD_Statuses/Altered_Token_HUD_Statuses.png]]
 
 This features adds names to the statuses so you don't need to remember what status is what. It also adds a ``Clear All`` button at the top that will remove all statuses from that token.
 
-This can be toggled in the module settings.
-
 ### Core CSS Changes
-
-This can be toggled in the module settings.
 
 #### Image Changes
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/599d62ab9fef74b43d1eebd2e36e1563ca9521d0/Monks_Little_Details/Core_CSS_Changes/Core_CSS_Changes_Compendium.png]]
 
 Changes the images displayed for filepickers & compendiums to contain the image instead of cropping them.
-
-### Move Pause Icon
-
-Moves the game paused icon to the center of the screen in an attempt to increase visibility and decrease the rate of the question "Why can't I move?".
-
-This can be toggled in the module settings.
 
 #### Scene Compendium Changes
 
@@ -54,17 +98,17 @@ Highlights status effects in the token HUD; if you use colored status effect ima
 
 Hitting the `Tab` key in the macro editor will add an indent instead of tabbing to the next field.
 
-This feature can be toggled in the module settings.
-
 ### Module Management Changes
 
 Adds coloring to denote module dependency and availability; and allows clicking on dependencies to scroll to them in the module list.
 
+### Move Pause Icon
+
+Moves the game paused icon to the center of the screen in an attempt to increase visibility and decrease the rate of the question "Why can't I move?".
+
 ### Reposition the Collapsed Sidebar Button
 
 Moves the sidebar button when collapsed so it's always in the same general location as it's un-collapsed location.
-
-This feature can be toggled in the module settings.
 
 ### Right-Click to Open Last Actor
 
@@ -83,13 +127,9 @@ Allows you to sort status effects alphabetically in the token HUD in rows, colum
 
 Moves the target button on the token HUD to the middle and the settings button to the bottom.
 
-This can be toggled in the module settings.
-
 ### Tool Layer Hotkeys
 
 Adds configurable hotkeys to quickly swap between tools.
-
-This can be toggled in the module settings.
 
 ### Use D&D 5th Edition Invisible Icon
 
@@ -97,15 +137,11 @@ This can be toggled in the module settings.
 
 On the token HUD's show/hide button, this replaces core Foundry's cloaked figure icon with the same icon used for D&D 5th Edition's ``Invisible`` condition.
 
-This can be toggled in the module settings.
-
 ### View Compendium Scene
 
 Clicking the name of a scene in a compendium will open a preview window of that scene's artwork.
 
-This can be toggled in the module settings.
-
-## Combat Tracker Features
+## Combat Features
 
 This section includes features that either change the combat tracker or apply while the tracker is active.
 
@@ -115,11 +151,11 @@ This feature automatically marks tokens defeated when their HP either reaches 0 
 
 The types of tokens this applies to can be modified in the module settings, or disabled entirely.
 
+### Combat Token Highlight
+
 ### Prevent Spell Changes
 
 This prevents prepared spells from being changed while a token is in the combat tracker.
-
-This feature can be toggled in the module settings.
 
 ### Show Combat Challenge Rating (D&D 5th Edition)
 
@@ -127,7 +163,29 @@ This feature can be toggled in the module settings.
 
 Displays an approximate challenge rating at the top of the combat tracker.
 
-This feature can be toggled in the module settings.
+### Combat Turn Features
+
+These features all specifically apply to combat turns starting or ending.
+
+#### Show Next Up/Your Turn Notification
+
+#### Large Size
+
+#### Next Turn/Current Turn/New Round Sounds
+
+#### Automatically Clear Targets
+
+Clears a player's targets when their turn ends.
+
+##### Remember Previous Targets
+
+#### Combat Round Messages
+
+#### Show Token Start
+
+#### Pan to Combatant
+
+If enabled, the GM's screen will pan to each combatant as their turn starts.
 
 ## Additional Features
 
@@ -138,8 +196,6 @@ This feature can be toggled in the module settings.
 When an NPC is killed, replaces the skull with a bloodsplat and an optional token fading.
 
 Bloodsplat color can adjusted globally in the module settings, and individually on the token configuration window. Use ``transparent`` to hide the bloodsplat on a specific token.
-
-The bloodsplats and fade can be both be toggled in the module settings.
 
 ### Chat Timer
 
@@ -165,8 +221,6 @@ Adds a button on the token tools side; clicking the button works slightly differ
 * Gamemaster: Cycles the GM's currently selected token through all tokens on the scene.
 * Player: Selects their currently assigned token and pans the canvas to it. 
 
-This feature can be toggled in the module settings.
-
 ### Gamemaster Teleport Tokens
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/8d2cad868d8660426fb55978df498fd6aa7d632b/Monks_Little_Details/GM_Teleport_Tokens/GM_Teleport_Tokens.gif]]
@@ -178,8 +232,6 @@ Adds a hotkey (default `M`) so the Gamemaster can teleport tokens around the sce
 [[https://github.com/ironmonk88/monks-module-wiki/blob/f03b0c1a4cb105b424c5d2ae75256462b3b1b59f/Monks_Little_Details/Scene_Palette/Scene_Palette_Example.gif]]
 
 Adds this button to the scene configuration window; when it runs, it will pick the top 5 most dominant colors of that scene and let you set the scene's background color to one of those; calculating the colors may take several seconds depending on the size of the scene.
-
-This feature can be toggled in the module settings.
 
 # Bug Reporting
 
