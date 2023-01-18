@@ -1,5 +1,6 @@
 <details><summary>Table of Contents</summary>
 <p>
+
 - [[[Monk's Little Details|https://foundryvtt.com/packages/monks-little-details]]](#--monk-s-little-details-https---foundryvttcom-packages-monks-little-details--)
 - [Installation](#installation)
 - [Usage & Features](#usage---features)
