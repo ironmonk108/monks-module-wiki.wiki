@@ -9,6 +9,13 @@
 To use fonts that scale with Foundry's core font sizes, you will need to format them as `dynamic fonts` in the menu.
 
 ### Find Note
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/2433ab66addb2517223d9eb74050bded01f6eade/Monks_Enhanced_Journal/Jump_to_Pin/Jump_to_Pin.gif]]
+
+Clicking the `Jump to Pin` button will pan the scene canvas to a note pin on the scene belonging to that journal.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/4bc1fb5e37b3ee45c9ca18063ac62ea09543e43f/Monks_Enhanced_Journal/Jump_to_Pin/Jump_to_Pin_Button.png]]
+
 ### Forward & Backwards Buttons
 ### Hide Inline Links
 
@@ -19,14 +26,6 @@ This can be toggled in the module settings.
 ### Inline Roll Requests
 
 This feature requires [[Monk's Tokenbar]] installed and active.
-
-### Jump to Pin
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/2433ab66addb2517223d9eb74050bded01f6eade/Monks_Enhanced_Journal/Jump_to_Pin/Jump_to_Pin.gif]]
-
-Clicking the `Jump to Pin` button will pan the scene canvas to a note pin on the scene belonging to that journal.
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/4bc1fb5e37b3ee45c9ca18063ac62ea09543e43f/Monks_Enhanced_Journal/Jump_to_Pin/Jump_to_Pin_Button.png]]
 
 ### Monk's Active Tile Triggers Integration
 
