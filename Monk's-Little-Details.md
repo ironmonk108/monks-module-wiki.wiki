@@ -5,7 +5,7 @@
 - [Installation](#installation)
 - [Usage & Features](#usage---features)
   * [System Changes & Options](#system-changes---options)
-    + [Add D&D Statuses](#add-d-d-statuses)
+    + [Add D&D Statuses](#add-d&d-statuses)
     + [Altered Token Statuses](#altered-token-statuses)
     + [Core CSS Changes](#core-css-changes)
       - [Image Changes](#image-changes)
