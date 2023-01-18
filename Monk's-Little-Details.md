@@ -35,7 +35,7 @@
       - [Combat Round Messages](#combat-round-messages)
       - [Show Token Start](#show-token-start)
       - [Pan to Combatant](#pan-to-combatant)
-  * [Additional Features](#additional-features)
+  * [New Features](#new-features)
     + [Bloodsplats](#bloodsplats)
     + [Chat Timer](#chat-timer)
     + [Find My Token](#find-my-token)
@@ -153,16 +153,6 @@ The types of tokens this applies to can be modified in the module settings, or d
 
 ### Combat Token Highlight
 
-### Prevent Spell Changes
-
-This prevents prepared spells from being changed while a token is in the combat tracker.
-
-### Show Combat Challenge Rating
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/d857d5b44bea4221429ab81f23590823a94a0a4c/Monks_Little_Details/Show_Combat_CR/Show_Combat_CR.png]]
-
-Displays an approximate challenge rating at the top of the combat tracker.
-
 ### Combat Turn Features
 
 These features all specifically apply to combat turns starting or ending.
@@ -181,13 +171,27 @@ Clears a player's targets when their turn ends.
 
 #### Combat Round Messages
 
-#### Show Token Start
-
 #### Pan to Combatant
 
 If enabled, the GM's screen will pan to each combatant as their turn starts.
 
-## Additional Features
+### Prevent Spell Changes
+
+This prevents prepared spells from being changed while a token is in the combat tracker.
+
+#### Show Token Start
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/a4b12581482df3edf89672b5805e3df62d340fb5/Monks_Little_Details/Show_Token_Start/Show_Token_Start.gif]]
+
+When enabled, this will leave a "ghost" behind where the token started their turn. The ghost will disappear when their turn ends.
+
+### Show Combat Challenge Rating
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/d857d5b44bea4221429ab81f23590823a94a0a4c/Monks_Little_Details/Show_Combat_CR/Show_Combat_CR.png]]
+
+Displays an approximate challenge rating at the top of the combat tracker.
+
+## New Features
 
 ### Bloodsplats
 
