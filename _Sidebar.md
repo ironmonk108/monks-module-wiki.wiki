@@ -5,5 +5,6 @@
 * [[Monk's Enhanced Journal]]
 * [[Monk's Little Details]]
 * [[Monk's Sound Enhancements]]
+* [[Monk's Tokenbar]]
 * [[Monk's Wall Enhancement]]
 * [[Multiple Document Selection]]
