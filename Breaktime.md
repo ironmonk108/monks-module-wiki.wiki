@@ -10,6 +10,8 @@ Install the module via Foundry's Add-on Modules screen.
 
 When the window is opened, each player should see the dialog screen and can press the button at the bottom to register when they're back from their break.
 
+The GM can double-click a player's portrait on this window to change their away status.
+
 [[https://github.com/ironmonk88/monks-module-wiki/blob/5843022a0e08f5be6d55cda62560da9b407c6056/Breaktime/Breaktime_Dialog.png]]
 
 The breaktime window can be accessed in various ways.
@@ -19,7 +21,7 @@ The breaktime window can be accessed in various ways.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/964e5868a074053fe287bce460c8cf32c4bb90e4/Breaktime/Breaktime_Button.png]]
 
-Players may step away using the purple door icon on the token tools sidebar; when a player steps away,  it sends a message to the chat window (if a message has been filled in) and will isplay the player with an empty dot and a door beside their name.
+Players may step away using the purple door icon on the token tools sidebar; when a player steps away,  it sends a message to the chat window (if a message has been filled in) and will display the player with an empty dot and a door beside their name.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/964e5868a074053fe287bce460c8cf32c4bb90e4/Breaktime/Breaktime_Away_Indicator.png]]
 
