@@ -5,7 +5,7 @@
 - [Installation](#installation)
 - [Usage & Features](#usage---features)
   * [System Changes & Options](#system-changes---options)
-    + [Add D&D Statuses](#add-d&d-statuses)
+    + [Add DnD Statuses](#add-dnd-statuses)
     + [Altered Token Statuses](#altered-token-statuses)
     + [Core CSS Changes](#core-css-changes)
       - [Image Changes](#image-changes)
@@ -64,7 +64,7 @@ This module contains a great many features; all them can toggled or modified in 
 
 These all modify core Foundry features or UI.
 
-### Add D&D Statuses
+### Add DnD Statuses
 
 This features adds more conditions commonly used in D&D 5th Edition to the status effects.
 
