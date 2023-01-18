@@ -8,7 +8,7 @@ Install the module via Foundry's Add-on Modules screen.
 
 # Features
 
-## Actor Sounds & Item Sounds
+## Actor & Item Sounds
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/29b8b7467fcfec232ae7a84d8bb8ca67217cfe0f/Monks_Sound_Enhancement/Actor_Sound/Actor_Sound.png]]
 
