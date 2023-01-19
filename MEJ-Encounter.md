@@ -1,0 +1,34 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/bca642bd5a2b5c2bcee59c43cb86e6a610f2b354/Monks_Enhanced_Journal/Encounter/Encounter.png]]
+
+# Encounter
+
+A journal for storing information and a collection of actor data for quickly creating encounters.
+
+## Monsters Tab
+
+Drag an actor from the directory or a compendium to add them to the list of monsters in this encounter. You can also click the `Populate from Rolltable` button to configure importing monsters directly from a roll table.
+
+The three buttons on the top left can be used to create the encounter on the canvas and optionally begin combat, or select all tokens on the canvas matching the encounter.
+
+### Location Field
+
+Enter the name of a [[Tagger|https://foundryvtt.com/packages/tagger]] Tag; this can be used with [[Monk's Active Tile Triggers]] [[Create Token|MATT-Create Token]] action to create the encounter at a tile with that Tag.
+
+## Loot
+
+
+
+## DCs
+
+Click the `Add` button to bring the DC Configuration window; here you can select a type of roll, set the difficulty, and give it a name; saving it will add it to the list of DCs for quick reference.
+
+If you have [[Monk's Tokenbar]] installed, clicking the dice icon will initiate a Request Roll from your selected tokens.
+
+## Additional Tabs
+
+* [[Description|MEJ-Description]]
+* [[Notes|MEJ-Notes]]
+* [[Relationships|MEJ-Relationships]]
+
+## Page Last Updated
+MEJ 10.12
