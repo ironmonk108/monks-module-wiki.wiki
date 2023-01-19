@@ -107,6 +107,7 @@ These additional tabs are available for various journal types, with the ``Notes`
 
 #### [[Details|MEJ-Details]]
 #### [[Notes|MEJ-Notes]]
+#### [[Offerings|MEJ-Offerings]]
 #### [[Relationships|MEJ-Relationships]]
 
 # Bug Reporting
