@@ -58,7 +58,7 @@ This feature requires [[Monk's Tokenbar]] installed and active.
 
 ### Monk's Active Tile Triggers Integration
 
-Having Enhanced Journal installed adds new functionality related to the new journal types to [[MATT|Monk's Active Tile Triggers]], as well as the ability to [[trigger a tile via journal|MATT-Triggering a Tile via Journal]].
+Having Enhanced Journal installed adds new functionality related to the new journal types to [[MATT|Monk's Active Tile Triggers]].
 
 * [[Change Quest Status|MATT-Change Quest Status]]
 * [[Select Monsters From Encounter|MATT-Select Monsters From Encounter]]
