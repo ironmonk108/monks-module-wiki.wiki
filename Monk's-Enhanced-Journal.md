@@ -7,6 +7,8 @@
 
 Adds a bookmarks tab across the top of the journal window; clicking the star will favorite the tab you're viewing. To un-favorite it, right-click the bookmark and delete it.
 
+The bookmarks bar can be toggled in the module settings.
+
 ### Dynamic Fonts
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9c021548364ad3816400e1685462b8f1b1b9d8e0/Monks_Enhanced_Journal/Dynamic_Fonts/Dynamic_Fonts.png]]
@@ -22,6 +24,11 @@ Clicking the `Jump to Pin` button will pan the scene canvas to a note pin on the
 [[https://github.com/ironmonk88/monks-module-wiki/blob/4bc1fb5e37b3ee45c9ca18063ac62ea09543e43f/Monks_Enhanced_Journal/Jump_to_Pin/Jump_to_Pin_Button.png]]
 
 ### Forward & Backwards Buttons
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/94b2823c57f8f71a178b52f1153f074ad5e92316/Monks_Enhanced_Journal/Forwards_Backwards_Buttons/Forwards_Backwards_Buttons.png]]
+
+Adds buttons to move to the previous or next journal in the journal directory on the left and right sides of the window respectively. 
+
 ### Hide Inline Links
 
 Hides inline links to any documents the viewing player doesn't have access to.
