@@ -1,3 +1,3 @@
 # Core Foundry
 
-* [[Assigning a User an Owned Character|Core-Assigning a User an Owned Character|]]
+* [[Assigning a User an Owned Actor|Core-Assigning a User an Owned Actor|]]
