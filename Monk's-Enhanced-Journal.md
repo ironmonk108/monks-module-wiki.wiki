@@ -124,6 +124,7 @@ These journal types can be converted to another type by clicking the clipboard i
 
 These additional tabs are available for various journal types.
 
+#### [[Description|MEJ-Description]]
 #### [[Details|MEJ-Details]]
 #### [[Notes|MEJ-Notes]]
 #### [[Offerings|MEJ-Offerings]]
