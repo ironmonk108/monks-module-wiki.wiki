@@ -10,6 +10,8 @@ Drag an actor from the directory or a compendium to add them to the list of mons
 
 The three buttons on the top left can be used to create the encounter on the canvas and optionally begin combat, or select all tokens on the canvas matching the encounter.
 
+If `Hidden` is checked, the tokens created will be hidden from players.
+
 ### Location Field
 
 Enter the name of a [[Tagger|https://foundryvtt.com/packages/tagger]] Tag; this can be used with [[Monk's Active Tile Triggers'|Monk's Active Tile Triggers]] [[Create Token|MATT-Create Token]] action to create the encounter at a tile with that Tag.
