@@ -114,7 +114,7 @@ These journal types can be converted to another type by clicking the clipboard i
 
 #### Enhanced Journal Tabs
 
-These additional tabs are available for various journal types, with the ``Notes`` tab being available for all types besides the single page journal and picture.
+These additional tabs are available for various journal types.
 
 #### [[Details|MEJ-Details]]
 #### [[Notes|MEJ-Notes]]
