@@ -114,6 +114,8 @@ Click this button to bring up the action selection window.
 
 All actions on the tile will be found here; you can right-click on an action to either duplicate it or delete it.
 
+If an action depends on an integrated module that becomes deactivated or uninstalled, the action will display as `Unknown` in the list until that module is active again.
+
 ## Images Tab
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/f17f9b5b70b330a758f7ae2daebdec44be0da7e6/MATT/Tile_Configuration_Window/Images_Tab.png]]
