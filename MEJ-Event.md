@@ -4,7 +4,7 @@
 
 Intended for notable or otherwise events in your world.
 
-## Available Tabs
+## Additional Tabs
 
 * [[Notes|MEJ-Notes]]
 * [[Relationships|MEJ-Relationships]]
