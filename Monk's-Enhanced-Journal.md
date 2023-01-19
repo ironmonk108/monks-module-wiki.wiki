@@ -1,6 +1,17 @@
 # [[Monk's Enhanced Journals|https://foundryvtt.com/packages/monks-enhanced-journal]]
 
 ## Features
+
+### Background Music
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0fbc7c6231ec6ee878bd653716756ca83bc82a2e/Monks_Enhanced_Journal/Background_Music/Background_Music_Icon.png]]
+
+Pressing this button will bring up a filepicker; here you can add a sound file and adjust options for it. If auto-play is enabled, the sound will play for a player whenever they have that journal open.
+
+The sound can be toggled on and off using this button that will appear if a sound has been added.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0fbc7c6231ec6ee878bd653716756ca83bc82a2e/Monks_Enhanced_Journal/Background_Music/Background_Music_Toggle.png]]
+
 ### Bookmarks Bar
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/421e9faa4d6613e4f2289af624a23bd63258d158/Monks_Enhanced_Journal/Bookmarks_Bar/Bookmarks_Bar.png]]
