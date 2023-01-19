@@ -2,6 +2,11 @@
 
 ## Features
 ### Bookmarks Bar
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/421e9faa4d6613e4f2289af624a23bd63258d158/Monks_Enhanced_Journal/Bookmarks_Bar/Bookmarks_Bar.png]]
+
+Adds a bookmarks tab across the top of the journal window; clicking the star will favorite the tab you're viewing. To un-favorite it, right-click the bookmark and delete it.
+
 ### Dynamic Fonts
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9c021548364ad3816400e1685462b8f1b1b9d8e0/Monks_Enhanced_Journal/Dynamic_Fonts/Dynamic_Fonts.png]]
@@ -60,6 +65,8 @@ Adds icons in the journals directory & on journal sub-pages indicating which pla
 [[https://github.com/ironmonk88/monks-module-wiki/blob/740f7a50e00fdc6301c14c6e59a5e3373e9b4c3f/Monks_Enhanced_Journal/Show_Player_Permissions/Show_Player_Permissions_02.png]]
 
 ### Tabs Bar
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/470adc766b32f07c2f5844e32a6424ca1de703ef/Monks_Enhanced_Journal/Tabs_Bar/Tabs_Bar.png]]
 
 Adds tabs across the top of the journal window; opening a blank tab with the `+` button will make the next journal you open from the directory open in that tab.
 
