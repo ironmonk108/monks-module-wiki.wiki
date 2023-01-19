@@ -23,6 +23,12 @@ Hides inline links to any documents the viewing player doesn't have access to.
 
 This can be toggled in the module settings.
 
+### Hide Notes from Note HUD
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/41683aa856d07dc0d0d9efbf0bd4fbbb07b7f7ba/Monks_Enhanced_Journal/Hide_Notes_from_Notes_HUD/Hide_Notes_from_Notes_HUD.png]]
+
+Adds a toggle button on a note's HUD to show or hide it from the players; it does this by toggling permission levels of the associated journal.
+
 ### Inline Roll Requests
 
 This feature requires [[Monk's Tokenbar]] installed and active.
