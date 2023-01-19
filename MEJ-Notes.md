@@ -4,6 +4,8 @@
 
 A personal tab of notes; these are specific to each user and only visible to that user, not even the Gamemaster can view another player's notes.
 
+Notes are **NOT** exported with a journal's JSON data.
+
 # Available For
 
 * [[Encounter|MEJ-Encounter]]
