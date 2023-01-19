@@ -12,7 +12,7 @@ The three buttons on the top left can be used to create the encounter on the can
 
 ### Location Field
 
-Enter the name of a [[Tagger|https://foundryvtt.com/packages/tagger]] Tag; this can be used with [[Monk's Active Tile Triggers]] [[Create Token|MATT-Create Token]] action to create the encounter at a tile with that Tag.
+Enter the name of a [[Tagger|https://foundryvtt.com/packages/tagger]] Tag; this can be used with [[Monk's Active Tile Triggers'|Monk's Active Tile Triggers]] [[Create Token|MATT-Create Token]] action to create the encounter at a tile with that Tag.
 
 ## Loot
 
