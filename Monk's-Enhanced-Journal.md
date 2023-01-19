@@ -74,6 +74,12 @@ By selecting a section of text within an Enhanced Journal, you can right-click t
 
 Changes the action of right-clicking on the journal directory tab; now it will open the last viewed journal.
 
+### Searchbar
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7efcfe9e254e2139e9692004ef3c254b3f5234a8/Monks_Enhanced_Journal/Searchbar/Searchbar.png]]
+
+Adds a searchbar to the top of most journal types.
+
 ### Show Player Permissions
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e0c50843d666b19a1dd8dce5f6887d1ee166fb80/Monks_Enhanced_Journal/Show_Player_Permissions/Show_Player_Permissions_01.png]]
