@@ -1,4 +1,4 @@
-[[https://github.com/ironmonk88/monks-module-wiki/blob/769c370aa65cf03512b126ee7cb6717a399a7c7b/Monks_Enhanced_Journal/Shop/Shop.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9a086ad0e4a0ce87f21c109df795d8b2189dcef0/Monks_Enhanced_Journal/Shop/Shop.png]]
 
 # Shop
 
