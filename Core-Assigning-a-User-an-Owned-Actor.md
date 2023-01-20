@@ -17,4 +17,4 @@
 
 # Notes
 
-* Some modules that deal with loot, such as [[Monk's Enhanced Journals]], require a character assigned so that they know where to properly send the loot.
+* Some modules that deal with loot, such as [[Monks Enhanced Journals]], require a character assigned so that they know where to properly send the loot.
