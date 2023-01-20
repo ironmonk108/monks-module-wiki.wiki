@@ -72,6 +72,14 @@ Having Enhanced Journal installed adds new functionality related to the new jour
 
 By selecting a section of text within an Enhanced Journal, you can right-click that text to either send it to the chat window as a chat message, or extract it to a new journal entry. Extracting it will create a new journal named `Extracted Journal Entry` along with of all of the extracted text.
 
+### Quest Tracker
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/12ae62f80c250fd63b8eff1dcc3cd896655242c2/Monks_Enhanced_Journal/Quest/Quest_Objectives_Tracker.png]]
+
+Displays any [[Quests|MEJ-Quest]] and associated objects in your world. Visibility of the tracker can be modified in the module settings, and can be toggled with this button on the notes tool.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/12ae62f80c250fd63b8eff1dcc3cd896655242c2/Monks_Enhanced_Journal/Quest/Quest_Objectives_Button.png]]
+
 ### Quick Open Last Journal
 
 Changes the action of right-clicking on the journal directory tab; now it will open the last viewed journal.
