@@ -8,7 +8,7 @@ Relationships are grouped by the type of journal they are; all people are groupe
 
 Places display all `Person` journals in the Townsfolk tab, and all `Shops` in the Shops tab. Functionally they work the same.
 
-* Click the picture to bring up the picture of the related journal; clicking the name will bring up the entire journal.
+Click the picture to bring up the picture of the related journal; clicking the name will bring up the entire journal.
 
 ## Relationships Field
 
