@@ -3,6 +3,7 @@
 * [[Monk's Active Tile Triggers]]
   * [[Sample Tiles|MATT-Sample Tiles]]
 * [[Monk's Enhanced Journal]]
+* [[Monk's Hotbar Expansion]]
 * [[Monk's Little Details]]
 * [[Monk's Sound Enhancements]]
 * [[Monk's Tokenbar]]
