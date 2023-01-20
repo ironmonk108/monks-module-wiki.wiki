@@ -6,7 +6,7 @@ A journal for selling items to players, or for them to be able to sell their sto
 
 ## Player Purchasing
 
-Use this dropdowns to control whether players are able to buy items from the shop. A player needs at least `Observer` level permissions to the shop, and a Gamemaster level user needs to be logged in in for for players to do so.
+Use this dropdown to control whether players are able to buy items from the shop. A player needs at least `Observer` level permissions to the shop, and a Gamemaster level user needs to be logged in in for for players to do so.
 
 * Closed
   * Hidden
@@ -18,7 +18,7 @@ Use this dropdowns to control whether players are able to buy items from the sho
 
 ## Player Selling
 
-Use this dropdowns to control whether players are able to sell items to the shop. A player needs at least `Observer` level permissions to the shop, and a Gamemaster level user needs to be logged in in for for players to do so.
+Use this dropdown to control whether players are able to sell items to the shop. A player needs at least `Observer` level permissions to the shop, and a Gamemaster level user needs to be logged in in for for players to do so.
 
 * Won't purchase from players
 * Anyone" Players can freely purchase sell to the shop.
