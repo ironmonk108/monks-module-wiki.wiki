@@ -4,6 +4,8 @@
 
 Displays any relationships the journal entity may have with other journals. 
 
+Drag a journal here to add it to the relations tab.
+
 Relationships are grouped by the type of journal they are; all people are grouped together, all loot journals, etc. 
 
 Places display all `Person` journals in the Townsfolk tab, and all `Shops` in the Shops tab. Functionally they work the same.
