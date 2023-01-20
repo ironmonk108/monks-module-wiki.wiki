@@ -215,6 +215,8 @@ This prevents prepared spells from being changed while a token is in the combat 
 
 Displays an approximate challenge rating at the top of the combat tracker.
 
+D&D 5th Edition & Pathfinder 2nd Edition only.
+
 ## New Features
 
 Brand new features that don't modify existing Foundry functions or require combat.
