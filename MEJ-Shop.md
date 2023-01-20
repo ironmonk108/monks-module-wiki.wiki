@@ -4,6 +4,14 @@
 
 A journal for selling items to players, or for them to be able to sell their stock of ill-gotten loot. Purchased or sold items will automatically be added or removed from their [[assigned actor|Core-Assigning a User an Owned Actor|]], as well as having currency added or subtracted.
 
+## Shop Owner
+
+You can drag an actor sheet from the sidebar or a compendium to this journal to add that actor as the shop owner. Right-clicking the shop owner gives you several options. 
+
+* `Delete`
+* `Import Items`: This will attempt to import all valid items from that actor sheet to the shop's inventory.
+* `Open Actor Sheet`
+
 ## Player Purchasing
 
 Use this dropdown to control whether players are able to buy items from the shop. A player needs at least `Observer` level permissions to the shop, an [[assigned actor|Core-Assigning a User an Owned Actor|]], and a Gamemaster level user needs to be logged in in for for players to do so.
