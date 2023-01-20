@@ -1,9 +1,11 @@
 # Check Entity Count
 
-Checks to see if any previous `Filters` are met, and then continues or doesn't based on the result.
+Depending on how you use this, it can be used to do slightly different things.
 
-The various `Filter` actions require this one to be following the filter/group of filters in the action list.
-
+* Checks to see if any previous `Filters` are met, and then continues or doesn't based on the result.
+  * The various `Filter` actions require this one to be following the filter/group of filters in the action list.
+* Counts the number of tokens within the tile.
+* Counts the number of entities with a specific [[Use Tagger|MATT-Use Tagger]] Tag.
 
 ## Select Entity
 
@@ -21,13 +23,21 @@ The following entity types are able to be targeted.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
 
+> There's next to no reason to ever use this. If a player triggered the tile, 99% of the time there's going to be a triggering token. -Crow
+
 ### Tokens Within Triggering Tile
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Tokens_Within_Tile.png]]
 
+Use this to count the number of tokens within the triggering tile, then continue based on the result.
+
 ### Player Tokens
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
+
+Use this to count the number of player tokens on the scene, then continue based on the result.
+
+> There's very little reason to ever use this one either. -Crow
 
 ### Current Tokens
 
