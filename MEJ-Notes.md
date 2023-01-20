@@ -16,4 +16,6 @@ Notes are **NOT** exported with a journal's JSON data.
 * [[Place|MEJ-Place]]
 * [[Place of Interest|MEJ-Place of Interest]]
 * [[Shop|MEJ-Shop]]
-* [[Encounter|MEJ-Encounter]]
+
+## Page Last Updated
+MEJ 10.12
