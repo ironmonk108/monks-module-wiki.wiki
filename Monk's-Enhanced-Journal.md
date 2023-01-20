@@ -108,6 +108,8 @@ Adds tabs across the top of the journal window; opening a blank tab with the `+`
 
 By dragging an actor onto a blank tab, it will add that actor to the journal window if you need to reference it during encounters.
 
+### Token Dialog
+
 ### New Journal Types
 
 Monk's Enhanced Journals adds the following types of journals; these are in addition to the core journal types and do not replace them.
