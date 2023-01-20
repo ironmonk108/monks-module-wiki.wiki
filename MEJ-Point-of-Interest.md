@@ -8,7 +8,7 @@ A journal for storing information about smaller locations in your world.
 
 * [[Description|MEJ-Description]]
 * [[Notes|MEJ-Notes]]
-* [[Relationships|MEJ-Relationships]]
+* [[Relationships|MEJ-Relationships Shops and Townsfolk]]
 
 ## Page Last Updated
 MEJ 10.12
