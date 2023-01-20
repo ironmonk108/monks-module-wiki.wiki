@@ -45,7 +45,7 @@ The following types of journals can be added to the relationships tab of other j
 * [[Quest|MEJ-Quest]]
 * [[Person|MEJ-Person]]
 * [[Place|MEJ-Place]]
-* [[Place of Interest|MEJ-Place of Interest]]
+* [[Point of Interest|MEJ-Point of Interest]]
 * [[Shop|MEJ-Shop]]
 
 ## Page Last Updated
