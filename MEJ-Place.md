@@ -1,4 +1,4 @@
-[[https://github.com/ironmonk88/monks-module-wiki/blob/0e7b5b7b651a7ad1292fbebe90b6b83a172a5532/Monks_Enhanced_Journal/Point_of_Interest/Point_of_Interest.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e879f2390ad95ed01d53603d120e3b17beb917de/Monks_Enhanced_Journal/Place/Place.png]]
 
 # Place
 
