@@ -39,7 +39,7 @@ Use this to count the number of player tokens on the scene, then continue based 
 
 > There's very little reason to ever use this one either. -Crow
 
-### Current Tokens
+### Current Action Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
@@ -68,7 +68,7 @@ Use this to check whether a Tag exists according to the [[Use Tagger|MATT-Use Ta
   * `≤ ≥` Do not work.
 * `{{value.text.[0]}}` can be used with this action following a [[Roll Table|MATT-Roll Table]] action, then continues depending on the result.
 
-## If None Exist Go to
+## If None Exist Go To
 
 Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the desired count isn't found.
 
