@@ -1,6 +1,6 @@
 [[https://github.com/ironmonk88/monks-module-wiki/blob/de44c77656f8b7bcccfb58049acf56cb811ac5d0/Monks_Enhanced_Journal/Relationships_Tab/Relationships_Tab.png]]
 
-# Relationships
+# Relationships, Shops, and Townsfolk
 
 Displays any relationships the journal entity may have with other journals. 
 
