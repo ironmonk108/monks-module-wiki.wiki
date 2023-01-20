@@ -12,7 +12,7 @@ You can drag an actor from the sidebar (not a compendium) to the sheet and it wi
 * [[Details|MEJ-Details]]
 * [[Notes|MEJ-Notes]]
 * [[Offerings|MEJ-Offerings]]
-* [[Relationships|Relationships, Shops, and Townsfolk]]
+* [[Relationships|MEJ-Relationships Shops and Townsfolk]]
 
 ## Page Last Updated
 MEJ 10.12
