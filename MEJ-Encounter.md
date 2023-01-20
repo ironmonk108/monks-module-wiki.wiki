@@ -39,7 +39,7 @@ If you have [[Monk's Tokenbar]] installed, clicking the dice icon will initiate 
 
 * [[Description|MEJ-Description]]
 * [[Notes|MEJ-Notes]]
-* [[Relationships|MEJ-Relationships]]
+* [[Relationships|MEJ-Relationships Shops and Townsfolk]]
 
 ## Page Last Updated
 MEJ 10.12
