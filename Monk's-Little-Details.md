@@ -165,7 +165,7 @@ Adjusts the combat tracker so that the current combat is always at the top of th
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/5f8d23cfad08eb5fa586a5ca5a7b4e793d643c4d/Monks_Little_Details/Combat_Token_Highlight/Combat_Token_Highlight_Example.gif]]
 
-Displays a customizable token underneath the token whose turn it is in the combat tracker. The image used and animation can be customized in the module settings.
+Displays a customizable token underneath the token whose turn it is in the combat tracker. The image used and animation can be customized in the module settings, as well as individually per token on the token configuration window.
 
 ### Combat Turn Features
 
