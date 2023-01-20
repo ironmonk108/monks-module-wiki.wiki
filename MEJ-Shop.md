@@ -9,22 +9,28 @@ A journal for selling items to players, or for them to be able to sell their sto
 Use this dropdown to control whether players are able to buy items from the shop. A player needs at least `Observer` level permissions to the shop, and a Gamemaster level user needs to be logged in in for for players to do so.
 
 * Closed
-  * Hidden
-  * Visible
+  * `Hidden`
+  * `Visible`
 * Open
-  * GM Only: Players can look
-  * Anyone" Players can freely purchase items from the shop.
-  * Request Purchase: Players can attempt to purchase items, which will create a chat card that the GM can approve or disapprove.
+  * `GM Only`: Players can look but not purchase
+  * `Anyone`: Players can freely purchase items from the shop.
+  * `Request Purchase`: Players can attempt to purchase items, which will create a chat card that the GM can approve or disapprove.
 
 ## Player Selling
 
 Use this dropdown to control whether players are able to sell items to the shop. A player needs at least `Observer` level permissions to the shop, and a Gamemaster level user needs to be logged in in for for players to do so.
 
-* Won't purchase from players
-* Anyone" Players can freely purchase sell to the shop.
-* Make an offer: Players can attempt to sell items, which will create a chat card that the GM can approve or disapprove.
+* `Won't purchase from players`
+* `Anyone`:" Players can freely purchase sell to the shop.
+* `Make an offer`: Players can attempt to sell items, which will create a chat card that the GM can approve or disapprove.
 
-## Adjust All Prices
+## Items Tab
+
+### Populate from Rolltable
+
+Use this to import a selection of random items from a rolltable.
+
+### Adjust All Prices
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0af1b64b59c72e2fb892e201146498faa4c641fe/Monks_Enhanced_Journal/Shop/Adjust_All_Prices_Button.png]]
 
@@ -34,7 +40,7 @@ Click this to bring up the Adjust Prices window.
 
 Adjust the price multiplier of items here; make sure to hit the `Convert` button before you hit `yes`.
 
-## Items
+### Items
 
 Drag items from the directory or a compendium to add them here.
 
@@ -42,11 +48,11 @@ Use the lock button to prevent players from purchasing that item.
 
 Use the eye button to hide it from players; orange means its hidden.
 
-### Price
+#### Price
 
 Default price of the item.
 
-### Cost
+#### Cost
 
 Actual cost the players have to pay. Default price adjusted by the price multiplier.
 
