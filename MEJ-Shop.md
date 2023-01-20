@@ -24,8 +24,23 @@ Use this dropdown to control whether players are able to sell items to the shop.
 * Anyone" Players can freely purchase sell to the shop.
 * Make an offer: Players can attempt to sell items, which will create a chat card that the GM can approve or disapprove.
 
+## Adjust All Prices
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0af1b64b59c72e2fb892e201146498faa4c641fe/Monks_Enhanced_Journal/Shop/Adjust_All_Prices_Button.png]]
+
+Click this to bring up the Adjust Prices window.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0af1b64b59c72e2fb892e201146498faa4c641fe/Monks_Enhanced_Journal/Shop/Adjust_Prices_Window.png]]
+
+Adjust the price multiplier of items here; make sure to hit the `Convert` button before you hit `yes`.
 
 ## Items
+
+Drag items from the directory or a compendium to add them here.
+
+Use the lock button to prevent players from purchasing that item.
+
+Use the eye button to hide it from players; orange means its hidden.
 
 ### Price
 
@@ -33,7 +48,7 @@ Default price of the item.
 
 ### Cost
 
-Actual cost the players have to pay.
+Actual cost the players have to pay. Default price adjusted by the price multiplier.
 
 ## Additional Tabs
 
