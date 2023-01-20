@@ -128,7 +128,7 @@ These additional tabs are available for various journal types.
 #### [[Details|MEJ-Details]]
 #### [[Notes|MEJ-Notes]]
 #### [[Offerings|MEJ-Offerings]]
-#### [[Relationships|MEJ-Relationships]]
+#### [[Relationships, Shops, and Townsfolk|MEJ-Relationships, Shops, and Townsfolk]]
 
 # Bug Reporting
 
