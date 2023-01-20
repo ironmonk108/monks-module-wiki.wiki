@@ -98,6 +98,12 @@ Adds icons in the journals directory & on journal sub-pages indicating which pla
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/740f7a50e00fdc6301c14c6e59a5e3373e9b4c3f/Monks_Enhanced_Journal/Show_Player_Permissions/Show_Player_Permissions_02.png]]
 
+### Sidebar
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/40753cf9c9dec4184e05eba6f2c34034a5e786ed/Monks_Enhanced_Journal/Enhanced_Sidebar/Enhanced_Sidebar.png]]
+
+Adds a collapsible sidebar to the journal window that will keep your journal directory a little closer to your working area.
+
 ### Tabs Bar
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/470adc766b32f07c2f5844e32a6424ca1de703ef/Monks_Enhanced_Journal/Tabs_Bar/Tabs_Bar.png]]
