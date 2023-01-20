@@ -151,7 +151,19 @@ This feature automatically marks tokens defeated when their HP either reaches 0 
 
 The types of tokens this applies to can be modified in the module settings, or disabled entirely.
 
+### Automatically Switch to Combat Tab
+
+When combat is initiated, automatically switches all players to the combat tab.
+
+### Auto Scroll Combat Tracker
+
+Adjusts the combat tracker so that the current combat is always at the top of the list.
+
 ### Combat Token Highlight
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/5f8d23cfad08eb5fa586a5ca5a7b4e793d643c4d/Monks_Little_Details/Combat_Token_Highlight/Combat_Token_Highlight_Example.gif]]
+
+Displays a customizable token underneath the token whose turn it is in the combat tracker. The image used and animation can be customized in the module settings.
 
 ### Combat Turn Features
 
@@ -159,9 +171,11 @@ These features all specifically apply to combat turns starting or ending.
 
 #### Show Next Up/Your Turn Notification
 
-#### Large Size
+Sends a notification to a player when their turn is up next or starting.
 
 #### Next Turn/Current Turn/New Round Sounds
+
+Plays a sound for a player when their turn is up next or starting.
 
 #### Automatically Clear Targets
 
@@ -169,7 +183,11 @@ Clears a player's targets when their turn ends.
 
 ##### Remember Previous Targets
 
+Restores the previously cleared targets when a player's turn starts.
+
 #### Combat Round Messages
+
+Adds a chat message to make tracking which round chat cards were created in easier.
 
 #### Pan to Combatant
 
@@ -180,6 +198,10 @@ If enabled, the GM's screen will pan to each combatant as their turn starts.
 [[https://github.com/ironmonk88/monks-module-wiki/blob/a4b12581482df3edf89672b5805e3df62d340fb5/Monks_Little_Details/Show_Token_Start/Show_Token_Start.gif]]
 
 When enabled, this will leave a "ghost" behind where the token started their turn. The ghost will disappear when their turn ends.
+
+### Hide Enemies
+
+Hides enemies in the combat tracker until either combat has started, or until they've had their first turn.
 
 ### Prevent Spell Changes
 
