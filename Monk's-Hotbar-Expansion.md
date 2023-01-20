@@ -1,0 +1,1 @@
+https://github.com/ironmonk88/monks-module-wiki/blob/a085dc72eeaa4357f34ad111655de6374d7b39d2/Monks_Hotbar_Expansion/Monks_Hotbar_Expansion.gif
