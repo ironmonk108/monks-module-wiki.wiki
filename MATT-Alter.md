@@ -71,6 +71,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 ## Notes
 
 * This action only triggers when a Gamemaster-level user is logged in.
+* The auto-fill is not update to date, nor does it include commonly used attributes such as `elevation`.
 * This action probably will not work in [[Sandbox System Builder|https://foundryvtt.com/packages/sandbox]].
 
 ## Page Last Updated
