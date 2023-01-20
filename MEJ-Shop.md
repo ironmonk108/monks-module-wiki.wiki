@@ -14,7 +14,7 @@ You can drag an actor sheet from the sidebar or a compendium to this journal to 
 
 ## Player Purchasing
 
-Use this dropdown to control whether players are able to buy items from the shop. A player needs at least `Observer` level permissions to the shop, an [[assigned actor|Core-Assigning a User an Owned Actor|]], and a Gamemaster level user needs to be logged in in for for players to do so.
+Use this dropdown to control whether players are able to buy items from the shop. A player needs to have `Observer` level permissions to the shop, an [[assigned actor|Core-Assigning a User an Owned Actor|]], and a Gamemaster level user needs to be logged in in for for players to do so.
 
 * Closed
   * `Hidden`
@@ -26,13 +26,17 @@ Use this dropdown to control whether players are able to buy items from the shop
 
 ## Player Selling
 
-Use this dropdown to control whether players are able to sell items to the shop. A player needs at least `Observer` level permissions to the shop, an [[assigned actor|Core-Assigning a User an Owned Actor|]], and a Gamemaster level user needs to be logged in in for for players to do so.
+Use this dropdown to control whether players are able to sell items to the shop. A player needs to have `Observer` level permissions to the shop, an [[assigned actor|Core-Assigning a User an Owned Actor|]], and a Gamemaster level user needs to be logged in in for for players to do so.
 
 * `Won't purchase from players`
 * `Anyone`:" Players can freely purchase sell to the shop.
 * `Make an offer`: Players can attempt to sell items, which will create a chat card that the GM can approve or disapprove.
 
 ## Items Tab
+
+Any `spell` items will be converted to scrolls when added to the shop in D&D 5th Edition.
+
+Items sold to the shop by players are automatically locked in order for the GM to decide if it's okay to sell again.
 
 ### Populate from Rolltable
 
