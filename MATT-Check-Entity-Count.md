@@ -23,6 +23,8 @@ The following entity types are able to be targeted.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
 
+Use this to check whether the triggering token exists.
+
 > There's next to no reason to ever use this. If a player triggered the tile, 99% of the time there's going to be a triggering token. -Crow
 
 ### Tokens Within Triggering Tile
