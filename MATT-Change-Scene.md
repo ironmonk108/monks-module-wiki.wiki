@@ -20,6 +20,8 @@ Use Current Scene Collection with this action following a [[Roll Table|MaTT-Roll
 
 If this is not checked, it will only change the scene for the current player or players. If it is checked, the scene will be activated and all users will be moved to that scene.
 
+If the target scene is already active, this action will do nothing with this checked.
+
 ## Notes
 
 * Activating a scene requires a Gamemaster level user logged in.
