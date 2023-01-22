@@ -50,7 +50,6 @@ Use this to count the number of player tokens on the scene, then continue based 
 * Current [[Macros]] Collection
 * Current [[Scenes]] Collection
 * Current [[Tiles]] Collection
-  * This is **not** used when [[filtering|MATT-Filter by Attributes]] a tile by attributes.
 * Current [[Tokens]] Collection 
   * 90% of the time, `Current Tokens`` is what you'll want to leave this on.
   * Due to some coding limitations, this is also used when [[filtering|MATT-Filter by Attributes]] a tile by attributes.
