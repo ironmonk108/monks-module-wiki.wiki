@@ -2,6 +2,10 @@
 
 We're always updating HP. So I added a window that makes it easier to do that.
 
+# Installation
+
+Install the module via Foundry's Add-on Modules screen.
+
 ## Usage & Features
 
 This module adds the Always HP window, to make adjusting HP more convenient.
