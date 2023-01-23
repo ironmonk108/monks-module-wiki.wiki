@@ -207,7 +207,7 @@ Hides enemies in the combat tracker until either combat has started, or until th
 
 ### Prevent Spell Changes
 
-This prevents prepared spells from being changed while a token is in the combat tracker.
+This prevents prepared spells from being changed while a token is in the combat tracker. Please note, this checks whether combat is started on any scene, not just the active one.
 
 ### Show Combat Challenge Rating
 
