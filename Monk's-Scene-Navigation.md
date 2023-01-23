@@ -1,8 +1,6 @@
 # [[Monks Scene Navigation|https://foundryvtt.com/packages/monks-scene-navigation]]
 
-We're always updating HP. So I added a window that makes it easier to do that.
-
-## Usage & Features
+A Foundry VTT module that improves various aspects of scene navigation.
 
 ## Usage & Current Features
 
