@@ -6,13 +6,13 @@ We're always updating HP. So I added a window that makes it easier to do that.
 
 Install the module via Foundry's Add-on Modules screen.
 
-## Usage & Features
+# Usage & Features
 
 This module adds the Always HP window, to make adjusting HP more convenient.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d0f15ea35516f293981e6e24ff3e66333d80cf9c/Always_HP/Always_HP_Window.png]]
 
-### Display
+## Display
 
 * A single selected token will show the token name and current hp. Having multiple tokens selected will show the number of tokens selected.
 * If a player has no token selected and only owns one token, it will default to showing the owned token.
@@ -21,21 +21,21 @@ When the window is visible can be modified in the system setting. It can also be
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d0f15ea35516f293981e6e24ff3e66333d80cf9c/Always_HP/Always_HP_Toggle.png]]
 
-### Skull Button
+## Skull Button
 * Single click this to set the token's HP to 0. If enabled in the module settings, this will also mark the token defeated.
 * Shift-click this to mark the token defeated without adjusting HP.
 * Right-click this to set HP to 0 without marking the token defeated.
 
-### Up & Down Arrows
+## Up & Down Arrows
 
 * Adjusts the token's HP by the amount entered in the field.
 * Optionally, and must be enabled in the module settings; you can double-click the respective arrows to completely heal or completely drain the token's HP if you are unable to right-click the skull or heart buttons.
 
-### Heart Button
+## Heart Button
 * Single click this to fully heal the token. If enabled in the module settings, this will also clear any death saves.
 * Right-click this to fully heal the token without removing the token's defeated status.
 
-### Text Field
+## Text Field
 * Hitting enter with a positive number, `+5` in the field will heal the token.
 * Hitting enter with a negative number, `-5` or a number lacking an operator, `5`, will hurt the token.
 
