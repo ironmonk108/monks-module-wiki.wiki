@@ -8,6 +8,23 @@ Install the module via Foundry's Add-on Modules screen.
 
 # Tokenbar Features
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/5ed8ec98f3f3c21ebbe2114e0a40db3bdd93acc5/Monks_Tokenbar/Tokenbar.png]]
+
+Tokens will be added to the tokenbar when they are placed on the scene and certain requirements are met:
+
+* The originating actor is owned by a player AND the token is of friendly disposition.
+* Any token can be set to display on the tokenbar regardless using the dropdown in the token configuration window.
+
+Left-clicking a token on the tokenbar will select that token and pan the canvas to it.
+
+Right-clicking a token on the tokenbar can be used to do the following:
+
+* Sending a private message to the owner of the token.
+* Open the actor sheet or the token configuration windows.
+* Edit the attributes displayed for that token.
+* Target the token.
+* Change movement for that specific token (see below).
+
 ## Attributes
 
 The attributes shown in the tokenbar can be modified in the module settings.
@@ -19,23 +36,39 @@ The attributes shown in the tokenbar can be modified in the module settings.
 
 ## Assign XP
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/5ed8ec98f3f3c21ebbe2114e0a40db3bdd93acc5/Monks_Tokenbar/Assign_XP/Assign_XP.gif]]
+
+Clicking on the assign XP button will open a dialog to facilitate assigning XP. Automatically fill with the current player characters associated with the current scene. Add experience at the top and it will divide between the players evenly. Additionally once an encounter has finished, the dialog will automatically popup with the calculated XP for the encounter, divided evenly between the participants of the encounter.
+
 ## Convert to Lootable
+
+Clicking the convert button will attempt to convert your selected tokens to a loot entity; the module currently supports [[Item Piles|https://foundryvtt.com/packages/item-piles]] and [[Monk's Enhanced Journal's|Monk's Enhanced Journal]] loot journal. Converting loot can be set to occur automatically once combat has ended.
+
+Items of certain types such as feats and backgrounds are excluded from being added to the lootable.
 
 ## Limit Token Movement
 
 Tokenbar has an option for preventing all tokens or specific ones from moving while the game is unpaused.
 
 * `Free Movement`: Tokens can move normally.
-* `Combat Turn`: Tokens can only move when its their turn in the combat tracker. Player controllable npc tokens can be set in the module settings to share their owner's turn.
+* `Combat Turn`: Tokens can only move when its their turn in the combat tracker. Player controllable NPC tokens can be set in the module settings to share their owner's turn.
 * `No Movement`: Players cannot move tokens at all. The Gamemsater can `Alt+click` on a token to give that token free movement.
 
 ## Request Roll
+
+By selecting one or more tokens and hitting the request roll button, you can send a request to the owners of the tokens asking them to roll the selected skills or saving throws.
 
 ### Chat Card Out
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/6d75c0df1bc17aad1b769de962ebf4944dbe4d06/Monks_Tokenbar/Request_Roll/Request_Roll_Card_Popout.png]]
 
 The chat cards created by requesting a roll can be right-clicked to pop them out for easier tracking.
+
+### Grab Message Roll
+
+By clicking the `Grab Message Roll` button (little hand in the chat card), you can click a previous roll to use it for the result of the request in case your player was trigger happy and rolled before requested.
+
+This feature is currently only available for D&D 5th Edition.
 
 ### Roll Modes
 
@@ -51,7 +84,7 @@ Clicking on the contested roll button will open a dialog to facilitate a contest
 * If just one token is selected and nothing is targeted, the next token selected will be added to the request.
 * If two tokens are selected, both of them will be added to the request.
 
-Clicking request will add a chat message and prompt players to roll the contested roll requested. After both partied have rolled it will show which one won the contested roll.
+Clicking request will add a chat message and prompt players to roll the contested roll requested. After both parties have rolled it will show which one won the contested roll.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/c771063a18e99009821cdc76139f26d4d0dc7d64/Monks_Tokenbar/Request_Roll/Request_Contested_Roll.png]]
 
