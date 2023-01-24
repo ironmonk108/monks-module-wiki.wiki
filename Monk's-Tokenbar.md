@@ -93,7 +93,13 @@ You can hold the `CTRL` key and click multiple skills to request a choice from a
 
 ### Request Macros
 
-By clicking the save button in the bottom left, the Gamemaster can save predefined roll setups to macros; these can then be run by players if they have access to the macro.
+By clicking the save button in the bottom left, the Gamemaster can save predefined roll setups to macros; either to have certain commonly used roll settings on the hotbar, or they then be run by players if they have access to the macro and `Allow Players Roll` is enabled in the module settings.
+
+* The macros are saved with the tokens that were selected when it was saved as the targets. 
+  * `game.MonksTokenBar.requestRoll([{"token":"Test PC"}],{request:[{"type":"attribute","key":"perception"}], silent:false, fastForward:false, rollMode:'roll'})`
+* Replace the listed token, `Test PC` in this example, with `null` to use your currently selected tokens, or all Player tokens if you have no tokens selected.
+  * `game.MonksTokenBar.requestRoll([{"token":"null"}],{request:[{"type":"attribute","key":"perception"}], silent:false, fastForward:false, rollMode:'roll'})`
+
 
 ### Roll Modes
 
@@ -101,8 +107,6 @@ By clicking the save button in the bottom left, the Gamemaster can save predefin
 * `Public Roll, Results Hidden` will show the player and everyone else involved but will only reveal their own roll/success.
 * `Private Roll, Results Hidden` will only show the player that they're involved, but they won't be able to see the result.
 * `Self Roll` won't show the players at all. The GM will have to roll the dice themselves.
-
-
 
 # Bug Reporting
 
