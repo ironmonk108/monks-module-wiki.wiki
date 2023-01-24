@@ -33,10 +33,10 @@ Tokenbar has an option for preventing all tokens or specific ones from moving wh
 
 ### Roll Modes
 
-`Public Roll` will show everyone who is involved and their rolls.
-`Public Roll, Results Hidden` will show the player and everyone else involved but will only reveal their own roll/success.
-`Private Roll, Results Hidden` will only show the player that they're involved, but they won't be able to see the result.
-`Self Roll` won't show the players at all. The GM will have to roll the dice themselves.
+* `Public Roll` will show everyone who is involved and their rolls.
+* `Public Roll, Results Hidden` will show the player and everyone else involved but will only reveal their own roll/success.
+* `Private Roll, Results Hidden` will only show the player that they're involved, but they won't be able to see the result.
+* `Self Roll` won't show the players at all. The GM will have to roll the dice themselves.
 
 ### Contested Rolls
 
