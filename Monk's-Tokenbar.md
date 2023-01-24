@@ -31,6 +31,12 @@ Tokenbar has an option for preventing all tokens or specific ones from moving wh
 
 ## Request Roll
 
+### Chat Card Out
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/6d75c0df1bc17aad1b769de962ebf4944dbe4d06/Monks_Tokenbar/Request_Roll/Request_Roll_Card_Popout.png]]
+
+The chat cards created by requesting a roll can be right-clicked to pop them out for easier tracking.
+
 ### Roll Modes
 
 * `Public Roll` will show everyone who is involved and their rolls.
