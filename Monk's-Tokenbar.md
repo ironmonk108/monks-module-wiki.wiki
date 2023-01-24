@@ -23,7 +23,26 @@ The attributes shown in the tokenbar can be modified in the module settings.
 
 ## Limit Token Movement
 
+Tokenbar has an option for preventing all tokens or specific ones from moving while the game is unpaused.
+
+* `Free Movement`: Tokens can move normally.
+* `Combat Turn`: Tokens can only move when its their turn in the combat tracker. Player controllable npc tokens can be set in the module settings to share their owner's turn.
+* `No Movement`: Players cannot move tokens at all. The Gamemsater can `Alt+click` on a token to give that token free movement.
+
 ## Request Roll
+
+### Roll Modes
+
+`Public Roll` will show everyone who is involved and their rolls.
+`Public Roll, Results Hidden` will show the player and everyone else involved but will only reveal their own roll/success.
+`Private Roll, Results Hidden` will only show the player that they're involved, but they won't be able to see the result.
+`Self Roll` won't show the players at all. The GM will have to roll the dice themselves.
+
+### Contested Rolls
+
+### Multiple Choice Requests
+
+You can hold the `CTRL` key and click multiple skills to request a choice from among them.
 
 # Bug Reporting
 
