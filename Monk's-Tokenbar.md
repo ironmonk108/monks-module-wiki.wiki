@@ -6,8 +6,15 @@ Adds a token bar to show the current player tokens that are available on the cur
 
 Install the module via Foundry's Add-on Modules screen.
 
-# Usage & Features
+# Tokenbar Features
 
+## Assign XP
+
+## Convert to Lootable
+
+## Limit Token Movement
+
+## Request Roll
 
 # Bug Reporting
 
