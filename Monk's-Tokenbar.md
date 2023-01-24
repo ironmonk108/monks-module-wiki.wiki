@@ -58,24 +58,15 @@ Tokenbar has an option for preventing all tokens or specific ones from moving wh
 
 By selecting one or more tokens and hitting the request roll button, you can send a request to the owners of the tokens asking them to roll the selected skills or saving throws.
 
+### Allow Players to Request Rolls
+
+If this setting is enabled, players can initiate rolls using predefined macros the Gamemaster has set up (see below).
+
 ### Chat Card Out
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/6d75c0df1bc17aad1b769de962ebf4944dbe4d06/Monks_Tokenbar/Request_Roll/Request_Roll_Card_Popout.png]]
 
 The chat cards created by requesting a roll can be right-clicked to pop them out for easier tracking.
-
-### Grab Message Roll
-
-By clicking the `Grab Message Roll` button (little hand in the chat card), you can click a previous roll to use it for the result of the request in case your player was trigger happy and rolled before requested.
-
-This feature is currently only available for D&D 5th Edition.
-
-### Roll Modes
-
-* `Public Roll` will show everyone who is involved and their rolls.
-* `Public Roll, Results Hidden` will show the player and everyone else involved but will only reveal their own roll/success.
-* `Private Roll, Results Hidden` will only show the player that they're involved, but they won't be able to see the result.
-* `Self Roll` won't show the players at all. The GM will have to roll the dice themselves.
 
 ### Contested Rolls
 
@@ -88,11 +79,30 @@ Clicking request will add a chat message and prompt players to roll the conteste
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/c771063a18e99009821cdc76139f26d4d0dc7d64/Monks_Tokenbar/Request_Roll/Request_Contested_Roll.png]]
 
+### Grab Message Roll
+
+By clicking the `Grab Message Roll` button (little hand in the chat card), you can click a previous roll to use it for the result of the request in case your player was trigger happy and rolled before requested.
+
+This feature is currently only available for D&D 5th Edition.
+
 ### Multiple Choice Requests
 
 You can hold the `CTRL` key and click multiple skills to request a choice from among them; the player will get the dialog to choose once they click the dice in the chat card.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/c771063a18e99009821cdc76139f26d4d0dc7d64/Monks_Tokenbar/Request_Roll/Request_Roll_Multi_Skill.gif]]
+
+### Request Macros
+
+By clicking the save button in the bottom left, the Gamemaster can save predefined roll setups to macros; these can then be run by players if they have access to the macro.
+
+### Roll Modes
+
+* `Public Roll` will show everyone who is involved and their rolls.
+* `Public Roll, Results Hidden` will show the player and everyone else involved but will only reveal their own roll/success.
+* `Private Roll, Results Hidden` will only show the player that they're involved, but they won't be able to see the result.
+* `Self Roll` won't show the players at all. The GM will have to roll the dice themselves.
+
+
 
 # Bug Reporting
 
