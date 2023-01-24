@@ -40,9 +40,20 @@ Tokenbar has an option for preventing all tokens or specific ones from moving wh
 
 ### Contested Rolls
 
+Clicking on the contested roll button will open a dialog to facilitate a contested roll. 
+* If one token is selected and another token is targeted, both of those tokens will be added to the request.
+* If just one token is selected and nothing is targeted, the next token selected will be added to the request.
+* If two tokens are selected, both of them will be added to the request.
+
+Clicking request will add a chat message and prompt players to roll the contested roll requested. After both partied have rolled it will show which one won the contested roll.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/c771063a18e99009821cdc76139f26d4d0dc7d64/Monks_Tokenbar/Request_Roll/Request_Contested_Roll.png]]
+
 ### Multiple Choice Requests
 
-You can hold the `CTRL` key and click multiple skills to request a choice from among them.
+You can hold the `CTRL` key and click multiple skills to request a choice from among them; the player will get the dialog to choose once they click the dice in the chat card.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/c771063a18e99009821cdc76139f26d4d0dc7d64/Monks_Tokenbar/Request_Roll/Request_Roll_Multi_Skill.gif]]
 
 # Bug Reporting
 
