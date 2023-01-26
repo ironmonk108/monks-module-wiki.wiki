@@ -26,6 +26,8 @@ You can also set what the screen on the common display will mirror or what token
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e81469fabf2de034bada8a9786cf56bd79440df0/Monks_Common_Display/CD_Toolbar_Menu.png]]
 
+The user needs to have ownership of any tracked tokens.
+
 # Bug Reporting
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
