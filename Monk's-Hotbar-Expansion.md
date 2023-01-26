@@ -12,8 +12,6 @@ Provides an expanded hotbar of up to five rows; clicking the number on the right
 
 The trashcan icon allows you to quickly clear an entire row of macros.
 
-Please note, you currently cannot drag a macro to another macro to swap their places.
-
 # Bug Reporting
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
