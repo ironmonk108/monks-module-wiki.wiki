@@ -24,9 +24,11 @@ Using the common display toolbar you can clear any journal entries or images tha
 
 You can also set what the screen on the common display will mirror or what token will be focused, by right clicking the icon and selecting from the context menu. And can toggle the feature on or off by clicking on the icon.
 
+The user needs to have ownership of any tokens being tracked using Vision.
+
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e81469fabf2de034bada8a9786cf56bd79440df0/Monks_Common_Display/CD_Toolbar_Menu.png]]
 
-The user needs to have ownership of any tracked tokens.
+
 
 # Bug Reporting
 
