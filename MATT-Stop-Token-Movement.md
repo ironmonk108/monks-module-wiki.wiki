@@ -2,7 +2,7 @@
 
 # Stop Token Movement
 
-Stops token movement when the tile is triggered from a token entering it.
+Stops token movement when the tile is triggered from a token entering or exiting it.
 
 ## Snap to Grid
 
@@ -13,6 +13,7 @@ Turn Snap to Grid on so the token will fully enter the square.
 ## Notes
 
 * Due to the way Foundry handles movement, this action takes effect no matter where in the action list it is placed. Otherwise, by the time it would reach this action in the action list, the token will have likely moved past the intended stop point. See [[Move|MATT-Move]] for a workaround.
+* This action only works with `Enter` and `Exit` trigger methods, not `On Movement`; otherwise the token would never be able to move.
 
 ## Page Last Updated
 MATT 10.10
