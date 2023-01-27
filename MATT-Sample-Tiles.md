@@ -22,7 +22,7 @@
 | [[Password Input\|ST-Password Input]] | | | |
 | [[Phase Selector\|ST-Phase Selector]] | | | |
 | [[Pressure Plate\|ST-Pressure Plate]] | | | |
-| [[Open Item Pile\|ST-Open Item Pile]] | | [[Item Piles\|https://foundryvtt.com/packages/item-piles]] | |
+| [[Open Item Pile\|ST-Open Item Pile]] | | | [[Item Piles\|https://foundryvtt.com/packages/item-piles]] |
 | [[Random NPC Chatter\|ST-Random NPC Chatter]] | | | |
 | [[Reset Scene\|ST-Reset Scene]] | | | |
 | [[Stop Right There\|ST-Stop Right There]] | | | |
