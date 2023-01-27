@@ -3,7 +3,7 @@
 * ``Tile Description`` Attempting to describe the file in as few words as possible.
 * ``Included System`` This just means the setup shown has a system specific attribute included; this attribute can swapped out for the appropriate attribute for your system.
 * ``Foundry Versions`` The setup shown works on these versions.
-* ``Additional Modules`` This setup requires an additional module that **IS NOT** one of the modules integrated with MATT.
+* ``Additional Modules`` This setup requires an additional module that **IS NOT** one of the modules that MATT has integrated into the action list.
 * ``Notes`` Notes on the tile.
 
 ## Miscellaneous Tiles
@@ -22,6 +22,7 @@
 | [[Password Input\|ST-Password Input]] | | | |
 | [[Phase Selector\|ST-Phase Selector]] | | | |
 | [[Pressure Plate\|ST-Pressure Plate]] | | | |
+| [[Open Item Pile\|ST-Open Item Pile]] | | [[Item Piles|https://foundryvtt.com/packages/item-piles]] | |
 | [[Random NPC Chatter\|ST-Random NPC Chatter]] | | | |
 | [[Reset Scene\|ST-Reset Scene]] | | | |
 | [[Stop Right There\|ST-Stop Right There]] | | | |
