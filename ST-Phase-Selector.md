@@ -4,7 +4,7 @@
 
 A button for the GM, it prompts them to select a phase; each landing needs actions & targets setup appropriately for each phase.
 
-## Actions Required
+## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b2c02cae22ca6ca98fb15171a231299bfa0fe221/MATT/Sample_Tiles/Phase_Selector/PhaseSelector.png]]
 
