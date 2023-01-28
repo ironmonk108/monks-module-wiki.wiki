@@ -8,6 +8,12 @@ A button for the GM, it prompts them to select a phase; each landing needs actio
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b2c02cae22ca6ca98fb15171a231299bfa0fe221/MATT/Sample_Tiles/Phase_Selector/PhaseSelector.png]]
 
+### Setup Tab
+
+* Controlled by `GM Only`
+
+### Actions
+
 * [[Landing|MATT-Landing]]
 * [[Show Dialog|MATT-Show Dialog]]
 
