@@ -47,11 +47,12 @@ Copy & paste the code block into the Show Dialog's content field.
 
 ## Tile Template
 
-Copy & paste this into Notepad and save it as a `.JSON` file. Then import it using MATT's [[Tile Templates|MATT-Tile Templates]].
-
 <div>
 
 <details><summary>Click here to view Tile Template JSON Data</summary>
+
+Copy & paste this into Notepad and save it as a `.JSON` file. Then import it using MATT's [[Tile Templates|MATT-Tile Templates]].
+
 <p>
 
 ```
