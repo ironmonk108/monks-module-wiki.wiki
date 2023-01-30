@@ -1,4 +1,4 @@
-[[https://github.com/ironmonk88/monks-module-wiki/blob/7a2b61b26548d8b07f42263d8441b3f43ca5a30d/MATT/Sample_Tiles/Chess_Piece_Capture/Chess_Piece_Capture_Example.gif]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7a2b61b26548d8b07f42263d8441b3f43ca5a30d/MATT/Sample_Tiles/Chess_Piece_Capture/Chess_Piece_Capture_Example.gif]]
 
 # Chess Piece Capture
 
