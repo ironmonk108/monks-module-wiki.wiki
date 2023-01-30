@@ -45,7 +45,7 @@ Copy & paste the code block into the Show Dialog's content field.
 </details>
 </div>
 
-## Tile Template
+## [[Tile Template|MATT-Tile Templates]]
 
 <div>
 
