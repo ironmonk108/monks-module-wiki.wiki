@@ -1,6 +1,11 @@
 # Sample Tiles
 
-* ``Tile Description`` Attempting to describe the file in as few words as possible.
+* Many tiles are just starting examples; some don't do anything on their own and need their own actions set up in them at various points, especially the `Filters` section of tiles.
+* If a tile screenshot includes a [[landing|MATT-Landing]] with a large black box in it, that means the ``Stop When Reached in Code`` box on that landing is checked.
+
+# Column Information
+
+* ``Tile Description`` I am attempting to describe the tile in as few words as possible.
 * ``Included System`` This just means the setup shown has a system specific attribute included; this attribute can swapped out for the appropriate attribute for your system.
 * ``Foundry Versions`` The setup shown works on these versions.
 * ``Additional Modules`` This setup requires an additional module that **IS NOT** one of the modules that MATT has integrated into the action list.
