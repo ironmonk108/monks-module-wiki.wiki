@@ -4,7 +4,7 @@
 
 Toggles a light, and optionally a sound.
 
-The example shown uses [[Tagger|MATT-Use Tagger]] to target the light & sound using one action; if you are not using Tagger, you'll need two separate actions, one targeting the light and one targeting the sound.
+The example shown [[uses Tagger|MATT-Use Tagger]] to target the light & sound using one action; if you are not using Tagger, you'll need two separate actions, one targeting the light and one targeting the sound.
 
 ## Setup Required
 
