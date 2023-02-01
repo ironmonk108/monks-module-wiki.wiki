@@ -11,3 +11,4 @@ The following pages/sections could use a more in-depth explanation. I'm not 100%
   * Request Rolls
   * Run Batch
 * Detailed API for writing macros would probably help all the questions.
+* Filter by distance information
