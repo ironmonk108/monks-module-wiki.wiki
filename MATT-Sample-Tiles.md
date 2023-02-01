@@ -6,7 +6,7 @@
 # Column Information
 
 * ``Tile Description`` I am attempting to describe the tile in as few words as possible.
-* ``Included System`` This just means the setup shown has a system specific attribute included; this attribute can swapped out for the appropriate attribute for your system.
+* ``Included System`` This just means the setup shown has a system specific attribute or skill included; this attribute can swapped out for the appropriate attribute for your system.
 * ``Foundry Versions`` The setup shown works on these versions.
 * ``Additional Modules`` This setup requires an additional module that **IS NOT** one of the modules that MATT has integrated into the action list.
 * ``Notes`` Notes on the tile.
