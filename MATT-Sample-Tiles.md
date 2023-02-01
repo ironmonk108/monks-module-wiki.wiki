@@ -28,7 +28,7 @@
 | [[Phase Selector\|ST-Phase Selector]] | | | |
 | [[Pressure Plate\|ST-Pressure Plate]] | | | |
 | [[Open Item Pile\|ST-Open Item Pile]] | | | [[Item Piles\|https://foundryvtt.com/packages/item-piles]] |
-| [[Random NPC Chatter\|ST-Random NPC Chatter]] | | | |
+| [[Random NPC Dialog\|ST-Random NPC Dialog]] | | | |
 | [[Reset Scene\|ST-Reset Scene]] | | | |
 | [[Stop Right There\|ST-Stop Right There]] | | | |
 | [[Tiered Difficulty Check\|ST-Tiered Difficulty Check]] | | | |
