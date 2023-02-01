@@ -2,6 +2,7 @@
 
 * Many tiles are just starting examples; some don't do anything on their own and need their own actions set up in them at various points, especially the `Filters` section of tiles.
 * If a tile screenshot includes a [[landing|MATT-Landing]] with a large black box in it, that means the ``Stop When Reached in Code`` box on that landing is checked.
+* Any [[Tile Templates|MATT-Tile Templates]] used will need their targets fixed if they aren't [[Use Tagger|MATT-Use Tagger]].
 
 # Column Information
 
