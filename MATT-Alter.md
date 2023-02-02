@@ -60,7 +60,8 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 
 ## Value
 
-* You will need to include an ``=`` as your operator. [[Space is Important|MATT-Space is Important]].
+* You will need to include an operator. [[Space is Important|MATT-Space is Important]].
+  * `=`, `+`, `-`, are all operators.
 * You can use ``[[1d6]]`` to do a roll for a random value.
 * You can do complex formula in the value field.
   * You can reference other attributes in the formula; you will need the full datapath for the referenced attribute.
