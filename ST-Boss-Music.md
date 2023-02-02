@@ -51,8 +51,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   "flags": {
     "tagger": {
       "tags": [
-        "Reset On",
-        "Boss Music {#}"
+        "Reset On"
       ]
     },
     "betterroofs": {
@@ -190,7 +189,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
       "world": "matt-test",
       "system": "dnd5e",
       "coreVersion": "10.291",
-      "systemVersion": "2.1.4"
+      "systemVersion": "2.1.3"
     }
   },
   "texture": {
@@ -203,7 +202,9 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "rotation": 0
   },
   "roof": false,
-  "id": "dvVWwTmK91FcPGZh",
+  "x": 3000,
+  "y": 2400,
+  "id": "f69J0JgxApLHXkRO",
   "name": "Boss Music",
   "visible": true,
   "img": null,
