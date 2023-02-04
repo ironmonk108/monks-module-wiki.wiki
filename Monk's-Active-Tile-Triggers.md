@@ -88,6 +88,7 @@ The action list is extremely long and can be scrolled through.
 * [[Scene Lighting|MATT-Scene Lighting]]
 * [[Scrolling Text|MATT-Scrolling Text]]
 * [[Send Notification|MATT-Send Notification]]
+* [[Set Value|MATT-Set Value]]
 * [[Show Dialog|MATT-Show Dialog]]
 * [[Show Image|MATT-Show Image]]
 * [[Show/Hide|MATT-Show/Hide]] <sup>GM</sup>
@@ -109,6 +110,7 @@ The action list is extremely long and can be scrolled through.
 * [[Filter by Token Trigger Count|MATT-Filter by Token Trigger Count]]
 * [[Filter Tokens by Distance|MATT-Filter Tokens by Distance]]
 * [[Position in the List|MATT-Position in the List]]
+* [[Random Number|MATT-Random Number]]
 * [[Redirect Request Results|MATT-Redirect Request Results]]
 
 ## Action Flow
