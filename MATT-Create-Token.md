@@ -17,6 +17,10 @@ The following entity types are able to be targeted.
 
 Use this to create a token for each player's assigned actor.
 
+#### Only Use Active Player Tokens
+
+If `Player Tokens` is selected, this checkbox will appear below. Check it to only create tokens for players that are logged in when the tile is triggered.
+
 ### Current Action Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
