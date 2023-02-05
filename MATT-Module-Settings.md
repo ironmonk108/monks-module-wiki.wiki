@@ -17,6 +17,10 @@ Some actions still require a Gamemaster user to be logged in, even with this set
 
 Allows for items to be dragged onto the canvas; this will create an interactive tile that adds the item to the triggering token's inventory.
 
+## Drop Item Size
+
+Size of the tile created when dropping an item on the canvas; the size is relative to your scene's grid size.
+
 ## Door Triggers 
 
 Allows for the opening or closing of [[doors|MATT-Triggering a Tile via Door]] to trigger a tile.
