@@ -2,7 +2,7 @@
 
 ## Default Trigger
 
-Select a type of trigger to be used as a default on newly created tiles. See [[Trigger Emthods|MATT-Trigger Methods]] for descriptions.
+Select a type of trigger to be used as a default on newly created tiles. See [[Trigger Methods|MATT-Trigger Methods]] for descriptions.
 
 ## Use Core Macro Execute
 Checking this box uses foundry core system to execute a macro. With this box unchecked the Macros are Handled by Active tiles primarily.
