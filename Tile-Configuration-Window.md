@@ -44,6 +44,10 @@ The history log window. It will track who, when, and how the tile was triggered.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9ab8a4c29a49af3f4c7e8bbc7caed90a480f3dd3/MATT/Tile_Configuration_Window/Tile_History_Window.png]]
 
+### View Variables
+
+See [[Variables|MATT-Variables]]]
+
 ### Restricted Tokens
 
 This drop down selection controls what type of tokens can trigger the tile. This is based on whether a Player User has ownership of the actor & its associated token.
