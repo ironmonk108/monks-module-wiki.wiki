@@ -8,6 +8,7 @@ Filters entities by attributes.
 
 The following entity types are able to be targeted.
 
+* [[Drawings]] <sup>Tagger</sup>
 * [[Terrain]]
 * [[Tiles]] <sup>Tagger</sup>
 * [[Tokens]] <sup>Tagger</sup>
