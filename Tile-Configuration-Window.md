@@ -46,7 +46,7 @@ The history log window. It will track who, when, and how the tile was triggered.
 
 ### View Variables
 
-See [[Variables|MATT-Variables]]]
+See [[Variables|MATT-Variables]]
 
 ### Restricted Tokens
 
