@@ -18,7 +18,7 @@ The following entity types are able to be targeted.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/This_Tile.png]]
 
-Use this to target the tile itself.
+Use this to deactivate the tile itself (the tile can't activate itself once its deactivated).
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
