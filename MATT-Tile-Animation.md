@@ -37,6 +37,7 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 ## Notes
 
 * This action only triggers when a Gamemaster-level user is logged in.
+* If this action fails when using JB2A assets, you most likely selected their WEBP preview instead of the actual animation.
 
 ## Page Last Updated
 MATT 10.12
