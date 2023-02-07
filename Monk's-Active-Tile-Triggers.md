@@ -74,7 +74,6 @@ The action list is extremely long and can be scrolled through.
 * [[Open an Actor Sheet|MATT-Open an Actor Sheet]]
 * [[Pan Canvas|MATT-Pan Canvas]]
 * [[Pause Game|MATT-Pause Game]]
-* [[Play Animation|MATT-Play Animation]] <sup>GM</sup>
 * [[Play Sound File|MATT-Play Sound File]]
 * [[Playlist|MATT-Playlist]]
 * [[Preload Scene|MATT-Preload Scene]]
@@ -97,6 +96,7 @@ The action list is extremely long and can be scrolled through.
 * [[Switch Tile Image|MATT-Switch Tile Image]] <sup>GM</sup>
 * [[Target|MATT-Target]]
 * [[Teleport|MATT-Teleport]]
+* [[Tile Animation|MATT-Tile Animation]] <sup>GM</sup>
 * [[Trigger Tile|MATT-Trigger Tile]]
 * [[Write to Journal|MATT-Write to Journal]]
 
