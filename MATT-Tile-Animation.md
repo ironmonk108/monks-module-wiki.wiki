@@ -1,6 +1,6 @@
-# Play Animation
+# Tile Animation
 
-Plays the animation saved in the targeted tiles.
+Controls the animation on the targeted tiles.
 
 ## [[Select Entity|MATT-Select Entity]]
 
