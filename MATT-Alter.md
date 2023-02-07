@@ -48,7 +48,7 @@ Use this to alter all player tokens on the scene.
 
 Use this to alter the current tokens.
 
-### Use Tagger
+### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
