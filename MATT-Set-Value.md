@@ -22,7 +22,13 @@ The name of the variable to be stored in the tile.
 
 ## Value
 
-The value of the variable to be stored; 
+The value of the variable to be stored.
+
+### Handlebar Expressions
+
+This field accepts handlebar expressions.
+
+
 
 ## Page Last Updated
 MATT 10.12
