@@ -1,6 +1,6 @@
 # Filter by Items In Inventory
 
-Filters tokens and the various [[click|https://github.com/ironmonk88/monks-module-wiki/wiki/MATT-Trigger-Methods#click]] or [[hover|https://github.com/ironmonk88/monks-module-wiki/wiki/MATT-Trigger-Methods#hover-in]] triggers by distance from the tile.
+Filters tokens based on their location relative to the tile.
 
 ## Select Entity
 
@@ -49,6 +49,11 @@ Use this to target the current tokens as the action's target.
 
 * Grid square
 * Pixel
+
+## Measure
+
+* Edge
+* Center
 
 ## Continue If
 
