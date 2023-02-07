@@ -39,4 +39,4 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 * This action only triggers when a Gamemaster-level user is logged in.
 
 ## Page Last Updated
-MATT 10.10
+MATT 10.12
