@@ -1,0 +1,28 @@
+# Set Values
+
+Sets the name and value of a [[variable|MATT-Variable]] that can be referenced with the [[Alter|MATT-Alter]] action.
+
+## Select Entity
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+The following entity types are able to be targeted.
+
+* [[Tiles]]
+
+### This Tile
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/This_Tile.png]]
+
+Use this to target the tile itself.
+
+## Variable Name
+
+The name of the variable to be stored in the tile.
+
+## Value
+
+The value of the variable to be stored; 
+
+## Page Last Updated
+MATT 10.12
