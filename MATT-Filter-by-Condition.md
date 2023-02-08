@@ -44,7 +44,7 @@ The dropdown will be populated with all effects currently in you world's system.
 
 ## Notes
 
-* A section of filters must be following in the action list by a [[Check Entity Count|MATT-Check Entity Count]].
+* A section of filters must be followed in the action list by a [[Check Entity Count|MATT-Check Entity Count]].
 
 ## Page Last Updated
 
