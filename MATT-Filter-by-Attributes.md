@@ -66,7 +66,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 
 ## Notes
 
-* A section of filters must be following in the action list by a [[Check Entity Count|MATT-Check Entity Count]].
+* A section of filters must be followed in the action list by a [[Check Entity Count|MATT-Check Entity Count]].
 
 ## Page Last Updated
 
