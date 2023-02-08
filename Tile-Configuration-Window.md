@@ -80,6 +80,8 @@ Check this to use the tile's image border as the trigger zone instead of the til
 
 Your results may vary depending on the complexity of the tile image. Make you sure you test it first; extremely complex images like the castle above may have some problems with this setting.
 
+Tiles with animations for their image will not use this setting, even if it is checked.
+
 #### Image Debugging
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9ab8a4c29a49af3f4c7e8bbc7caed90a480f3dd3/MATT/Tile_Configuration_Window/Use_Image_Instead_of_Border.png]]
