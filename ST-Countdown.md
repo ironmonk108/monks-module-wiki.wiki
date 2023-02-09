@@ -11,6 +11,9 @@ Increments or decrements the text displayed in a [[drawing]]. Set the text to wh
 ### Actions
 
 * [[Alter|MATT-Alter]]
+  * Attribute: `text`
+  * Value: `+` or `-` a number.
+
 
 ## [[Tile Template|MATT-Tile Templates]]
 
