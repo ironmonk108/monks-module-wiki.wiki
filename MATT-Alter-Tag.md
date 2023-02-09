@@ -1,6 +1,6 @@
 # Alter Tag
 
-This actions adds a [[Tagger|https://foundryvtt.com/packages/tagger]] Tag to the selected entities.
+This actions adds, removes, or toggles a [[Tagger|https://foundryvtt.com/packages/tagger]] Tag on the selected entities.
 
 ## [[Select Entity|MATT-Select Entity]]
 
