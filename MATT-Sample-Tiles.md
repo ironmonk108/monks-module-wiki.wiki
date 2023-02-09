@@ -20,7 +20,7 @@
 | [[Chess Piece Capture\|ST-Chess Piece Capture]] | | | |
 | [[Clock\|ST-Clock]] | | | |
 | [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]] | | | |
-| [[Color Selctor (Hexcode)\|ST-Color Selctor (Hexcode)]] | | | |
+| [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]] | | | |
 | [[Countdown\|ST-Countdown]] | | | |
 | [[Elevation Toggle\|ST-Elevation Toggle]] | | | |
 | [[Lighthouse\|ST-Lighthouse]] | | | |
