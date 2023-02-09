@@ -21,7 +21,7 @@
 | [[Clock\|ST-Clock]] | | | |
 | [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]] | | | |
 | [[Color Selctor (Hexcode)\|ST-Color Selctor (Hexcode)]] | | | |
-| [[Countdown Drawing\|ST-Countdown Drawing]] | | | |
+| [[Countdown\|ST-Countdown]] | | | |
 | [[Elevation Toggle\|ST-Elevation Toggle]] | | | |
 | [[Lighthouse\|ST-Lighthouse]] | | | |
 | [[Light Switch\|ST-Light Switch]] | | | |
