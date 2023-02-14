@@ -60,6 +60,14 @@ Use the lock button to prevent players from purchasing that item.
 
 Use the eye button to hide it from players; orange means its hidden.
 
+#### Rarity
+
+The rarity of the item, if your system uses it.
+
+#### Consume
+
+Click the consumable button to have the item "consumed" when purchased; it will not be added to the player's inventory after they buy it. Use this for food/drinks/services/etc. 
+
 #### Price
 
 Default price of the item.
