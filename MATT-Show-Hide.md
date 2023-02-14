@@ -12,6 +12,7 @@ The following entity types are able to be targeted.
 
 
 * [[Drawings]] <sup>Tagger</sup>
+* [[Templates]] <sup>Tagger</sup>
 * [[Tiles]] <sup>Tagger</sup>
 * [[Tokens]] <sup>Tagger</sup>
 
@@ -66,4 +67,4 @@ How long it takes to fade in/out. Set to 0 for instantaneous.
 
 ## Page Last Updated
 
-MATT 10.11
+MATT 10.13
