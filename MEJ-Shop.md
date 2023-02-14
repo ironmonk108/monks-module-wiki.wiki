@@ -83,4 +83,4 @@ Actual cost the players have to pay. Default price adjusted by the price multipl
 * [[Relationships|MEJ-Relationships Shops and Townsfolk]]
 
 ## Page Last Updated
-MEJ 10.12
+MEJ 10.14
