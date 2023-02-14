@@ -12,6 +12,7 @@ The following entity types are able to be targeted.
 * [[Lights]] <sup>Tagger</sup>
 * [[Notes]] <sup>Tagger</sup>
 * [[Sounds]] <sup>Tagger</sup>
+* [[Templates]] <sup>Tagger</sup>
 * [[Terrain]]
 * [[Tiles]] <sup>Tagger</sup>
 * [[Tokens]] <sup>Tagger</sup>
@@ -57,4 +58,4 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 
 ## Page Last Updated
 
-MATT 10.11
+MATT 10.12
