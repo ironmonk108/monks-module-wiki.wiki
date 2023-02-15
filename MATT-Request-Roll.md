@@ -8,7 +8,7 @@ Requests a contested roll between two tokens.
 
 The following entity types are able to be targeted.
 
-* [[Tokens]] ^^Tagger^
+* [[Tokens]] ^^Tagger^^
 
 ### Triggering Token
 
@@ -88,4 +88,4 @@ Which tokens continue down the action thread.
 
 ## Page Last Updated
 
-MATT 10.11
+MATT 10.12
