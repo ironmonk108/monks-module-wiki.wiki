@@ -56,11 +56,17 @@ Use this to Tag all entities of a valid type with a matching Tag; see ``Select E
 
 The name of the Tag to be modified.
 
+### Tagger Rules
+
+This action accepts [[Tagger's|https://foundryvtt.com/packages/tagger]] Wildcard rules.
+
+* `{#}` The `{#}` gets replaced with an unique number, and the number depends on how many other objects in the scene also has that tag
+
 ### Handlebar Expressions
 
-This action accepts handlebar expressions, which can be used as or to modify the Tag.
+This action accepts handlebar expressions, which can be used as is or to modify the Tag.
 
-* ``{tile._id}}`` Uses the ID of the triggered tile as the Tag.
+* ``{{tile._id}}`` Uses the ID of the triggered tile as the Tag.
 
 ## State
 
