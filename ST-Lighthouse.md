@@ -11,6 +11,7 @@ A rotating light for a lighthouse.
 ### Actions
 
 * [[Alter|MATT-Alter]]
+  * Attribute: `rotation`
 * [[Delay Actions|MATT-Delay Actions]]
 * [[Jump to Landing|MATT-Jump to Landing]]
 * [[Landing|MATT-Landing]]
