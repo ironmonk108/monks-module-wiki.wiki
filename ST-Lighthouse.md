@@ -10,9 +10,8 @@ A rotating light for a lighthouse.
 
 ### Actions
 
-* [[Activate/Deactivate|MATT-Activate Deactivate]]
 * [[Alter|MATT-Alter]]
-* [[Delay|MATT-Delay]]
+* [[Delay Actions|MATT-Delay Actions]]
 * [[Jump to Landing|MATT-Jump to Landing]]
 * [[Landing|MATT-Landing]]
 
