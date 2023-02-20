@@ -1,0 +1,2 @@
+* "Why does X action not work when I test it as a player?"
+  * Some actions require a GM logged in. This is part of Foundry, and cannot be worked around currently. Any action in the action list on this wiki with ^GM^ following it requires a GM; there are also certain options for other actions that require a GM.
