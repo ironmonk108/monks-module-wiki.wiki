@@ -27,11 +27,11 @@ If `Player Tokens` is selected, this checkbox will appear below. Check it to onl
 
 #### Current Actor Collection
 
-Use this following a [[rolltable|MATT-Rolltable]] action targeting a rolltable containing actor entries to create the result.
+Use this following a [[roll table|MATT-Roll table]] action targeting a roll table containing actor entries to create the result.
 
 #### Current Journal Entries Collection
 
-Use this following a [[rolltable|MATT-Rolltable]] action targeting a rolltable containing [[MEJ-Monks Enhanced Journals]] [[encounter|MEJ-Encounter]] journals to create the tokens contained within the result.
+Use this following a [[roll table|MATT-Roll table]] action targeting a roll table containing [[MEJ-Monks Enhanced Journals]] [[encounter|MEJ-Encounter]] journals to create the tokens contained within the result.
 
 ## Select Coordinates
 
