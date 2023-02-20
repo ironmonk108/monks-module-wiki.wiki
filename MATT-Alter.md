@@ -61,6 +61,8 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 
 ## Value
 
+* For basic operations, you don't need to include the full datapath; the attribute name is enough.
+  * For example, you don't need to use `tile.data.document.rotation` to rotate a tile; just use `rotation`.
 * You will need to include an operator. [[Space is Important|MATT-Space is Important]].
   * `=`, `+`, `-`, are all operators.
 * You can use ``[[1d6]]`` to do a roll for a random value.
