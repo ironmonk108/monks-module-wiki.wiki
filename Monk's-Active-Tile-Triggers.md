@@ -30,7 +30,7 @@ Currently in no particular order.
 10. [[Trigger Methods|MATT-Trigger Methods]]
 11. [[Infinite Loops|MATT-Infinite Loops]]
 12. [[Batching|MATT-Batching]]
-13 [[Frequently Asked Questions|MATT-FAQ]]
+13. [[Frequently Asked Questions|MATT-FAQ]]
 
 # [[Tagger|https://foundryvtt.com/packages/tagger]]
 
