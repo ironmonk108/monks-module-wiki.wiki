@@ -27,7 +27,11 @@ If `Player Tokens` is selected, this checkbox will appear below. Check it to onl
 
 #### Current Actor Collection
 
+Use this following a [[rolltable|MATT-Rolltable]] action targeting a rolltable containing actor entries to create the result.
+
 #### Current Journal Entries Collection
+
+Use this following a [[rolltable|MATT-Rolltable]] action targeting a rolltable containing [[MEJ-Monks Enhanced Journals]] [[encounter|MEJ-Encounter]] journals to create the tokens contained within the result.
 
 ## Select Coordinates
 
@@ -81,4 +85,4 @@ Prevents tokens from stacking atop each other. This can place tokens through wal
 
 ## Page Last Updated
 
-MATT 10.11
+MATT 10.12
