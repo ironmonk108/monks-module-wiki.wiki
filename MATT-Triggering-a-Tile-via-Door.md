@@ -50,7 +50,7 @@ This currently has a conflict with the Arms Reach module.
 
 Whenever the door is changed to the "Secret" state, the tile will trigger.
 
-If you have [[Monk's Wall Enhancement]] installed, you can use "Ctrl right-click" on a closed door to change it to a secret door.
+If you have [[Monk's Wall Enhancement]] installed, you can use `Ctrl + right-click` on a closed door to change it to a secret door.
 
 ## Notes
 
