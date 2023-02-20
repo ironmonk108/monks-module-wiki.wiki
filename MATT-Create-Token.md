@@ -31,7 +31,7 @@ Use this following a [[roll table|MATT-Roll table]] action targeting a roll tabl
 
 #### Current Journal Entries Collection
 
-Use this following a [[roll table|MATT-Roll table]] action targeting a roll table containing [[MEJ-Monks Enhanced Journals]] [[encounter|MEJ-Encounter]] journals to create the tokens contained within the result.
+Use this following a [[roll table|MATT-Roll table]] action targeting a roll table containing [[MEJ|Monk's Enhanced Journal]] [[encounter|MEJ-Encounter]] journals to create the tokens contained within the result.
 
 ## Select Coordinates
 
