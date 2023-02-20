@@ -23,7 +23,7 @@ Size of the tile created when dropping an item on the canvas; the size is relati
 
 ## Door Triggers 
 
-Allows for the opening or closing of [[doors|MATT-Triggering a Tile via Door]] to trigger a tile.
+Allows for state changes of [[doors|MATT-Triggering a Tile via Door]] to trigger a tile.
 
 ## Show Teleport Wash
 
