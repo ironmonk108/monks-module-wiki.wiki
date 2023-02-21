@@ -86,7 +86,7 @@ Tiles with animations for their image will not use this setting, even if it is c
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9ab8a4c29a49af3f4c7e8bbc7caed90a480f3dd3/MATT/Tile_Configuration_Window/Use_Image_Instead_of_Border.png]]
 
-Type ``CONFIG.debug.tiletriggers = true`` into the console to see your trigger borders around tiles; please note this does not account for tile rotation or tile scale changes, and you will only see the border as though the tile is at 0 rotation with a 1-1 scale.
+Type ``CONFIG.debug.tiletriggers = true`` into the console to see your trigger borders around tiles; please note this does not account for tile rotation or tile scale changes, and you will only see the border as though the tile is at 0 rotation with a 1:1 scale.
 
 ### Hoverover Pointer
 
@@ -142,4 +142,4 @@ Clicking this will bring up the file browser; you can select any image found wit
 All the images added to the tile will be shown here.
 
 ## Page Last Updated
-MATT 10.11
+MATT 10.12
