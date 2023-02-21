@@ -1,6 +1,6 @@
 # Request Roll
 
-Requests a contested roll from the selected tokens using [[Monk's Tokenbar]].
+Requests a roll from the selected tokens [[Monk's Tokenbar]].
 
 ## Select Entity
 
@@ -8,7 +8,7 @@ Requests a contested roll from the selected tokens using [[Monk's Tokenbar]].
 
 The following entity types are able to be targeted.
 
-* [[Tokens]] ^^Tagger^^
+* [[Tokens]] <sup>Tagger</sup>
 
 ### Triggering Token
 
