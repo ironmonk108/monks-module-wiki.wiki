@@ -46,7 +46,7 @@ The drop-down will be populated with a list of rolls available in your system, a
 
 ## DC
 
-The target number the roll needs to meet or beat to succeed.
+The target number the roll needs to meet or beat to succeed. This is required if this action is preceding a [[Redirect Request Results|MATT-Redirect Request Results]] action.
 
 ## Flavor Text
 
