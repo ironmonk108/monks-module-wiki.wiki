@@ -2,7 +2,7 @@
 
 # Phase Selector 
 
-Changes the image of the tile for the triggering player only. Other plays will still see the original image.
+Changes the image of the tile for the triggering player only. Other players will still see the original image unless they trigger the tile themselves.
 
 ## Setup Required
 
