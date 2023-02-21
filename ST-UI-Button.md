@@ -4,6 +4,8 @@
 
 Changes the image of the tile for the triggering player only. Other players will still see the original image unless they trigger the tile themselves.
 
+Add a [[Landing|MATT-Landing]] with your desired click [[auto-landing|https://github.com/ironmonk88/monks-module-wiki/wiki/MATT-Landing#automatic-landings]] after the run macro action to make it into a button; make sure the `Stop When Reached In Code` box is checked on the landing.
+
 ## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/30d8a74d4faed013fc4c739935094ed72ad18a8b/MATT/Sample_Tiles/UI_Button/UI_Button.png]]
