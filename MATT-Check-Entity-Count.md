@@ -25,7 +25,7 @@ The following entity types are able to be targeted.
 
 Use this to check whether the triggering token exists.
 
-> There's next to no reason to ever use this. If a player triggered the tile, 99% of the time there's going to be a triggering token. -Crow
+> There's next to no reason to ever use this. If a player triggered the tile, 99% of the time there's going to be a triggering token. It's main use cases are if you want certain actions to not run if the GM triggers a tile without a token selected. -Crow
 
 ### Tokens Within Triggering Tile
 
