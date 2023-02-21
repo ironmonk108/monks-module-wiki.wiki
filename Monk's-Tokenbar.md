@@ -91,7 +91,7 @@ At the bottom of the chat card, Tokenbar averages the results of all the request
 
 ### Multiple Choice Requests
 
-You can hold the `CTRL` key and click multiple skills to request a choice from among them; the player will get the dialog to choose once they click the dice in the chat card.
+You can hold the `CTRL` key or the `META` key on Mac and click multiple skills to request a choice from among them; the player will get the dialog to choose once they click the dice in the chat card.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/c771063a18e99009821cdc76139f26d4d0dc7d64/Monks_Tokenbar/Request_Roll/Request_Roll_Multi_Skill.gif]]
 
