@@ -1,6 +1,6 @@
 # Request Roll
 
-Requests a contested roll between two tokens.
+Requests a contested roll from the selected tokens using [[Monk's Tokenbar]].
 
 ## Select Entity
 
@@ -65,7 +65,7 @@ Who can see the roll.
 
 ## Bypass Dialog
 
-if this is checked, it skips the Tokenbar dialog box.
+If this is checked, it skips the Tokenbar dialog box.
 
 ## Auto-Roll
 
