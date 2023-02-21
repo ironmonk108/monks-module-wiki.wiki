@@ -67,6 +67,8 @@ Who can see the roll.
 
 If this is checked, it skips the Tokenbar dialog box.
 
+If this is unchecked, the GM can select multiple skills when the dialog window is up by `CTRL + right-click`, or `META + right-click` on Mac; the player will then be able to choose from among the selected skills which one to roll with.
+
 ## Auto-Roll
 
 If this is checked, the dice automatically roll when the request is run.
