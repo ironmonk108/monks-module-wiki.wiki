@@ -1,6 +1,6 @@
 [[https://github.com/ironmonk88/monks-module-wiki/blob/30d8a74d4faed013fc4c739935094ed72ad18a8b/MATT/Sample_Tiles/UI_Button/UI_Button_Example.gif]]
 
-# Phase Selector 
+# UI Button
 
 Changes the image of the tile for the triggering player only. Other players will still see the original image unless they trigger the tile themselves.
 
