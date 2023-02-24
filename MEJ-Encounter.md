@@ -24,6 +24,8 @@ Drag an item from the directory or a compendium to add them to the list of loot 
 
 Depending on your module settings, this will either add to the already set entity, or create a new entity containing all the loot from this encounter. You can select to either use [[Loot|MEJ-Loot]] journals or [[Item Pile|https://foundryvtt.com/packages/item-piles]] actors.
 
+This also accessible by right-clicking a note on the canvas that is linked to an encounter journal.
+
 #### Refill All Items
 
 If the `remaining` is less than the `quantity`, increases it to match.
