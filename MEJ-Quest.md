@@ -19,7 +19,7 @@ Use this dropdown to change the quest's status. This will also change the color 
 * Completed
 * Failed
 
-Quest status can also be changed via [[Monk's Active Tile Triggers']] [[Change Quest Status|MATT-Change Quest Status]] action.
+Quest status can also be changed via [[Monk's Active Tile Triggers]]'s [[Change Quest Status|MATT-Change Quest Status]] action.
 
 ## Show to Players
 
