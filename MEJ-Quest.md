@@ -37,6 +37,12 @@ Click the `Add` button to bring up the objectives configuration window.
 
 Click the `+` button to add a new rewards tab; here you can drag items from the directory or a compendium to add them to the rewards.
 
+### Assign Items to Loot Entity
+
+Depending on your module settings, this will either add to the already set entity, or create a new entity containing all the loot from this quest. You can select to either use [[Loot|MEJ-Loot]] journals or [[Item Pile|https://foundryvtt.com/packages/item-piles]] actors.
+
+This also accessible by right-clicking a note on the canvas that is linked to a quest journal.
+
 ## Additional Tabs
 
 * [[Description|MEJ-Description]]
