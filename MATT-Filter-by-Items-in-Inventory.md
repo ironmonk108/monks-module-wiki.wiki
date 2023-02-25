@@ -65,6 +65,7 @@ Required quantity of that item in the quantity field.
 
 ## Notes
 
+* **Pathfinder 2e**: Unidentified items are checked using their mystified name, not their base name.
 * A section of filters must be following in the action list by a [[Check Entity Count|MATT-Check Entity Count]].
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/952f3b1b501f77318339a8ac21589a26a44e6f63/MATT/Filters/Filter_by_Items_in_Inventory/Filter_by_Items_Example.png]]
