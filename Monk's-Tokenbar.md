@@ -53,6 +53,9 @@ Tokenbar has an option for preventing all tokens or specific ones from moving wh
 * `Free Movement`: Tokens can move normally.
 * `Combat Turn`: Tokens can only move when its their turn in the combat tracker. Player controllable NPC tokens can be set in the module settings to share their owner's turn.
 * `No Movement`: Players cannot move tokens at all. The Gamemsater can `Alt+click` on a token to give that token free movement.
+  * To give a specific token movement while other tokens are locked, use the following macro. ``game.MonksTokenBar.changeMovement("free", ["AfiYRdDSaOGNFGX5"]);``  You can also use the tokens name in place of its id.
+
+
 
 ## Request Roll
 
@@ -83,7 +86,10 @@ Clicking request will add a chat message and prompt players to roll the conteste
 
 By clicking the `Grab Message Roll` button (little hand in the chat card), you can click a previous roll to use it for the result of the request in case your player was trigger happy and rolled before requested.
 
-This feature is currently only available for D&D 5th Edition.
+This feature is currently only available for:
+
+* D&D 5th Edition
+* Pathfinder 1st Edition
 
 ### Group DC
 
