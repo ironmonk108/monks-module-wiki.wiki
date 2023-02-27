@@ -6,9 +6,13 @@ An add-on module for Foundry VTT; Displays dead creatures as bloodsplats to keep
 
 Install the module via Foundry's Add-on Modules screen.
 
-# Usage & Current Features
+## Usage & Features
 
-When an Monster is killed, show it as a blood splat rather than the icon. I find this eliminates a bit of clutter on the screen and makes it easier to see what's going on. Player characters still show with the skull.
+[[https://github.com/ironmonk88/monks-module-wiki/blob/d0657f1a4f198567523c709d771aaedbf6972c4d/Monks_Bloodsplats/Bloodsplats_Example.gif]]
+
+When an NPC is killed, replaces the skull with a bloodsplat and an optional token fading. Player tokens still show the skull as normal.
+
+Bloodsplat color can adjusted globally in the module settings, and individually on the token configuration window. Use ``transparent`` to hide the bloodsplat on a specific token.
 
 # Bug Reporting
 
