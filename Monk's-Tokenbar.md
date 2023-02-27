@@ -61,6 +61,8 @@ Tokenbar has an option for preventing all tokens or specific ones from moving wh
 
 By selecting one or more tokens and hitting the request roll button, you can send a request to the owners of the tokens asking them to roll the selected skills or saving throws.
 
+Please note that the PF 2e setting `Preview D20 Rolls` interferes with auto-rolling requests. It will need to be disabled for each user on in the player configuration window.
+
 ### Allow Players to Request Rolls
 
 If this setting is enabled, players can initiate rolls using predefined macros the Gamemaster has set up (see below).
