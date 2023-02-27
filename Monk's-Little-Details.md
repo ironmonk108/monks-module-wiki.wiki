@@ -221,29 +221,6 @@ D&D 5th Edition & Pathfinder 2nd Edition only.
 
 Brand new features that don't modify existing Foundry functions or require combat.
 
-### Bloodsplats
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/bc63ce96552782f4f75401c895a46a9586693b86/Monks_Little_Details/Bloodsplats/Bloodsplats_Example.gif]]
-
-When an NPC is killed, replaces the skull with a bloodsplat and an optional token fading.
-
-Bloodsplat color can adjusted globally in the module settings, and individually on the token configuration window. Use ``transparent`` to hide the bloodsplat on a specific token.
-
-### Chat Timer
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/195b4b03f5e611f49658ff89973f98b0b2c5d9f0/Monks_Little_Details/Chat_Timer/Chat_Timer_Example.gif]]
-
-This feature also requires [[Library: Chat Commands|https://foundryvtt.com/packages/_chatcommands]] installed.
-
-Allows ``/timer`` to be used as a chat command; this will produce a countdown timer in the chat window.
-* ``/timer 5`` will produce a timer that counts up.
-* ``/timer -5`` will produce a timer that counts down.
-* ``/timer 5 Flavor`` will add flavor text to the timer that appears when it starts.
-* ``/timer 5 (Followup)`` will add follow up text that appears when the timer ends.
-* ``/timer 5 Flavor (Followup)`` will add both sets of text to the timer. Flavor text will appear once when the timer starts and again when the follow up appears.
-
-This also adds the [[Chat Timer|MATT-Chat Timer]] action to [[Monk's Active Tile Triggers]].
-
 ### Find My Token
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9234745de69af8859b20d53fe8d33045a5516af8/Monks_Little_Details/Find_My_Token/Find_My_Token.png]]
