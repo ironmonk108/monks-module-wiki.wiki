@@ -2,7 +2,7 @@
 * [[Breaktime]]
 * [[Monk's Active Tile Triggers]]
   * [[Sample Tiles|MATT-Sample Tiles]]
-* [[Monk's Bloodsplats
+* [[Monk's Bloodsplats]]
 * [[Monk's Chat Timer]]
 * [[Monk's Combat Details]]
 * [[Monk's Combat Marker]]
