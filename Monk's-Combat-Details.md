@@ -54,7 +54,7 @@ If enabled, the GM's screen will pan to each combatant as their turn starts.
 
 ## Show Encounter Challenge Rating
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/d857d5b44bea4221429ab81f23590823a94a0a4c/Monks_Little_Details/Show_Combat_CR/Show_Combat_CR.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/b5974edfa34162c9a4d9ca884a30bd752e1481ac/Monks_Combat_Details/Show_Combat_CR/Show_Combat_CR.png]]
 
 Displays an approximate challenge rating at the top of the combat tracker.
 
@@ -62,7 +62,7 @@ D&D 5th Edition & Pathfinder 2nd Edition only.
 
 ## Show Token Start
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/a4b12581482df3edf89672b5805e3df62d340fb5/Monks_Little_Details/Show_Token_Start/Show_Token_Start.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/b5974edfa34162c9a4d9ca884a30bd752e1481ac/Monks_Combat_Details/Show_Token_Start/Show_Token_Start.gif]]
 
 When enabled, this will leave a "ghost" behind where the token started their turn. The ghost will disappear when their turn ends.
 
