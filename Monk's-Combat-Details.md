@@ -8,6 +8,8 @@ Install the module via Foundry's Add-on Modules screen.
 
 # Usage & Current Features
 
+All features can toggled in the module settings.
+
 ## Automatically Mark Defeated
 
 This feature automatically marks tokens defeated when their HP either reaches 0 or goes negative while the combat tracker is active.
@@ -50,6 +52,14 @@ Adds a chat message to make tracking which round chat cards were created in easi
 
 If enabled, the GM's screen will pan to each combatant as their turn starts.
 
+## Prevent Combat Without Initiative
+
+Prompts for a confirmation if you attempt to start combat before all tokens have rolled initiative.
+
+## Prevent Spell Changes
+
+This prevents prepared spells from being changed while a token is in the combat tracker. Please note, this checks whether combat is started on any scene, not just the active one.
+
 ## Show Encounter Challenge Rating
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b5974edfa34162c9a4d9ca884a30bd752e1481ac/Monks_Combat_Details/Show_Combat_CR/Show_Combat_CR.png]]
@@ -68,9 +78,7 @@ When enabled, this will leave a "ghost" behind where the token started their tur
 
 Hides enemies in the combat tracker until either combat has started, or until they've had their first turn.
 
-## Prevent Spell Changes
 
-This prevents prepared spells from being changed while a token is in the combat tracker. Please note, this checks whether combat is started on any scene, not just the active one.
 
 
 # Bug Reporting
