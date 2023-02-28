@@ -97,6 +97,8 @@ This feature is currently only available for:
 
 At the bottom of the chat card, Tokenbar averages the results of all the requested rolls and displays it as the `Group DC`.
 
+### In-Line Journal Requests
+
 ### Multiple Choice Requests
 
 You can hold the `CTRL` key or the `META` key on Mac and click multiple skills to request a choice from among them; the player will get the dialog to choose once they click the dice in the chat card.
