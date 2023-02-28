@@ -8,8 +8,6 @@ Install the module via Foundry's Add-on Modules screen.
 
 # Usage & Current Features
 
-When an Monster is killed, show it as a blood splat rather than the icon. I find this eliminates a bit of clutter on the screen and makes it easier to see what's going on. Player characters still show with the skull.
-
 ## Automatically Mark Defeated
 
 This feature automatically marks tokens defeated when their HP either reaches 0 or goes negative while the combat tracker is active.
