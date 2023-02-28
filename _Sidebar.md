@@ -9,6 +9,7 @@
 * [[Monk's Enhanced Journal]]
 * [[Monk's Hotbar Expansion]]
 * [[Monk's Little Details]]
+* [[Monk's Shops]]
 * [[Monk's Sound Enhancements]]
 * [[Monk's Tokenbar]]
 * [[Monk's Wall Enhancement]]
