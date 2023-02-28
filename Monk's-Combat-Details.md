@@ -52,6 +52,10 @@ Adds a chat message to make tracking which round chat cards were created in easi
 
 If enabled, the GM's screen will pan to each combatant as their turn starts.
 
+## Hide Enemies
+
+Hides enemies in the combat tracker until either combat has started, or until they've had their first turn.
+
 ## Prevent Combat Without Initiative
 
 Prompts for a confirmation if you attempt to start combat before all tokens have rolled initiative.
@@ -73,13 +77,6 @@ D&D 5th Edition & Pathfinder 2nd Edition only.
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b5974edfa34162c9a4d9ca884a30bd752e1481ac/Monks_Combat_Details/Show_Token_Start/Show_Token_Start.gif]]
 
 When enabled, this will leave a "ghost" behind where the token started their turn. The ghost will disappear when their turn ends.
-
-## Hide Enemies
-
-Hides enemies in the combat tracker until either combat has started, or until they've had their first turn.
-
-
-
 
 # Bug Reporting
 
