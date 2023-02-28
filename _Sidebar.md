@@ -6,6 +6,7 @@
 * [[Monk's Chat Timer]]
 * [[Monk's Combat Details]]
 * [[Monk's Combat Marker]]
+* [[Monk's Common Display]]
 * [[Monk's Enhanced Journal]]
 * [[Monk's Hotbar Expansion]]
 * [[Monk's Little Details]]
