@@ -20,7 +20,7 @@ Bloodsplats will be disabled on a specific token if that token's sheet is curren
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
 
-If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/monks-bloodsplats]].
+If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/monks-bloodsplats/issues]].
 
 # Support
 
