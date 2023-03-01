@@ -2,7 +2,7 @@
 
 This action is used to limit the current entities in an action thread.
 
-> If you have a bunch of tokens involved and only need something to happen to one of them, add this in. -Crow
+> If you have a bunch of tokens involved and only need something to happen to one of them, add this in. Or if you have a player controlling two tokens at once and they might trigger something with both of them selected. -Crow
 
 ## [[Select Entity|MATT-Select Entity]]
 
