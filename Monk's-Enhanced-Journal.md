@@ -26,6 +26,10 @@ Adds a bookmarks tab across the top of the journal window; clicking the star wil
 
 The bookmarks bar can be toggled in the module settings.
 
+### Custom Currency
+
+Info here.
+
 ### Dynamic Fonts
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9c021548364ad3816400e1685462b8f1b1b9d8e0/Monks_Enhanced_Journal/Dynamic_Fonts/Dynamic_Fonts.png]]
@@ -154,7 +158,7 @@ These additional tabs are available for various journal types.
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
 
-If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/monks-enhanced-journal]].
+If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/monks-enhanced-journal/issues]].
 
 # Support
 
