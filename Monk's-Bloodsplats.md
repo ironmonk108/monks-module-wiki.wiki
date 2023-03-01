@@ -14,6 +14,8 @@ When an NPC is killed, replaces the skull with a bloodsplat and an optional toke
 
 Bloodsplat color can adjusted globally in the module settings, and individually on the token configuration window. Use ``transparent`` to hide the bloodsplat on a specific token.
 
+Bloodsplats will be disabled on a specific token if that token's sheet is currently configured to be an [[Item Pile|https://foundryvtt.com/packages/item-piles]] or a [[Merchant Sheet|https://foundryvtt.com/packages/merchantsheetnpc]].
+
 # Bug Reporting
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
