@@ -30,7 +30,7 @@ Right-clicking a token on the tokenbar can be used to do the following:
 The attributes shown in the tokenbar can be modified in the module settings.
 
 * The datapath is trimmed, you just need the attribute code.
-* You can use math in the attribute fields; `[[spells.spell1+spells.spell2+spells.spell3+spells.spell4+spells.spell5+spells.spell6+spells.spell7+spells.spell8+spells.spell9]]` will show how many total spell slots the tokens have for example (D&D 5th Edition).
+* You can use math and combine attributes in the attribute fields; `[[spells.spell1+spells.spell2+spells.spell3+spells.spell4+spells.spell5+spells.spell6+spells.spell7+spells.spell8+spells.spell9]]` will show how many total spell slots the tokens have for example (D&D 5th Edition).
 
 # Additional Features
 
@@ -98,6 +98,10 @@ This feature is currently only available for:
 At the bottom of the chat card, Tokenbar averages the results of all the requested rolls and displays it as the `Group DC`.
 
 ### In-Line Journal Requests
+
+Requires [[Monk's Enhanced Journal]]. 
+
+You can embed requests into enhanced journals using the following syntax `@Request[perception dc:15 silent fastForward rollmode:selfroll]{flavor text}`.
 
 ### Multiple Choice Requests
 
