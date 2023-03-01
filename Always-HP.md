@@ -43,7 +43,7 @@ When the window is visible can be modified in the system setting. It can also be
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
 
-If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/always-hp]].
+If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/always-hp/issues]].
 
 # Support
 
