@@ -31,6 +31,7 @@
 | [[Open Item Pile\|ST-Open Item Pile]] | | | [[Item Piles\|https://foundryvtt.com/packages/item-piles]] |
 | [[Random NPC Dialog\|ST-Random NPC Dialog]] | | | |
 | [[Reset Scene\|ST-Reset Scene]] | | | |
+| [[Schrödinger's Mimic|ST-Schrodingers Mimic]]
 | [[Stop Right There\|ST-Stop Right There]] | | | |
 | [[Tiered Difficulty Check\|ST-Tiered Difficulty Check]] | | | |
 | [[Tooltip on Hover\|ST-Tooltip on Hover]] | | | |
