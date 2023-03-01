@@ -1,5 +1,9 @@
 # [[Monk's Enhanced Journals|https://foundryvtt.com/packages/monks-enhanced-journal]]
 
+# Installation
+
+Install the module via Foundry's Add-on Modules screen. Requires [[Library: Chat Commands|https://foundryvtt.com/packages/_chatcommands]] installed.
+
 ## Features
 
 This module adds a variety of journal related quality-of-life features as well as several new and specialized journal types.
