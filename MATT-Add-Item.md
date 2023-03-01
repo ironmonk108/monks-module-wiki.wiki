@@ -42,6 +42,8 @@ Use this to target the current tokens as the action's target.
 
 Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
 
+***
+
 ## Select Entity #2
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
@@ -77,9 +79,9 @@ Set to blank to use the item's original quantity. If the item is a type that has
 * Characters get a copy of all items
 * Characters get a single item
 * All items distributed amongst characters
-* Evently distributed, leftovers are passed on
+* Evenly distributed, leftovers are passed on
 
 ## Notes
 
 ## Page Last Updated
-MATT 10.10
+MATT 10.12
