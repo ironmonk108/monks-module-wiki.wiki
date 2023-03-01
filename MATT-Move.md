@@ -97,7 +97,7 @@ This field only appears if a tile is directly targeted or a Tag is being used. I
 * Random Within
 * Center
 * Relative to Entry
-  * If the token enters the teleporter tile in the upper left corner, it will teleport to the upper left corner of the destination tile.
+  * If the token enters the moving tile in the upper left corner, it will move to the upper left corner of the destination tile.
 
 ## Snap to Grid
 
