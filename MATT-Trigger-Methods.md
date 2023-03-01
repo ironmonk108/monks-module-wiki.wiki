@@ -42,7 +42,7 @@ The tile is triggered from a user double-clicking within the tile.
 
 The tile is triggered whenever a token is created within the tile.
 
-**Warning**: I personally recommend against having this trigger on any tile that creates tokens. See [[infinite loops|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash, you may be in trouble.
+**Warning**: I personally recommend against having this trigger on any tile that creates tokens. See [[infinite loops|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash and bloats your world with token data, you may be in trouble.
 
 **Warning**: This trigger method doesn't respect the game paused settings, and can be triggered regardless of whether its allowed.
 
