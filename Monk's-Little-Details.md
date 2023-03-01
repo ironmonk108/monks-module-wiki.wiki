@@ -120,7 +120,7 @@ Adds this button to the scene configuration window; when it runs, it will pick t
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
 
-If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/monks-little-details]].
+If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/monks-little-details/issues]].
 
 # Support
 
