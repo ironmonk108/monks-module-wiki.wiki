@@ -24,7 +24,7 @@ This also adds the [[Chat Timer|MATT-Chat Timer]] action to [[Monk's Active Tile
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
 
-If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/monks-chat-timer]].
+If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/monks-chat-timer/issues]].
 
 # Support
 
