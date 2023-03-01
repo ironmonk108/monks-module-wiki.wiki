@@ -34,7 +34,7 @@ The user needs to have ownership of any tokens being tracked using Vision.
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
 
-If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/monks-common-display]].
+If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/monks-common-display/issues]].
 
 # Support
 
