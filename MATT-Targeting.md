@@ -52,6 +52,12 @@ Available for many actions; this requires the [[Tagger|https://foundryvtt.com/pa
 
 Only used with [[Playlist|MATT-Playlist]]. It affects the currently playing playlist track.
 
+## Original Destination
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/8a4db4d356488f5f5413ff1a2fce78d36a72008b/MATT/MATT_Targeting/Original_Location.png]]
+
+Only used with [[Move|MATT-Move]] in conjunction with [[Stop Token Movement|MATT-Stop Token Movement]] to have the token continue to their original destination after their movement was stopped.
+
 ## Page Last Updated
 
-MATT 10.11
+MATT 10.12
