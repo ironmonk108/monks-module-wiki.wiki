@@ -4,6 +4,8 @@
 
 Either functions as loot or spawns a mimic; you won't know until it is used.
 
+
+
 ## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/5f026e574ab5542aa3fa0778e17691d8b0599c5d/MATT/Sample_Tiles/Schrodingers_Mimic/Schrodingers_Mimic.png]]
@@ -18,6 +20,8 @@ Either functions as loot or spawns a mimic; you won't know until it is used.
 * [[Position in the List|MATT-Position in the List]]
 * [[Random Number|MATT-Random Number]]
 * [[Show/Hide|MATT-Show/Hide]]
+
+The [[Chat Message|MATT-Chat Message]] needs to be replaced with your preferred method of handling loot.
 
 ## [[Tile Template|MATT-Tile Templates]]
 
