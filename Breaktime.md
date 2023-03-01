@@ -37,7 +37,7 @@ Adds the chat commands `/brb` and `/back` to step away and return to the game, r
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
 
-If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/breaktime]].
+If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/breaktime/issues]].
 
 # Support
 
