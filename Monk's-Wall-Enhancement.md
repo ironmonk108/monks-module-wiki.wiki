@@ -1,4 +1,7 @@
 # [[Monk's Wall Enhancement|https://foundryvtt.com/packages/monks-wall-enhancement]]
+
+A Foundry VTT module that provides various wall based enhancements.
+
 # Installation
 
 Install the module via Foundry's Add-on Modules screen.
