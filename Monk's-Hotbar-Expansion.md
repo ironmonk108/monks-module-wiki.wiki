@@ -16,7 +16,7 @@ The trashcan icon allows you to quickly clear an entire row of macros.
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
 
-If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/monks-wall-enhancement]].
+If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/hotbar-expansion/issues]].
 
 # Support
 
