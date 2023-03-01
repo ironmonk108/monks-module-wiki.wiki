@@ -21,7 +21,7 @@ Several sample tiles such as the lighthouse or clock use infinite loops; you nee
 ## Interrupting Infinite Loops
 
 * Deactivate the tile; either by right-clicking and doing it manually, or with another tile using the [[Activate/Deactivate|MATT Activate Deactivate]] action.
-* Another tile can use [[Stop Remaining Actions|MATT-Stop Remaining Actions]] targeting the looping tile; this may have some timing issues depending on where in the loop the stop is triggered.
+* Another tile can use [[Stop All Remaining Actions|MATT-Stop Remaining Actions]] targeting the looping tile; this may have some timing issues depending on where in the loop the stop is triggered.
 
 ## Page Last Updated
 
