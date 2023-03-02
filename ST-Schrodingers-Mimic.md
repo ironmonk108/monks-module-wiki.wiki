@@ -1,4 +1,4 @@
-[[https://github.com/ironmonk88/monks-module-wiki/blob/50feb47cebe2325d4b7faa2ef90afbf728c73bcf/MATT/Sample_Tiles/Schrodingers_Mimic/Schrodingers_Mimic_Example.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7ede43088ca9ba3286ec524dbcc8130068eb9b2f/MATT/Sample_Tiles/Schrodingers_Mimic/Schrodingers_Mimic_Example.gif]]
 
 # Schrödinger's Mimic
 
