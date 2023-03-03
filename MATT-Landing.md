@@ -42,7 +42,7 @@ For example, having ``_enter`` at the start of the tile with only an ``On enter`
 
 #### Trigger Method Landings
 
-In combination with the various [[triggers|MATT-Tile Triggers]], these can be used to have different sets of actions for different trigger methods.
+In combination with the various [[triggers|MATT-Trigger Methods]], these can be used to have different sets of actions for different trigger methods.
 
 * ``_enter``
 * ``_exit``
