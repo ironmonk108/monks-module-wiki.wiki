@@ -72,7 +72,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
   * If altering a drawing with text & special characters, use triple handlebars on each side like this; ``"{{{value.text.[0]}}}"``.
 * For arrays, enter them as ``= #,#,#,#,`` no spaces.
 * Accepts handlebar expressions.
-  * `{{variable.variablename}}` to use a stored [[variable|MATT-Variables]].
+  * `{{variable.variablename}}` to use a stored [[variable|MATT-Variable]].
 
 
 ## Notes
