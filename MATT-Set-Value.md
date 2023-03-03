@@ -26,8 +26,7 @@ The value of the variable to be stored.
 
 ### Handlebar Expressions
 
-This field accepts handlebar expressions.
-
+This field accepts handlebar expressions. You will need to include the source of the attribute in the handlebar expression; for example, setting a variable to be the triggering token's image would be {{token.texture.src}}, while setting the variable to be the tile's image would be {{tile.texture.src}}.
 
 
 ## Page Last Updated
