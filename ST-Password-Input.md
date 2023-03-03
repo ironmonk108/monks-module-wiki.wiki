@@ -14,7 +14,7 @@ This tile requires a dummy token on the scene to be used with several actions; t
 
 * [[Alter|MATT-Alter]]
   * Attribute: `name`
-    * Value: `= "YourPasswordHere"`
+    * Value: `= "{{value.password}}"`
 * [[Check Entity Count|MATT-Check Entity Count]]
 * [[Filter by Attributes|MATT-Filter by Attributes]]
   * Attribute: `name`
