@@ -81,6 +81,7 @@ This field only appears if a tile is directly targeted or a Tag is being used. I
 * Center
 * Relative to Entry
   * If the token enters the teleporter tile in the upper left corner, it will teleport to the upper left corner of the destination tile.
+  * This isn't perfect; depending on your tile size, grid size, and whether `Snap to Grid` is on, it may be off slightly.
 
 ## Snap to Grid
 
