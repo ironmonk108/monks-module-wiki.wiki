@@ -1,3 +1,5 @@
 # Variables
 
-The [[Set Variable|MATT-Set Variable]] action allows you to store information in the tile, such as attribute values from the triggering token, and then reference them later in the action list, or even apply them to the next token to trigger the tile.
+The [[Set Value|MATT-Set Value]] action allows you to store information in the tile, such as attribute values from the triggering token, and then reference them later in the action list, or even apply them to the next token to trigger the tile.
+
+The [[Alter|MATT-Alter]] action can set attributes to stored variables using the handlebar expression ``{{value.valuename}}``.
