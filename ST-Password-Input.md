@@ -15,6 +15,8 @@ This tile requires a dummy token on the scene to be used with several actions; t
 * [[Alter|MATT-Alter]]
 * [[Check Entity Count|MATT-Check Entity Count]]
 * [[Filter by Attributes|MATT-Filter by Attributes]]
+  * Attribute: `name`
+    * Value: `= "YourPasswordHere"`
 * [[Landing|MATT-Landing]]
 * [[Run All Batch Actions|MATT-Run All Batch Actions]]
 * [[Show Dialog|MATT-Show Dialog]]
