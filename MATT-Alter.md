@@ -68,11 +68,13 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 * You can use ``[[1d6]]`` to do a roll for a random value.
 * You can do complex formula in the value field.
   * You can reference other attributes of the same entity in the formula; you will need the full datapath for the referenced attribute.
+* For arrays, enter them as ``= #,#,#,#,`` no spaces.
+
+### Handlebar Expressions
+
 * Use `"{{value.text.[0]}}"` to use the result from a previous [[Roll Table|MATT-Roll Table]] action as the value.
   * If altering a drawing with text & special characters, use triple handlebars on each side like this; ``"{{{value.text.[0]}}}"``.
-* For arrays, enter them as ``= #,#,#,#,`` no spaces.
-* Accepts handlebar expressions.
-  * `{{variable.variablename}}` to use a stored [[variable|MATT-Variable]].
+* Use `{{variable.variablename}}` to use a stored [[variable|MATT-Variable]].
 
 
 ## Notes
