@@ -91,10 +91,6 @@ On the token HUD's show/hide button, this replaces core Foundry's cloaked figure
 
 Clicking the name of a scene in a compendium will open a preview window of that scene's artwork.
 
-## New Features
-
-Brand new features that don't modify existing Foundry functions or require combat.
-
 ### Find My Token
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9234745de69af8859b20d53fe8d33045a5516af8/Monks_Little_Details/Find_My_Token/Find_My_Token.png]]
