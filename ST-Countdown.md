@@ -2,7 +2,7 @@
 
 # Countdown
 
-Increments or decrements the text displayed in a [[drawing]]. Set the text to whatever starting number you want, and use `+` or `-` to increase it by your desired value when triggered.
+Increments or decrements the text displayed in a [[drawing|Drawings]]. Set the text to whatever starting number you want, and use `+` or `-` to increase it by your desired value when triggered.
 
 ## Setup Required
 
