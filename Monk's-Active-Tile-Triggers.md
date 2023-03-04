@@ -162,21 +162,21 @@ These all require their respective module to be installed and active in order to
 * [[Clear All Effects|MATT-Clear All Effects]]
 * [[Weather Effects|MATT-Weather Effects]]
 
-### [[Monk's Chat Timer]] Additions
+### [[Monk's Chat Timer|https://foundryvtt.com/packages/monks-chat-timer]] Additions
 
 * [[Chat Timer|MATT-Chat Timer]]
 
-### [[Monk's Enhanced Journal]]
+### [[Monk's Enhanced Journal|https://foundryvtt.com/packages/monks-enhanced-journal]]
 
 * [[Change Quest Status|MATT-Change Quest Status]]
 * [[Select Monsters From Encounter|MATT-Select Monsters From Encounter]]
 * [[Start Encounter|MATT-Start Encounter]]
 
-### [[Monk's Sound Enhancements]] Additions
+### [[Monk's Sound Enhancements|https://foundryvtt.com/packages/monks-sound-enhancements]] Additions
 
 * [[Play Actor Sound|MATT-Play Actor Sound]]
 
-### [[Monk's Token Bar]] Additions
+### [[Monk's Tokenbar|https://foundryvtt.com/packages/monks-tokenbar]] Additions
 
 * [[Assign XP|MATT-Assign XP]]
 * [[Change Movement Mode|MATT-Change Movement Mode]]
