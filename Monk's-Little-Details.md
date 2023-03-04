@@ -38,6 +38,21 @@ Changes the images displayed for filepickers & compendiums to contain the image 
 
 Changes scene compendiums to match the scene directory styling; the wider image will more closely match the scene preview from the directory.
 
+### Find My Token
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9234745de69af8859b20d53fe8d33045a5516af8/Monks_Little_Details/Find_My_Token/Find_My_Token.png]]
+
+Adds a button on the token tools side; clicking the button works slightly differently depending on the permission level of the user.
+
+* Gamemaster: Cycles the GM's currently selected token through all tokens on the scene.
+* Player: Selects their currently assigned token and pans the canvas to it. 
+
+### Gamemaster Teleport Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/8d2cad868d8660426fb55978df498fd6aa7d632b/Monks_Little_Details/GM_Teleport_Tokens/GM_Teleport_Tokens.gif]]
+
+Adds a hotkey (default `M`) so the Gamemaster can teleport tokens around the scene without revealing the fog of war between.
+
 ### Highlight Status Effects
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/cb8841c5badcaa81661457d05966dd1ce3573924/Monks_Little_Details/Highlight_Status_Effects/Highlight_Status_Effects.png]]
@@ -67,6 +82,12 @@ Right-clicking the actor directory will provide slightly different functionality
 * Gamemaster: Opens the last opened actor sheet.
 * Player: Opens the character sheet of their assigned actor.
 
+### Scene Palette
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/f03b0c1a4cb105b424c5d2ae75256462b3b1b59f/Monks_Little_Details/Scene_Palette/Scene_Palette_Example.gif]]
+
+Adds this button to the scene configuration window; when it runs, it will pick the top 5 most dominant colors of that scene and let you set the scene's background color to one of those; calculating the colors may take several seconds depending on the size of the scene.
+
 ### Sort Status Effects
 
 Allows you to sort status effects alphabetically in the token HUD in rows, columns, or leave in the default unsorted state.
@@ -90,27 +111,6 @@ On the token HUD's show/hide button, this replaces core Foundry's cloaked figure
 ### View Compendium Scene
 
 Clicking the name of a scene in a compendium will open a preview window of that scene's artwork.
-
-### Find My Token
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/9234745de69af8859b20d53fe8d33045a5516af8/Monks_Little_Details/Find_My_Token/Find_My_Token.png]]
-
-Adds a button on the token tools side; clicking the button works slightly differently depending on the permission level of the user.
-
-* Gamemaster: Cycles the GM's currently selected token through all tokens on the scene.
-* Player: Selects their currently assigned token and pans the canvas to it. 
-
-### Gamemaster Teleport Tokens
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/8d2cad868d8660426fb55978df498fd6aa7d632b/Monks_Little_Details/GM_Teleport_Tokens/GM_Teleport_Tokens.gif]]
-
-Adds a hotkey (default `M`) so the Gamemaster can teleport tokens around the scene without revealing the fog of war between.
-
-### Scene Palette
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/f03b0c1a4cb105b424c5d2ae75256462b3b1b59f/Monks_Little_Details/Scene_Palette/Scene_Palette_Example.gif]]
-
-Adds this button to the scene configuration window; when it runs, it will pick the top 5 most dominant colors of that scene and let you set the scene's background color to one of those; calculating the colors may take several seconds depending on the size of the scene.
 
 # Bug Reporting
 
