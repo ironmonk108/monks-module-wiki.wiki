@@ -25,7 +25,7 @@ Displays a message when the timer is done.
 
 ## Notes
 
-* Requires [[Monk's Chat Timer]] to be installed and active.
+* Requires [[Monk's Chat Timer]] & [[Library: Chat Commands|https://foundryvtt.com/packages/_chatcommands]] to be installed and active.
 
 ## Page Last Updated
 MATT 10.12
