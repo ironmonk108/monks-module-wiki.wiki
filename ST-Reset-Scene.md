@@ -12,11 +12,11 @@ A button intended for the GM that will reset the scene back to its default state
 
 ## Setup Required
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/c888029726a48e1aaba7e738aae5c8ce39852852/MATT/Sample_Tiles/Reset_Scene/Reset_Scene.png]]
+
 ### Setup Tab
 
 * Controlled by `GM Only`
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/c888029726a48e1aaba7e738aae5c8ce39852852/MATT/Sample_Tiles/Reset_Scene/Reset_Scene.png]]
 
 ### Actions
 
