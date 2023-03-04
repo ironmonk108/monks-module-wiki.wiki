@@ -20,6 +20,10 @@ Allows ``/timer`` to be used as a chat command; this will produce a countdown ti
 
 This also adds the [[Chat Timer|MATT-Chat Timer]] action to [[Monk's Active Tile Triggers]].
 
+### Popout
+
+The chat timer can now be popped out of the chat window by right-clicking to make tracking timers easier.
+
 # Bug Reporting
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
