@@ -10,10 +10,6 @@ Install the module via Foundry's Add-on Modules screen.
 
 This module contains a great many features; all of them can toggled or modified in the module settings.
 
-## System Changes & Options
-
-These all modify core Foundry features or UI.
-
 ### Add DnD Statuses
 
 This features adds more conditions commonly used in D&D 5th Edition to the status effects.
