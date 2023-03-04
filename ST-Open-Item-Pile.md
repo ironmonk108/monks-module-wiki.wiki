@@ -1,6 +1,6 @@
 # Open Item Pile
 
-Opens the [[Item Pile\|https://foundryvtt.com/packages/item-piles]] actor sheet specified in the macro.
+Opens the [[Item Pile\|https://foundryvtt.com/packages/item-piles]] actor sheet specified in the macro; naturally this requires [[Item Pile\|https://foundryvtt.com/packages/item-piles]].
 
 ## Setup Required
 
