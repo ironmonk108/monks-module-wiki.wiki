@@ -12,7 +12,7 @@ Increments or decrements the text displayed in a [[drawing|Drawings]]. Set the t
 
 * [[Alter|MATT-Alter]]
   * Attribute: `text`
-  * Value: `+` or `-` a number.
+    * Value: `+` or `-` a number.
 
 
 ## [[Tile Template|MATT-Tile Templates]]
