@@ -1,4 +1,4 @@
-[[https://github.com/ironmonk88/monks-module-wiki/blob/af1aba71240878fa530089116d2f1f7d4ed5ca22/MATT/Sample_Tiles/Countdown/Countdown_Example.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/58147b165755ed1ea9713762c29f51c9d9cc3c2b/MATT/Sample_Tiles/Clock/Clock_Example.gif]]
 
 # Clock
 
@@ -8,7 +8,7 @@ This requires two other tiles with your hand images to be targeted; they are tag
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/af1aba71240878fa530089116d2f1f7d4ed5ca22/MATT/Sample_Tiles/Countdown/Countdown.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/58147b165755ed1ea9713762c29f51c9d9cc3c2b/MATT/Sample_Tiles/Clock/Clock.png]]
 
 ### Actions
 
