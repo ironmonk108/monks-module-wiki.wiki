@@ -8,7 +8,7 @@ Install the module via Foundry's Add-on Modules screen.
 
 # Usage & Features
 
-This module contains a great many features; all them can toggled or modified in the module settings.
+This module contains a great many features; all of them can toggled or modified in the module settings.
 
 ## System Changes & Options
 
