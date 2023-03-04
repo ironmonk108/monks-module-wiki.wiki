@@ -29,3 +29,4 @@ Displays a message when the timer is done.
 
 ## Page Last Updated
 MATT 10.12
+Chat Timer 10.1
