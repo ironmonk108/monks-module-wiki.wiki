@@ -8,6 +8,7 @@ A button intended for the GM that will reset the scene back to its default state
 * Add the Tag `Reset_Show` on tiles you want visible as part of the reset.
 * `Reset_Trigger` is intended to be used with tile prefabs that are numbered using Tagger's Wildcard system and add or remove various numbered Tags that would be impractical to add to the global reset button.
 * `Reset_Image` at least for my scenes, I have tiles set up so that their default image is always image #1. 
+* You can add other actions to these, like [[Hurt/Heal|MATT-Hurt/Heal]] to automatically heal all tokens; this is just an example setup.
 
 ## Setup Required
 
@@ -16,6 +17,7 @@ A button intended for the GM that will reset the scene back to its default state
 ### Actions
 
 * [[Activate/Deactivate|MATT-Activate/Deactivate]]
+* [[Landing|MATT-Landing]]
 * [[Reset Tile Trigger History|MATT-Reset Tile Trigger History]]
 * [[Run All Batch Actions|MATT-Run All Batch Actions]]
 * [[Send Notification|MATT-Send Notification]]
