@@ -12,7 +12,7 @@ Install the module via Foundry's Add-on Modules screen.
 
 Displays a marker underneath a token when it is currently their turn in the combat tracker.
 
-The images used, animation type, and animation speed all can be modified in the module settings.
+The images used, animation type, and animation speed all can be modified in the module settings; settings can also be customized for individual tokens on the token configuration window.
 
 # Bug Reporting
 
