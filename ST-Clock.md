@@ -4,7 +4,7 @@
 
 A "mostly accurate" clock that will track tile trigger history via the tokens the hands are attached to; I chose this method instead of just a simple loop so that it stays consistent & doesn't go off-course across server restarts. While tile history usually isn't tracked during a [[Trigger Tile|MATT-Trigger Tile]], it can be tricked if there's a token involved in the loop.
 
-This requires two other tiles with your hand images to be targeted; they are tagged `Small_Hand` and `Large_Hand` in the setup below.
+This requires two other tiles with your hand images to be targeted; they are Tagged `Small_Hand` and `Large_Hand` in the setup below.
 
 ## Setup Required
 
