@@ -34,6 +34,12 @@ Changes the images displayed for filepickers & compendiums to contain the image 
 
 Changes scene compendiums to match the scene directory styling; the wider image will more closely match the scene preview from the directory.
 
+### File Browser Favorites
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/95e56310b0428c9cd5f68af9df68b54ed51aa7ae/Monks_Little_Details/File_Browser_Favorites/File_Browser_Favorites.png]]
+
+Adds a dropdown in the file browser to select your commonly used folders; you can also favorite these folders to always have quick access to them.
+
 ### Find My Token
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9234745de69af8859b20d53fe8d33045a5516af8/Monks_Little_Details/Find_My_Token/Find_My_Token.png]]
