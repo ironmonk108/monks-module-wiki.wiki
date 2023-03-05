@@ -124,5 +124,6 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 ## Page Last Updated
-MATT 10.12
-PF2 4.8.3
+
+* MATT 10.12
+* PF2 4.8.3
