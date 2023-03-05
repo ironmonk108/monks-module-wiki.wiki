@@ -2,7 +2,7 @@
 
 # Phase Selector 
 
-A button for the GM, it prompts them to select a phase; each landing needs actions & targets setup appropriately for each phase.
+A button for the GM, it prompts them to select a phase; each landing needs actions & targets setup appropriately for whatever you want to happen during each phase.
 
 ## Setup Required
 
@@ -240,4 +240,4 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 ## Page Last Updated
-MATT 10.11
+MATT 10.12
