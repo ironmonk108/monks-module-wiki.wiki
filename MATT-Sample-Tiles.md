@@ -53,7 +53,7 @@ Only including commonly asked for filters here.
 | [[Elevation Filter\|ST-Elevation Filter]] | | | |
 | [[Language Filter\|ST-Language Filter]] | | | |
 | [[Name Filter\|ST-Name Filter]] | | | |
-| [[Passive Skill Filter\|ST-Passive Skill Filter]] | | | |
+| [[Passive Skill Filter\|ST-Passive Skill Filter]] | D&D 5E | | |
 | [[Size Based Filter\|ST-Size Based Filter]] | D&D 5E | | |
 | [[Tag Filter\|ST-Tag Filter]] | | | | 
 
