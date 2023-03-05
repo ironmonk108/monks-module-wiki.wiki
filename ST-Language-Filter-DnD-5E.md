@@ -121,5 +121,5 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 ## Page Last Updated
-MATT 10.12
-D&D 5th Edition 2.1.5
+* MATT 10.12
+* D&D 5th Edition 2.1.5
