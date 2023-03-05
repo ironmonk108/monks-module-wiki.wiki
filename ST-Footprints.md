@@ -10,6 +10,11 @@ Shows footprints in the direction of movement when triggered. You'll have slight
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/cda3d6f5442a3f0fd06fa173068b3abf137a635d/MATT/Sample_Tiles/Footprints/Footprints.png]]
 
+
+### Setup Tab
+
+* When: Either `Enter` or `Exit`
+
 ### Actions
 
 * [[Activate/Deactivate|MATT-Activate/Deactivate]]
