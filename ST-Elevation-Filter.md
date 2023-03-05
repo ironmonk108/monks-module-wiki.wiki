@@ -1,6 +1,6 @@
 # Elevation Filter
 
-Filters the triggering token; the example below will only continue if the triggering token's elevation is in the range of 10-19.
+Filters the triggering token; the example below will only continue if the triggering token's elevation is in the range of 11-18.
 
 ## Setup Required
 
