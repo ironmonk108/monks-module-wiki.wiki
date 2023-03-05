@@ -23,6 +23,7 @@
 | [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]] | | | |
 | [[Countdown\|ST-Countdown]] | | | |
 | [[Elevation Toggle\|ST-Elevation Toggle]] | | | |
+| [[Footrints\|ST-Footprints]] | | | |
 | [[Lighthouse\|ST-Lighthouse]] | | | |
 | [[Light Switch\|ST-Light Switch]] | | | |
 | [[Password Input\|ST-Password Input]] | | | |
