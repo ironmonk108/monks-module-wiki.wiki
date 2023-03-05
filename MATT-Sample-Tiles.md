@@ -51,7 +51,7 @@ Only including commonly asked for filters here.
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[Elevation Filter\|ST-Elevation Filter]] | | | |
-| [[Language Filter\|ST-Language Filter]] | | | |
+| [[Language Filter, D&D 5E\|ST-Language-Filter-DnD-5E]] | D&D 5E | | |
 | [[Name Filter\|ST-Name Filter]] | | | |
 | [[Passive Skill Filter\|ST-Passive Skill Filter]] | D&D 5E | | |
 | [[Size Based Filter\|ST-Size Based Filter]] | D&D 5E | | |
