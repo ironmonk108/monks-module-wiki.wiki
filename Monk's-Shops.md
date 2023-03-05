@@ -8,7 +8,7 @@ Install the module via Foundry's Add-on Modules screen. Requires [[Monk's Enhanc
 
 # Usage & Current Features
 
-This module is to provide some pregenerated shops for D&D 5E that work with [[Monk's Enhanced Journal]]; as well as adding some roll tables for common items. So you can create your own shop quickly.
+This module is to provide some pregenerated shops for D&D 5E that work with [[Monk's Enhanced Journal]]; as well as adding some roll tables for common items so that you can create your own shop quickly.
 
 Both shops and tables are located within the Monk's Shops compendiums in Foundry.
 
