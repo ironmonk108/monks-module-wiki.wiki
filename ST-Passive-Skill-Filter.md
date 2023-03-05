@@ -4,7 +4,7 @@ Filters the triggering token based on a passive skill; the example below will on
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/1d39908cb33f5ddc4cee9dfb1bbff33d0b0c5fc2/MATT/Sample_Tiles/Elevation_Filter/Elevation_Filter.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/748ae4b1313130adac626b8348a1be26ba309896/MATT/Sample_Tiles/Passive_Skill_Filter/Passive_Skill_Filter.png]]
 
 ### Actions
 
