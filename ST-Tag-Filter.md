@@ -1,4 +1,4 @@
-# Elevation Filter
+# Tag Filter
 
 Filters the triggering token based on whether they have a specific Tag on them; the example below will only continue if the triggering token has a Tag on it named `Test Tag`.
 
