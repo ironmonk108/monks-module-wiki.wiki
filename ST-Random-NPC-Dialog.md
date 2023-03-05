@@ -2,7 +2,7 @@
 
 # Random NPC Dialog
 
-The selected actor speaks a line of dialog at random from the Roll Table references; the table needs text entries with your desired dialog.
+The selected actor speaks a line of dialog at random from the Roll Table results; the table needs text entries with your desired dialog.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/17e17683442639142f60611ae7db7ad7b35193ee/MATT/Sample_Tiles/Random_NPC_Dialog/Random_NPC_Dialog_Table.png]]
 
