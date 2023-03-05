@@ -10,6 +10,7 @@ Filters the triggering token based on whether their name matches; the example be
 * [[Check Entity Count|MATT-Check Entity Count]]
 * [[Filter by Attributes|MATT-Filter by Attributes]]
   * Attribute: `name`
+    * Value: `= "Name Here"`
 
 ## [[Tile Template|MATT-Tile Templates]]
 
