@@ -31,7 +31,7 @@ The following types of journals have a relationships tab and can display them.
 * [[Quest|MEJ-Quest]]
 * [[Person|MEJ-Person]]
 * [[Place|MEJ-Place]]
-* [[Place of Interest|MEJ-Place of Interest]]
+* [[Point of Interest|MEJ-Point of Interest]]
 * [[Shop|MEJ-Shop]]
 
 ## Can Be Added To
