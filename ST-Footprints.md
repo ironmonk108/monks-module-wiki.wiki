@@ -4,6 +4,8 @@
 
 Shows footprints in the direction of movement when triggered. You'll have slightly different results depending on whether you use an `enter` or an `exit` trigger.
 
+The version here assumes your footprint assets are pointing upwards.
+
 **Warning**: Tiling a scene with these can heavily affect performance.
 
 ## Setup Required
