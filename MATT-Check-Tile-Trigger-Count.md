@@ -11,7 +11,7 @@ A more advanced version of the `Min. Required to Trigger` field; it allows actio
 
 ## Unique Token Triggers
 
-Check this to have it how many times it was triggered by unique tokens instead of all triggers.
+Check this to have it count how many times it was triggered by unique tokens instead of all triggers.
 
 ## If No Success Go To
 
