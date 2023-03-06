@@ -67,4 +67,4 @@ These all have one of the various combat triggers, and are only intended to be u
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[Death Save Script\|ST-Death Save Script]] | D&D 5E | | |
 | [[Encounter Logger\|ST-Encounter Logger]] | | | |
-| [[Lair Action\ST-Lair Action]] | | | |
+| [[Lair Action\|ST-Lair Action]] | | | |
