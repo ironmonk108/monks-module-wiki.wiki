@@ -59,3 +59,12 @@ Only including commonly asked for filters here.
 | [[Passive Skill Filter\|ST-Passive Skill Filter]] | D&D 5E | | |
 | [[Tag Filter\|ST-Tag Filter]] | | | [[Tagger\|https://foundryvtt.com/packages/tagger]] | 
 
+## Combat Scripts
+
+These all have one of the various combat triggers, and are only intended to be used during combat.
+
+| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | 
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[Death Save Script\|ST-Death Save Script]] | D&D 5E | | |
+| [[Encounter Logger\|ST-Encounter Logger]] | | | |
+| [[Lair Action\ST-Lair Action]] | | | |
