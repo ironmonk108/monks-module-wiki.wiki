@@ -57,5 +57,5 @@ Only including commonly asked for filters here.
 | [[Language Filter, PF 2E\|ST-Language-Filter-PF-2E]] | PF 2E | | |
 | [[Name Filter\|ST-Name Filter]] | | | |
 | [[Passive Skill Filter\|ST-Passive Skill Filter]] | D&D 5E | | |
-| [[Tag Filter\|ST-Tag Filter]] | | | | 
+| [[Tag Filter\|ST-Tag Filter]] | | | [[Tagger|https://foundryvtt.com/packages/tagger]] | 
 
