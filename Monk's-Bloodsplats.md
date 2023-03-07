@@ -14,7 +14,7 @@ When an NPC is killed, replaces the skull with a bloodsplat and an optional toke
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/8ac1e1cee4ae0e0c8100be193c3a26d9204b6203/Monks_Bloodsplats/Bloodsplats_Comparison.png]]
 
-The GM will always be able to see the token through the bloodsplat, and by default the player will only see the bloodsplat, but this is configurable in the settings if you'd rather the players see the token as well.
+The GM will always be able to see the token through the bloodsplat, and by default the player will only see the bloodsplat, but this is configurable in the settings if you'd rather the players see the token as well. Hiding the token is not using Foundry's show/hide system and is visual only; the token is still able to be clicked and targeted by players.
 
 Bloodsplat color can adjusted globally in the module settings, and individually on the token configuration window. Use ``transparent`` to hide the bloodsplat on a specific token.
 
