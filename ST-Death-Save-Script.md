@@ -4,10 +4,11 @@ At the start a token's combat turn, prompts them for a death saving throw if the
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/fc9869d123c5a105c04fdb4376581b2b02da81fd/MATT/Sample_Tiles/Death_Save_Script/Death_Save_Script.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/709a8b07ee82ec271309d2df7a0fb811641cd2f1/MATT/Sample_Tiles/Death_Save_Script/Death_Save_Script.png]]
 
 ### Setup Tab
 
+* Restricted Tokens: `Only Player Tokens`
 * When: `Combat Turn Start`
 
 ### Actions
