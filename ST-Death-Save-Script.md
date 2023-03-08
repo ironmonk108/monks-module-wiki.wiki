@@ -1,0 +1,145 @@
+# Death Save Script
+
+At the start a token's combat turn, prompts them for a death saving throw if they're at 0 hit points.
+
+## Setup Required
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/fc9869d123c5a105c04fdb4376581b2b02da81fd/MATT/Sample_Tiles/Death_Save_Script/Death_Save_Script.png]]
+
+### Setup Tab
+
+* When: `Combat Turn Start`
+
+### Actions
+
+* [[Check Entity Count|MATT-Check Entity Count]]
+* [[Filter by Attributes|MATT-Filter by Attributes]]
+  * Attribute: `attributes.hp.value`
+    * Value: `= 0`
+* [[Request Roll|MATT-Request Roll]]
+
+## [[Tile Template|MATT-Tile Templates]]
+
+<div>
+
+<details><summary>Click here to view Tile Template JSON Data</summary>
+
+Copy & paste this into Notepad and save it as a `.JSON` file. Then import it using MATT's [[Tile Templates|MATT-Tile Templates]].
+
+<p>
+
+```
+{
+  "texture": {
+    "src": null,
+    "scaleX": 1,
+    "scaleY": 1,
+    "tint": null,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 0
+  },
+  "x": 1500,
+  "y": 3300,
+  "z": 100,
+  "width": 100,
+  "height": 100,
+  "rotation": 0,
+  "alpha": 1,
+  "flags": {
+    "tagger": {
+      "tags": ""
+    },
+    "monks-active-tiles": {
+      "active": true,
+      "record": false,
+      "restriction": "all",
+      "controlled": "all",
+      "trigger": [
+        "",
+        "turn"
+      ],
+      "allowpaused": false,
+      "usealpha": false,
+      "pointer": false,
+      "pertoken": false,
+      "minrequired": 0,
+      "chance": 100,
+      "fileindex": 0,
+      "actions": [
+        {
+          "action": "attribute",
+          "data": {
+            "entity": {
+              "id": "token",
+              "name": "Triggering Token"
+            },
+            "collection": "tokens",
+            "attribute": "attributes.hp.value",
+            "value": "= 0"
+          },
+          "id": "mPGydceSszQ2YIQe"
+        },
+        {
+          "action": "exists",
+          "data": {
+            "entity": "",
+            "collection": "tokens",
+            "count": "> 0",
+            "none": ""
+          },
+          "id": "vfqSoBPgpnYcrG6Q"
+        },
+        {
+          "action": "monks-tokenbar.requestroll",
+          "data": {
+            "entity": "",
+            "request": "misc:death",
+            "dc": null,
+            "flavor": "",
+            "rollmode": "roll",
+            "silent": false,
+            "fastforward": false,
+            "usetokens": "all",
+            "continue": "always"
+          },
+          "id": "DbCERIxeuLn0BzRD"
+        }
+      ],
+      "files": []
+    },
+    "exportSource": {
+      "world": "matt-test",
+      "system": "dnd5e",
+      "coreVersion": "10.291",
+      "systemVersion": "2.1.5"
+    }
+  },
+  "overhead": false,
+  "roof": false,
+  "occlusion": {
+    "mode": 1,
+    "alpha": 0,
+    "radius": null
+  },
+  "video": {
+    "loop": true,
+    "autoplay": true,
+    "volume": 0
+  },
+  "hidden": false,
+  "locked": false,
+  "id": "x8rAwTLbjGrmD84M",
+  "name": "Death_Save_Script",
+  "visible": true,
+  "img": null,
+  "thumbnail": "modules/monks-active-tiles/img/cube.svg"
+}
+```
+
+</p>
+</details>
+</div>
+
+## Page Last Updated
+MATT 10.12
