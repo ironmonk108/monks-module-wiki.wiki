@@ -2,7 +2,7 @@
 
 * Many tiles are just starting examples; some don't do anything on their own and need their own actions set up in them at various points, especially the `Filters` section of tiles.
 * If a tile screenshot includes a [[landing|MATT-Landing]] with a large black box in it, that means the ``Stop When Reached in Code`` box on that landing is checked.
-* Any [[Tile Templates|MATT-Tile Templates]] used will need their targets fixed if they aren't [[Use Tagger|MATT-Use Tagger]].
+* Any [[Tile Templates|MATT-Tile Templates]] used will need any direct targets fixed.
 
 # Column Information
 
@@ -57,7 +57,7 @@ Only including commonly asked for filters here.
 | [[Language Filter, PF 2E\|ST-Language-Filter-PF-2E]] | PF 2E | | |
 | [[Name Filter\|ST-Name Filter]] | | | |
 | [[Passive Skill Filter\|ST-Passive Skill Filter]] | D&D 5E | | |
-| [[Tag Filter\|ST-Tag Filter]] | | | [[Tagger\|https://foundryvtt.com/packages/tagger]] | 
+| [[Tag Filter\|ST-Tag Filter]] | | | | 
 
 ## Combat Scripts
 
