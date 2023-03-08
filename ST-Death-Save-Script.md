@@ -40,8 +40,6 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "offsetY": 0,
     "rotation": 0
   },
-  "x": 1500,
-  "y": 3300,
   "z": 100,
   "width": 100,
   "height": 100,
@@ -54,7 +52,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "monks-active-tiles": {
       "active": true,
       "record": false,
-      "restriction": "all",
+      "restriction": "player",
       "controlled": "all",
       "trigger": [
         "",
@@ -130,7 +128,9 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   },
   "hidden": false,
   "locked": false,
-  "id": "x8rAwTLbjGrmD84M",
+  "x": 1600,
+  "y": 2500,
+  "id": "l2aLrYsTPE7HFXlg",
   "name": "Death_Save_Script",
   "visible": true,
   "img": null,
