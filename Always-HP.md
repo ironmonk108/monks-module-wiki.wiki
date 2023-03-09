@@ -8,7 +8,7 @@ Install the module via Foundry's Add-on Modules screen.
 
 # Usage & Features
 
-This module adds the Always HP window, to make adjusting HP more convenient.
+This module adds the Always HP window, to make adjusting HP more convenient. The header can be double-clicked to minimize the display.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d0f15ea35516f293981e6e24ff3e66333d80cf9c/Always_HP/Always_HP_Window.png]]
 
