@@ -36,8 +36,6 @@ Use this to select all player tokens on the scene as the action's target.
 
 Use this to target the current tokens as the action's target.
 
-***
-
 ## Select Actor
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
