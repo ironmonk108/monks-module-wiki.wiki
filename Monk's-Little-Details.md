@@ -26,6 +26,14 @@ This features adds names to the statuses so you don't need to remember what stat
 
 This allows you to select a compendium and update actor and token art, along with actor sounds from [[Monk's Sound Enhancements]].
 
+The three folders will be searched one in order; for example, if you would prefer to use topdown tokens;
+
+* Folder 1 targets a folder with topdown token art.
+* Folder 2 targets a folder with framed token art.
+* Folder 3 targets a folder with unframed avatar art.
+
+It will search folder 1 for any matching art, then search folder 2 for any matching art that is still missing, then do the same for folder 3.
+
 ### Core CSS Changes
 
 #### Image Changes
@@ -39,14 +47,6 @@ Changes the images displayed for filepickers & compendiums to contain the image 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/599d62ab9fef74b43d1eebd2e36e1563ca9521d0/Monks_Little_Details/Core_CSS_Changes/Core_CSS_Changes__Scenes_Compendium.png]]
 
 Changes scene compendiums to match the scene directory styling; the wider image will more closely match the scene preview from the directory.
-
-The three folders will be searched one in order; for example, if you would prefer to use topdown tokens;
-
-* Folder 1 targets a folder with topdown token art.
-* Folder 2 targets a folder with framed token art.
-* Folder 3 targets a folder with unframed avatar art.
-
-It will search folder 1 for any matching art, then search folder 2 for any matching art that is still missing, then do the same for folder 3.
 
 ### File Browser Favorites
 
