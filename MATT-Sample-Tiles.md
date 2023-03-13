@@ -30,7 +30,6 @@
 | [[Light Switch\|ST-Light Switch]] | | | |
 | [[Password Input\|ST-Password Input]] | | | |
 | [[Phase Selector\|ST-Phase Selector]] | | | |
-| [[Pressure Plate\|ST-Pressure Plate]] | | | |
 | [[Open Item Pile\|ST-Open Item Pile]] | | | [[Item Piles\|https://foundryvtt.com/packages/item-piles]] |
 | [[Random NPC Dialog\|ST-Random NPC Dialog]] | | | |
 | [[Reset Scene\|ST-Reset Scene]] | | | |
@@ -70,3 +69,9 @@ These all have one of the various combat triggers, and are only intended to be u
 | [[Death Save Script\|ST-Death Save Script]] | D&D 5E | | |
 | [[Encounter Logger\|ST-Encounter Logger]] | | | |
 | [[Lair Action\|ST-Lair Action]] | | | |
+
+## Pressure Plates & Puzzle Buttons
+
+| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | 
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[Pressure Plate\|ST-Pressure Plate]] | | | |
