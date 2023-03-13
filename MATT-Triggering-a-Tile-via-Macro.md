@@ -34,5 +34,14 @@ tile.document.trigger({options: { landing: "test2"}});
 Tagger.getByTag("Test Tag")[0].trigger({});
 ```
 
+## Tagger Trigger, Requires Token
+
+This one passes the selected token to the tile.
+
+```js
+// Replace Test Tag with the Tag you're using.
+Tagger.getByTag("Test Tag")[0].trigger({tokens:[canvas.tokens.controlled[0].document], method: 'trigger'})
+```
+
 # Page Last Updated
 * MATT 10.12
