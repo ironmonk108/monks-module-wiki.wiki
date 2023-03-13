@@ -28,7 +28,7 @@ Leave this blank to not change this status.
 
 * Open
 * Closed
-* Locked
+* Locked (This includes closing the door; Foundry doesn't have open & locked as a door state)
 * Toggle
 
 ## Type
