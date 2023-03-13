@@ -4,6 +4,13 @@
 
 ```js
 // Replace the tile ID with the ID of the tile to be triggered.
+canvas.tiles.get("tile ID").document.trigger({});
+```
+
+## ID Trigger, Requires Token
+
+```js
+// Replace the tile ID with the ID of the tile to be triggered.
 // Requires a token to be selected when activated.
 canvas.tiles.get("tile ID").document.trigger({token:[canvas.tokens.controlled[0].document], method: 'Trigger'})
 ```
@@ -21,7 +28,7 @@ tile.document.trigger({options: { landing: "test2"}});
 ```js
 // Macro by unknown
 // Replace Test Tag with the Tag you're using.
-Tagger.getByTag("Test ")[0].trigger({});
+Tagger.getByTag("Test Tag")[0].trigger({});
 ```
 
 # Page Last Updated
