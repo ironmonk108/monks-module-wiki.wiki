@@ -4,7 +4,7 @@ When combat ends, if a group of tokens has been reduced to 0 hitpoints, this wil
 
 ## Setup Required
 
-[[[MATT/Sample_Tiles/Encounter_Log/Encounter_Log.png](https://github.com/ironmonk88/monks-module-wiki/blob/ee8713748da5f267f3afdd4e10d2785f3e7bc9b0/MATT/Sample_Tiles/Encounter_Log/Encounter_Log.png)]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/ee8713748da5f267f3afdd4e10d2785f3e7bc9b0/MATT/Sample_Tiles/Encounter_Log/Encounter_Log.png]]
 
 ### Setup Tab
 
@@ -15,7 +15,7 @@ When combat ends, if a group of tokens has been reduced to 0 hitpoints, this wil
 * [[Check Entity Count|MATT-Check Entity Count]]
 * [[Filter by Attributes|MATT-Filter by Attributes]]
   * Attribute: `attributes.hp.value`
-    * Value: `= 0`
+    * Value: `> 0`
 * [[Write to Journal|MATT-Write to Journal]]
 
 ## [[Tile Template|MATT-Tile Templates]]
