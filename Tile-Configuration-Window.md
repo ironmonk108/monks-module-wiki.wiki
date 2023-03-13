@@ -135,7 +135,7 @@ The currently shown image. This will replace the tile's default image filepath w
 ### Add Image
 
 Clicking this will bring up the file browser; you can select any image found within your Foundry data.
-* This accepts [Wildcard](https://foundryvtt.com/article/tokens/) filepaths. Just replace the file name with * ; make sure you leave the file extension on at the end.
+* This accepts [Wildcard](https://foundryvtt.com/article/tokens/) filepaths. Just replace the file name with `*` ; make sure you leave the file extension on at the end.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/47af28903fd873faadcc4b6e11a32eb4995593f9/MATT/Tile_Configuration_Window/Wildcard_Setup.png]]
 
