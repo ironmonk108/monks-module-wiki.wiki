@@ -142,7 +142,7 @@ These all require their respective module to be installed and active in order to
 
 ### ~~[[Kandashi's Fluid Canvas|https://foundryvtt.com/packages/kandashis-fluid-canvas]]~~ This module has not been updated for Foundry V10.
 
-* ~~[[Execute Effect|MATT-Execute Effect]]~~
+* ~~[[Execute Effect|MATT-Execute Effect]]~~ <sup>This link isn't being added until the module is updated.</sup>
 
 ### [[Tagger|https://foundryvtt.com/packages/tagger]] Additions
 
