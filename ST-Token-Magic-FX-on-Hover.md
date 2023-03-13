@@ -4,10 +4,20 @@
 
 Applies a [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] to the tile when hovered over; this requires [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] installed and active.
 
+### Hover In Macro
+
 For the hoverin macro, I'm not including all of the TMFX macros; it requires modifying a Token Magic macro by replacing the final line with the following line:
 
 ```js
 await TokenMagic.addUpdateFilters(arguments[0].tile, params);
+```
+
+### Hover Out Macro
+
+```js
+// Based on the original macro by Token Magic FX; modified by Ove.
+
+await TokenMagic.deleteFilters(arguments[0].tile);
 ```
 
 ## Setup Required
@@ -22,21 +32,6 @@ await TokenMagic.addUpdateFilters(arguments[0].tile, params);
 
 * [[Landing|MATT-Landing]]
 * [[Run Macro|MATT-Run Macro]]
-
-<div>
-
-<details><summary>Click here to view the Hoverout Macro</summary>
-<p>
-
-```js
-// Based on the original macro by Token Magic FX; modified by Ove.
-
-await TokenMagic.deleteFilters(arguments[0].tile);
-```
-
-</p>
-</details>
-</div>
 
 ## [[Tile Template|MATT-Tile Templates]]
 
