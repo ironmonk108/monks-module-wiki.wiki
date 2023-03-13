@@ -23,7 +23,7 @@ let tile = canvas.tiles.get("tile ID);
 tile.document.trigger({options: { landing: "test2"}});
 ```
 
-## Trigger Tile via Tag
+## Tagger Trigger
 
 ```js
 // Macro by unknown
