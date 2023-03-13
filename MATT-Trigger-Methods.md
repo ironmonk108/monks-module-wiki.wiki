@@ -82,12 +82,13 @@ Runs the tile actions when the scene is loaded.
 
 ## Manually Activate
 
-This can be triggered in several ways.
+This can be triggered in several ways. Technically it just means the tile won't be triggered by any other methods; it doesn't need to have this trigger on it to be triggered by one of the following:
 
 * By right-clicking the tile and clicking the button that looks like a power button.
 * Via another tile's [[Trigger Tile|MATT-Trigger Tile]] action.
 * Via a [[door trigger|MATT-Triggering a Tile via Door]].
 * Via a [[journal trigger|MATT-Triggering a Tile via Journal]].
+* Via a [[macro trigger|MATT-Triggering a Tile via Macro]].
 
 ## Door Trigger 
 
