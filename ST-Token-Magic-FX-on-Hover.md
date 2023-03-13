@@ -6,7 +6,9 @@ Applies a [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] to the 
 
 For the hoverin macro, I'm not including all of the TMFX macros; it requires modifying a Token Magic macro by replacing the final line with the following line:
 
-```await TokenMagic.addUpdateFilters(arguments[0].tile, params);```
+```js
+await TokenMagic.addUpdateFilters(arguments[0].tile, params);
+```
 
 ## Setup Required
 
@@ -26,7 +28,7 @@ For the hoverin macro, I'm not including all of the TMFX macros; it requires mod
 <details><summary>Click here to view the Hoverout Macro</summary>
 <p>
 
-```
+```js
 // Based on the original macro by Token Magic FX; modified by Ove.
 
 await TokenMagic.deleteFilters(arguments[0].tile);
