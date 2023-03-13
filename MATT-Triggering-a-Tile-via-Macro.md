@@ -9,6 +9,8 @@ canvas.tiles.get("tile ID").document.trigger({});
 
 ## ID Trigger, Requires Token
 
+This one passes the selected token to the tile.
+
 ```js
 // Replace the tile ID with the ID of the tile to be triggered.
 // Requires a token to be selected when activated.
@@ -16,6 +18,8 @@ canvas.tiles.get("tile ID").document.trigger({tokens:[canvas.tokens.controlled[0
 ```
 
 ## ID Trigger at Specific Landing
+
+Triggers the tile at a specific [[Landing|MATT-Landing]].
 
 ```js
 // Replace the tile ID with the ID of the tile to be triggered.
