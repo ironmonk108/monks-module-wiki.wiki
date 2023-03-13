@@ -39,6 +39,7 @@ This module deserves it's own section here; it allows for actions to target mult
 
 * Having it installed adds the [[Use Tagger|MATT-Use Tagger]] targeting option to most actions.
 * In a tile's action list, a directly targeted entity's ID will be replaced with the first Tag on that entity to make identification easier.
+* Using Tags will allow action targets to still work after copying a scene or moving it between worlds. Any actions that don't accept Tags, unfortunately, will need to be manually fixed unless you use [[Scene Packer|https://foundryvtt.com/packages/scene-packer]].
 
 # Other Modules
 
