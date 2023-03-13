@@ -4,6 +4,8 @@
 
 A tile that lets you mass tint Tagged tiles using Tagger; the example just tints the tile itself.
 
+Please note that the color picker UI is going to vary based on your browser.
+
 ## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/f5fae118df0cb4af5366763c356d274b6e3a0289/MATT/Sample_Tiles/Color_Selector_Color_Picker/Color_Selector_Color_Picker.png]]
@@ -11,7 +13,7 @@ A tile that lets you mass tint Tagged tiles using Tagger; the example just tints
 ### Actions
 
 * [[Alter|MATT-Alter]]
-  *  Attribute: `texture.tint `
+  *  Attribute: `texture.tint`
     * Value: `= "{{value.hexcode}}"`
 * [[Landing|MATT-Landing]]
 * [[Show Dialog|MATT-Show Dialog]]
