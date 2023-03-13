@@ -26,6 +26,7 @@ Currently in no particular order.
 6. [[Token Sizes and Tiles|MATT-Token Sizes and Tiles]]
 7. [[Triggering a Tile via Door|MATT-Triggering a Tile via Door]]
 8. [[Triggering a Tile via Journal|MATT-Triggering a Tile via Journal]]
+7. [[Triggering a Tile via Macro|MATT-Triggering a Tile via Macro]]
 9. [[MATT Module Settings]]
 10. [[Trigger Methods|MATT-Trigger Methods]]
 11. [[Infinite Loops|MATT-Infinite Loops]]
