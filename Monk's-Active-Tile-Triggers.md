@@ -8,7 +8,7 @@ Install the module via Foundry's Add-on Modules screen.
 
 # Miscellaneous MATT Notes
 
-* This wiki is being maintained by Crowguard#7548. If you find a broken link or incorrect information, just message me and I'll fix it.
+* This wiki is being maintained by Crowguard#7458. If you find a broken link or incorrect information, just message me and I'll fix it.
 * <sup>GM</sup> next to an action means it requires a Gamemaster level user to be logged in on Foundry.
 * Actions with text fields, such as Chat Message & Notification continue to store their text data when swapped into another action. While not a big deal, this could still add up in your data. I recommend just deleting these actions if you decide you need to replace them with a different one.
 * You can duplicate actions in the list by right clicking on them.
