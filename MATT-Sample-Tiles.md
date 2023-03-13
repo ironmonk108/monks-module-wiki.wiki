@@ -35,7 +35,6 @@
 | [[Reset Scene\|ST-Reset Scene]] | | | |
 | [[Schrödinger's Mimic\|ST-Schrodingers Mimic]] | | | |
 | [[Stop Right There\|ST-Stop Right There]] | | | |
-| [[Tiered Difficulty Check\|ST-Tiered Difficulty Check]] | | | |
 | [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]] | | | [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] |
 | [[Tooltip on Hover\|ST-Tooltip on Hover]] | | | |
 | [[UI Button\|ST-UI Button]] | | | |
@@ -68,10 +67,9 @@ These all have one of the various combat triggers, and are only intended to be u
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[Death Save Script\|ST-Death Save Script]] | D&D 5E | | |
 | [[Encounter Logger\|ST-Encounter Logger]] | | | |
-| [[Lair Action\|ST-Lair Action]] | | | |
 
 ## Pressure Plates & Puzzle Buttons
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[Pressure Plate\|ST-Pressure Plate]] | | | |
+| | | | |
