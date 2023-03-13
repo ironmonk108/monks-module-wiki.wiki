@@ -20,6 +20,12 @@ This features adds more conditions commonly used in D&D 5th Edition to the statu
 
 This features adds names to the statuses so you don't need to remember what status is what. It also adds a ``Clear All`` button at the top that will remove all statuses from that token.
 
+### Compendium Art Updater
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/1f242085b7934c352dc721f4a6f61db99267c6cc/Monks_Little_Details/Compendium_Art_Updater/Compendium_Art_Updater.png]]
+
+This allows you to select a compendium and update actor and token art, along with actor sounds from [[Monk's Sound Enhancements]].
+
 ### Core CSS Changes
 
 #### Image Changes
