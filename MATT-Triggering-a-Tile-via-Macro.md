@@ -26,7 +26,6 @@ tile.document.trigger({options: { landing: "test2"}});
 ## Tagger Trigger
 
 ```js
-// Macro by unknown
 // Replace Test Tag with the Tag you're using.
 Tagger.getByTag("Test Tag")[0].trigger({});
 ```
