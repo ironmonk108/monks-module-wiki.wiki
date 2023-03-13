@@ -1,5 +1,7 @@
 # Trigger Methods
 
+You can now select multiple trigger methods on one tile; to have different sets of actions run based on what method was used to trigger the tile, see [[auto-landings|MATT-Landing#automatic-landings]].
+
 ## Enter
 
 This triggers when a token enters the tile.
