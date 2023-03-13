@@ -40,6 +40,14 @@ Changes the images displayed for filepickers & compendiums to contain the image 
 
 Changes scene compendiums to match the scene directory styling; the wider image will more closely match the scene preview from the directory.
 
+The three folders will be searched one in order; for example, if you would prefer to use topdown tokens;
+
+* Folder 1 targets a folder with topdown token art.
+* Folder 2 targets a folder with framed token art.
+* Folder 3 targets a folder with unframed avatar art.
+
+It will search folder 1 for any matching art, then search folder 2 for any matching art that is still missing, then do the same for folder 3.
+
 ### File Browser Favorites
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/95e56310b0428c9cd5f68af9df68b54ed51aa7ae/Monks_Little_Details/File_Browser_Favorites/File_Browser_Favorites.png]]
