@@ -13,6 +13,7 @@ The following actions all trigger a batch execute.
 * [[Delete Entities|MATT-Delete Entities]]
 * [[Move|MATT-Move]]
 * [[Playlist|MATT-Playlist]]
+* [[Remove Item|MATT-Remove Item]]
 * [[Rotation|MATT-Rotation]]
 * [[Teleport|MATT-Teleport]]
 * Anything in the Logic or Filters sections.
