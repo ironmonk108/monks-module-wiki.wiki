@@ -4,7 +4,7 @@
 * If a tile screenshot includes a [[landing|MATT-Landing]] with a large black box in it, that means the ``Stop When Reached in Code`` box on that landing is checked.
 * Any [[Tile Templates|MATT-Tile Templates]] used will need any direct targets fixed.
 * All tile examples are made with [[Use Tagger|MATT-Use Tagger]] for any applicable targets. Most of these can instead directly target things...but why would you want to.
-  * The exception to this is [[Check Entity Count|MATT-Check Entity Count]]; any examples of this in tiles will **not** work the same directly targeting an entity. 
+  * The exception to this is [[Check Entity Count|MATT-Check Entity Count]]; any examples of this action in tiles will **not** work the same directly targeting an entity. 
 
 # Column Information
 
