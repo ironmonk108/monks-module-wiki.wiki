@@ -54,7 +54,7 @@ Use this to count the number of player tokens on the scene, then continue based 
 * Current [[Tiles]] Collection
   * Use this if you're [[filtering an attribute|MATT-Filter by Attributes]] on tiles.
 * Current [[Tokens]] Collection 
-  * 90% of the time, `Current Tokens`` is what you'll want to leave this on.
+  * 95% of the time, ``Current Tokens`` is what you'll want to leave this on.
 * Current [[Walls]] Collection 
   * This one can be used with [[door triggers|MATT-Triggering a Tile via Door]] for various effects.
 
