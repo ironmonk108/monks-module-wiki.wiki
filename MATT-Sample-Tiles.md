@@ -3,13 +3,15 @@
 * Many tiles are just starting examples; some don't do anything on their own and need their own actions set up in them at various points, especially the `Filters` section of tiles.
 * If a tile screenshot includes a [[landing|MATT-Landing]] with a large black box in it, that means the ``Stop When Reached in Code`` box on that landing is checked.
 * Any [[Tile Templates|MATT-Tile Templates]] used will need any direct targets fixed.
+* All tile examples are made with [[Use Tagger|MATT-Use Tagger]] for any applicable targets. Most of these can instead directly target things...but why would you want to.
+  * The exception to this is [[Check Entity Count|MATT-Check Entity Count]]; any examples of this in tiles will **not** work the same directly targeting an entity. 
 
 # Column Information
 
 * ``Tile Description`` I am attempting to describe the tile in as few words as possible.
 * ``Included System`` This just means the setup shown has a system specific attribute or skill included; this attribute can swapped out for the appropriate attribute for your system.
 * ``Foundry Versions`` The setup shown works on these versions.
-* ``Additional Modules`` This setup requires an additional module that **IS NOT** one of the modules that MATT has integrated into the action list.
+* ``Additional Modules`` This setup requires an additional module that **IS NOT** one of the modules that MATT has integrated into the action list. 
 * ``Notes`` Notes on the tile.
 
 ## Miscellaneous Tiles
