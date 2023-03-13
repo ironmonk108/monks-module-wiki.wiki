@@ -24,9 +24,9 @@ This features adds names to the statuses so you don't need to remember what stat
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/1f242085b7934c352dc721f4a6f61db99267c6cc/Monks_Little_Details/Compendium_Art_Updater/Compendium_Art_Updater.png]]
 
-This allows you to select a compendium and update actor and token art, along with actor sounds from [[Monk's Sound Enhancements]].
+This is accessed via a button in the module settings, and allows you to select a compendium and update actor and token art, along with actor sounds from [[Monk's Sound Enhancements]].
 
-The three folders will be searched one in order; for example, if you would prefer to use topdown tokens;
+The three folders will be searched one in order; for example, if you would prefer your art to be prioritized with topdown art first, then framed art, then unframed art:
 
 * Folder 1 targets a folder with topdown token art.
 * Folder 2 targets a folder with framed token art.
