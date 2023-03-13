@@ -12,7 +12,7 @@ canvas.tiles.get("tile ID").document.trigger({});
 ```js
 // Replace the tile ID with the ID of the tile to be triggered.
 // Requires a token to be selected when activated.
-canvas.tiles.get("tile ID").document.trigger({token:[canvas.tokens.controlled[0].document], method: 'Trigger'})
+canvas.tiles.get("tile ID").document.trigger({token:[canvas.tokens.controlled[0].document], method: 'Trigger'});
 ```
 
 ## ID Trigger at Specific Landing
