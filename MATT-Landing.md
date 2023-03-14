@@ -18,6 +18,7 @@ The following options optionally require landings to be set up.
 
 * [[Check Entity Count|MATT-Check Entity Count]]
 * [[Check Tile Trigger Count|MATT-Check Tile Trigger Count]]
+* [[Random Number|MATT-Random Number]]
 * [[Trigger Tile|MATT-Trigger Tile]]
 
 ### Placing Landings
