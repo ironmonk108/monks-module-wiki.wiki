@@ -6,7 +6,7 @@ Allows the inputting of [[Tagger|https://foundryvtt.com/packages/tagger]] Tags a
 
 ## Enter Tag Tag
 
-Type your tags here; separate multiples using commas.
+Type your tags here; separate multiples using commas. Tag names need to match *exactly* on the entity or entities you're intending to be targeting.
 
 ## Match
 
@@ -31,6 +31,7 @@ It will attempt to search all scenes for entities that match your input.
 ## Notes
 
 * Using Tags will allow action targets to still work after copying a scene or moving it between worlds. Any actions that don't accept Tags, unfortunately, will need to be manually fixed unless you use [[Scene Packer|https://foundryvtt.com/packages/scene-packer]].
+* If you're frequently using this cross-scene, it would be wise to keep a list of your frequently used Tags.
 
 ## Page Last Updated
 
