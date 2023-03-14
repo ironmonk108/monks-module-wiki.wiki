@@ -14,12 +14,10 @@ The name of the [[Landing|MATT-Landing]] to redirect failed tokens to. Spaces, s
 
 ## Continue to Landing
 
-## Passed Tokens Go To
-
-The name of the [[Landing|MATT-Landing]]; this thread will run after the pass or failure threads in addition regardless of the roll. Spaces, symbols, and capitalization must match.
+The name of the [[Landing|MATT-Landing]]; this thread will run after the pass or failure threads are completed, Spaces, symbols, and capitalization must match.
 
 ## Notes
 
 ## Page Last Updated
 
-MATT 10.11
+MATT 10.12
