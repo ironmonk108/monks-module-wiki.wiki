@@ -112,7 +112,8 @@ Overrides the default teleport wash color for this tile. Leave it blank to use t
 ## Notes
 
 * Cross-scene teleporting requires a Gamemaster level user to be logged in.
+* Cross-scene teleporting with `Delete Source Token` is going to mess up your combat tracker initiatives if its used in-combat. Its just how Foundry works, there is no way around it right now. 
 
 ## Page Last Updated
 
-MATT 10.11
+MATT 10.12
