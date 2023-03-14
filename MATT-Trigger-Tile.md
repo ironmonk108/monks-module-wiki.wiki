@@ -78,9 +78,9 @@ Adds any data such as tokens or trigger method to the action thread on the trigg
 
 ## Notes
 
-* Triggering a tile via a secondary tile is not tracked in the history log.
+* Triggering a tile via itself or a secondary tile is not tracked in the history log.
   * If the trigger tile results in an [[infinite loop|MATT-Infinite Loops]] with a token involved, there can be situations where it is tracked.
 
 ## Page Last Updated
 
-MATT 10.11
+MATT 10.12
