@@ -6,6 +6,11 @@ Also known MATT; a module for doing things as simple as setting up simple trigge
 
 Install the module via Foundry's Add-on Modules screen.
 
+# For Former Users of Crow's Guide
+
+* Any macros meant to by run by tiles are now included in the [[Sample Tile|MATT-Sample Tiles]] itself.
+* I am currently not going to be maintaining a list of attributes for each entity type; the links to each entity type now include instructions on finding the attributes in the console. I may revisit this if I can find a way to automate it in the future.
+
 # Miscellaneous MATT Notes
 
 * This wiki is being maintained by Crowguard#7458. If you find a broken link or incorrect information, just message me and I'll fix it.
@@ -47,6 +52,7 @@ This module deserves it's own section here; it allows for actions to target mult
 
 These modules don't directly add additional functions to MATT, but they can still be useful for various reasons.
 
+* [[Advanced Macros|https://foundryvtt.com/packages/advanced-macros]] May or may not be required for some macros run by some [[Sample Tiles|MATT-Sample Tiles]].
 * [[Director|https://foundryvtt.com/packages/director]] adds a dashboard for quickly adding or removing Tags, showing or hiding tiles, triggering tiles based on various hooks, and adds a UI for creating [[Sequencer|https://foundryvtt.com/packages/sequencer]] macros.
 * [[Find the Culprit|https://foundryvtt.com/packages/find-the-culprit/]] This doesn't interact with MATT in any way, but its still probably the most useful module in Foundry for troubleshooting.
 * [[Pushable Tokens|https://foundryvtt.com/packages/pushable]] This module allows your players to push or pull tokens onto MATT tiles to create puzzles.
