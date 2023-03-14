@@ -4,9 +4,12 @@
 
 Allows the inputting of [[Tagger|https://foundryvtt.com/packages/tagger]] Tags as the target of actions. Any entities of valid types with matching Tags will be affected.
 
-## Enter Tag Tag
+## Enter Tag Name
 
 Type your tags here; separate multiples using commas. Tag names need to match *exactly* on the entity or entities you're intending to be targeting.
+
+### Tagger Rules 
+* `Tag Name {#}` Use this with prefabs to create actions that automatically increment when they are created on a scene using [[Token Attacher|https://foundryvtt.com/packages/token-attacher/]]. See Baileywiki's video [[here|https://www.youtube.com/watch?v=b3wh5n_kMrI]]. These also work on [[templates|MATT-Tile Templates]], though the functionality is limited there since the Tag isn't going to be created on the corresponding targets.
 
 ## Match
 
