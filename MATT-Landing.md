@@ -110,4 +110,4 @@ Checking the box will set a stop once the landing is reached via normal action s
 * Formerly known as "anchors" prior to release 1.0.85. You may still see these in older videos & instructions.
 
 ## Page Last Updated
-MATT 10.10
+MATT 10.12
