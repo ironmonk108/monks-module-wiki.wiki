@@ -38,4 +38,4 @@ Now, lets stop Valeros from getting healed when he triggers the tile at full hea
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0dba4568e7f7ecc437a9ea377f6c6df8e7aa9819/MATT/Action_Threads/Check_Entity_Branch_04.png]]
 
-You have two options here; the first screenshot uses [[Stop Remaining Actions|MATT-Stop Remaining Actions]]. There's very little reason to insert this action here, as you can just check the `Stop Remaining Actions` box on the Landing, shown in the second screenshot with the black box on the Lnading action.
+You have two options here; the first screenshot uses [[Stop Remaining Actions|MATT-Stop Remaining Actions]]. There's very little reason to insert this action here, as you can just check the `Stop When Reached In Code` box on the Landing, shown in the second screenshot with the black box on the Landing action.
