@@ -13,36 +13,37 @@
 * ``Foundry Versions`` The setup shown works on these versions.
 * ``Additional Modules`` This setup requires an additional module that **IS NOT** one of the modules that MATT has integrated into the action list. 
 * ``Notes`` Notes on the tile.
+* ``Supported`` This one is mostly here for tiles that make use of 3rd party macros that may suddenly break and not receive updates. 
 
 ## Miscellaneous Tiles
 
-| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | 
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[Boss Music\|ST-Boss Music]] | | | |
-| [[Chess Piece Capture\|ST-Chess Piece Capture]] | | | |
-| [[Clock\|ST-Clock]] | | | |
-| [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]] | | | |
-| [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]] | | | |
-| [[Countdown\|ST-Countdown]] | | | |
-| [[Elevation Toggle\|ST-Elevation Toggle]] | | | |
-| [[Footrints\|ST-Footprints]] | | | |
-| [[Lighthouse\|ST-Lighthouse]] | | | |
-| [[Light Switch\|ST-Light Switch]] | | | |
-| [[Password Input\|ST-Password Input]] | | | |
-| [[Phase Selector\|ST-Phase Selector]] | | | |
-| [[Open Item Pile\|ST-Open Item Pile]] | | | [[Item Piles\|https://foundryvtt.com/packages/item-piles]] |
-| [[Random NPC Dialog\|ST-Random NPC Dialog]] | | | |
-| [[Reset Scene\|ST-Reset Scene]] | | | |
-| [[Schrödinger's Mimic\|ST-Schrodingers Mimic]] | | | |
-| [[Stop Right There\|ST-Stop Right There]] | | | |
-| [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]] | | | [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] |
-| [[Tooltip on Hover\|ST-Tooltip on Hover]] | | | |
-| [[UI Button\|ST-UI Button]] | | | |
+| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[Boss Music\|ST-Boss Music]] | | | | | ✔️ | 
+| [[Chess Piece Capture\|ST-Chess Piece Capture]] | | | | | ✔️ | 
+| [[Clock\|ST-Clock]] | | | | | ✔️ | 
+| [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]] | | | | | ✔️ | 
+| [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]] | | | | | ✔️ | 
+| [[Countdown\|ST-Countdown]] | | | | | ✔️ | 
+| [[Elevation Toggle\|ST-Elevation Toggle]] | | | | | ✔️ | 
+| [[Footrints\|ST-Footprints]] | | | | | ✔️ | 
+| [[Lighthouse\|ST-Lighthouse]] | | | | | ✔️ | 
+| [[Light Switch\|ST-Light Switch]] | | | | | ✔️ | 
+| [[Password Input\|ST-Password Input]] | | | | | ✔️ | 
+| [[Phase Selector\|ST-Phase Selector]] | | | | | ✔️ | 
+| [[Open Item Pile\|ST-Open Item Pile]] | | | [[Item Piles\|https://foundryvtt.com/packages/item-piles]] | | ⛔ |
+| [[Random NPC Dialog\|ST-Random NPC Dialog]] | | | | | ✔️ | 
+| [[Reset Scene\|ST-Reset Scene]] | | | | | ✔️ | 
+| [[Schrödinger's Mimic\|ST-Schrodingers Mimic]] | | | | | ✔️ | 
+| [[Stop Right There\|ST-Stop Right There]] | | | | | ✔️ | 
+| [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]] | | | [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] | | ⛔ |
+| [[Tooltip on Hover\|ST-Tooltip on Hover]] | | | | | ✔️ | 
+| [[UI Button\|ST-UI Button]] | | | | | ✔️ | 
 
 ## Door Triggers
 
-| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | 
-| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[\|ST-]] | | | |
 | [[\|ST-]] | | | |
 
@@ -50,26 +51,26 @@
 
 Only including commonly asked for filters here.
 
-| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | 
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[Elevation Filter\|ST-Elevation Filter]] | | | |
-| [[Language Filter, D&D 5E\|ST-Language-Filter-DnD-5E]] | D&D 5E | | |
-| [[Language Filter, PF 2E\|ST-Language-Filter-PF-2E]] | PF 2E | | |
-| [[Name Filter\|ST-Name Filter]] | | | |
-| [[Passive Skill Filter\|ST-Passive Skill Filter]] | D&D 5E | | |
-| [[Tag Filter\|ST-Tag Filter]] | | | | 
+| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[Elevation Filter\|ST-Elevation Filter]] | | | | | ✔️ | 
+| [[Language Filter, D&D 5E\|ST-Language-Filter-DnD-5E]] | D&D 5E | | | | ✔️ | 
+| [[Language Filter, PF 2E\|ST-Language-Filter-PF-2E]] | PF 2E | | | | ✔️ | 
+| [[Name Filter\|ST-Name Filter]] | | | | | ✔️ | 
+| [[Passive Skill Filter\|ST-Passive Skill Filter]] | D&D 5E | | | | ✔️ | 
+| [[Tag Filter\|ST-Tag Filter]] | | | | | ✔️ | 
 
 ## Combat Scripts
 
 These all have one of the various combat triggers, and are only intended to be used during combat.
 
-| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | 
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[Death Save Script\|ST-Death Save Script]] | D&D 5E | | |
-| [[Encounter Logger\|ST-Encounter Logger]] | | | |
+| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[Death Save Script\|ST-Death Save Script]] | D&D 5E | | | | ✔️ | 
+| [[Encounter Logger\|ST-Encounter Logger]] | | | | | ✔️ | 
 
 ## Pressure Plates & Puzzle Buttons
 
-| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | 
-| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | | | | |
