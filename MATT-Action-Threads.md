@@ -6,7 +6,7 @@
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/16fe4e9ae6107cbe5bc0ceabf380847348179d8f/MATT/Action_Threads/Single_Thread.png]]
 
-In the above example, there is a single action thread; the `Current Token` is also the `Triggering Token`. In this case, you could alternate `Current Token` and `Triggering Token` for every other action (this is not actually recommended). The token will be both hurt & healed for `1d4`.
+In the above example, there is a single action thread; the `Current Token` is also the `Triggering Token`. In this case, you could alternate `Current Token` and `Triggering Token` for every other action (this is not actually recommended). The token will be both hurt & healed for 1d4.
 
 Now, lets add an [[attribute filter|MATT-Filter by Attributes]], a [[Check Entity Count|MATT-Check Entity Count]] to tell it what to do when the filter is met or not met, and a [[Landing|MATT-Landing]] (a reference point for the Check Entity Count) into the tile.
 
@@ -26,7 +26,7 @@ Here, when Valeros triggers the tile at full health, he passes the filter and is
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b39d4191f85b68111b6e721e4687ff40e32ddceb/MATT/Action_Threads/Check_Entity_Branch_02.png]]
 
-In the example above, Valeros is hurt and healed when he triggers the tile at full health, and is only healed if he triggers the tile at zero health.
+In the example above, Valeros is hurt and healed when he triggers the tile at full health, and is only healed if he triggers the tile at or below 9 health.
 
 Now, lets stop Valeros from getting healed when he triggers the tile at full health and ensuring he only takes damage.
 
