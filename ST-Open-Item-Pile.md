@@ -2,6 +2,8 @@
 
 Opens the [[Item Pile\|https://foundryvtt.com/packages/item-piles]] actor sheet specified in the macro; naturally this requires [[Item Piles\|https://foundryvtt.com/packages/item-piles]].
 
+*Not* officially supported by MATT.
+
 ## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/300cf329902b40bb9f917abd2d41cb05fac56910/MATT/Sample_Tiles/Open_Item_Pile/Open_Item_PIle.png]]
