@@ -67,6 +67,7 @@ Use this to check whether a Tag exists according to the [[Use Tagger|MATT-Use Ta
 ## Count
 * `< > =` Are all operators that can be used to fine tune your tile trigger.
   * `≤ ≥` Do not work.
+* You need a space after your operators before the value.
 * `{{value.text.[0]}}` can be used with this action following a [[Roll Table|MATT-Roll Table]] action, then continues depending on the result.
 
 ## If None Exist Go To
