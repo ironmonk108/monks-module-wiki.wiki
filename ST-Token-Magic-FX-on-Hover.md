@@ -4,6 +4,8 @@
 
 Applies a [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] to the tile when hovered over; this requires [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] installed and active.
 
+*Not* officially supported by MATT.
+
 ### Hover In Macro
 
 For the hoverin macro, I'm not including all of the TMFX macros; it requires modifying a Token Magic macro by replacing the final line with the following line:
