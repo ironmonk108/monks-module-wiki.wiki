@@ -13,7 +13,7 @@
 * ``Foundry Versions`` The setup shown works on these versions.
 * ``Additional Modules`` This setup requires an additional module that **IS NOT** one of the modules that MATT has integrated into the action list. 
 * ``Notes`` Notes on the tile.
-* ``Supported`` This one is mostly here for tiles that make use of 3rd party macros that may suddenly break and not receive updates. 
+* ``Supported`` This one is mostly here for tiles that make use of 3rd party macros that may suddenly break and not receive updates. Please note that this does not mean other tiles will never break; due to the ever changing nature of Foundry, some functions may break or change, or an integrated module such as [[Kandashi's Fluid Canvas|https://foundryvtt.com/packages/kandashis-fluid-canvas]] may become unsupported.
 
 ## Miscellaneous Tiles
 
