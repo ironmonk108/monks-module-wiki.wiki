@@ -19,4 +19,4 @@ See [[Space is Important|MATT-Space is Important]].
 
 ## Why do my actions break when I copy tiles or scenes?
 
-Just like links everywhere else in Foundry, tile actions **will** break when cloned/copied. Either [[Use Tagger|MATT-Use Tagger]] for the actions that Tagger works with and fix the ones that don't, or [[Scene Packer|https://foundryvtt.com/packages/scene-packer]].
+Just like links everywhere else in Foundry, tile actions **will** break when cloned/copied. Either [[Use Tagger|MATT-Use Tagger]] for the actions that Tagger works with and fix the ones that don't, or use [[Scene Packer|https://foundryvtt.com/packages/scene-packer]]'s ability to maintain IDs.
