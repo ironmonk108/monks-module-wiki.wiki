@@ -44,10 +44,24 @@ You have two options here; the first screenshot uses [[Stop Remaining Actions|MA
 
 Now, lets add some trigger method based [[auto-landings|MATT-Landing#automatic-landings]]
 
-### Auto-Landing Threads
+### Auto-Landing Threads 01
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/a7a7024129bcac9570a6d3c0c2815e83d67e57c4/MATT/Action_Threads/Auto_Landing_Example_01.gif]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/a7a7024129bcac9570a6d3c0c2815e83d67e57c4/MATT/Action_Threads/Auto_Landing_01.png]]
 
 By adding another Landing in at the start and naming it `_enter` (it doesn't matter that the `Stop When Reached In Code` box is checked here, the thread starts from the landing), any token triggering the tile by entering it will start here. Renaming the failure Landing to `_exit` similarly will make any token triggering the tile by exiting will automatically start at that thread. An entering token will will be filtered by its health, and then redirected to the `_exit` Landing in this example. While the Heal action could be `current tokens` if they're triggering the tile by exiting, it will still need to be `triggering token` here due to the redirect above.
+
+Now, lets add a `_click` trigger to the tile to make another thread.
+
+### Auto-Landing Threads 02
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/44b132ab0c5042a950c56688211ffd309295ab0e/MATT/Action_Threads/Auto_Landing_02.png]]
+
+The `_click` trigger here will trigger whenever anyone clicks on the tile, regardless of their distance from the tile or whether they control a token on the scene. We can add a [[Check Entity Count|MATT-Check Entity Count]] to ensure the players can only trigger it if they control a token.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/44b132ab0c5042a950c56688211ffd309295ab0e/MATT/Action_Threads/Auto_Landing_03.png]]
+
+So with the above setup, they'll only be able to trigger the tile by clicking if they have a token selected. We can add a [[Filter Tokens by Distance|MATT-Filter Tokens by Distance]] above the Check Entity Count to make it so they also have to have their token close enough to the tile.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/44b132ab0c5042a950c56688211ffd309295ab0e/MATT/Action_Threads/Auto_Landing_04.png]]
