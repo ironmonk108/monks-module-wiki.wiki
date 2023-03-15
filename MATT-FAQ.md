@@ -7,5 +7,6 @@
 * Why do my filters not work and always let the token through even if they don't meet the requirements?
   1. You're missing a [[Check Entity County|MATT-Check Entity Count]] after the filters.
   2. Your [[Check Entity County|MATT-Check Entity Count]] that follows the filters is most likely set to check for `Triggering Token`. The triggering token is going to exist 99% of the time; it needs to be `Current Tokens` to only allow through a token that passed the preceding filters.
+  3. Your Check Entity Count is missing a space between your operators and the value.
   3. If you're using D&D 5e, you're probably using `skills.per.passive` for your filter. That is in fact, performance. Perception is `skills.prc.passive`.
 * Just like links everywhere else in Foundry, tile actions **will** break when cloned/copied. Either [[Use Tagger|MATT-Use Tagger]] for the actions that Tagger works with and fix the ones that don't, or [[Scene Packer|https://foundryvtt.com/packages/scene-packer]].
