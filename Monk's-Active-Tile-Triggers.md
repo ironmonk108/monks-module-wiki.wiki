@@ -131,7 +131,7 @@ The action list is extremely long and can be scrolled through.
 * [[Landing|MATT-Landing]]
 * [[Redirect Based on Player Type|MATT-Redirect Based on Player Type]]
 * [[Run All Batch Actions|MATT-Run All Batch Actions]]
-* [[Stop Remaining Actions|MATT-Stop All Remaining Actions]]
+* [[Stop Remaining Actions|MATT-Stop Remaining Actions]]
 
 ## Additional Module Integrations
 
