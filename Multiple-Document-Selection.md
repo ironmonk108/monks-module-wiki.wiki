@@ -14,7 +14,11 @@ Long-press on a directory item to enter into selection mode. Clicking on additio
 
 Right-clicking on an unselected entry will cancel the multiple selection, as will changing to a different sidebar tab.
 
-### Monk's Active Tile Triggers Integration
+## Bulk Exporting
+
+Selecting and exporting multiple documents will combine them into one JSON file. This can then imported on one document of the base type to create each individual one in your world.
+
+## Monk's Active Tile Triggers Integration
 
 This feature now works in [[MATT's|Monk's Active Tile Triggers]] tile template [[directory|MATT-Tile Templates]].
 
