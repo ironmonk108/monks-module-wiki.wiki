@@ -39,3 +39,13 @@ Now, lets stop Valeros from getting healed when he triggers the tile at full hea
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0dba4568e7f7ecc437a9ea377f6c6df8e7aa9819/MATT/Action_Threads/Check_Entity_Branch_04.png]]
 
 You have two options here; the first screenshot uses [[Stop Remaining Actions|MATT-Stop Remaining Actions]]. There's very little reason to insert this action here, as you can just check the `Stop When Reached In Code` box on the Landing, shown in the second screenshot with the black box on the Landing action, which functions exactly the same as adding the [[Stop Remaining Actions|MATT-Stop Remaining Actions]] does but with less clicks and less data needing to saved on the tile.
+
+Now, lets add some trigger method based [[auto-landings|MATT-Landing#automatic-landings]]
+
+### Auto-Landings
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/a7a7024129bcac9570a6d3c0c2815e83d67e57c4/MATT/Action_Threads/Auto_Landing_Example_01.gif]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/a7a7024129bcac9570a6d3c0c2815e83d67e57c4/MATT/Action_Threads/Auto_Landing_01.png]]
+
+By adding another Landing in at the start and naming it `_enter` (it doesn't matter that the `Stop When Reached In Code` box is checked here, the thread starts from the landing), any token triggering the tile by entering it will start here. Renaming the failure Landing to `_exit` similarly will make any token triggering the tile by exiting will automatically start at that thread. An entering token will will be filtered by its health, and then redirected to the `_exit` Landing in this example. While the Heal action could be `current tokens` if they're triggering the tile by exiting, it will still need to be `triggering token` here due to the redirect above.
