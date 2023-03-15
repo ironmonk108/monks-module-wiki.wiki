@@ -1,1 +1,41 @@
 # Action Threads & Current Entity Collection
+
+## 1. Single Token vs Current Token
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/d9c45230efead5609c6c5096df33f506b3a03234/MATT/Action_Threads/Single_Thread_Example.gif]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/16fe4e9ae6107cbe5bc0ceabf380847348179d8f/MATT/Action_Threads/Single_Thread.png]]
+
+In the above example, there is a single action thread; the `Current Token` is also the `Triggering Token. In this case, you could alternate `Current Token` and `Triggering Token` for every other action (this is not actually recommended). The token will be both hurt & healed for `1d4`.
+
+Now, lets add an [[attribute filter|MATT-Filter by Attributes]], a [[Check Entity Count|MATT-Check Entity Count]] to tell it what to do when the filter is met or not met, and a [[Landing|MATT-Landing]] (a reference point for the Check Entity Count) into the tile.
+
+### Check Entity Branch
+
+#### Example 01 Doesn't Work
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/f28c8b187340061f7e87faa3e59669f18067c1a8/MATT/Action_Threads/Check_Entity_Branch_Example.gif]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/04060f95f14d6f12b37439e75f19c1378f2bc532/MATT/Action_Threads/Check_Entity_Branch_01.png]]
+
+Here, when Valeros triggers the tile at full health, he passes the filter and is still hurt and healed. However, once he triggers it with 0 hitpoints, nothing happens. This is because the branch that was started with the Check Entity Count sending Valeros to the Landing doesn't have a `current token` yet. The Heal action there should be `Triggering Token` here since Valeros was rejected by the current action thread, and the `triggering token` needs to be added back in.
+
+### Example 02 Does Work
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/b39d4191f85b68111b6e721e4687ff40e32ddceb/MATT/Action_Threads/Check_Entity_Branch_Example_02.gif]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/b39d4191f85b68111b6e721e4687ff40e32ddceb/MATT/Action_Threads/Check_Entity_Branch_02.png]]
+
+In the example above, Valeros is hurt and healed when he triggers the tile at full health, and is only healed if he triggers the tile at zero health.
+
+Now, lets stop Valeros from getting healed when he triggers the tile at full health and ensuring he only takes damage.
+
+### Example 03 Separating the Threads
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0dba4568e7f7ecc437a9ea377f6c6df8e7aa9819/MATT/Action_Threads/Check_Entity_Branch_Example_03.gif]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0dba4568e7f7ecc437a9ea377f6c6df8e7aa9819/MATT/Action_Threads/Check_Entity_Branch_03.png]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0dba4568e7f7ecc437a9ea377f6c6df8e7aa9819/MATT/Action_Threads/Check_Entity_Branch_04.png]]
+
+You have two options here; the first screenshot uses [[Stop Remaining Actions|MATT-Stop Remaining Actions]]. There's very little reason to insert this action here, as you can just check the `Stop Remaining Actions` box on the Landing, shown in the second screenshot with the black box on the Lnading action.
