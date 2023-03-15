@@ -1,5 +1,7 @@
 # Action Threads & Current Entity Collection
 
+Warning: `Branch` and `thread` are used interchangeably below.
+
 ## 1. Single Token vs Current Token
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d9c45230efead5609c6c5096df33f506b3a03234/MATT/Action_Threads/Single_Thread_Example.gif]]
@@ -18,7 +20,7 @@ Now, lets add an [[attribute filter|MATT-Filter by Attributes]], a [[Check Entit
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/04060f95f14d6f12b37439e75f19c1378f2bc532/MATT/Action_Threads/Check_Entity_Branch_01.png]]
 
-Here, when Valeros triggers the tile at full health, he passes the filter and is still hurt and healed. However, once he triggers it with 0 hitpoints, nothing happens. This is because the branch that was started with the Check Entity Count sending Valeros to the Landing doesn't have a `current token` yet. The Heal action there should be `Triggering Token` here since Valeros was rejected by the current action thread, and the `triggering token` needs to be added back in.
+By adding the filter and the Check Entity Count, the action list now has two threads. When Valeros triggers the tile at full health, he passes the filter and is still hurt and healed. However, once he triggers it with 0 hitpoints, nothing happens. This is because the branch that was started with the Check Entity Count sending Valeros to the Landing doesn't have a `current token` yet. The Heal action there should be `Triggering Token` here since Valeros was rejected by the current action thread, and the `triggering token` needs to be added back in.
 
 ### Example 02 Does Work
 
