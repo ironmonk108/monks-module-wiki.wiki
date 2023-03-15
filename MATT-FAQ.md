@@ -1,12 +1,22 @@
-* How do I do X?
-  * First, check the action list on the main page. If it isn't there, it probably involves multiple actions or macros, so check [[Sample Tiles|MATT-Sample Tiles]].
-* "Why does X action not work when I test it as a player but it works perfectly as the GM?"
-  * You're probably logging out as the GM and then just logging in as a player to test it. Some actions require a GM logged in. This is part of Foundry, and cannot be worked around currently. Any action in the action list on this wiki with <sup>GM</sup> following it requires a GM; there are also certain options for other actions that require a GM.
-* "Why does my alter/elevation only set a value instead of increasing it?"
-  * See [[Space is Important|MATT-Space is Important]].
-* Why do my filters not work and always let the token through even if they don't meet the requirements?
-  1. You're missing a [[Check Entity County|MATT-Check Entity Count]] after the filters.
-  2. Your [[Check Entity County|MATT-Check Entity Count]] that follows the filters is most likely set to check for `Triggering Token`. The triggering token is going to exist 99% of the time; it needs to be `Current Tokens` to only allow through a token that passed the preceding filters.
-  3. Your Check Entity Count is missing a space between your operators and the value.
-  3. If you're using D&D 5e, you're probably using `skills.per.passive` for your filter. That is in fact, performance. Perception is `skills.prc.passive`.
-* Just like links everywhere else in Foundry, tile actions **will** break when cloned/copied. Either [[Use Tagger|MATT-Use Tagger]] for the actions that Tagger works with and fix the ones that don't, or [[Scene Packer|https://foundryvtt.com/packages/scene-packer]].
+# MATT Frequently Asked Questions
+
+## How do I do X?
+
+First, check the action list on the main page. If it isn't there, it probably involves multiple actions or macros, so check [[Sample Tiles|MATT-Sample Tiles]].
+
+## Why does X action not work when I test it as a player but it works perfectly as the GM?
+You're probably logging out as the GM and then just logging in as a player to test it. Some actions require a GM logged in. This is part of Foundry, and cannot be worked around currently. Any action in the action list on this wiki with <sup>GM</sup> following it requires a GM; there are also certain options for other actions that require a GM.
+
+## Why does my alter/elevation only set a value instead of increasing it?
+
+See [[Space is Important|MATT-Space is Important]].
+
+## Why do my filters not work and always let the token through even if they don't meet the requirements?
+1. You're missing a [[Check Entity County|MATT-Check Entity Count]] after the filters.
+2. Your [[Check Entity County|MATT-Check Entity Count]] that follows the filters is most likely set to check for `Triggering Token`. The triggering token is going to exist 99% of the time; it needs to be `Current Tokens` to only allow through a token that passed the preceding filters.
+3. Your Check Entity Count is missing a space between your operators and the value.
+4. If you're using D&D 5e, you're probably using `skills.per.passive` for your filter. That is in fact, performance. Perception is `skills.prc.passive`.
+
+## Why do my actions break when I copy tiles or scenes?
+
+Just like links everywhere else in Foundry, tile actions **will** break when cloned/copied. Either [[Use Tagger|MATT-Use Tagger]] for the actions that Tagger works with and fix the ones that don't, or [[Scene Packer|https://foundryvtt.com/packages/scene-packer]].
