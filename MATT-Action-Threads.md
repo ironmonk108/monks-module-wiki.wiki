@@ -12,7 +12,7 @@ In the above example, there is a single action thread; the `Current Token` is al
 
 Now, lets add an [[attribute filter|MATT-Filter by Attributes]], a [[Check Entity Count|MATT-Check Entity Count]] to tell it what to do when the filter is met or not met, and a [[Landing|MATT-Landing]] (a reference point for the Check Entity Count) into the tile.
 
-### Check Entity Branch
+### Check Entity Thread
 
 #### Example 01 Doesn't Work
 
@@ -44,7 +44,7 @@ You have two options here; the first screenshot uses [[Stop Remaining Actions|MA
 
 Now, lets add some trigger method based [[auto-landings|MATT-Landing#automatic-landings]]
 
-### Auto-Landings
+### Auto-Landing Threads
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/a7a7024129bcac9570a6d3c0c2815e83d67e57c4/MATT/Action_Threads/Auto_Landing_Example_01.gif]]
 
