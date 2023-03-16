@@ -14,7 +14,6 @@ The following actions all trigger a batch execute.
 * [[Move|MATT-Move]]
 * [[Playlist|MATT-Playlist]]
 * [[Remove Item|MATT-Remove Item]]
-* [[Run Batch|MATT-Run Batch]]
 * [[Rotation|MATT-Rotation]]
 * [[Teleport|MATT-Teleport]]
 * Anything in the Logic or Filters sections.
