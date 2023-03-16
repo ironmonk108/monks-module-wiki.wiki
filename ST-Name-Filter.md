@@ -1,6 +1,6 @@
 # Name Filter
 
-Filters the triggering token based on whether their name matches; the example below will only continue if the triggering token's name is `Test NPC`.
+Filters the triggering token based on whether their name matches; the example below will only continue if the triggering token's name is `Test NPC`. Please note, this is filtering by the token name, not the actor name.
 ## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d65625c70530b00bedee3b69967e87df42d29a42/MATT/Sample_Tiles/Name_Filter/Name_Filter.png]]
