@@ -24,20 +24,21 @@ Install the module via Foundry's Add-on Modules screen.
 
 Currently in no particular order.
 
-1. [[Sample Tiles|MATT-Sample Tiles]] Check here for working examples of various functions. 
-2. [[Tile Templates|MATT-Tile Templates]] Monk's Active Tile Triggers now adds a Tile Directory for storing your favorite tiles.
-3. [[Tile Configuration Window]]
-4. [[MATT Targeting]]
-5. [[Space is Important|MATT-Space is Important]]
-6. [[Token Sizes and Tiles|MATT-Token Sizes and Tiles]]
-7. [[Triggering a Tile via Door|MATT-Triggering a Tile via Door]]
-8. [[Triggering a Tile via Journal|MATT-Triggering a Tile via Journal]]
-7. [[Triggering a Tile via Macro|MATT-Triggering a Tile via Macro]]
-9. [[MATT Module Settings]]
-10. [[Trigger Methods|MATT-Trigger Methods]]
-11. [[Infinite Loops|MATT-Infinite Loops]]
-12. [[Batching|MATT-Batching]]
-13. [[Frequently Asked Questions|MATT-FAQ]]
+1. [[Frequently Asked Questions|MATT-FAQ]]
+2. [[Sample Tiles|MATT-Sample Tiles]] Check here for working examples of various functions. 
+3. [[Tile Templates|MATT-Tile Templates]] Monk's Active Tile Triggers now adds a Tile Directory for storing your favorite tiles.
+4. [[Tile Configuration Window]]
+5. [[MATT Targeting]]
+6. [[Space is Important|MATT-Space is Important]]
+7. [[Token Sizes and Tiles|MATT-Token Sizes and Tiles]]
+8. [[Triggering a Tile via Door|MATT-Triggering a Tile via Door]]
+9. [[Triggering a Tile via Journal|MATT-Triggering a Tile via Journal]]
+10. [[Triggering a Tile via Macro|MATT-Triggering a Tile via Macro]]
+11. [[MATT Module Settings]]
+12. [[Trigger Methods|MATT-Trigger Methods]]
+13. [[Infinite Loops|MATT-Infinite Loops]]
+14. [[Batching|MATT-Batching]]
+15. [[Hiding Tiles|MATT-Hiding Tiles]]
 
 # [[Tagger|https://foundryvtt.com/packages/tagger]]
 
