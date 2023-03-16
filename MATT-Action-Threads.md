@@ -1,8 +1,12 @@
-# Action Threads & Current Entity Collection
+# WIP Action Threads & Current Entity Collection
 
-Warning: `Branch` and `thread` are used interchangeably below.
+TLDR on when to use `Current Tokens` vs `Triggering/other`; if the action is the first one in a new thread after being rejected by a previous filter, it should be `Triggering Token/other`. If the actions are in the same thread following a Filter & Check Entity Count, it should be `Current Tokens`.
 
-## 1. Single Token vs Current Token
+Please note, actions following a [[Redirect Request Results]]'s Landing should still be `current tokens`;
+
+Action Threads: A set of actions starting from the top of the tile 
+
+## Triggering Token vs Current Token
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d9c45230efead5609c6c5096df33f506b3a03234/MATT/Action_Threads/Single_Thread_Example.gif]]
 
