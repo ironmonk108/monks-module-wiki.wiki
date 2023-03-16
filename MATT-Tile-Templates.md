@@ -34,8 +34,9 @@ Drag the template from the window to the canvas.
 * Saving a template saves all flags & attributes on the tile.
   * [[Token Attacher|https://foundryvtt.com/packages/token-attacher/]] data is included in this; if the tile was attached to a token when it was saved, it will be created as a broken link and will be unable to be moved until you fix this via Token Attacher's macros.
   * Z-Index is another issue; if your template is saved at Z 0, and you drop it where there is another tile at Z 100, you will be placing it below the other tile and be unable to see it.
-* [[Multiple Document Selection]] works in this directory, allowing you to mass move, delete, or export templates.
+* [[Multiple Document Selection]] works in this directory, allowing you to mass move, delete, or export & import templates between worlds.
+  * Tile targets will still broken when importing. [[Use Tagger|MATT-Use Tagger]] for targets that accept Tags, and fix the ones that don't manually.
 
 ## Page Last Updated
 
-MATT 10.11
+MATT 10.12
