@@ -69,6 +69,7 @@ Use this to check whether a Tag exists according to the [[Use Tagger|MATT-Use Ta
   * `≤ ≥` Do not work.
 * You need a space between your operators and the value.
 * `{{value.text.[0]}}` can be used with this action following a [[Roll Table|MATT-Roll Table]] action, then continues depending on the result.
+* `{{value.totalPlayers}}` can be used with this action and a macro to continue depending on the player count, see [[Reference Player Count|ST-Reference Player Count]].
 
 ## If None Exist Go To
 
@@ -79,4 +80,4 @@ Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the des
 * This action used to display as `Continue if` in the action list; you may still see this in older screenshots or videos.
 
 ## Page Last Updated
-MATT 10.12
+MATT 10.13
