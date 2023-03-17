@@ -27,7 +27,7 @@ Add your desired click trigger method, then add the respective [[auto-landing|ht
 
 The macro is included in the Active Tiles Macros compendium as "Hover Over Script".
 
-```
+```js
 // Use this macro to swap out an image when hovering over a Tile, so that it only shows for the player that hovers over and not everyone
 // Use the run macro action, and put the hover over filepath as the arguments for the Macro.
 // And set the trigger action to be Hover
