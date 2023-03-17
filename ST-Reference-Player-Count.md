@@ -11,8 +11,6 @@ The example below includes [[Landings|MATT-Landing]] for different action thread
 ### Actions
 
 * [[Run Macro|MATT-Run Macro]]
-  * Args: `image filepath`
-  * Run as: `Triggering Player`
 * [[Jump to Landing|MATT-Jump to Landing]]
   * `{{value.totalPlayers}}`
 * [[Landing|MATT-Landing]]
