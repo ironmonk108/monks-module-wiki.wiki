@@ -1,6 +1,8 @@
 # Reference Player Count
 
-Runs a macro that counts the number of active players (this includes the Gamemaster); this can then be referenced in other actions with the handlebar expression `{{value.totalPlayers}}`.
+Runs a macro that counts the number of active players; this can then be referenced in other actions with the handlebar expression `{{value.totalPlayers}}`.
+
+Macro version 01 includes the GM in the count, while version 02 does not.
 
 The example below includes [[Jumping|MATT-Jump to Landing]] to various [[Landings|MATT-Landing]] for different action threads based on the player count, though you can use this macro before any action that accepts handlebar expressions.
 
@@ -18,13 +20,30 @@ The example below includes [[Jumping|MATT-Jump to Landing]] to various [[Landing
 
 <div>
 
-<details><summary>Click here to view the Macro</summary>
+<details><summary>Click here to view Macro Version 01</summary>
 <p>
 
 ```js
 // Macro is intended to be run by MATT to return the player count which can then be referenced using {{value.totalPlayers}}
+// This version includes the GM in the count.
 
 return { totalPlayers: game.users.filter(u => u.active).length };
+```
+
+</p>
+</details>
+</div>
+
+<div>
+
+<details><summary>Click here to view Macro Version 02</summary>
+<p>
+
+```js
+// Macro is intended to be run by MATT to return the player count which can then be referenced using {{value.totalPlayers}}
+// This version does not include the GM in the count.
+
+return { totalPlayers: game.users.filter(u => u.active && !u.isGM).length };
 ```
 
 </p>
