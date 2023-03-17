@@ -2,7 +2,7 @@
 
 Runs a macro that counts the number of active players (this includes the Gamemaster); this can then be referenced in other actions with the handlebar expression `{{value.totalPlayers}}`.
 
-The example below includes [[Jumping|MATT-Jump to Landing]] to various [[Landings|MATT-Landing]] for different action threads based on the player count.
+The example below includes [[Jumping|MATT-Jump to Landing]] to various [[Landings|MATT-Landing]] for different action threads based on the player count, though you can use this macro before any action that accepts handlebar expressions.
 
 ## Setup Required
 
@@ -177,4 +177,4 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 ## Page Last Updated
-MATT 10.12
+MATT 10.13
