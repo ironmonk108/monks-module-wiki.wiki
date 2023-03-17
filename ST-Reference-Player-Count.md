@@ -4,7 +4,7 @@ Runs a macro that counts the number of active players; this can then be referenc
 
 Macro version 01 includes the GM in the count, while version 02 does not.
 
-The example below includes [[Jumping|MATT-Jump to Landing]] to various [[Landings|MATT-Landing]] for different action threads based on the player count, though you can use this macro before any action that accepts handlebar expressions.
+The example below includes [[Jumping|MATT-Jump to Landing]] to various [[Landings|MATT-Landing]] for different action threads based on the player count, though you can use this macro before other actions that accepts handlebar expressions, such as [[Check Entity Count|MATT-Check Entity Count]].
 
 ## Setup Required
 
