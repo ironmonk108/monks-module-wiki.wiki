@@ -6,6 +6,8 @@ Macro version 01 includes the GM in the count, while version 02 does not.
 
 The example below includes [[Jumping|MATT-Jump to Landing]] to various [[Landings|MATT-Landing]] for different action threads based on the player count, though you can use this macro before other actions that accepts handlebar expressions, such as [[Check Entity Count|MATT-Check Entity Count]].
 
+*Not* officially supported by MATT.
+
 ## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/1787124a2dc84175010dc85cdedd847545f7dde3/MATT/Sample_Tiles/Reference_Player_Count/Reference_Player_Count.png]]
