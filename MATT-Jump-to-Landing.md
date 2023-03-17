@@ -8,9 +8,8 @@ The landing of the [[Landing|MATT-Landing]] to redirect to. Spaces, symbols, and
 
 ### Handlebar Expressions
 
-This action accepts ``{{value.text.[0]}}``; this can be used with this action following a [[Roll Table|MATT-Roll Table]] action to jump to a landing whose name matches the text result of that table.
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/6b5d1360c1af754300caa649f84e2505b0090df4/MATT/Logic/Jump_to_Landing/Jump_to_Landing_from_Roll_Table.png]]
+* `{{{value.text.[0]}}`` this can be used with this action following a [[Roll Table|MATT-Roll Table]] action to jump to a landing whose name matches the text result of that table; see the sample tile [[Randomized Actions|ST-Randomized Actions]].
+* `{{value.totalPlayers}}` this can be used to go a [[Landing|MATT-Landing]] based on the number of players, see the sample tile [[Reference Player Count|ST-Reference Player Count]].
 
 ## Limit
 
