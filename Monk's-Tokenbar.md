@@ -86,7 +86,7 @@ Clicking request will add a chat message and prompt players to roll the conteste
 
 ### Grab Message Roll
 
-By clicking the `Grab Message Roll` button (little hand in the chat card), you can click a previous roll to use it for the result of the request in case your player was trigger happy and rolled before requested.
+By clicking the `Grab Message Roll` button (little hand in the chat card), you can click a previous roll's chat card to use it for the result of the request in case your player was trigger happy and rolled before requested.
 
 This feature is currently only available for:
 
