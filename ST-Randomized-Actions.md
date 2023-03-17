@@ -14,21 +14,6 @@ Rolls from a table with text entries, then jumps to a [[Landing|MATT-Landing]] w
   * `Name`: The names must be numbers with this.
 * [[Roll Table|MATT-Roll Table]]
 
-<div>
-
-<details><summary>Click here to view the Macro</summary>
-<p>
-
-```js
-// Macro is intended to be run by MATT to return the player count which can then be referenced using {{value.totalPlayers}}
-
-return { totalPlayers: game.users.filter(u => u.active).length };
-```
-
-</p>
-</details>
-</div>
-
 ## [[Tile Template|MATT-Tile Templates]]
 
 <div>
