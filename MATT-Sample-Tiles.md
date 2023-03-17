@@ -31,9 +31,9 @@
 | [[Light Switch\|ST-Light Switch]] | | | | | ✔️ | 
 | [[Password Input\|ST-Password Input]] | | | | | ✔️ | 
 | [[Phase Selector\|ST-Phase Selector]] | | | | | ✔️ | 
-| [[Player Count\|ST-Player Count]] | | | | | ⛔ | 
 | [[Open Item Pile\|ST-Open Item Pile]] | | | [[Item Piles\|https://foundryvtt.com/packages/item-piles]] | | ⛔ |
 | [[Random NPC Dialog\|ST-Random NPC Dialog]] | | | | | ✔️ | 
+| [[Reference Player Count\|ST-Reference Player Count]] | | | | | ⛔ | 
 | [[Reset Scene\|ST-Reset Scene]] | | | | | ✔️ | 
 | [[Schrödinger's Mimic\|ST-Schrodingers Mimic]] | | | | | ✔️ | 
 | [[Stop Right There\|ST-Stop Right There]] | | | | | ✔️ | 
