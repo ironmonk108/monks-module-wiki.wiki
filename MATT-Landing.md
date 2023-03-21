@@ -102,7 +102,7 @@ These are used with Door triggers for different actions based on how the door wa
 
 ## Stop When Reached in Code
 
-Checking the box will set a stop once the landing is reached via normal action sequencing; any actions following it will not be activated. This will display a black square in the action list after the landing name.
+Checking the box will set a stop once the landing is reached via normal action sequencing; any actions following it will not be activated. This will display a black square in the action list after the landing name. This is functionally the same as adding a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] targeting the tile right above the landing.
 * If the landing is jumped to via a redirect, the block will not take effect as that is where you're telling the action thread to resume from.
 
 ## Notes
