@@ -28,6 +28,8 @@ Separate arguments by spaces; if using an argument with multiple words, put it i
 
 ## Notes
 
+* Attempting to target a macro on the hotbar will do nothing; target them in the directory.
+
 ## Page Last Updated
 
-MATT 10.11
+MATT 10.12
