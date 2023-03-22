@@ -9,6 +9,7 @@
 * [[Items]]
 * [[Journals]]
 * [[Lights]]
+* [[Macros]]
 * [[Sounds]]
 * [[Tiles]]
 * [[Tokens]]
