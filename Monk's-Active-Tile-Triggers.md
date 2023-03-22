@@ -8,7 +8,8 @@ Install the module via Foundry's Add-on Modules screen.
 
 # For Former Users of Crow's Guide
 
-* Any macros meant to by run by tiles are now included in the [[Sample Tile|MATT-Sample Tiles]] itself.
+* I am not updating every action with a screenshot of the action window anymore; that was too much work keeping that updated.
+* Any macros meant to by run by tiles are now included in the [[Sample Tile|MATT-Sample Tiles]] itself. 
 * I am currently not going to be maintaining a list of attributes for each entity type; the links to each entity type now include instructions on finding the attributes in the console. I may revisit this if I can find a way to automate it in the future.
 
 # Miscellaneous MATT Notes
