@@ -103,7 +103,12 @@ These are used with Door triggers for different actions based on how the door wa
 ## Stop When Reached in Code
 
 Checking the box will set a stop once the landing is reached via normal action sequencing; any actions following it will not be activated. This will display a black square in the action list after the landing name. This is functionally the same as adding a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] targeting the tile right above the landing.
-* If the landing is jumped to via a redirect, the block will not take effect as that is where you're telling the action thread to resume from.
+
+If the landing is jumped to via a jump or redirect or an auto-landing, the block will not take effect as that is where you're telling the action thread to start from.
+
+The two tiles shown below are functionally the same; the Chat Message will never be reached without a redirect, but the second one has the benefit of being less clicks to get the same effect. 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/af3410cf0b41c2d094c38729a989fd65c42e57b0/MATT/Logic/Landing/Stop_When_Reached.png]]
+
 
 ## Notes
 
