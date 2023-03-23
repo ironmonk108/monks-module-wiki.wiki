@@ -31,6 +31,7 @@ tile.document.trigger({options: { landing: "test2"}});
 
 ```js
 // Replace Test Tag with the Tag you're using.
+// Only triggers the oldest tile with this particular Tag
 Tagger.getByTag("Test Tag")[0].trigger({});
 ```
 
@@ -40,6 +41,7 @@ This one passes the selected token to the tile.
 
 ```js
 // Replace Test Tag with the Tag you're using.
+// Only triggers the oldest tile with this particular Tag
 Tagger.getByTag("Test Tag")[0].trigger({tokens:[canvas.tokens.controlled[0].document], method: 'trigger'})
 ```
 
