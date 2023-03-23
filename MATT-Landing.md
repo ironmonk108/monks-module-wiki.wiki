@@ -68,7 +68,7 @@ When used on a tile with their corresponding [[triggers|MATT-Trigger Methods]], 
 
 #### Direction Based Landings
 
-The direction the token moving within the tile from will be tracked & will automatically start at the appropriate auto-landing.
+The direction the token moving within the tile from will be tracked & will automatically start at the appropriate auto-landing. These can also be used with click triggers to have different actions depending on where they click inside the tile.
 You should always order these in the same order as below; diagonals will not work otherwise.
 
 * ``_up-left``
@@ -97,7 +97,7 @@ These are used with Door triggers for different actions based on how the door wa
 * ``_doorlock`` Whenever the door state is changed to locked, run the code from this point.
 * ``_doorsecret`` Whenever the door state is changed to secret, run the code from this point.
 * ``_doorchecklock`` Whenever the locked door has an attempt to open it, run the code from this point.
-  * Always place this in the action list after ``_doorlock``, or it will go to this one first, since it technically contains "doorlock".
+  * Always place this in the action list after `_doorlock`, or it will go to this one first.
   * Currently has a conflict with Arm's Reach.
 
 ## Stop When Reached in Code
