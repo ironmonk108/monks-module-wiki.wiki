@@ -26,7 +26,7 @@ Install the module via Foundry's Add-on Modules screen.
 Currently in no particular order.
 
 1. [[Frequently Asked Questions|MATT-FAQ]]
-2. [[Sample Tiles|MATT-Sample Tiles]] Check here for working examples of various functions. 
+2. [[Sample Tiles|MATT-Sample Tiles]] Check here for working examples of various functions.
 3. [[Tile Templates|MATT-Tile Templates]] Monk's Active Tile Triggers now adds a Tile Directory for storing your favorite tiles.
 4. [[Tile Configuration Window]]
 5. [[MATT Targeting]]
@@ -40,6 +40,7 @@ Currently in no particular order.
 13. [[Infinite Loops|MATT-Infinite Loops]]
 14. [[Batching|MATT-Batching]]
 15. [[Hiding Tiles|MATT-Hiding Tiles]]
+16. [[MATT Macro Arguments|MATT-Macro Arguments]]
 
 # [[Tagger|https://foundryvtt.com/packages/tagger]]
 
