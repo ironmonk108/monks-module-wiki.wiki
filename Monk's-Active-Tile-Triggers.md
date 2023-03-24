@@ -161,12 +161,12 @@ These all require their respective module to be installed and active in order to
 
 * [[Open Party Inventory|MATT-Open Party Inventory]]
 
-### [[DFreds Convenient Effects|https://foundryvtt.com/packages/dfreds-convenient-effects]]
+### [[DFreds Convenient Effects|https://foundryvtt.com/packages/dfreds-convenient-effects]] Additions
 
 * [[Convenient Effect|MATT-Convenient Effect]]
 * [[Filter by Convenient Effect|MATT-Filter by Convenient Effect]]
 
-### [[Confetti|https://foundryvtt.com/packages/confetti]]
+### [[Confetti|https://foundryvtt.com/packages/confetti]] Additions
 
 * [[Shoot Confetti|MATT-Shoot Confetti]]
 
@@ -179,7 +179,7 @@ These all require their respective module to be installed and active in order to
 
 * [[Chat Timer|MATT-Chat Timer]]
 
-### [[Monk's Enhanced Journal|https://foundryvtt.com/packages/monks-enhanced-journal]]
+### [[Monk's Enhanced Journal|https://foundryvtt.com/packages/monks-enhanced-journal]] Additions
 
 * [[Change Quest Status|MATT-Change Quest Status]]
 * [[Select Monsters From Encounter|MATT-Select Monsters From Encounter]]
