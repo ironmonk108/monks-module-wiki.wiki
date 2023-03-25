@@ -19,13 +19,15 @@ The breaktime window can be accessed in various ways.
 * `Shift+Home` or `Shift+Space` hotkeys.
 * The breaktime button in the players list on the bottom left (this can be toggled in the module settings).
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/964e5868a074053fe287bce460c8cf32c4bb90e4/Breaktime/Breaktime_Button.png]]
-
-Players may step away using the purple door icon on the token tools sidebar; when a player steps away,  it sends a message to the chat window (if a message has been filled in) and will display the player with an empty dot and a door beside their name.
-
 [[https://github.com/ironmonk88/monks-module-wiki/blob/964e5868a074053fe287bce460c8cf32c4bb90e4/Breaktime/Breaktime_Away_Indicator.png]]
 
 Breaktime automatically pauses the game when the dialog is opened; this can be toggled in the module settings.
+
+## Step Away Button
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/964e5868a074053fe287bce460c8cf32c4bb90e4/Breaktime/Breaktime_Button.png]]
+
+Players may step away using the purple door icon on the token tools sidebar. When a player steps away, it can send a chat message, a notification, or both; and in the player list, that player will display with a door icon next to their name.
 
 ## Chat Commands
 
