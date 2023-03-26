@@ -78,7 +78,7 @@ This triggers a tile after combat is ended.
 
 ## Scene Change
 
-Runs the tile actions when the scene is loaded.
+Runs the tile actions when the scene is loaded; this includes when a player initially logs into Foundry.
 
 **Warning**: I personally recommend against having this trigger on any tile that runs an [[infinite loop|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash, you may be in trouble.
 
@@ -97,4 +97,4 @@ This can be triggered in several ways. Technically it just means the tile won't 
 This one is specifically used with the ``Tiles Under Door`` targeting option of [[door triggers|MATT-Triggering a Tile via Door]].
 
 ## Page Last Updated
-MATT 10.11
+MATT 10.12
