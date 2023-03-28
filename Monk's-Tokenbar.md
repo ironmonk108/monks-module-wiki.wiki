@@ -40,6 +40,9 @@ The attributes shown in the tokenbar can be modified in the module settings.
 
 Clicking on the assign XP button will open a dialog to facilitate assigning XP. Automatically fill with the current player characters associated with the current scene. Add experience at the top and it will divide between the players evenly. Additionally once an encounter has finished, the dialog will automatically popup with the calculated XP for the encounter, divided evenly between the participants of the encounter.
 
+The assign XP window can also be opened with the macro ```game.MonksTokenBar.assignXP()```.
+
+
 ## Convert to Lootable
 
 Clicking the convert button will attempt to convert your selected tokens to a loot entity; the module currently supports [[Item Piles|https://foundryvtt.com/packages/item-piles]] and [[Monk's Enhanced Journal's|Monk's Enhanced Journal]] loot journal. Converting loot can be set to occur automatically once combat has ended.
