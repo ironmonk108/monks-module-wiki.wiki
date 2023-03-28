@@ -24,6 +24,10 @@ When combat is initiated, automatically switches all players to the combat tab.
 
 If your combat tracker has too many tokens added to the point it has a scroll bar, this setting automatically scrolls it so the current token is always visible.
 
+## Combat Status Bars
+
+Adds a setting to the token configuration tab to only have resource bars show up on tokens while combat is initiated.
+
 ## Combat Turn Features
 
 These features all specifically apply to combat turns starting or ending.
