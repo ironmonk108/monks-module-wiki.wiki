@@ -4,7 +4,7 @@ A Foundry VTT module that adds the ability to set timers for your players.
 
 # Installation
 
-Install the module via Foundry's Add-on Modules screen. Requires [[Library: Chat Commands|https://foundryvtt.com/packages/_chatcommands]] installed.
+Install the module via Foundry's Add-on Modules screen. Requires [[Chat Commander|https://foundryvtt.com/packages/_chatcommands]] installed.
 
 ## Usage & Features
 
