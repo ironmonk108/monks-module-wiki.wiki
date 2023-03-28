@@ -1,6 +1,6 @@
 # Encounter Logger
 
-When combat ends, if a group of tokens has been reduced to 0 hitpoints, this will log that event to the targeted journal. This setup requires you to Tag each encounter with a unique Tag.
+When combat ends, if a group of tokens has been reduced to 0 hitpoints, this will log that event to the targeted journal. This setup requires you to Tag the tokens in each encounter with a unique Tag.
 
 ## Setup Required
 
