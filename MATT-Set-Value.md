@@ -1,6 +1,8 @@
 # Set Values
 
-Sets the name and value of a [[variable|MATT-Variable]] that can be referenced with the [[Alter|MATT-Alter]] action.
+Sets the name and value of a [[variable|MATT-Variable]] that can be referenced with the [[Alter|MATT-Alter]] action or other actions that accept handlebar notation. 
+
+The variable set can be referenced with `value.valuename`.
 
 ## Select Entity
 
@@ -18,11 +20,11 @@ Use this to target the tile itself.
 
 ## Variable Name
 
-The name of the variable to be stored in the tile.
+The name of the variable to be stored in the tile and referenced.
 
 ## Value
 
-The value of the variable to be stored.
+The value of the variable to be stored. 
 
 ### Handlebar Expressions
 
