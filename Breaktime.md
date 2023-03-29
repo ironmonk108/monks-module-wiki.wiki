@@ -33,7 +33,7 @@ Players may step away using the purple door icon on the token tools sidebar. Whe
 
 ## Chat Commands
 
-This feature also requires [[Library: Chat Commands|https://foundryvtt.com/packages/_chatcommands]] installed.
+This feature also requires [[Chat Commander|https://foundryvtt.com/packages/_chatcommands]] installed.
 
 Adds the chat commands `/brb` and `/back` to step away and return to the game, respectively.
 
