@@ -10,7 +10,7 @@ Install the module via Foundry's Add-on Modules screen.
 
 When the window is opened, each player should see the dialog screen and can press the button at the bottom to register when they're back from their break.
 
-The GM can double-click a player's portrait on this window to change their away status.
+The GM can double-click a player's avatar on this window to change their away status, while a player can only double-click their own.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/5843022a0e08f5be6d55cda62560da9b407c6056/Breaktime/Breaktime_Dialog.png]]
 
@@ -22,6 +22,8 @@ The breaktime window can be accessed in various ways.
 [[https://github.com/ironmonk88/monks-module-wiki/blob/964e5868a074053fe287bce460c8cf32c4bb90e4/Breaktime/Breaktime_Away_Indicator.png]]
 
 Breaktime automatically pauses the game when the dialog is opened; this can be toggled in the module settings.
+
+The GM can also set a timer here for how long the break will last.
 
 ## Step Away Button
 
