@@ -1,4 +1,4 @@
-# Encounter Logger
+# Play Actor Sound on Turn
 
 Plays a token's associated Actor Sound on the start of their turn if they have one.
 
