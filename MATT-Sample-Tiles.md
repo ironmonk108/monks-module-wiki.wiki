@@ -70,6 +70,7 @@ These all have one of the various combat triggers, and are only intended to be u
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[Death Save Script\|ST-Death Save Script]] | D&D 5E | | | | ✔️ | 
 | [[Encounter Logger\|ST-Encounter Logger]] | | | | | ✔️ | 
+| [[Play Actor Sound on Turn\|ST-Play Actor Sound on Turn]] | | | | | ✔️ | 
 
 ## Pressure Plates & Puzzle Buttons
 
