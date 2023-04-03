@@ -77,7 +77,7 @@ Adds a hotkey (default `M`) so the Gamemaster can teleport tokens around the sce
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/cb8841c5badcaa81661457d05966dd1ce3573924/Monks_Little_Details/Highlight_Status_Effects/Highlight_Status_Effects.png]]
 
-Highlights status effects in the token HUD; if you use colored status effect images you may want to disable this in the module settings.
+Highlights status effects icons in the token HUD; if you use colored status effect images you may want to disable this in the module settings.
 
 ### Macro Tabs
 
