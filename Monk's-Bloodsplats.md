@@ -10,7 +10,7 @@ Install the module via Foundry's Add-on Modules screen.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d0657f1a4f198567523c709d771aaedbf6972c4d/Monks_Bloodsplats/Bloodsplats_Example.gif]]
 
-When an NPC is killed, replaces the skull with a bloodsplat and an optional token fading. Player tokens still show the skull as normal.
+When an NPC is killed (marked dead or defeated, not just at 0 HP), replaces the skull with a bloodsplat and an optional token fading. Player tokens still show the skull as normal.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/8ac1e1cee4ae0e0c8100be193c3a26d9204b6203/Monks_Bloodsplats/Bloodsplats_Comparison.png]]
 
