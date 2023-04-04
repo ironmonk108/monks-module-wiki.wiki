@@ -4,6 +4,8 @@
 
 Increments or decrements the text displayed in a [[drawing|Drawings]]. Set the text to whatever starting number you want, and use `+` or `-` to increase it by your desired value when triggered.
 
+If
+
 ## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/af1aba71240878fa530089116d2f1f7d4ed5ca22/MATT/Sample_Tiles/Countdown/Countdown.png]]
@@ -13,6 +15,7 @@ Increments or decrements the text displayed in a [[drawing|Drawings]]. Set the t
 * [[Alter|MATT-Alter]]
   * Attribute: `text`
     * Value: `+` or `-` a number.
+      * If you need text in the drawing in addition to the number, for the value, use `="Testing Here " + (Number("{{entity.text}}".match(/\d+/)[0]) + 1)`.
 
 
 ## [[Tile Template|MATT-Tile Templates]]
