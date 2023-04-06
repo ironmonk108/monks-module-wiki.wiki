@@ -37,6 +37,7 @@ When the window is visible can be modified in the system setting. It can also be
 
 ## Text Field
 * Hitting enter with a positive number, `+5` in the field will heal the token.
+* Hitting enter with a positive number and a `t`, `+t5` in the field will apply tempory hp to the token.
 * Hitting enter with a negative number, `-5` or a number lacking an operator, `5`, will hurt the token.
 
 # Bug Reporting
