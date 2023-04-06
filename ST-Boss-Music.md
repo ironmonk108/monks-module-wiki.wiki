@@ -4,7 +4,7 @@ Place this tile over the entrance to your boss fight; upon being triggered by en
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/3475929d6e40af9d05feeabfc9d718550aae278b/MATT/Sample_Tiles/Boss_Music/Boss_Music.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/8b10875ff877ccc5e97951cb33586f4e48929264/MATT/Sample_Tiles/Boss_Music/Boss_Music.png]]
 
 ### Setup Tab
 
