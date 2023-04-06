@@ -10,7 +10,7 @@
 
 * ``Tile Description`` I am attempting to describe the tile in as few words as possible.
 * ``Included System`` This just means the setup shown has a system specific attribute, roll, or skill included; this attribute can swapped out for the appropriate attribute for your system.
-* ``Foundry Versions`` The setup shown works on these versions.
+* ``Foundry Versions`` The setup shown works on these versions. Currently everything here is V10 compatible; this will mostly be used in the future.
 * ``Additional Modules`` This setup requires an additional module that **IS NOT** one of the modules that MATT has integrated into the action list. 
 * ``Notes`` Notes on the tile.
 * ``Supported`` This one is mostly here for tiles that make use of 3rd party macros that may suddenly break and not receive updates. Please note that this does not mean other tiles will never break; due to the ever changing nature of Foundry, some functions may break or change, or an integrated module such as [[Kandashi's Fluid Canvas|https://foundryvtt.com/packages/kandashis-fluid-canvas]] may become unsupported.
