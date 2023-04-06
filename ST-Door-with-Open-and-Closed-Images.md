@@ -8,7 +8,7 @@ A [[door trigger|MATT-Triggering-a-Tile-via-Door]] to have your doors have open 
 
 ### Setup Tab
 
-* When: `Door Trigger` recommended but not required.
+* When: `Door Trigger` recommended but not required if the door directly targets the tile or uses Tagger.
 
 ### Actions
 
