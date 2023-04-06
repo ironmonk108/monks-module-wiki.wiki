@@ -23,7 +23,7 @@ Text that displays in the header of the confirmation window.
 
 Text that appears in the body of the confirmation window.
 
-### Handle Expressions
+### Handlebar Expressions
 
 The text field here accepts handlebar expressions, which can be used to customize the message based on existing data.
 
@@ -128,4 +128,4 @@ Put the name of a [[landing|MATT-Landing]] within the same tile here.
 
 ## Page Last Updated
 
-MATT 10.11
+MATT 10.12
