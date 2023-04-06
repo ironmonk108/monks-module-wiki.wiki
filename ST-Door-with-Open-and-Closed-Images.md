@@ -1,10 +1,12 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9f70e89336e58baccd86217e982c68248d64a6e1/MATT/Sample_Tiles/Door_Open_Closed_Images/Door_Open_Closed_Images_Example.gif]]
+
 # Door with Open and Closed Images
 
 A [[door trigger|MATT-Triggering-a-Tile-via-Door]] to have your doors have open & closed images; this particular one needs the closed image to be the first one in the image, and the open image needs to be the second.
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/c0479aa8a9a45bddf96d1c2b14c858bad5e54ae7/MATT/Sample_Tiles/Trigger_Happy/Trigger_Happy.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9f70e89336e58baccd86217e982c68248d64a6e1/MATT/Sample_Tiles/Door_Open_Closed_Images/Door_Open_Closed_Images.png]]
 
 ### Setup Tab
 
@@ -29,8 +31,6 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 {
   "width": 100,
   "height": 200,
-  "x": 350,
-  "y": 3350,
   "z": 102,
   "rotation": 270,
   "alpha": 1,
@@ -80,51 +80,6 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
         {
           "action": "anchor",
           "data": {
-            "tag": "_dooropen",
-            "stop": true
-          },
-          "id": "LVrlShHQpLEIPwiA"
-        },
-        {
-          "action": "attribute",
-          "data": {
-            "entity": {
-              "id": "previous",
-              "name": "Current tokens"
-            },
-            "collection": "walls",
-            "attribute": "door",
-            "value": "= 1"
-          },
-          "id": "EwdaPU5LUzUYU4Hl"
-        },
-        {
-          "action": "exists",
-          "data": {
-            "entity": {
-              "id": "previous",
-              "name": "Current tokens"
-            },
-            "collection": "walls",
-            "count": "> 0",
-            "none": ""
-          },
-          "id": "BNYIx6MD5XKNR1dr"
-        },
-        {
-          "action": "tileimage",
-          "data": {
-            "entity": "",
-            "select": "2",
-            "transition": "none",
-            "speed": 1,
-            "loop": 1
-          },
-          "id": "TFNUYYSmnN1XYO1L"
-        },
-        {
-          "action": "anchor",
-          "data": {
             "tag": "_doorclose",
             "stop": true
           },
@@ -144,21 +99,21 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
         {
           "action": "anchor",
           "data": {
-            "tag": "_doorsecret",
+            "tag": "_dooropen",
             "stop": true
           },
-          "id": "S46mkYGrlfnor1NW"
+          "id": "LVrlShHQpLEIPwiA"
         },
         {
           "action": "tileimage",
           "data": {
             "entity": "",
-            "select": "3",
+            "select": "2",
             "transition": "none",
             "speed": 1,
             "loop": 1
           },
-          "id": "ikDjYaOrFIWqiybS"
+          "id": "TFNUYYSmnN1XYO1L"
         }
       ],
       "allowpaused": false,
@@ -193,10 +148,12 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "rotation": 0
   },
   "roof": false,
-  "name": "Door_Open_Close_Images",
+  "x": 2500,
+  "y": 2000,
+  "id": "FOoHLOhTB8SoxlL3",
+  "name": "Door_Open_Closed_Images",
   "visible": true,
   "img": null,
-  "id": "5M6Zqu8oSqUCHln5",
   "thumbnail": "modules/monks-active-tiles/img/cube.svg"
 }
 ```
