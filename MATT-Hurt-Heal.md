@@ -55,4 +55,4 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 * There is currently no way to use damage types. I recommend following [[Tyreal74's guide|https://github.com/Tyreal74/FoundryStuff/wiki/Creating-Traps-with-Monks-Active-Tile-Triggers#creating-ranged-traps-with-sequencer-for-animations]] on setting up a Trap NPC Actor with a properly set up [[MATT-Attack]]
 
 ## Page Last Updated
-MATT 10.10
+MATT 10.12
