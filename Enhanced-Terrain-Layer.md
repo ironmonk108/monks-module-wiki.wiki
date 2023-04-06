@@ -34,6 +34,12 @@ You can also set the environment that the difficult terrain represents.  So if y
 
 You can set the color of the terrain, on an individual basis, a default colour for that environment, a default for the scene, or a general color.
 
+### Terrain Elevation & Depth
+
+`Elevation` is the top of the difficult terrain; `depth` is the bottom.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/737c3ce95d75699e3b45424f844d1892cfda3c14/Enhanced_Terrain_Layer/Terrain_Elevation_Depth_Infographic.png]]
+
 ### Token Integration
 
 In the module settings, you can set whether to include live or dead tokens of either friendly tokens, hostile tokens, or both as difficult terrain.
