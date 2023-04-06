@@ -2,7 +2,7 @@
 
 Filters the triggering token based on whether they know a specific language; the example below will only continue if the triggering token knows `Draconic`.
 
-Probably changing in MATT 10.13.
+This will be changing in MATT 10.13; it only works this way due to a bug and the way 5e changed their language datapaths.
 
 ## Setup Required
 
