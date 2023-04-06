@@ -47,7 +47,7 @@
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[\|ST-]] | | | |
+| [[Door with Open & Closed Images\|ST-Door with Open & Closed Images]] | | | | | ✔️ |
 | [[\|ST-]] | | | |
 
 ## Filters
