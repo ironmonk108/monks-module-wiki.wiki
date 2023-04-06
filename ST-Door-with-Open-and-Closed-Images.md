@@ -1,4 +1,4 @@
-# Door with Open & Closed Images
+# Door with Open and Closed Images
 
 A [[door trigger|MATT-Triggering-a-Tile-via-Door]] to have your doors have open & closed images; this particular one needs the closed image to be the first one in the image, and the open image needs to be the second.
 
