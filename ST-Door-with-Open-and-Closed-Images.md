@@ -120,17 +120,6 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
       "files": [],
       "fileindex": 0
     },
-    "tile-scroll": {
-      "enableScroll": false,
-      "scrollDirection": 0,
-      "enableRotate": false,
-      "scrollSpeed": 1,
-      "repeat": 1,
-      "pivotx": 0.5,
-      "pivoty": 0.5,
-      "offsetx": 0,
-      "offsety": 0
-    },
     "exportSource": {
       "world": "matt-test",
       "system": "dnd5e",
