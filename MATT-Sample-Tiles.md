@@ -73,7 +73,7 @@ These all have one of the various combat triggers, and are only intended to be u
 | [[Encounter Logger\|ST-Encounter Logger]] | | | | | ✔️ | 
 | [[Play Actor Sound on Turn\|ST-Play Actor Sound on Turn]] | | | | | ✔️ | 
 
-## Pressure Plates & Puzzle Buttons
+## Pressure Plates, Levers, & Puzzle Buttons
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
