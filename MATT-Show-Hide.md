@@ -63,6 +63,7 @@ How long it takes to fade in/out. Set to 0 for instantaneous.
 ## Notes
 
 * This action only triggers when a Gamemaster-level user is logged in.
+* Technically lights & sounds use attribute `hidden` to control whether they're on or not. MATT does some stuff behind the scenes to target them with [[Activate/Deactivate|MATT-Activate Deactivate]] instead.
 * The issue with ``Fade`` is known.
 
 ## Page Last Updated
