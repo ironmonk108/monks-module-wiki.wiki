@@ -12,7 +12,7 @@ Add your desired click trigger method, then add the respective [[auto-landing|ht
 
 ### Setup Tab
 
-* When: `Hover In` & `Hover Out`
+* When: `Hover In` & `Hover Out`, and whatever click trigger you want.
 
 ### Actions
 
