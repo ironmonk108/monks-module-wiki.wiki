@@ -91,10 +91,10 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "action": "exists",
           "data": {
             "entity": {
-              "id": "tagger:Boss Music {#}",
+              "id": "tagger:Boss Music",
               "match": "all",
               "scene": "_active",
-              "name": "<i class=\"fas fa-tag fa-sm\"></i> Boss Music {#}"
+              "name": "<i class=\"fas fa-tag fa-sm\"></i> Boss Music"
             },
             "collection": "tokens",
             "count": "= 0",
@@ -109,7 +109,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
               "id": "tile",
               "name": "This Tile"
             },
-            "tag": "Boss Music {#}",
+            "tag": "Boss Music",
             "state": "add"
           },
           "id": "p8mTWVRrzqiar12V"
@@ -126,10 +126,10 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "action": "exists",
           "data": {
             "entity": {
-              "id": "tagger:Boss Music {#}",
+              "id": "tagger:Boss Music",
               "match": "all",
               "scene": "_active",
-              "name": "<i class=\"fas fa-tag fa-sm\"></i> Boss Music {#}"
+              "name": "<i class=\"fas fa-tag fa-sm\"></i> Boss Music"
             },
             "collection": "tokens",
             "count": "> 0",
@@ -157,7 +157,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
               "id": "tile",
               "name": "This Tile"
             },
-            "tag": "Boss Music {#}",
+            "tag": "Boss Music",
             "state": "remove"
           },
           "id": "tIiXB2WlolSiYBhp"
@@ -189,7 +189,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
       "world": "matt-test",
       "system": "dnd5e",
       "coreVersion": "10.291",
-      "systemVersion": "2.1.3"
+      "systemVersion": "2.1.5"
     }
   },
   "texture": {
@@ -202,10 +202,8 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "rotation": 0
   },
   "roof": false,
-  "x": 3000,
-  "y": 2400,
-  "id": "f69J0JgxApLHXkRO",
-  "name": "Boss Music",
+  "id": "frsfQxsymwwdy5SB",
+  "name": "Boss_Music",
   "visible": true,
   "img": null,
   "thumbnail": "modules/monks-active-tiles/img/cube.svg"
