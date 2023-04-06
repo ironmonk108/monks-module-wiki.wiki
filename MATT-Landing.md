@@ -106,7 +106,7 @@ Checking the box will set a stop once the landing is reached via normal action s
 
 If the landing is jumped to via a jump or redirect or an auto-landing, the block will not take effect as that is where you're telling the action thread to start from.
 
-The two tiles shown below are functionally the same; the Chat Message will never be reached without a redirect, but the second one has the benefit of being less clicks to get the same effect. 
+The two tiles shown below are functionally the same; the Chat Message will never be reached without a redirect, but the second one has the benefit of being less clicks to get the same effect and slightly less data in your tile.
 [[https://github.com/ironmonk88/monks-module-wiki/blob/af3410cf0b41c2d094c38729a989fd65c42e57b0/MATT/Logic/Landing/Stop_When_Reached.png]]
 
 
