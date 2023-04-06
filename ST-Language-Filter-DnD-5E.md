@@ -2,6 +2,8 @@
 
 Filters the triggering token based on whether they know a specific language; the example below will only continue if the triggering token knows `Draconic`.
 
+Probably changing in MATT 10.13.
+
 ## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/684ea4f07bd2cbe735dc3e240f84d071172f802b/MATT/Sample_Tiles/Language_Filter/Language_Filter_5E.png]]
