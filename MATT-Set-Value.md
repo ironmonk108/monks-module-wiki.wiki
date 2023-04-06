@@ -2,7 +2,7 @@
 
 Sets the name and value of a [[variable|MATT-Variable]] that can be referenced with the [[Alter|MATT-Alter]] action or other actions that accept handlebar notation. 
 
-The variable set can be referenced with `{{value.valuename}}`, replacing `valuename` with the name entered.
+The variable set can be referenced with `{{variable.valuename}}`, replacing `valuename` with the name entered.
 
 ## Select Entity
 
