@@ -137,12 +137,10 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "rotation": 0
   },
   "roof": false,
-  "x": 2500,
-  "y": 2000,
-  "id": "FOoHLOhTB8SoxlL3",
   "name": "Door_Open_Closed_Images",
   "visible": true,
   "img": null,
+  "id": "FOoHLOhTB8SoxlL3",
   "thumbnail": "modules/monks-active-tiles/img/cube.svg"
 }
 ```
