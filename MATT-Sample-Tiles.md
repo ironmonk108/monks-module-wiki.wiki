@@ -40,6 +40,7 @@
 | [[Stop Right There\|ST-Stop Right There]] | | | | | ✔️ | 
 | [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]] | | | [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] | | ⛔ |
 | [[Tooltip on Hover\|ST-Tooltip on Hover]] | | | | | ✔️ | 
+| [[Trigger Happy\|ST-Trigger Happy]] | | | | | ✔️ | 
 | [[UI Button\|ST-UI Button]] | | | | | ✔️ | 
 
 ## Door Triggers
