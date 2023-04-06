@@ -240,7 +240,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
       "tags": ""
     },
     "exportSource": {
-      "world": "crows-world",
+      "world": "matt-test",
       "system": "dnd5e",
       "coreVersion": "10.291",
       "systemVersion": "2.1.5"
