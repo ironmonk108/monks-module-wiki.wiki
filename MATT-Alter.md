@@ -73,10 +73,10 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 ### Conditional Toggling
 
 If the current value is `X`, then it becomes `Y`, or vice versa.
-* `= ({{entity.data.rotation}} || 0) == 0 ? 90 : 0`
+* `= ({{entity.rotation}} || 0) == 0 ? 90 : 0`
 
 When toggling hexcodes, the letters need to be lowercase, the handlebars & codes need to be inside quotation marks, and the "0" inside the parentheses needs to be replaced with ""#ffffff". Example below.
-* `= ("{{entity.data.tint}}" || "#ffffff") == "#ff0000" ? "#0000ff" : "#ff0000"`
+* `= ("{{entity.tint}}" || "#ffffff") == "#ff0000" ? "#0000ff" : "#ff0000"`
 
 
 ### Handlebar Expressions
