@@ -38,7 +38,7 @@ You can set the color of the terrain, on an individual basis, a default colour f
 
 `Elevation` is the top of the difficult terrain; `depth` is the bottom.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/737c3ce95d75699e3b45424f844d1892cfda3c14/Enhanced_Terrain_Layer/Terrain_Elevation_Depth_Infographic.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0e4f502a2d6717d92fb25568ac47d88dce25e142/Enhanced_Terrain_Layer/Terrain_Elevation_Depth_Infographic.png]]
 
 ### Token Integration
 
