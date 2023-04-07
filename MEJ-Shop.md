@@ -60,6 +60,7 @@ Use the lock button to prevent players from purchasing that item.
 
 Use the eye button to hide it from players; orange means its hidden.
 
+Item data is stored entirely inside the journal instead of just being linked to.
 #### Rarity
 
 The rarity of the item, if your system uses it.
