@@ -34,5 +34,7 @@ By using a rolltable with text entries formatted properly, you can generate rand
 
 Drag items from the directory or within a compendium to the sheet to add them here. 
 
+Item data is stored entirely inside the journal instead of just being linked to.
+
 ## Page Last Updated
 MEJ 10.12
