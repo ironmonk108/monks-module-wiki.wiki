@@ -11,7 +11,7 @@ Rolls from a table with text entries, then jumps to a [[Landing|MATT-Landing]] w
 * [[Jump to Landing|MATT-Jump to Landing]]
   * `{{{value.text.[0]}}}`
 * [[Landing|MATT-Landing]]
-  * `Name`: The names must be numbers with this.
+  * `Name`: The names must match your roll table entries.
 * [[Roll Table|MATT-Roll Table]]
 
 ## [[Tile Template|MATT-Tile Templates]]
