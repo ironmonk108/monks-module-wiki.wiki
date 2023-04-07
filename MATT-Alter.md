@@ -82,7 +82,7 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 ### Handlebar Expressions
 
 * Use `"{{value.text.[0]}}"` to use the result from a previous [[Roll Table|MATT-Roll Table]] action as the value.
-  * If altering a drawing with text & special characters, use triple handlebars on each side like this; ``"{{{value.text.[0]}}}"``.
+  * If your results contain special characters, use triple handlebars on each side like this; ``"{{{value.text.[0]}}}"``.
 * Use `{{variable.variablename}}` to use a stored [[variable|MATT-Variable]].
 * Use `"{{value.input}}"` to use the input of a previous [[Show Dialog|MATT-Show Dialog]]'s input.
 
