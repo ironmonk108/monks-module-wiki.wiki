@@ -8,6 +8,7 @@ The following pages/sections could use a more in-depth explanation. I'm not 100%
 * [[Position in the List|MATT-Position in the List]] how does it decide what's first or last.
 * Detailed API for writing macros would probably help with all the questions.
 * Sample Tile for 5e's language filter needs to be updated once MATT is updated to 10.13.
+* Add pages for the few MATT macros that aren't intended to be run by the Run Macro action.
 
 # MEJ
 
