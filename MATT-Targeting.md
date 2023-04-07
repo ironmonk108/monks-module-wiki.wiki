@@ -34,7 +34,7 @@ Please note, that this targeting option on the first action combined with an ``E
 
 Used by actions that can target tokens; this will target all Player Character tokens on the scene. It will not affect Non-Player Character tokens that are owned by players (e. g. it won't affect tokens such as companions or pets being controlled by player users).
 
-## Use Current Action
+## Use Current Action Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/49d77f237239ba70a95c4126c3c8050acf21c0d8/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
