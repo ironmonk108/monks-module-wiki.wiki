@@ -6,7 +6,7 @@ Allows the inputting of [[Tagger|https://foundryvtt.com/packages/tagger]] Tags a
 
 Targeting a Tag will add a new icon to the action list for that action, to show that it's targeting a Tag instead of directly targeting a Tagged entity.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/1937650a1e5667106c7034bb5804c12d316ff967/MATT/Use_Tagger/Use_Tagger_Action_List.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/4f9c39d0e3470e62dd6cc77f41a52fe21b181ff1/MATT/Use_Tagger/Use_Tagger_Action_List.png]]
 
 ## Enter Tag Name
 
