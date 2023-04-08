@@ -62,7 +62,9 @@ Use this to count the number of player tokens on the scene, then continue based 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to check whether a Tag exists according to the [[Use Tagger|MATT-Use Tagger]] settings.
+Use this to check whether a Tag exists according to the [[Use Tagger|MATT-Use Tagger]] settings. Counting a Tag will add the Tagger image to the action list to differentiate it from targeting an entity.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9fd21a989875b246bd06656c21aff081f58d8e79/MATT/Filters/Check_Entity_Count/Check_Entity_Count_Tagger.png]]
 
 ## Count
 * `< > =` Are all operators that can be used to fine tune your tile trigger.
