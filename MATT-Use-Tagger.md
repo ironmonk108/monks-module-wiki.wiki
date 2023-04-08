@@ -4,6 +4,10 @@
 
 Allows the inputting of [[Tagger|https://foundryvtt.com/packages/tagger]] Tags as the target of actions. Any entities of valid types with matching Tags will be affected.
 
+Targeting a Tag will add a new icon to the action list for that action, to show that it's targeting a Tag instead of directly targeting a Tagged entity.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/1937650a1e5667106c7034bb5804c12d316ff967/MATT/Use_Tagger/Use_Tagger_Action_List.png]]
+
 ## Enter Tag Name
 
 Type your tags here; separate multiples using commas. Tag names need to match *exactly* on the entity or entities you're intending to be targeting.
