@@ -58,7 +58,7 @@ Any mouse-over exiting triggers the tile.
 
 ## Combat Start
 
-Combat starting within the scene triggers the tile.
+Combat starting on the scene triggers the tile.
 
 ## Combat Round
 
