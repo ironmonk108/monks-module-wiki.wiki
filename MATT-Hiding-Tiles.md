@@ -1,6 +1,6 @@
 # Hiding Tiles
 
-You have several options to hide tiles even from the GM view.
+This is technically a core tutorial, but I'm including it in MATT because, well, that's probably why you're here. You have several options to hide tiles even from the GM view.
 
 > Personally, I don't recommend this. You *will* eventually lose track of where your tiles are. -Crow
 
