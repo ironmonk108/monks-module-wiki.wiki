@@ -50,9 +50,12 @@ This currently has a conflict with the Arms Reach module.
 
 Whenever the door is changed to or from the "Secret" state, the tile will trigger.
 
-If you have [[Monk's Wall Enhancement]] installed, you can use `Ctrl + right-click` on a closed door to toggle a door between secret and not secret.
+If you have [[Monk's Wall Enhancement]] installed, you can use `Ctrl + right-click` on a closed door to toggle a door between secret and not secret if you have that option enabled.
 
 ## Notes
 
 * The core setting `Left-Click to Release Objects` may interfere with these triggers.
 * The MATT setting `Allow Door Click-Through` may interfere with these triggers. As this setting was originally added as a placeholder until proper door triggers could be added, this setting can usually be left disabled.
+
+## Page Last Updated
+* MATT 10.12
