@@ -40,7 +40,7 @@ Currently in no particular order.
 12. [[Trigger Methods|MATT-Trigger Methods]]
 13. [[Infinite Loops|MATT-Infinite Loops]]
 14. [[Batching|MATT-Batching]]
-15. [[Hiding Tiles|MATT-Hiding Tiles]]
+15. [[Hiding Tiles|Core-Hiding Tiles]]
 16. [[MATT Macro Arguments|MATT-Macro Arguments]]
 
 # [[Tagger|https://foundryvtt.com/packages/tagger]]
