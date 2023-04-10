@@ -11,6 +11,7 @@
 * [[Journals]]
 * [[Lights]]
 * [[Macros]]
+* [[Notes]]
 * [[Sounds]]
 * [[Tiles]]
 * [[Tokens]]
