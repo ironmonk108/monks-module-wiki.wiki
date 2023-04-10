@@ -19,6 +19,7 @@
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[Alternating Triggers\|ST-Alternating Triggers]] | | | | | ✔️ | 
 | [[Boss Music\|ST-Boss Music]] | | | | | ✔️ | 
 | [[Chess Piece Capture\|ST-Chess Piece Capture]] | | | | | ✔️ | 
 | [[Clock\|ST-Clock]] | | | | | ✔️ | 
