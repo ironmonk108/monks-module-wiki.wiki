@@ -4,6 +4,10 @@ This is technically a core tutorial, but I'm including it in MATT because, well,
 
 > Personally, I don't recommend this. You *will* eventually lose track of where your tiles are. -Crow
 
+## Toggle Visibility
+
+Right-click the tile, click the little cloaked guy. Players won't see it, but you still will. This is intended core Foundry behavior, as tiles are **not** something Monk invented, despite how many people seem to think so. Foundry's only intended use for them is to display images on the scene, which is why there they don't include a method to hide the bounding box if no image is set.
+
 ## Transparent Image
 
 MATT includes a 1x1 transparent PNG, located at `modules/monks-active-tiles/img/1x1.png`.
