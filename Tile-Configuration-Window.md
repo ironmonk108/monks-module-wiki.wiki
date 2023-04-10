@@ -4,7 +4,7 @@
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7bbf3ac25834b8dcf522408a8af55a29cab39d45/MATT/Tile_Configuration_Window/Entity_ID_Button.png]]
 
-Shows the tile's ID when mouse-overed; click it to copy the ID to your clipboard.
+Shows the tile's ID when mouse-overed; click it to copy the ID to your clipboard. Right-click to get the tile's UUID copied to your clipboard.
 
 ## Save as Template
 
