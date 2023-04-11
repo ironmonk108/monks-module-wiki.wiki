@@ -48,7 +48,7 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 * Accepts Foundry's advanced dice modifiers.
   * https://foundryvtt.com/article/dice-modifiers/
   * https://foundryvtt.com/article/dice-advanced/
-  * ``-Math.floor({{entity.actor.data.data.attributes.hp.value}}/2)`` for taking away half of their current hp (v9-v10 D&D 5E formula).
+  * ``-Math.floor({{entity.actor.system.attributes.hp.value}}/2)`` for taking away half of their current hp (v10 D&D 5E formula).
   * ``-[[(floor(1d8/2))]]`` for half damage rounded down. Replace ``floor`` with ``ceil`` to round up.
 
 ## Notes
