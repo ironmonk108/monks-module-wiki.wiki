@@ -2,8 +2,6 @@
 
 Filters the triggering token based on whether they know a specific language; the example below will only continue if the triggering token knows `Draconic`.
 
-This will be changing in MATT 10.13; it only works this way due to a bug and the way 5e changed their language datapaths.
-
 ## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/684ea4f07bd2cbe735dc3e240f84d071172f802b/MATT/Sample_Tiles/Language_Filter/Language_Filter_5E.png]]
@@ -123,5 +121,5 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 ## Page Last Updated
-* MATT 10.12
+* MATT 10.14
 * D&D 5th Edition 2.1.5
