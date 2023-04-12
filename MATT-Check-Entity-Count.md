@@ -41,8 +41,6 @@ Use this to count the number of tokens within the triggering tile, then continue
 
 Use this to count the number of player tokens on the scene, then continue based on the result.
 
-> There's very little reason to ever use this one either. -Crow
-
 ### Current Action Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
