@@ -8,6 +8,7 @@ Adds or clears tokens from Foundry's targeting system.
 
 * Add Additional Targets
 * Switch Targets
+* Remove Target
 * Clear All Targets
 
 ## Select Entity
@@ -56,4 +57,4 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 ## Notes
 
 ## Page Last Updated
-MATT 10.10
+MATT 10.14
