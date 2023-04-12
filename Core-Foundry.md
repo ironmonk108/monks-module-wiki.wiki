@@ -13,6 +13,7 @@
 * [[Macros]]
 * [[Notes]]
 * [[Sounds]]
+* [[Templates|Core-Templates]]
 * [[Tiles]]
 * [[Tokens]]
 * [[Walls]]
