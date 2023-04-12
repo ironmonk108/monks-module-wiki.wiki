@@ -14,6 +14,7 @@ The following entity types are able to be targeted.
 * [[Notes]] <sup>Tagger</sup>
 * [[Scenes]]
 * [[Sounds]] <sup>Tagger</sup>
+* [[Terrain|Enhanced Terrain Layer]]
 * [[Templates]] <sup>Tagger</sup>
 * [[Tiles]] <sup>Tagger</sup>
 * [[Tokens]] <sup>Tagger</sup>
@@ -43,11 +44,21 @@ Use this to alter all tokens within the triggering tile.
 
 Use this to alter all player tokens on the scene.
 
-### Current Tokens
+### Current Action Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to alter the current tokens.
+* Current [[Actors]] Collection
+* Current [[Drawings]] Collection
+* Current [[Items]] Collection
+* Current [[Journals]] Collection
+* Current [[Macros]] Collection
+* Current [[Scenes]] Collection
+* Current [[Tiles]] Collection
+* Current [[Tokens]] Collection 
+* Current [[Walls]] Collection 
+
+Use this to alter the current action collection.
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
