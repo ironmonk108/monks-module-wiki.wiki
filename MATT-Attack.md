@@ -61,9 +61,9 @@ The dropdown list will be populated with a list of all valid items on the actor 
 
 Who can see the roll.
 
-## Display as Roll Message
+## Roll as Attack
 
-For D&D 5th Edition only. This setting is used with [[MIDI-Quality of Life|https://foundryvtt.com/packages/midi-qol]] module; if you want the attack to run using your MIDI settings, turn this on.
+Whether to have this setting on is just going to depend on your system. In D&D 5e, if using the [[MIDI-Quality of Life|https://foundryvtt.com/packages/midi-qol]] module; if you want the attack to run using your MIDI settings, turn this on.
 
 ## Notes
 
