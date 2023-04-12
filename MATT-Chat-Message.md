@@ -6,7 +6,7 @@ Sends a pre-written message to the chat window.
 
 ## Flavor 
 
-Text that appears above the main body of text.
+Text that appears above the main body of text. Not affected by the `Language` setting below.
 
 ## Text
 
