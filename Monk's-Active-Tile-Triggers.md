@@ -102,7 +102,7 @@ The action list is extremely long and can be scrolled through.
 * [[Scene Lighting|MATT-Scene Lighting]]
 * [[Scrolling Text|MATT-Scrolling Text]]
 * [[Send Notification|MATT-Send Notification]]
-* [[Set Value|MATT-Set Value]]
+* [[Set Active Tiles Value|MATT-Set Active Tiles Value]]
 * [[Show Dialog|MATT-Show Dialog]]
 * [[Show Image|MATT-Show Image]]
 * [[Show/Hide|MATT-Show/Hide]] <sup>GM</sup>
