@@ -12,7 +12,7 @@ The following entity types are able to be targeted.
 * [[Lights]] <sup>Tagger</sup>
 * [[Notes]] <sup>Tagger</sup>
 * [[Sounds]] <sup>Tagger</sup>
-* [[Templates]] <sup>Tagger</sup>
+* [[Templates|Core-Templates]] <sup>Tagger</sup>
 * [[Terrain|Enhanced Terrain Layer]]
 * [[Tiles]] <sup>Tagger</sup>
 * [[Tokens]] <sup>Tagger</sup>
