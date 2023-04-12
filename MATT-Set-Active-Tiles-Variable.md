@@ -1,4 +1,4 @@
-# Set Active Tiles Value
+# Set Active Tiles Variable
 
 Sets the name and value of a [[variable|MATT-Variable]] that can be referenced with the [[Alter|MATT-Alter]] action or other actions that accept handlebar notation. 
 
