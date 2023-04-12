@@ -50,9 +50,9 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 
 ## Start Combat
 
-Check this to automatically start the combat.
+Check this to automatically start the combat and roll initiative for tokens.
 
 ## Notes
 
 ## Page Last Updated
-MATT 10.10
+MATT 10.14
