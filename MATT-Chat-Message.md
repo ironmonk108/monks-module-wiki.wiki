@@ -55,7 +55,7 @@ Use this to use the current token collection as the speaker.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to have a Tagged token as the speaker. This only uses the first token in the array if multiple are found.
+Use this to have a Tagged token as the speaker. Currently "bugged" and only uses the first token in the array if multiple are found.
 
 ## In Character
 
