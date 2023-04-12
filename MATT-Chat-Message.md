@@ -43,13 +43,19 @@ The following entity types are able to be targeted.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
 
-Use this to select the triggering token as the action's target.
+Use this to use the triggering token as the speaker.
 
 ### Current Tokens
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to target the current tokens as the action's target.
+Use this to use the current token collection as the speaker.
+
+### Use Tagger
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+Use this to have a Tagged token as the speaker. This only uses the first token in the array if multiple are found.
 
 ## In Character
 
@@ -58,6 +64,10 @@ Out of character uses your player color; in character is gray.
 ## Chat Bubble
 
 Displays a chat bubble of the entered text (not ``Flavor Text``) next to the selected token.
+
+* Chat Message & Chat Bubble
+* Chat Message Only
+* Chat Bubble Only
 
 ## For
 
@@ -76,4 +86,4 @@ Having [[Polyglot|https://foundryvtt.com/packages/polyglot]] installed and activ
 * This action continues to store its text information when swapped into another action, even if that action does not contain a text field. It's recommended just deleting this action instead if you need to replace it with something else to help keep data sizes down.
 
 ## Page Last Updated
-MATT 10.10
+MATT 10.14
