@@ -35,4 +35,4 @@ Just like links everywhere else in Foundry, tile actions **will** break when clo
 
 ## Why does my cross-scene Teleport action not work when using Tagger?
 
-Double check that the Teleport action's [[Use Tagger-MATT-Use Tagger]] settings are `All Scenes`.
+Double check that the Teleport action's [[Use Tagger|MATT-Use Tagger]] settings are `All Scenes`.
