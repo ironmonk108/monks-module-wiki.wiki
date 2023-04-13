@@ -139,5 +139,9 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </details>
 </div>
 
-## Page Last Updated
-MATT 10.12
+# Notes
+
+> I recommend using [[https://foundryvtt.com/packages/df-active-lights]] over doing this personally. -Crow
+
+# Page Last Updated
+MATT 10.14
