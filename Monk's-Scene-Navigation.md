@@ -14,11 +14,6 @@ An icon is added to the currently active scene in the scene directory.
 
 Clicking on a scene will now navigate to it instead of opening the configuration dialog.
 
-### Condensed Scenes
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/998319b207ec7b1f6dd10dbf871a97f8b32a76a9/Monks_Scene_Navigation/Condensed_Scenes.png]]
-
-Condenses the scene images within the directory.
 
 ### Individual Permissions
 
@@ -35,6 +30,12 @@ Added permissions to individual Scenes, so you can now set which players have ac
 The scenes are now contained to one line at the top.  This makes it easier to plan where to put things on the screen as it won't start expanding across the screen.
 
 The navigation bar will now also use the folder structure set up in the Scenes Directory.  So if your adventure has multiple chapters, you can now reduce the number of scenes that are shown while playing.  This is only visible to the GM, players will only see available Scenes on one line.
+
+### Smaller Directory List
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/998319b207ec7b1f6dd10dbf871a97f8b32a76a9/Monks_Scene_Navigation/Condensed_Scenes.png]]
+
+Condenses the scene images within the directory.
 
 # Bug Reporting
 
