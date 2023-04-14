@@ -24,9 +24,10 @@ You're probably logging out as the GM and then just logging in as a player to te
 See [[Space is Important|MATT-Space is Important]].
 
 ## Why do my filters not work and always let the token through even if they don't meet the requirements?
+
 1. You're missing a [[Check Entity County|MATT-Check Entity Count]] after the filters.
 2. Your [[Check Entity County|MATT-Check Entity Count]] that follows the filters is most likely set to check for `Triggering Token`. The triggering token is going to exist 99% of the time; it needs to be `Current Tokens` to only allow through a token that passed the preceding filters.
-3. Your Check Entity Count is missing a space between your operators and the value.
+3. Your Filter or your Check Entity Count is missing a space between your operators and the value.
 4. If you're using D&D 5e, you're probably using `skills.per.passive` for your filter. That is in fact, performance. Perception is `skills.prc.passive`.
 
 ## Why do my actions break when I copy tiles or scenes?
