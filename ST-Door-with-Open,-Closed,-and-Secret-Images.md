@@ -1,6 +1,6 @@
-[[https://github.com/ironmonk88/monks-module-wiki/blob/b33a561fdcbbf56d966656d9266fe42ab4d98d9b/MATT/Sample_Tiles/Door_Open_Closed_Secret_Images/Door_Open_Closed_Secret_Images_Example.gif]]
+# Door with Open, Closed, and Secret Images
 
-# Door with Open and Closed Images
+[[https://github.com/ironmonk88/monks-module-wiki/blob/b33a561fdcbbf56d966656d9266fe42ab4d98d9b/MATT/Sample_Tiles/Door_Open_Closed_Secret_Images/Door_Open_Closed_Secret_Images_Example.gif]]
 
 A [[door trigger|MATT-Triggering-a-Tile-via-Door]] to have your doors have open, closed, and secret images; this particular one needs the closed image to be the first one in the images list, the open image needs to be the second, and the secret image needs to be third.
 
