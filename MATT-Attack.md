@@ -63,7 +63,7 @@ Who can see the roll.
 
 ## Roll as Attack
 
-Whether to have this setting on is just going to depend on your system. In D&D 5e, if using the [[MIDI-Quality of Life|https://foundryvtt.com/packages/midi-qol]] module; if you want the attack to run using your MIDI settings, turn this on.
+Whether to have this setting on is just going to depend on your system. In D&D 5e, if using the [[MIDI-Quality of Life|https://foundryvtt.com/packages/midi-qol]] module and you want the attack to run using your MIDI settings, turn this on.
 
 ## Notes
 
@@ -71,6 +71,6 @@ Whether to have this setting on is just going to depend on your system. In D&D 5
 * This action may or may not work in [[Pathfinder 2E|https://foundryvtt.com/packages/pf2e]]. Currently there are issues and it tends to break when it does due to how often PF2 updates.
 * If you're using D&D 5th Edition, running MIDI QoL, and this action fails, its probably because MIDI is enforcing weapon range. Disable it in MIDI's settings or place a token belonging to the attacker on the scene within the expected attack range.
 
-## Page Last Updated
+# Page Last Updated
 
-MATT 10.14
+MATT 10.15
