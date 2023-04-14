@@ -120,6 +120,6 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </details>
 </div>
 
-## Page Last Updated
+# Page Last Updated
 * MATT 10.14
 * D&D 5th Edition 2.1.5
