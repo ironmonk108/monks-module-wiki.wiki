@@ -40,7 +40,7 @@ Leave this blank to not change this status.
 * Toggle
 
 ## Notes
-* Despite the name, it can't currently target regular walls.
+* Despite the name, it can't currently target regular walls. Use [[Alter|MATT-Alter]] instead.
 
-## Page Last Updated
-MATT 10.12
+# Page Last Updated
+MATT 10.15
