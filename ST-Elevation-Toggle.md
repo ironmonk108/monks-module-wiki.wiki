@@ -115,7 +115,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 
 ## Notes
 
-> You can now use the [[Elevation|MATT-Elevation]] action instead of Alter. I just don't want to change the example at the moment. -Crow
+> You can now use the [[Elevation|MATT-Elevation]] action instead of Alter. I just don't want to replace the example at the moment. -Crow
 
 # Page Last Updated
 MATT 10.15
