@@ -45,7 +45,11 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 ## Value
 
 * Use `+` and `-` to set or modify your elevaion. [[Space is Important|MATT-Space is Important]].
-* Use `= ({{entity.elevation}} || 0) == 0 ? 10 : 0` to toggle elevation between the two values.
+
+### Conditional Toggling
+
+Toggles the attributes between the values; if the attribute is neither value when triggered, it will turn into the first one here, `10`. 
+* `= ({{entity.elevation}} || 0) == 10 ? 20 : 10`
 
 ## Notes
 
