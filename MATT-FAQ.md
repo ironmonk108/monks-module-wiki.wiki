@@ -2,7 +2,7 @@
 
 ## How do I do X?
 
-First, check the action list on the main page. If it isn't there, it probably involves multiple actions or macros, so check [[Sample Tiles|MATT-Sample Tiles]].
+First, check the action list on the main page. If it involves modifying an attribute that doesn't have a specific action, its [[Alter|MATT-Alter]] . If it still isn't there, it probably involves multiple actions or macros, so check [[Sample Tiles|MATT-Sample Tiles]].
 
 ## How do I have different actions on the same tile for different trigger methods?
 
