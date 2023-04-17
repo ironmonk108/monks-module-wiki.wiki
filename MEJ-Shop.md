@@ -50,7 +50,7 @@ Click this to bring up the Adjust Prices window.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0af1b64b59c72e2fb892e201146498faa4c641fe/Monks_Enhanced_Journal/Shop/Adjust_Prices_Window.png]]
 
-Adjust the price multiplier of items here; make sure to hit the `Convert` button before you hit `yes`.
+Adjust the price multiplier of items here; make sure to hit the `Convert` button before you hit `yes` to push the change to the cost.
 
 ### Items
 
