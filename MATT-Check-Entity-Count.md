@@ -16,8 +16,10 @@ The following entity types are able to be targeted.
 * [[Drawings]] <sup>Tagger</sup>
 * [[Lights]] <sup>Tagger</sup>
 * [[Sounds]] <sup>Tagger</sup>
+* [[Templates]] <sup>Tagger</sup>
 * [[Tiles]] <sup>Tagger</sup>
 * [[Tokens]] <sup>Tagger</sup>
+* [[Walls]] <sup>Tagger</sup>
 
 > There's no reason to ever use Select Entity on this action that I can think of. If you can target the entity with this action, it exists, there isn't much need to check. -Crow
 
@@ -62,7 +64,7 @@ Use this to count the number of player tokens on the scene, then continue based 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to check whether a Tag exists according to the [[Use Tagger|MATT-Use Tagger]] settings.
+Use this to check whether an entity with this Tag exists according to the [[Use Tagger|MATT-Use Tagger]] settings.
 
 ## Count
 * `< > =` Are all operators that can be used to fine tune your tile trigger.
