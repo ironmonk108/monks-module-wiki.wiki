@@ -36,7 +36,7 @@ The text field here accepts handlebar expressions, which can be used to customiz
 ### Custom HTML
 
 This field accepts HTML that can be used to customize the dialog and display more choices. Just place the HTML in the content field.
-* The user being prompted with the dialog must select one of the choices and then click yes; the tile will then continue to the appropriate landing.
+* The user being prompted with the dialog must select one of the choices and then click yes; the tile will then continue to the appropriate [[landing|MATT-Landing]].
 * Several examples of some HTML will be provided below.
 * If using "row" or "column", replace them with "flexrow" or "flexcol" respectively. See Example 3.
 
@@ -126,6 +126,6 @@ Put the name of a [[landing|MATT-Landing]] within the same tile here.
 * It is currently not possible to replace or remove the `yes` or `no` buttons.
 * This action continues to store its text information when swapped into another action, even if that action does not contain a text field. It's recommended just deleting this action instead if you need to replace it with something else to help keep data sizes down.
 
-## Page Last Updated
+# Page Last Updated
 
 MATT 10.12
