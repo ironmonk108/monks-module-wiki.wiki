@@ -16,7 +16,6 @@ The following entity types are able to be targeted.
 * [[Drawings]] <sup>Tagger</sup>
 * [[Lights]] <sup>Tagger</sup>
 * [[Sounds]] <sup>Tagger</sup>
-* [[Templates]] <sup>Tagger</sup>
 * [[Tiles]] <sup>Tagger</sup>
 * [[Tokens]] <sup>Tagger</sup>
 * [[Walls]] <sup>Tagger</sup>
