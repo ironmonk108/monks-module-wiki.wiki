@@ -6,7 +6,7 @@ A more advanced version of the `Min. Required to Trigger` field; it allows actio
 
 * `< > =` Are all operators that can be used to fine tune your tile trigger.
   * `≤ ≥` Do not work.
-* You need a space between your operators and the value.
+* You **need** a space between your operators and the value.
 * `{{value.text.[0]}}` can be used with this action following a [[Roll Table|MATT-Roll Table]] action, then continues depending on the result.
 * `% 2 == 0` can be used to branch the action thread based on whether its an odd or even numbered trigger count. See [[Alternating Triggers|ST-Alternating Triggers]].
 
