@@ -52,7 +52,7 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
   * ``-[[(floor(1d8/2))]]`` for half damage rounded down. Replace ``floor`` with ``ceil`` to round up.
 
 ## Notes
-* There is currently no way to use damage types. I recommend following [[Tyreal74's guide|https://github.com/Tyreal74/FoundryStuff/wiki/Creating-Traps-with-Monks-Active-Tile-Triggers#creating-ranged-traps-with-sequencer-for-animations]] on setting up a Trap NPC Actor with a properly set up [[MATT-Attack]]
+* There is currently no way to use damage types. I recommend following [[Tyreal74's guide|https://github.com/Tyreal74/FoundryStuff/wiki/Creating-Traps-with-Monks-Active-Tile-Triggers]] on setting up a Trap NPC Actor with a properly set up [[Attack action|MATT-Attack]]
 
 ## Page Last Updated
 MATT 10.12
