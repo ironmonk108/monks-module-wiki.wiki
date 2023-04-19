@@ -10,7 +10,7 @@ Performs an attack using the selected attacker.
 
 The following entity types are able to be targeted.
 
-* [[Tokens]]
+* [[Tokens]] <sup>Tagger</sup>
 
 ### Triggering Token
 
