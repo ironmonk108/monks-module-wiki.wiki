@@ -15,7 +15,7 @@ The following entity types are able to be targeted.
 * [[Scenes]]
 * [[Sounds]] <sup>Tagger</sup>
 * [[Terrain|Enhanced Terrain Layer]]
-* [[Templates]] <sup>Tagger</sup>
+* [[Templates|Core-Templates]] <sup>Tagger</sup>
 * [[Tiles]] <sup>Tagger</sup>
 * [[Tokens]] <sup>Tagger</sup>
 * [[Walls]] <sup>Tagger</sup>
