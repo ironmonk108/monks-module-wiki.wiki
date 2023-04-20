@@ -48,9 +48,9 @@ Use this to target the current tokens as the action's target.
 
 Put the **exact** name of the attribute to be used here. Capitalization matters.
 
+* The auto-fill is not complete nor always up-to-date. Just type your attribute in manually if it doesn't appear.
 * Flags on tokens that reference their actor needs to specify that its looking at the actor.
   * Add `actor.` to the front of the datapath for actor flags. Example: `actor.flags.tidy5e-sheet.weight`
-
 
 ### D&D 5th Edition
 
