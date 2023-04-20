@@ -120,6 +120,8 @@ Click this button to bring up the action selection window.
 
 All actions on the tile will be found here; you can right-click on an action to either duplicate it or delete it.
 
+Actions can be dragged up or down in the action list to move them.
+
 If an action depends on an integrated module that becomes deactivated or uninstalled, the action will display as `Unknown` in the list until that module is active again.
 
 ## Images Tab
