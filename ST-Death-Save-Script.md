@@ -1,6 +1,6 @@
 # Death Save Script
 
-At the start a token's combat turn, prompts them for a death saving throw if they're at 0 hit points.
+At the start of a player token's combat turn, prompts them for a death saving throw if they're at 0 hit points.
 
 ## Setup Required
 
