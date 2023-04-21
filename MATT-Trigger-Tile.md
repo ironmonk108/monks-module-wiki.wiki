@@ -76,6 +76,10 @@ Enter the name of a [[Landing|MATT-Landing]] here that can be used as the starti
 
 Adds any data such as tokens or trigger method to the action thread on the triggered tile.
 
+## Allow Disabled
+
+Allows the triggered tile to be triggered even when its disabled. 
+
 ## Notes
 
 * Triggering a tile via itself or a secondary tile is not tracked in the history log.
@@ -84,4 +88,4 @@ Adds any data such as tokens or trigger method to the action thread on the trigg
 
 ## Page Last Updated
 
-MATT 10.14
+MATT 10.15
