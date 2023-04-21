@@ -125,6 +125,7 @@ Put the name of a [[landing|MATT-Landing]] within the same tile here.
 
 * It is currently not possible to replace or remove the `yes` or `no` buttons.
 * This action continues to store its text information when swapped into another action, even if that action does not contain a text field. It's recommended just deleting this action instead if you need to replace it with something else to help keep data sizes down.
+* The window doesn't resize. I suggest copying your custom HTML to another text editor, then copying it back in after editing.
 * Closing the window is the same as the user selecting `no` when not using custom HTML.
 
 # Page Last Updated
