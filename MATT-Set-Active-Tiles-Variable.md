@@ -36,7 +36,7 @@ The name of the variable to be stored in the tile and referenced.
 
 ## Value
 
-The value of the variable to be stored. 
+The value of the variable to be stored. It only sets the value, it will not increase or decrease it when using `+` or `-`.
 
 ### Handlebar Expressions
 
@@ -44,4 +44,4 @@ This field accepts handlebar expressions. You will need to include the source of
 
 
 ## Page Last Updated
-MATT 10.14
+MATT 10.15
