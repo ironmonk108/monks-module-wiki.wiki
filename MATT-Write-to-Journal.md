@@ -18,6 +18,10 @@ The following entity types are able to be targeted.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
+Writes to a random journal result from a preceding [[Roll Table|MATT-Roll Table]] action.
+
+> I have no idea why you would want to write to a random journal every time, but the option is there. -Crow
+
 ## Page
 
 The dropdown will be populated with a list of pages if targeting a multi-page journal.
