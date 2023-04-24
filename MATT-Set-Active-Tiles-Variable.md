@@ -38,7 +38,7 @@ The name of the variable to be stored in the tile and referenced.
 
 The value of the variable to be stored. 
 
-* Currently, it only sets the value, it will not increase or decrease it when using `+` or `-` in front of it. Use `{{variable.valuename}} + 1` instead.
+* Currently, it only sets the value, it will not increase or decrease it when using `+` or `-` in front of it. Reference itself and use `{{variable.valuename}} + 1` instead.
 
 ### Handlebar Expressions
 
