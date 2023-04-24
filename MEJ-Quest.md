@@ -2,7 +2,7 @@
 
 # Quest
 
-A journal for selling items to players, or for them to be able to sell their stock of ill-gotten loot. Purchased or sold items will automatically be added or removed from their [[assigned actor|Core-Assigning a User an Owned Actor|]], as well as having currency added or subtracted.
+A journal for tracking quests, objectives, and rewards for completing the quest.
 
 ## Source
 
