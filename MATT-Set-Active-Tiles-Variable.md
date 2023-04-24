@@ -36,7 +36,9 @@ The name of the variable to be stored in the tile and referenced.
 
 ## Value
 
-The value of the variable to be stored. It only sets the value, it will not increase or decrease it when using `+` or `-`.
+The value of the variable to be stored. 
+
+* Currently, tt only sets the value, it will not increase or decrease it when using `+` or `-` in front of it. Use [[`{{variable.valuename}} + 1` instead.
 
 ### Handlebar Expressions
 
