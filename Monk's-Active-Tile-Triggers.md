@@ -126,7 +126,6 @@ The action list is extremely long and can be scrolled through.
 * [[Filter Tokens by Distance|MATT-Filter Tokens by Distance]]
 * [[Position in the List|MATT-Position in the List]]
 * [[Random Number|MATT-Random Number]]
-* [[Redirect Request Results|MATT-Redirect Request Results]]
 
 ## Action Flow
 
@@ -194,6 +193,7 @@ These all require their respective module to be installed and active in order to
 
 * [[Assign XP|MATT-Assign XP]]
 * [[Change Movement Mode|MATT-Change Movement Mode]]
+* [[Redirect Request Results|MATT-Redirect Request Results]]
 * [[Request Contested Roll|MATT-Request Contested Roll]]
 * [[Request Roll|MATT-Request Roll]]
 
