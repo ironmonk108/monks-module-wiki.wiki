@@ -16,7 +16,7 @@ The following actions all trigger a batch execute.
 * [[Remove Item|MATT-Remove Item]]
 * [[Rotation|MATT-Rotation]]
 * [[Teleport|MATT-Teleport]]
-* Anything in the Action Flow or Filters sections.
+* Anything in the Action Flow or Filters sections (Kind of; the batch runs when the actions branch).
 
 Some actions are not able to be batched, and are just run when the batch is.
 
