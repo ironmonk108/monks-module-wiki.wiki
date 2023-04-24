@@ -14,7 +14,7 @@ The following actions require landings to be set up.
 * [[Redirect Request Results|MATT-Redirect Request Results]]
 * [[Show Dialog|MATT-Show Dialog]]
 
-The following options optionally require landings to be set up.
+The following actions optionally require landings to be set up.
 
 * [[Check Entity Count|MATT-Check Entity Count]]
 * [[Check Tile Trigger Count|MATT-Check Tile Trigger Count]]
