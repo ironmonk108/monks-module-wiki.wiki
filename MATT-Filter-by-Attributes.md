@@ -52,7 +52,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 * MATT trims out most of the attribute path on supported systems; you just need `attribute` and not `system.actor.attribute` for example.
 * Flags on tokens that reference their actor do need to specify that its looking at the actor.
   * Add `actor.` to the front of the datapath for actor flags. Example: `actor.flags.tidy5e-sheet.weight`
-* You can use ``{{variable.valuename}}`` to filter by a saved [[Variable|MATT-Variable]]; this only works if the variable's value is actually a `value` (a number). It will not work if it is a `string` (anything else).
+* To filter by a saved [[Variable|MATT-Variable]], use `flags.monks-active-tiles.variables.VariableName`.
 
 ### D&D 5th Edition
 
