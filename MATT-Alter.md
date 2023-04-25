@@ -69,7 +69,7 @@ Use this to alter all Tagged entities that are a valid target and possess the at
 ## Attribute
 
 Put the **exact** name of the attribute to be used here. Capitalization matters.
-* For basic operations, you don't need to include the full datapath; the attribute name is enough.
+* On supported systems, for basic operations, you don't need to include the full datapath; the attribute name is enough. 
   * For example, you don't need to use `tile.data.document.rotation` to rotate a tile; just use `rotation`.
 
 ## Value
