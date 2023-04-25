@@ -22,6 +22,7 @@ Both the flavor & text fields accept handlebar expressions, which can be used to
 * ``{{token.name}}`` Sends the name of the current token to the message.
 * ``{{user.name}}`` Sends the name of the current user to the message.
 * ``{{value.items.0.name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the message.
+* ``{{variable.valuename}}`` Displays a stored [[variable|MATT-Variable]].
 
 ### HTML
 
