@@ -6,10 +6,10 @@ The [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]] action allows y
 ## Uses
 
 
-### Alter
-The [[Alter|MATT-Alter]] action can adjust non-variable attributes relative to stored variables using the handlebar expression ``{{variable.valuename}}``, replacing `valuename` with the name entered. 
+### [[Alter|MATT-Alter]]
+The Alter action can adjust non-variable attributes relative to stored variables using the handlebar expression ``{{variable.valuename}}``, replacing `valuename` with the name entered. 
 
-### Filter by Attributes
+### [[Filter by Attributes|MATT-Filter by Attributes]]
 
 To filter a tile by a saved variable, use `flags.monks-active-tiles.variables.Valuename` as the attribute path.
 
