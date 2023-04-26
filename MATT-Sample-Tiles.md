@@ -44,14 +44,6 @@
 | [[Trigger Happy\|ST-Trigger Happy]] | | | | | ✔️ | 
 | [[UI Button\|ST-UI Button]] | | | | | ✔️ | 
 
-## Door Triggers
-
-| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[Door w/ Open and Closed Images\|ST-Door with Open and Closed Images]] | | | | | ✔️ |
-| [[Door w/ Open, Closed, and Secret Images\|ST-Door with Open, Closed, and Secret Images]] | | | | | ✔️ |
-| [[\|ST-]] | | | |
-
 ## Combat Scripts
 
 These all have one of the various combat triggers, and are only intended to be used during combat.
@@ -61,6 +53,14 @@ These all have one of the various combat triggers, and are only intended to be u
 | [[Death Save Script\|ST-Death Save Script]] | D&D 5E | | | | ✔️ | 
 | [[Encounter Logger\|ST-Encounter Logger]] | | | | | ✔️ | 
 | [[Play Actor Sound on Turn\|ST-Play Actor Sound on Turn]] | | | | | ✔️ | 
+
+## Door Triggers
+
+| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[Door w/ Open and Closed Images\|ST-Door with Open and Closed Images]] | | | | | ✔️ |
+| [[Door w/ Open, Closed, and Secret Images\|ST-Door with Open, Closed, and Secret Images]] | | | | | ✔️ |
+| [[\|ST-]] | | | |
 
 ## Filters
 
@@ -85,5 +85,4 @@ Only including commonly asked for filters here.
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[Request Roll|ST-Request Roll]] | | | |
-| [[Request Roll, Count Success & Failures|ST-Request Roll Count Success and Failures]] | PF2E | | |
+| [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]] | PF2E | | | | ✔️ |
