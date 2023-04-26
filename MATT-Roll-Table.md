@@ -36,6 +36,11 @@ Example of an [[Add Item|MATT-Add Item]] that adds the rolled currency.
 
 * By following this action, many other actions can use ``Current Action Collection`` as their target to use the result of the roll table. 
 
-## Page Last Updated
+# Sample Tiles That Use This Action
+
+* [[Random NPC Dialog\|ST-Random NPC Dialog]]
+* [[Randomized Actions\|ST-Randomized Actions]]
+
+# Page Last Updated
 
 MATT 10.11
