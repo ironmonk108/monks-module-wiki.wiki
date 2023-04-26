@@ -4,7 +4,7 @@ Requests a roll from the triggering token, then increments the success or failur
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/5777949172d971989374164ec930d135ee974c22/MATT/Sample_Tiles/Request_Roll_Count_Success_Failures/Request_Roll_Count_Success_Failures.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/c20c427b7d72230df80efc09d09896ac50e14608/MATT/Sample_Tiles/Request_Roll_Count_Success_Failures/Request_Roll_Count_Success_Failures.png]]
 
 ### Actions
 
@@ -127,7 +127,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
               "name": "This Tile"
             },
             "collection": "tokens",
-            "attribute": "{{variable.Success}}",
+            "attribute": "flags.monks-active-tiles.variables.Success",
             "value": "< 3"
           },
           "id": "oDms5RWOumLAVtR0"
@@ -211,7 +211,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
               "name": "This Tile"
             },
             "collection": "tokens",
-            "attribute": "{{variable.Failure}}",
+            "attribute": "flags.monks-active-tiles.variables.Failure",
             "value": "< 3"
           },
           "id": "nHlOskX9AsjdrfBc"
@@ -290,7 +290,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   },
   "hidden": false,
   "locked": false,
-  "id": "ObP6I0lBFf9ll8qd",
+  "id": "75FkvEQghQNgRZ1L",
   "name": "Request_Roll_Count_Success_Failures",
   "visible": true,
   "img": null,
