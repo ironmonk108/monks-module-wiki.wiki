@@ -16,7 +16,7 @@ The following entity types are able to be targeted.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/This_Tile.png]]
 
-Use this to target the tile itself.
+Use this to set a variable on the tile itself.
 
 ### Current Action Collection
 
@@ -28,7 +28,7 @@ Use this to target the current tiles collection.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to target all Tagged tiles.
+Use this to set a variable all tiles with that Tag.
 
 ## Variable Name
 
