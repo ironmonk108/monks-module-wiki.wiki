@@ -52,6 +52,16 @@
 | [[Door w/ Open, Closed, and Secret Images\|ST-Door with Open, Closed, and Secret Images]] | | | | | ✔️ |
 | [[\|ST-]] | | | |
 
+## Combat Scripts
+
+These all have one of the various combat triggers, and are only intended to be used during combat.
+
+| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[Death Save Script\|ST-Death Save Script]] | D&D 5E | | | | ✔️ | 
+| [[Encounter Logger\|ST-Encounter Logger]] | | | | | ✔️ | 
+| [[Play Actor Sound on Turn\|ST-Play Actor Sound on Turn]] | | | | | ✔️ | 
+
 ## Filters
 
 Only including commonly asked for filters here.
@@ -65,18 +75,15 @@ Only including commonly asked for filters here.
 | [[Passive Skill Filter\|ST-Passive Skill Filter]] | D&D 5E | | | | ✔️ | 
 | [[Tag Filter\|ST-Tag Filter]] | | | | | ✔️ | 
 
-## Combat Scripts
-
-These all have one of the various combat triggers, and are only intended to be used during combat.
-
-| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[Death Save Script\|ST-Death Save Script]] | D&D 5E | | | | ✔️ | 
-| [[Encounter Logger\|ST-Encounter Logger]] | | | | | ✔️ | 
-| [[Play Actor Sound on Turn\|ST-Play Actor Sound on Turn]] | | | | | ✔️ | 
-
 ## Pressure Plates, Levers, & Puzzle Buttons
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | | | | |
+
+## Request Roll Variations
+
+| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[Request Roll|ST-Request Roll]] | | | |
+| [[Request Roll, Count Success & Failures|ST-Request Roll Count Success and Failures]] | PF2E | | |
