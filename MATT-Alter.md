@@ -71,6 +71,7 @@ Use this to alter all Tagged entities that are a valid target and possess the at
 Put the **exact** name of the attribute to be used here. Capitalization matters.
 * On supported systems, for basic operations, you don't need to include the full datapath; the attribute name is enough. 
   * For example, you don't need to use `tile.data.document.rotation` to rotate a tile; just use `rotation`.
+* The auto-fill may not always be up-to-date or include all possible attributes.
 
 ## Value
 
@@ -100,7 +101,6 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 ## Notes
 
 * This action only triggers when a Gamemaster-level user is logged in.
-* The auto-fill may not always be up-to-date or include all possible attributes.
 * This action probably will not work in [[Sandbox System Builder|https://foundryvtt.com/packages/sandbox]].
 
 # Sample Tiles That Use This Action
