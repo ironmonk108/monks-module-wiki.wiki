@@ -68,7 +68,7 @@ Whether to have this setting on is just going to depend on your system. In D&D 5
 ## Notes
 
 * This action probably will not work in [[Sandbox System Builder|https://foundryvtt.com/packages/sandbox]].
-* Does not work in the Basic Fantasy PRG system.
+* This action does not work in the Basic Fantasy PRG system.
 * This action may or may not work in [[Pathfinder 2E|https://foundryvtt.com/packages/pf2e]]. Currently there are issues and it tends to break when it does due to how often PF2 updates.
 * If you're using D&D 5th Edition, running MIDI QoL, and this action fails, its probably because MIDI is enforcing weapon range. Disable it in MIDI's settings or place a token belonging to the attacker on the scene within the expected attack range.
 
