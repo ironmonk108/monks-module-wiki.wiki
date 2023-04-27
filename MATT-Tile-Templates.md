@@ -14,6 +14,12 @@ On the left tool-bar, click on the Tile layer tool, then use this button to acce
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/8484fbe8d20686e02bedd15124319de0433c6c3a/MATT/Tile_Templates_Guide/Tile_Templates_Tool.png]]
 
+The window can also be opened with the following macro:
+
+```js
+ui.controls.controls.find(c => c.name == "tiles").tools.find(t => t.name == "templates").onClick()
+```
+
 ## Tile Template Directory
 
 Here you can right-click to import, export, or delete templates; or drag and drop them onto your currently viewed scene.
