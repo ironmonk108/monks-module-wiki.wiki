@@ -24,7 +24,7 @@ ui.controls.controls.find(c => c.name == "tiles").tools.find(t => t.name == "tem
 
 Here you can right-click to import, export, or delete templates; or drag and drop them onto your currently viewed scene.
 
-* To import a template, use ``Create Tile`` to create a new one and give it a name. Then right-click it and import the JSON.
+* To import a template, use ``Create Tile`` to create a new one and give it a name. Then right-click it and import the JSON file.
 * [[Sample Tiles|MATT-Sample Tiles]] includes JSONs for the majority of the examples.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/8484fbe8d20686e02bedd15124319de0433c6c3a/MATT/Tile_Templates_Guide/Tile_Templates_Window.png]]
