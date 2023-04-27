@@ -32,7 +32,7 @@ Use this to set a variable all tiles with that Tag.
 
 ## Variable Name
 
-The name of the variable to be stored in the tile and referenced.
+The name of the variable to be stored in the tile and referenced. Just give it a normal name with no special characters.
 
 ## Value
 
