@@ -56,6 +56,10 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 
 ## Notes
 
-## Page Last Updated
+# Sample Tiles That Use This Action
 
-MATT 10.14
+* [[Chess Piece Capture\|ST-Chess Piece Capture]] 
+
+# Page Last Updated
+
+MATT 10.15
