@@ -4,6 +4,8 @@ The [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]] action allows y
 
 ## Usage Examples
 
+Here's a few examples of a variable being used; these are not the only actions that can make use of these, they're just intended as a demonstration.
+
 ### [[Alter|MATT-Alter]]
 The Alter action can adjust non-variable attributes relative to stored variables using the handlebar expression ``{{variable.valuename}}``, replacing `valuename` with the name entered. 
 
