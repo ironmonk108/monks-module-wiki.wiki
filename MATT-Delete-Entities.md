@@ -42,17 +42,17 @@ Use this to delete all tokens within the triggering tile.
 
 Use this to delete all player tokens on the scene.
 
-### Current Tokens
+### Current Action Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to delete the current tokens.
+Use this to delete the current action collection.
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+Use this to delete all entities of a valid type with a matching Tag; see ``Select Entity`` above.
 
 ## Notes
 
