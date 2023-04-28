@@ -22,6 +22,10 @@ Enter the name of a [[Landing|MATT-Landing]] within the same tile that's jumped 
 
 * This action requires `Tile History` to be active.
 
-## Page Last Updated
+# Sample Tiles That Use This Action
+
+* [[Alternating Triggers\|ST-Alternating Triggers]] 
+
+# Page Last Updated
 
 MATT 10.12
