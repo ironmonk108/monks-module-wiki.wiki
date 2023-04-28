@@ -91,6 +91,14 @@ Adds coloring to denote module dependency and availability; and allows clicking 
 
 Moves the game paused icon to the center of the screen in an attempt to increase visibility and decrease the rate of the question "Why can't I move?".
 
+### Quick Transform
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/c7900a3a9ab03adcc33daa1921463cf234943fd1/Monks_Little_Details/Quick_Transform/Quick_Transform.gif]]
+
+Adds the `Transform` option to the right-click context menu on actors. Requires the 5e setting `Allow Polymorphing` on.
+
+D&D 5th Edition only.
+
 ### Reposition the Collapsed Sidebar Button
 
 Moves the sidebar button when collapsed so it's always in the same general location as it's un-collapsed location.
