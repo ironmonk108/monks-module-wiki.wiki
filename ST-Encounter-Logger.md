@@ -12,6 +12,7 @@ When combat ends, if a group of tokens has been reduced to 0 hitpoints, this wil
 
 ### Actions
 
+* [[Activate/Deactivate|MATT-Activate/Deactivate]]
 * [[Check Entity Count|MATT-Check Entity Count]]
 * [[Filter by Attributes|MATT-Filter by Attributes]]
   * Attribute: `attributes.hp.value` (if your system uses this)
