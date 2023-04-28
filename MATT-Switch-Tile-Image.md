@@ -61,7 +61,7 @@ How many times to repeat the transition effect. When using `next`, `previous`, o
 
 ## Known Issues
 
-* There's know issues with transitions. They currently are stuck playing at Z-index 0; if you have tiles with a Z higher than this, the transition will be rendered below them.
+* There's known issues with transitions. They currently are stuck playing at Z-index 0; if you have tiles with a Z higher than this, the transition will be rendered below them.
 
 ## Notes
 
