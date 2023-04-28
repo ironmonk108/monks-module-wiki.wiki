@@ -23,7 +23,7 @@ Use this to target the tile itself.
 Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
 
 ## Change To
-* Any number corresponding to an image from the images tab of the targeted tile.
+* Any number corresponding to an image from the [[images tab|Tile-Configuration-Window#images-tab]] of the targeted tile.
 * next
 * previous
 * first
