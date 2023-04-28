@@ -25,3 +25,21 @@ Welcome to Monk's Module Wiki.
 ## [[Core Foundry]]
 
 Please note, the Core Foundry page is not part of Monk's modules, and is only here to make cross-referencing things easier.
+
+# Support
+
+## Monk's Modules
+
+If you like Monk's mods and feel like being generous, stop by Monk's <a href="https://www.patreon.com/ironmonk">Patreon</a>.
+
+Or [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R6R7BH5MT)
+
+Not necessary but definitely appreciated.
+
+## Crow's Wiki
+
+If you find the wiki helpful and feel like being generous, stop by Crow's Ko-Fi.
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/crowguard)
+
+Also not necessary but greatly appreciated.
