@@ -43,6 +43,7 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 # Sample Tiles That Use This Action
 
 * [[Boss Music\|ST-Boss Music]]
+* [[Encounter Logger\|ST-Encounter Logger]]
 * [[Footrints\|ST-Footprints]]
 * [[Light Switch\|ST-Light Switch]]
 * [[Reset Scene\|ST-Reset Scene]]
