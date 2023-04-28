@@ -2,6 +2,8 @@
 
 Runs different action threads depending on how many times the tile has been triggered.
 
+Optional: Add a [[Reset Tile Trigger History|MATT-Reset Tile Trigger History]] in the `Even` landing thread to reset the history so it doesn't bloat up your data.
+
 ## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/ae8c2b57976b6e5bb8a8fea83f0c58caee53995c/MATT/Sample_Tiles/Alternating_Triggers/Alternating_Triggers.png]]
