@@ -38,6 +38,12 @@ The three folders will be searched one by one in order; for example, if you woul
 
 It will search folder 1 for any matching art, then search folder 2 for any matching art that is still missing, then do the same for folder 3.
 
+### Compendium Shortcuts Toolbar
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/237685ae4a10bd10e98240dceceaa355be6b67c6/Monks_Little_Details/Compendium_Shortcuts_Toolbar/Compendium_Shortcuts_Toolbar_Example.gif]]
+
+Adds a row of shortcut buttons to jump to each section of the compendium types.
+
 ### Core CSS Changes
 
 #### Image Changes
