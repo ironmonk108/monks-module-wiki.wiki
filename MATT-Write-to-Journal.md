@@ -38,13 +38,13 @@ Name of the page to be created.
 
 The text to be added to the journal
 
-### Handle Expressions
+### Handlebar Expressions
 
 The text field here accepts handlebar expressions, which can be used to customize the message based on existing data.
 
 * ``{{actor.name}}`` Sends the name of the actor of the current token to the journal.
 * ``{{scene.name}}`` Sends the name of the scene to the journal.
-* ``{{timestamp}}`` Adds a timestamp to the text to be written.
+* ``{{timestamp}}`` Adds a timestamp to the journal.
 * ``{{token.name}}`` Sends the name of the current token to the journal.
 * ``{{user.name}}`` Sends the name of the current user to the journal.
 * ``{{value.items.0.name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the journal.
