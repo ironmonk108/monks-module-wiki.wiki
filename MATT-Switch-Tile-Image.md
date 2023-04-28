@@ -1,6 +1,6 @@
 # Switch Tile Image
 
-Switches the current image on the tile to another of it's stored images.
+Switches the current image on the tile to another of it's stored images; see [[Tile Images|Tile-Configuration-Window#images-tab]].
 
 ## [[Select Entity|MATT-Select Entity]]
 
