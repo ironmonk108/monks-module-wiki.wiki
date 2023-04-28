@@ -69,5 +69,9 @@ The text field here accepts custom HTML formatting that will be used when writin
 * Prior to MATT 10.8, this action required Monk's Enhanced Journals. It was moved to core MATT as it technically didn't require any code provided by MEJ. The old action provided by MEJ is still in the code as a separate action, and will no be getting updated. You will need to convert the old ones over to the core MATT action manually.
 * Will **not** work when targeting a MEJ [[Checklist|MEJ-Checklist]] journal, as they don't use a standard text entry.
 
-## Page Last Updated
+# Sample Tiles That Use This Action
+
+* [[Encounter Logger\|ST-Encounter Logger]]
+
+# Page Last Updated
 MATT 10.15
