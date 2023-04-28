@@ -17,7 +17,11 @@ The name of the [[Landing|MATT-Landing]] to redirect failed tokens to. Spaces, s
 The name of the [[Landing|MATT-Landing]]; this thread will run after the pass or failure threads are completed, Spaces, symbols, and capitalization must match.
 
 ## Notes
+* Requires [[Monk's Tokenbar]] to be installed and active.
 
-## Page Last Updated
+# Sample Tiles That Use This Action
+* [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
 
-MATT 10.12
+# Page Last Updated
+
+MATT 10.15
