@@ -49,5 +49,9 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 
 * Requires [[Monk's Sound Enhancements]] to be installed and active.
 
-## Page Last Updated
+# Sample Tiles That Use This Action
+
+* [[Play Actor Sound on Turn\|ST-Play Actor Sound on Turn]]
+
+# Page Last Updated
 MATT 10.10
