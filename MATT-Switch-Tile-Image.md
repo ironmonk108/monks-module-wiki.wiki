@@ -59,6 +59,10 @@ How long it takes to complete one loop of the transition effect, in seconds.
 
 How many times to repeat the transition effect. When using `next`, `previous`, or `random`, it will switch images for each loop performed.
 
+## Known Issues
+
+* There's know issues with transitions. They currently are stuck playing at Z-index 0; if you have tiles with a Z higher than this, the transition will be rendered below them.
+
 ## Notes
 
 * This action only triggers when a Gamemaster-level user is logged in.
@@ -66,4 +70,4 @@ How many times to repeat the transition effect. When using `next`, `previous`, o
 * A second image transition cannot be loaded until a previous one has finished. You may need to delay any subsequent image transitions if you have multiple happening in rapid succession on a tile.
 
 ## Page Last Updated
-MATT 10.11
+MATT 10.15
