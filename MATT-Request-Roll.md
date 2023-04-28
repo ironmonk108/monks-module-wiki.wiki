@@ -38,7 +38,7 @@ Use this to request a roll from the current tokens.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+Use this to request a roll from all tokens with a matching Tag.
 
 ## Request
 
