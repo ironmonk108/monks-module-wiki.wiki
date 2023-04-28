@@ -166,7 +166,7 @@ Not necessary but definitely appreciated.
 
 If you find the wiki helpful and feel like being generous, stop by Crow's Ko-Fi.
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/crowguardKo-fi)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/crowguard)
 
 Also not necessary but greatly appreciated.
 
