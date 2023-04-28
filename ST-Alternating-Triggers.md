@@ -13,6 +13,7 @@ Runs different action threads depending on how many times the tile has been trig
 ### Actions
 
 * [[Check Tile Trigger Count|MATT-Check Tile Trigger Count]]
+  * Trigger Count `% 2 == 0`
 * [[Landing|MATT-Landing]]
 
 ## [[Tile Template|MATT-Tile Templates]]
