@@ -14,6 +14,10 @@ Pauses or unpauses the game.
 
 * Unpausing the game requires a Gamemaster level user logged in.
 
-## Page Last Updated
+# Sample Tiles That Use This Action
+
+* [[Stop Right There\|ST-Stop Right There]]
+
+# Page Last Updated
 
 MATT 10.10
