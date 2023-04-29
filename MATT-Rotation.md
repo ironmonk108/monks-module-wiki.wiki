@@ -52,7 +52,7 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 
 ## Rotation
 
-Use + and - to increase or decrease the rotation.
+Use `+` and `-` to increase or decrease the rotation by that amount.
 
 Use a value without an operator to set the rotation to that amount.
 
