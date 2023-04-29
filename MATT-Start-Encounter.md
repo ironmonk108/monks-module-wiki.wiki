@@ -47,7 +47,7 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to create the tokens at a Tagged entity of a valid type, see ``Select Entity`` above. If multiple entities with the same Tag exist, the created tokens will be randomly divided up between them.
+Use this to create the tokens at a Tagged entity of a valid type, see ``Select Coordinates`` above. If multiple entities with the same Tag exist, the created tokens will be randomly divided up between them.
 
 ## Start Combat
 
@@ -57,6 +57,6 @@ If checked, adds the created tokens to the combat tracker.
 
 You can target non-Encounter journals with this, but it won't do anything.
 
-## Page Last Updated
+# Page Last Updated
 
 MATT 10.11
