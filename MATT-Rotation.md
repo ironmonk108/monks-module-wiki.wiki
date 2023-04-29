@@ -52,9 +52,11 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 
 ## Rotation
 
-Use + and - to increase or decrease the rotation. [[Space is Important|MATT-Space is Important]].
+Use + and - to increase or decrease the rotation.
+
+Use a value without an operator to set the rotation to that amount.
 
 ## Notes
 
-## Page Last Updated
-MATT 10.10
+# Page Last Updated
+MATT 10.15
