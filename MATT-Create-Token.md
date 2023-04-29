@@ -83,6 +83,10 @@ If checked, tokens will be created hidden from players.
 
 Prevents tokens from stacking atop each other. This can place tokens through walls if there is no other available space.
 
-## Page Last Updated
+# Sample Tiles That Use This Action
+
+* [[Schrödinger's Mimic\|ST-Schrodingers Mimic]]
+
+# Page Last Updated
 
 MATT 10.12
