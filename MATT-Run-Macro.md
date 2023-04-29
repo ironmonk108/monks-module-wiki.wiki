@@ -30,6 +30,12 @@ Separate arguments by spaces; if using an argument with multiple words, put it i
 
 * Attempting to target a macro on the hotbar will do nothing; target them in the directory.
 
-## Page Last Updated
+# Sample Tiles That Use This Action
+
+* [[Reference Player Count\|ST-Reference Player Count]]
+* [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]]
+* [[UI Button\|ST-UI Button]]
+
+# Page Last Updated
 
 MATT 10.12
