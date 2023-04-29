@@ -22,8 +22,6 @@ If submitting a ticket, please do so on this module's GitHub [[here|https://gith
 
 # Support
 
-# Support
-
 ## Monk's Modules
 
 If you like Monk's mods and feel like being generous, stop by Monk's <a href="https://www.patreon.com/ironmonk">Patreon</a>.
