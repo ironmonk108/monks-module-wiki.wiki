@@ -8,8 +8,8 @@ Using a space between the operator and the number, ``+ 100``, will increase/decr
 
 Not using a space, ``+100``, will set the attribute to that amount.
 
-[[Alter|MATT-Alter]] and [[Elevation|MATT-Elevation]] actions both will make use of this.
+[[Alter|MATT-Alter]], [[Elevation|MATT-Elevation]] and [[Rotation|MATT-Rotation]] actions all will make use of this.
 
 ## Page Last Updated
 
-MATT 10.11
+MATT 10.15
