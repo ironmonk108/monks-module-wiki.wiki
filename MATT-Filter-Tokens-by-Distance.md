@@ -63,6 +63,6 @@ Use this to target the current tokens as the action's target.
 
 ## Notes
 
-## Page Last Updated
+# Page Last Updated
 
 MATT 10.12
