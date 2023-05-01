@@ -1,4 +1,4 @@
-# Filter by Items In Inventory
+# Filter Tokens by Distance
 
 Filters tokens based on their location relative to the tile.
 
