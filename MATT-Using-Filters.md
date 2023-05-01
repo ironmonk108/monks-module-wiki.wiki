@@ -4,7 +4,7 @@ The various filters included in MATT can be used in various ways; either alone, 
 
 ## Single Filter
 
-[[Filter by Attributes]] actually has it's check built in; it does not need to be followed up with a [[Check Entity Count|MATT-Check Entity Count]].
+[[Filter by Attributes|MATT-Filter by Attributes]] actually has it's check built in; it does not need to be followed up with a [[Check Entity Count|MATT-Check Entity Count]].
 
 ## Sequence of Filters
 
