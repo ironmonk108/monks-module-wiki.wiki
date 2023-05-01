@@ -63,6 +63,8 @@ Use this to target the current tokens as the action's target.
 
 ## Notes
 
+* This filter action has the `Continue If` built in, and does not need to be followed with a [[Check Entity Count|MATT-Check Entity Count]], unlike most other filters.
+
 # Page Last Updated
 
-MATT 10.12
+MATT 10.15
