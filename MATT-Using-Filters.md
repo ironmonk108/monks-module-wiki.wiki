@@ -12,7 +12,7 @@ The various filters included in MATT can be used in various ways; either alone, 
 
 In this example, there are multiple filters in sequence that all have to be met for the tile to continue.
 
-1. The triggering token has to be close enough to continue. 
+1. The triggering token has to be close enough to continue; this is not part of the filter sequence.
 2. Should a token be close enough, it then has to be named `Test PC` **and** have `Key 1` in its inventory.
 3. If a token exists that meets both requires (passes the `Current Token` check in the [[Check Entity Count|MATT-Check Entity Count]], the thread continues to the `Pass` text. Should a token not meet either require, it is redirected to the `Fail` text.
 
