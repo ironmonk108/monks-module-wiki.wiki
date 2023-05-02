@@ -18,7 +18,6 @@ The following entity types are able to be targeted.
 * [[Templates|Core-Templates]] <sup>Tagger</sup>
 * [[Tiles]] <sup>Tagger</sup>
 * [[Tokens]] <sup>Tagger</sup>
-  * Altering a linked token does **not** update that actor's prototype token.
 * [[Walls]] <sup>Tagger</sup>
 
 ### This Tile
@@ -103,6 +102,7 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 
 * This action only triggers when a Gamemaster-level user is logged in.
 * This action probably will not work in [[Sandbox System Builder|https://foundryvtt.com/packages/sandbox]].
+* Altering a linked token does **not** update the associated actor's prototype token.
 
 # Sample Tiles That Use This Action
 
