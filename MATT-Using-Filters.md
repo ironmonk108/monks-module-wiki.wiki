@@ -2,11 +2,22 @@ WIP
 
 # Using Filters
 
-The various filters included in MATT can be used in various ways; either alone, in sequence, or in tiers.
+The various filters included in MATT can be used in various ways; either alone, in sequence, or in tiers. Most of the filters need to be followed up with a [[Check Entity Count|MATT-Check Entity Count]] to decide what to do if the filters are met are not.
+
+* [[Filter by Attributes|MATT-Filter by Attributes]]
+* [[Filter by Condition|MATT-Filter by Condition]]
+* [[Filter by Items in Inventory|MATT-Filter by Items in Inventory]]
+* [[Filter by Token Trigger Count|MATT-Filter by Token Trigger Count]]
+
+[[Filter Tokens by Distance|MATT-Filter Tokens by Distance]] actually has it's check built in; it does not need to be followed up with a [[Check Entity Count|MATT-Check Entity Count]] like most of the other filters.
 
 ## Single Filter
 
-[[Filter Tokens by Distance|MATT-Filter Tokens by Distance]] actually has it's check built in; it does not need to be followed up with a [[Check Entity Count|MATT-Check Entity Count]].
+[[https://github.com/ironmonk88/monks-module-wiki/blob/8b6194a743a576cf7a874e390571c3b757e5f621/MATT/Using_Filters/Single_Filter.png]]
+
+The example here filters the `Triggering Token` by whether `Key 1` is in their inventory, then the `Check Entity Count` following it decides whether to continue if there a `Current Token` that meets the previous filter. The action thread either continues to the `Pass` text, or, should a token not have the key, the action thread is redirected to the `Fail` landing, and a new thread starts there. The `Scrolling Text` action there needs to be Triggering Token, as there is not yet a `current token` in this new thread.
+
+
 
 ## Sequence of Filters
 
