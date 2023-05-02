@@ -81,6 +81,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 * You can do complex formula in the value field.
   * You can reference other attributes of the same entity in the formula; you will need the full datapath for the referenced attribute.
 * For arrays, enter them as ``= #,#,#,#,`` no spaces.
+* For strings, place them inside quotation marks; `= "Name"`,
 
 ### Conditional Toggling
 
