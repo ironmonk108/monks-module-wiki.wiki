@@ -18,6 +18,7 @@ The following entity types are able to be targeted.
 * [[Templates|Core-Templates]] <sup>Tagger</sup>
 * [[Tiles]] <sup>Tagger</sup>
 * [[Tokens]] <sup>Tagger</sup>
+ * Altering a linked token does **not** update that actor's prototype token.
 * [[Walls]] <sup>Tagger</sup>
 
 ### This Tile
