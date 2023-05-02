@@ -37,4 +37,4 @@ In this example, there are multiple filters in sequence that all have to be met 
 
 In this example, the token can succeed just by having one of the four keys in their inventory. 
 
-If the first key isn't found, it will continue trying each key until it finally reaches the failure landing. Each new filter needs to be `Triggering Token`, as there is not a `Current Token` in that thread.
+If the first key isn't found, it will continue trying each key until it finally reaches the `Missing_Key` landing. Each new filter needs to be `Triggering Token`, as there is not a `Current Token` in that thread.
