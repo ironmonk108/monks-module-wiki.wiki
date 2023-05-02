@@ -29,6 +29,8 @@ In this example, there are multiple filters in sequence that all have to be met 
 2. Should a token be close enough, it then has to be named `Test PC` **and** have `Key 1` in its inventory.
 3. If a token exists that meets both requires (passes the `Current Token` check in the [[Check Entity Count|MATT-Check Entity Count]], the thread continues to the `Pass` text. Should a token not meet either require, it is redirected to the `Fail` text.
 
+You could also insert another [[Check Entity Count|MATT-Check Entity Count]] between each filter, and have it redirect to their own unique failure [[landing|MATT-Landing]].
+
 [[https://github.com/ironmonk88/monks-module-wiki/blob/74c1ae67bad72f970d9a6076695e84d00e32322f/MATT/Using_Filters/Filter_Sequence_Example.gif]]
 
 ## Tiers of Filters
