@@ -60,6 +60,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 
 ## Value
 
+* You need an operator unless filtering an array.
 * `< > =` are all operators that can be used to tune your tile trigger.
   * `≤ ≥` Do not work.
 * You need a space between the operators and the value.
