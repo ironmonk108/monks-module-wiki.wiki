@@ -9,7 +9,7 @@ The various filters included in MATT can be used in various ways; either alone, 
 * [[Filter by Items in Inventory|MATT-Filter by Items in Inventory]]
 * [[Filter by Token Trigger Count|MATT-Filter by Token Trigger Count]]
 
-[[Filter Tokens by Distance|MATT-Filter Tokens by Distance]] actually has it's check built in; it does not need to be followed up with a [[Check Entity Count|MATT-Check Entity Count]] like most of the other filters.
+[[Filter Tokens by Distance|MATT-Filter Tokens by Distance]] actually has it's check built in; it does not need to be followed up with a [[Check Entity Count|MATT-Check Entity Count]] unlike the rest of the filter types.
 
 ## Single Filter
 
@@ -37,4 +37,4 @@ In this example, there are multiple filters in sequence that all have to be met 
 
 In this example, the token can succeed just by having one of the four keys in their inventory. 
 
-If the first key isn't found, it will continue trying each key until it finally reaches the `Missing_Key` landing. Each new filter needs to be `Triggering Token`, as there is not a `Current Token` in that thread.
+If the first key isn't found, it will continue trying each key until it finally reaches the `Missing_Key` [[landing|MATT-Landing]]. Each new filter needs to be `Triggering Token`, as there is not a `Current Token` in that thread.
