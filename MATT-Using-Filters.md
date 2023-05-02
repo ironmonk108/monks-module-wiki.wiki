@@ -32,3 +32,9 @@ In this example, there are multiple filters in sequence that all have to be met 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/74c1ae67bad72f970d9a6076695e84d00e32322f/MATT/Using_Filters/Filter_Sequence_Example.gif]]
 
 ## Tiers of Filters
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/5855b8b1715fbb1d1822cb0aebef606a66ec1e45/MATT/Using_Filters/Filter_Tiers.png]]
+
+In this example, the token can succeed just by having one of the four keys in their inventory. 
+
+If the first key isn't found, it will continue trying each key until it finally reaches the failure landing. Each new filter needs to be `Triggering Token`, as there is not a `Current Token` in that thread.
