@@ -16,8 +16,9 @@ The various filters included in MATT can be used in various ways; either alone, 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/8b6194a743a576cf7a874e390571c3b757e5f621/MATT/Using_Filters/Single_Filter.png]]
 
-The example here filters the `Triggering Token` by whether `Key 1` is in their inventory, then the `Check Entity Count` following it decides whether to continue if there a `Current Token` that meets the previous filter. The action thread either continues to the `Unlock` text, or, should a token not have the key, the action thread is redirected to the `Missing_Key` landing, and a new thread starts there. The `Scrolling Text` action there needs to be `Triggering Token`, as there is not yet a `Current Token` in this new thread.
+The example here filters the `Triggering Token` by whether `Key 1` is in their inventory, then the `Check Entity Count` following it decides whether to continue if there a `Current Token` that meets the previous filter. The action thread either continues to the `Unlock` text, or, should a token not have the key, the action thread is redirected to the `Missing_Key` landing, and a new thread starts there.
 
+The `Unlock` actions here should be `Current Tokens`. Since the `Missing Key` landing is the start of a new action thread, the action should be `Triggering Token` if this is for a single token, otherwise you may need to set up another filter to select a different set of `Tokens Within Tile`, `Player Tokens`, or `Tagged Tokens`. 
 
 
 ## Sequence of Filters
@@ -28,7 +29,7 @@ In this example, there are multiple filters in sequence that all have to be met 
 
 1. The triggering token has to be close enough to continue; this is not part of the filter sequence as [[Filter Tokens by Distance|MATT-Filter Tokens by Distance]] includes it's own `Continue If`. If the token is not close enough here, the action thread just stops, it does not go to the `Fail` landing.
 2. Should a token be close enough, it then has to be named `Test PC` **and** have `Key 1` in its inventory.
-3. If a token exists that meets both requires (passes the `Current Token` check in the [[Check Entity Count|MATT-Check Entity Count]], the thread continues to the `Pass` text. Should a token not meet either require, it is redirected to the `Fail` text.
+3. If a token exists that meets both requires (passes the `Current Token` check in the [[Check Entity Count|MATT-Check Entity Count]], the thread continues to the `Pass` text. Should a token not meet either requirement, it is redirected to the `Fail` text.
 
 You could also insert another [[Check Entity Count|MATT-Check Entity Count]] between each filter, and have it redirect to their own unique failure [[landing|MATT-Landing]] if you want different repercussions for not meeting specific requirements.
 
