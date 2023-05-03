@@ -8,7 +8,7 @@ Either functions as loot or spawns a mimic; you won't know until it is used.
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/5f026e574ab5542aa3fa0778e17691d8b0599c5d/MATT/Sample_Tiles/Schrodingers_Mimic/Schrodingers_Mimic.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/6235094f009a7a6c5924412325fede37c9702a9b/MATT/Sample_Tiles/Schrodingers_Mimic/Schrodingers_Mimic.png]]
 
 ### Actions
 
