@@ -42,6 +42,8 @@ Use this to target the current tokens as the action's target.
 
 You can select a specific location on the game canvas, or select the following entity types on the canvas to use them as the location.
 
+To select a spot on a different scene, just click `Select Coordinates` then swap to the destination scene.
+
 * [[Tiles]] <sup>Tagger</sup>
 * [[Tokens]] <sup>Tagger</sup>
 
@@ -114,6 +116,6 @@ Overrides the default teleport wash color for this tile. Leave it blank to use t
 * Cross-scene teleporting requires a Gamemaster level user to be logged in.
 * Cross-scene teleporting with `Delete Source Token` is going to mess up your combat tracker initiatives if its used in-combat. Its just how Foundry works, initiative is tied to the original token, which was deleted. There is no way around it besides not deleting the token.
 
-## Page Last Updated
+# Page Last Updated
 
 MATT 10.12
