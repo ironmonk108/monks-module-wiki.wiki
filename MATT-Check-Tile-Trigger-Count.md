@@ -24,7 +24,8 @@ Enter the name of a [[Landing|MATT-Landing]] within the same tile that's jumped 
 
 # Sample Tiles That Use This Action
 
-* [[Alternating Triggers\|ST-Alternating Triggers]] 
+* [[Alternating Triggers\|ST-Alternating Triggers]]
+* [[Clock\|ST-Clock]]
 
 # Page Last Updated
 
