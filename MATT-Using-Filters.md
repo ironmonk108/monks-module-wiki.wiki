@@ -6,6 +6,7 @@ The various filters included in MATT can be used in various ways; either alone, 
 
 * [[Filter by Attributes|MATT-Filter by Attributes]]
 * [[Filter by Condition|MATT-Filter by Condition]]
+* [[Filter by Convenient Effect|MATT-Filter-by-Convenient-Effect]]
 * [[Filter by Items in Inventory|MATT-Filter by Items in Inventory]]
 * [[Filter by Token Trigger Count|MATT-Filter by Token Trigger Count]]
 
