@@ -20,5 +20,12 @@ Limits the jump to the landing to ``X`` loops, then continues down the action li
 
 * **Warning**: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
 
-## Page Last Updated
+# Sample Tiles That Use This Action
+
+* [[Clock\|ST-Clock]]
+* [[Footrints\|ST-Footprints]]
+* [[Randomized Actions\|ST-Randomized Actions]]
+* [[Reference Player Count\|ST-Reference Player Count]]
+
+# Page Last Updated
 MATT 10.12
