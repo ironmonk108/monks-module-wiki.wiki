@@ -85,4 +85,5 @@ Only including commonly asked for filters here.
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[Request Roll, Basic Success & Failures|ST-Request Roll Basic Success and Failures]] | PF2E | | | | ✔️ |
 | [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]] | PF2E | | | | ✔️ |
