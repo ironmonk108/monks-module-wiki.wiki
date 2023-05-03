@@ -14,7 +14,7 @@ The following entity types are able to be targeted.
 * [[Tokens]] <sup>Tagger</sup>
 * [[Walls]] <sup>Tagger</sup>
 
-Please note that technically any type of entity on the canvas can be targeted, but any not listed here won't work.
+Please note that technically any type of entity on the canvas can be targeted with this action, but any not listed here currently won't work.
 
 ### Triggering Token
 
