@@ -4,7 +4,7 @@ Requests a roll from the triggering token, then redirects the tokens to `Pass` o
 
 ## Setup Required
 
-[[[MATT/Sample_Tiles/Request_Roll_Basic_Success_Failure/Request_Roll_Basic_Success_Failure.png](https://github.com/ironmonk88/monks-module-wiki/blob/c840e6ab3fd0af5f15288a5233bbfe7c6f5cb4ca/MATT/Sample_Tiles/Request_Roll_Basic_Success_Failure/Request_Roll_Basic_Success_Failure.png)]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/c840e6ab3fd0af5f15288a5233bbfe7c6f5cb4ca/MATT/Sample_Tiles/Request_Roll_Basic_Success_Failure/Request_Roll_Basic_Success_Failure.png]]
 
 ### Actions
 
