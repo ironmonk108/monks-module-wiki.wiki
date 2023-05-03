@@ -89,6 +89,8 @@ Which tokens continue down the action thread.
 * If on Pathfinder 2E, the "Preview D20 Rolls" setting can override auto roll settings from the tile for the Gamemaster. You need to uncheck it. This window is found by clicking "PF2e Player Settings" in the Game Settings tab.
 
 # Sample Tiles That Use This Action
+
+* [[Request Roll, Basic Success & Failures\|ST-Request Roll Basic Success and Failures]]
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
 
 # Page Last Updated
