@@ -113,5 +113,28 @@ The two tiles shown below are functionally the same; the Chat Message will never
 
 * Formerly known as "anchors" prior to release 1.0.85. You may still see these in older videos & instructions.
 
+# Sample Tiles That Use This Action
+
+* [[Alternating Triggers\|ST-Alternating Triggers]]
+* [[Boss Music\|ST-Boss Music]]
+* [[Door w/ Open and Closed Images\|ST-Door with Open and Closed Images]]
+* [[Door w/ Open, Closed, and Secret Images\|ST-Door with Open, Closed, and Secret Images]]
+* [[Chess Piece Capture\|ST-Chess Piece Capture]]
+* [[Clock\|ST-Clock]]
+* [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]]
+* [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]]
+* [[Footrints\|ST-Footprints]]
+* [[Lighthouse\|ST-Lighthouse]]
+* [[Phase Selector\|ST-Phase Selector]]
+* [[Randomized Actions\|ST-Randomized Actions]]
+* [[Reference Player Count\|ST-Reference Player Count]]
+* [[Request Roll, Basic Success & Failures\|ST-Request Roll Basic Success and Failures]]
+* [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
+* [[Reset Scene\|ST-Reset Scene]]
+* [[Schrödinger's Mimic\|ST-Schrodingers Mimic]]
+* [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]]
+* [[Trigger Happy\|ST-Trigger Happy]]
+* [[UI Button\|ST-UI Button]]
+
 # Page Last Updated
-MATT 10.12
+MATT 10.15
