@@ -93,7 +93,6 @@ Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the des
 * [[Passive Skill Filter\|ST-Passive Skill Filter]]
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
 * [[Reset Scene\|ST-Reset Scene]]
-* [[Schrödinger's Mimic\|ST-Schrodingers Mimic]]
 * [[Tag Filter\|ST-Tag Filter]]
 * [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]]
 * [[Trigger Happy\|ST-Trigger Happy]]
