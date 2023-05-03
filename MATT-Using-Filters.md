@@ -18,7 +18,7 @@ The various filters included in MATT can be used in various ways; either alone, 
 
 The example here filters the `Triggering Token` by whether `Key 1` is in their inventory, then the `Check Entity Count` following it decides whether to continue if there a `Current Token` that meets the previous filter. The action thread either continues to the `Unlock` text, or, should a token not have the key, the action thread is redirected to the `Missing_Key` landing, and a new thread starts there.
 
-The `Unlock` actions here should be `Current Tokens`. Since the `Missing Key` landing is the start of a new action thread, the action should be `Triggering Token` if this is for a single token, otherwise you may need to set up another filter to select a different set of `Tokens Within Tile`, `Player Tokens`, or `Tagged Tokens`. 
+The `Unlock` actions here should be `Current Tokens`. Since the `Missing Key` landing is the start of a new action thread, the action should be `Triggering Token` if this is for a single token, otherwise you may need to set up another filter to select a different collection of `Tokens Within Tile`, `Player Tokens`, or `Tagged Tokens`. 
 
 
 ## Sequence of Filters
