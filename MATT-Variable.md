@@ -11,6 +11,8 @@ The Alter action can adjust non-variable attributes relative to stored variables
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/294ede97f410c501b1604041084f1c7d0dbd0333/MATT/Set_Variable_Examples/Set_Variable_Alter_Example.png]]
 
+The above example moves the token by an amount equal to their current hitpoints.
+
 ### [[Chat Message|MATT-Chat Message]]
 
 Displays the current value of the variable using the handlebar expression ``{{variable.valuename}}``.
