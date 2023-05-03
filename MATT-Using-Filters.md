@@ -16,7 +16,7 @@ The various filters included in MATT can be used in various ways; either alone, 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/8b6194a743a576cf7a874e390571c3b757e5f621/MATT/Using_Filters/Single_Filter.png]]
 
-The example here filters the `Triggering Token` by whether `Key 1` is in their inventory, then the `Check Entity Count` following it decides whether to continue if there a `Current Token` that meets the previous filter. The action thread either continues to the `Unlock` text, or, should a token not have the key, the action thread is redirected to the `Missing_Key` landing, and a new thread starts there. The `Scrolling Text` action there needs to be Triggering Token, as there is not yet a `current token` in this new thread.
+The example here filters the `Triggering Token` by whether `Key 1` is in their inventory, then the `Check Entity Count` following it decides whether to continue if there a `Current Token` that meets the previous filter. The action thread either continues to the `Unlock` text, or, should a token not have the key, the action thread is redirected to the `Missing_Key` landing, and a new thread starts there. The `Scrolling Text` action there needs to be `Triggering Token`, as there is not yet a `Current Token` in this new thread.
 
 
 
