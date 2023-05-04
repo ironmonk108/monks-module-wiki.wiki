@@ -29,6 +29,7 @@ Separate arguments by spaces; if using an argument with multiple words, put it i
 ## Notes
 
 * Attempting to target a macro on the hotbar will do nothing; target them in the directory.
+* While this action doesn't specifically require a Gamemaster level user logged in, your macro may.
 
 # Sample Tiles That Use This Action
 
@@ -38,4 +39,4 @@ Separate arguments by spaces; if using an argument with multiple words, put it i
 
 # Page Last Updated
 
-MATT 10.12
+MATT 10.15
