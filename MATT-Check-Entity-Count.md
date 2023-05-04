@@ -63,7 +63,7 @@ Use this to count the number of player tokens on the scene, then continue based 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to check whether an entity with this Tag exists according to the [[Use Tagger|MATT-Use Tagger]] settings.
+Use this to the number of entities that exist with this Tag according to your [[Use Tagger|MATT-Use Tagger]] settings.
 
 ## Count
 
