@@ -83,6 +83,7 @@ Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the des
 ## Notes
 
 * This action used to display as `Continue if` in the action list; you may still see this in older screenshots or videos.
+* When running a basic attribute filter on the triggering token, just leave this at `Current Tokens` with a value of `> 0`.
 
 # Sample Tiles That Use This Action
 
