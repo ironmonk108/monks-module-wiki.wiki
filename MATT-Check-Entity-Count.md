@@ -66,9 +66,13 @@ Use this to count the number of player tokens on the scene, then continue based 
 Use this to check whether an entity with this Tag exists according to the [[Use Tagger|MATT-Use Tagger]] settings.
 
 ## Count
+
+The number of `Current Entities` this action needs to look for to decide whether to continue or not.
+
 * `< > =` Are all operators that can be used to fine tune your tile trigger.
   * `≤ ≥` Do not work.
 * You **need** a space between your operators and the value.
+* Use `< 1`, not `= 0`.
 * `{{value.text.[0]}}` can be used with this action following a [[Roll Table|MATT-Roll Table]] action, then continues depending on the result.
 * `{{value.totalPlayers}}` can be used with this action and a macro to continue depending on the player count, see [[Reference Player Count|ST-Reference Player Count]].
 
