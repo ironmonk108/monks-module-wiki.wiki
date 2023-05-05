@@ -62,7 +62,7 @@ When used on a tile with their corresponding [[triggers|MATT-Trigger Methods]], 
 * ``_turn``
 * ``_turnend``
 * ``_combatend``
-* ``_ready``
+* ``_ready``(on scene load)
 * ``_manual``
 * ``_door`` Only including this one for comprehensiveness; there really isn't any valid reason to use this one that I can think of; use the specific Door Trigger landings below.
 
