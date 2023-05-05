@@ -32,7 +32,7 @@ Check this to create a new page. Requires the ``New Page Name`` to be filled out
 
 ### New Page Name
 
-Name of the page to be created.
+Name of the page to be created. This accepts the same handlebar expressions the text field does.
 
 ## Text
 
