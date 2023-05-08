@@ -7,7 +7,7 @@ Handlebar expressions can be used to display data in the current action thread i
 * ``{{actor.name}}`` The name of the associated actor of the current token.
 * ``{{scene.name}}`` The name of the scene the triggered tile is on.
 * ``{{{value.text.[0]}}}`` If used following a [[Roll Table|MATT-Roll Table]] action, it will use the result if it was a text entry; see the [[Random NPC Dialog|ST-Random-NPC-Dialog]] sample tile.
-* ``{{token.name}}`` Sends the name of the current token.
-* ``{{user.name}}`` Sends the name of the current user to the message.
+* ``{{token.name}}`` The name of the current token.
+* ``{{user.name}}`` The name of the triggering user.
 * ``{{value.items.[0].name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will use the item name.
 * ``{{variable.valuename}}`` Displays a stored [[variable|MATT-Variable]].
