@@ -4,6 +4,8 @@ WIP
 
 Handlebar expressions can be used to display data in the current action thread in certain actions
 
+You may need to include `[0]` if there is an array, such as more than one current token or more than one roll table result.
+
 * ``{{actor.name}}`` The name of the associated actor of the current token.
 * ``{{scene.name}}`` The name of the scene the triggered tile is on.
 * ``{{{value.text.[0]}}}`` If used following a [[Roll Table|MATT-Roll Table]] action, it will use the result if it was a text entry; see the [[Random NPC Dialog|ST-Random-NPC-Dialog]] sample tile.
