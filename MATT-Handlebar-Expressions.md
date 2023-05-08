@@ -11,3 +11,5 @@ Handlebar expressions can be used to display data in the current action thread i
 * ``{{user.name}}`` The name of the triggering user.
 * ``{{value.items.[0].name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will use the item name.
 * ``{{variable.valuename}}`` Displays a stored [[variable|MATT-Variable]].
+
+## Using Handlebar Expressions
