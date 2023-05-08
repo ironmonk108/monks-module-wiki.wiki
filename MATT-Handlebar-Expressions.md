@@ -7,11 +7,12 @@ Handlebar expressions can be used to display data in the current action thread i
 You may need to include `[0]` if there is an array, such as more than one current token or more than one roll table result.
 
 * ``{{actor.name}}`` The name of the associated actor of the current token.
+* ``{{method}}`` How the tile was triggered.
 * ``{{scene.name}}`` The name of the scene the triggered tile is on.
-* ``{{{value.text.[0]}}}`` If used following a [[Roll Table|MATT-Roll Table]] action, it will use the result if it was a text entry; see the [[Random NPC Dialog|ST-Random-NPC-Dialog]] sample tile.
 * ``{{token.name}}`` The name of the current token.
 * ``{{user.name}}`` The name of the triggering user.
 * ``{{value.items.[0].name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will use the item name.
+* ``{{{value.text.[0]}}}`` If used following a [[Roll Table|MATT-Roll Table]] action, it will use the result if it was a text entry; see the [[Random NPC Dialog|ST-Random-NPC-Dialog]] sample tile.
 * ``{{variable.valuename}}`` References a stored [[variable|MATT-Variable]].
 
 ## Using Handlebar Expressions
