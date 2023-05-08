@@ -8,7 +8,7 @@ This action is used to turn on/turn off [[lights|Lights]], [[sounds|Sounds]], an
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-The following entity types are able to be targeted.
+Use this to directly target an entity; the following entity types are able to be targeted.
 
 * [[Lights|Core-Lights]] <sup>Tagger</sup>
 * [[Sounds|Core-Sounds]] <sup>Tagger</sup>
