@@ -8,12 +8,12 @@ Moves the selected entities.
 
 Use this to directly target an entity; the following entity types are able to be targeted.
 
-* [[Drawings]] <sup>Tagger</sup>
-* [[Lights]] <sup>Tagger</sup>
-* [[Sounds]] <sup>Tagger</sup>
+* [[Drawings|Core-Drawings]] <sup>Tagger</sup>
+* [[Lights|Core-Lights]] <sup>Tagger</sup>
+* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
 * [[Templates|Core-Templates]] <sup>Tagger</sup>
-* [[Tiles]] <sup>Tagger</sup>
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ### This Tile
 
@@ -51,8 +51,8 @@ Use this to move the current action collection.
 
 You can select a specific location on the game canvas, or select the following entity types on the canvas to use them as the location.
 
-* [[Tiles]] <sup>Tagger</sup>
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 #### Please Select Location
 
@@ -65,7 +65,7 @@ You can double-click this field to bring up the location details window. You can
 ##### X & Y
 
 * Use ``+ 100`` etc to move the token relative to it's current position; [[Space is Important|MATT-Space is Important]].
-  * Both fields need to filled out, even if its just ``+ 0``.
+  * Both the `X` and `Y` fields need to filled out, even if its just ``+ 0``.
   * You can use dice notation to move a random amount.
 
 ### Current Location
