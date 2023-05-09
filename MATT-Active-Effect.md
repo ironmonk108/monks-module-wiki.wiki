@@ -64,7 +64,7 @@ The dropdown will be populated with all effects currently in your current world.
 
 This field replaces the ``Add Effect`` dropdown if the selected effect is set up to use incrementing levels.
 
-Use + or - to increase or decrease the level of the effect. [[Space is Important|MATT-Space is Important]].
+Use `+` or `-` to increase or decrease the level of the effect. [[Space is Important|MATT-Space is Important]].
 
 ## Notes
 
