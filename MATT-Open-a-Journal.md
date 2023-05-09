@@ -34,6 +34,8 @@ If the journal is one with multiple pages, the dropdown will be populated with t
 
 ### Subsection
 
+You can enter the name of a heading here to have the journal open there.
+
 ## Check Permission
 
 Checks whether the selected users have permission to view the sheet, and limits the action to only those with with permission.
