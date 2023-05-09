@@ -114,6 +114,7 @@ Turn this on to have a moved token trigger further tiles along the path.
 
 ## Notes
 
+* Moving things such as tiles that players don't normally have access to requires a Gamemaster level user logged in.
 * Subsequent actions run automatically after the movement is triggered. If you need them to wait until the token reaches their destination, follow this action with a [[Delay Actions|MATT-Delay Actions]].
 * Moving a tile with enter, exit, or movement triggers onto stationary tokens will **not** trigger the tile being moved. The tile is entering their space, they aren't interacting with it.
 
