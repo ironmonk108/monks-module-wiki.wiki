@@ -4,11 +4,11 @@
 
 This action is used to add or remove conditions on tokens.
 
-## Select Entity
+## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-The following entity types are able to be targeted.
+Use this to directly target an entity; the following entity types are able to be targeted.
 
 * [[Tokens]] <sup>Tagger</sup>
 
@@ -71,5 +71,5 @@ Use + or - to increase or decrease the level of the effect. [[Space is Important
 * This action is not batchable.
 * If this action is targeting an effect that gets deleted or replaced in your system, it will display as ``Unknown Effect`` in the action list & action configuration window.
 
-## Page Last Updated
+# Page Last Updated
 MATT 10.10
