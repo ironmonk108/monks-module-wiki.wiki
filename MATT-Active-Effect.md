@@ -10,7 +10,7 @@ This action is used to add or remove conditions on tokens.
 
 Use this to directly target an entity; the following entity types are able to be targeted.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ### Triggering Token
 
