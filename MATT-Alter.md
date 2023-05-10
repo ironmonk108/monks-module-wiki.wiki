@@ -2,23 +2,23 @@
 
 Alters the attributes of the selected entities.
 
-## Select Entity
+## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-The following entity types are able to be targeted.
+Use this to directly target an entity; the following entity types are able to be targeted.
 
-* [[Actors]]
-* [[Drawings]] <sup>Tagger</sup>
-* [[Lights]] <sup>Tagger</sup>
-* [[Notes]] <sup>Tagger</sup>
-* [[Scenes]]
-* [[Sounds]] <sup>Tagger</sup>
+* [[Actors|Core-Actors]]
+* [[Drawings|Core-Drawings]] <sup>Tagger</sup>
+* [[Lights|Core-Lights]] <sup>Tagger</sup>
+* [[Notes|Core-Notes]] <sup>Tagger</sup>
+* [[Scenes|Core-Scenes]]
+* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
 * [[Terrain|Enhanced Terrain Layer]]
 * [[Templates|Core-Templates]] <sup>Tagger</sup>
-* [[Tiles]] <sup>Tagger</sup>
-* [[Tokens]] <sup>Tagger</sup>
-* [[Walls]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Walls|Core-Walls]] <sup>Tagger</sup>
 
 ### This Tile
 
