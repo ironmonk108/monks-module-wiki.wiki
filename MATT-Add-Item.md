@@ -11,7 +11,7 @@ Adds one or more items to a token, and linked actor if available.
 
 Use this to directly target an entity to receive an item; the following entity types are able to be targeted.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ### Triggering Token
 
