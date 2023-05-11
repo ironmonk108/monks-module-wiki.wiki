@@ -26,5 +26,5 @@ If the target scene is already active, this action will do nothing with this che
 
 * Activating a scene requires a Gamemaster level user logged in.
 
-## Page Last Updated
+# Page Last Updated
 MATT 10.10
