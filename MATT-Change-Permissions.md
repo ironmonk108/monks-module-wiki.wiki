@@ -8,13 +8,13 @@ Changes [[permission|https://foundryvtt.com/article/users/]] levels of the selec
 
 The following entity types are able to be targeted.
 
-* [[Actors]] in the directory or within a compendium
-* [[Items]] in the directory or within a compendium
-* [[Journals]] in the directory.
-* [[Scenes]] in the directory.
+* [[Actors|Core-Actors]] in the directory or within a compendium
+* [[Items|Core-Items]] in the directory or within a compendium
+* [[Journals|Core-Journals]] in the directory.
+* [[Scenes|Core-Scenes]] in the directory.
   * Requires [[Monk's Scene Navigation]] installed.
   * ``None`` or ``Observer`` levels only.
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
   * Targeting an unlinked token on the canvas will only change ownership of that specific token; it will not extend to the originating actor within the directory.
 
 
