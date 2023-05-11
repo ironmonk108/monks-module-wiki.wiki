@@ -1,5 +1,3 @@
-WIP
-
 # Handlebar Expressions
 
 Handlebar expressions can be used to display data in the current action thread in certain actions
