@@ -46,17 +46,19 @@ Use this to count the number of player tokens on the scene, then continue based 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-* Current [[Actors]] Collection
-* Current [[Drawings]] Collection
-* Current [[Items]] Collection
-* Current [[Journals]] Collection
-* Current [[Macros]] Collection
-* Current [[Scenes]] Collection
-* Current [[Tiles]] Collection
+By default this starts on `Current Tokens`. Click the button again to have the dropdown appear to select other collections.
+
+* Current [[Actors|Core-Actors]] Collection
+* Current [[Drawings|Core-Drawings]] Collection
+* Current [[Items|Core-Items]] Collection
+* Current [[Journals|Core-Journals]] Collection
+* Current [[Macros|Core-Macros]] Collection
+* Current [[Scenes|Core-Scenes]] Collection
+* Current [[Tiles|Core-Tiles]] Collection
   * Use this if you're [[filtering an attribute|MATT-Filter by Attributes]] on tiles.
-* Current [[Tokens]] Collection 
+* Current [[Tokens|Core-Tokens]] Collection 
   * 95% of the time, ``Current Tokens`` is what you'll want to leave this on.
-* Current [[Walls]] Collection 
+* Current [[Walls|Core-Walls]] Collection 
   * This one can be used with [[door triggers|MATT-Triggering a Tile via Door]] for various effects.
 
 ### Use Tagger
