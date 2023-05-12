@@ -42,11 +42,20 @@ Use this to target the current tokens as the action's target.
 
 The dropdown will be populated with all Convenient Effects currently in you world's system.
 
+## Check If they
+
+* Has effect
+* Doesn't have effect
+
+## Continue if
+* Always
+* Any Matches
+* All Matches
+
 ## Notes
 
 * Requires [[DFreds Convenient Effects|https://foundryvtt.com/packages/dfreds-convenient-effects]] to be installed and active.
-* A section of filters must be following in the action list by a [[Check Entity Count|MATT-Check Entity Count]].
 
-## Page Last Updated
+# Page Last Updated
 
-MATT 10.11
+MATT 10.15
