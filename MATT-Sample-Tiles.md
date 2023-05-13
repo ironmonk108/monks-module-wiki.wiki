@@ -30,6 +30,7 @@
 | [[Footrints\|ST-Footprints]] | | | | | ✔️ | 
 | [[Lighthouse\|ST-Lighthouse]] | | | | | ✔️ | 
 | [[Light Switch\|ST-Light Switch]] | | | | | ✔️ | 
+| [[Password Input\|ST-Password Input]] | | | | | ✔️ | 
 | [[Phase Selector\|ST-Phase Selector]] | | | | | ✔️ | 
 | [[Open Item Pile\|ST-Open Item Pile]] | | | [[Item Piles\|https://foundryvtt.com/packages/item-piles]] | | ⛔ |
 | [[Random NPC Dialog\|ST-Random NPC Dialog]] | | | | | ✔️ | 
