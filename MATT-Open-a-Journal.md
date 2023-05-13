@@ -48,5 +48,5 @@ If the journal is of a type added by [[Monk's Enhanced Journal]], check this box
 
 ## Notes
 
-## Page Last Updated
+# Page Last Updated
 MATT 10.16
