@@ -21,7 +21,8 @@ Who hears the sound
 ## Volume
 
 Use the slider to adjust the volume when played. 
-* Sounds played by the action are classed as ``Ambient Sounds`` and are adjusted by that slider in the global volume controls.
+
+* [[Monk's Sound Enhancements]] adds a global volume slider for sound effects, and Active Tiles will use that value for any sounds being played. Otherwise it will default back to the ambient slider.
 
 ## Loop
 
@@ -50,4 +51,4 @@ Check this to keep sounds from building up and overlapping if that sound file is
 * If a single instance of this action is run multiple times due to a loop, it will cancel the previously playing sound from this action.
 
 ## Page Last Updated
-MATT 10.12
+MATT 10.16
