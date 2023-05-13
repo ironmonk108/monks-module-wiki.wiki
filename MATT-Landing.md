@@ -116,6 +116,8 @@ The two tiles shown below are functionally the same; the Chat Message will never
 ## Notes
 
 * Formerly known as "anchors" prior to release 1.0.85. You may still see these in older videos & instructions.
+* Landings will color any actions that will occur as part of their thread when the module setting [[Show Landing Highlight|MATT-Module-Settings#show-landing-highlight]] is active.
+
 
 # Sample Tiles That Use This Action
 
