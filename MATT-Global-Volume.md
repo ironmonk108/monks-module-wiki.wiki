@@ -16,9 +16,9 @@ Foundry interface volume.
 
 Playlist volume
 
-### Sound Effects (requires [[Monk's Sound Enhancements]]
+### Sound Effects 
 
-Controls various sounds such as the [[Play Sound File|MATT-Play Sound File]] action or journal sounds provided by [[Monk's Enhanced Journal]].
+Requires [[Monk's Sound Enhancements]]. Controls various sounds such as the [[Play Sound File|MATT-Play Sound File]] action or journal sounds provided by [[Monk's Enhanced Journal]].
 
 ## Volume
 
