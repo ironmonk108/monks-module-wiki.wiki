@@ -128,6 +128,10 @@ Put the name of a [[landing|MATT-Landing]] within the same tile here.
 * The input window doesn't resize. I suggest copying your custom HTML to another text editor, then copying it back in after editing.
 * ~~Closing the window is the same as the user selecting `no` when not using custom HTML.~~ Not currently true. Might be added back as an optional toggle later.
 
+# Sample Tiles That Use This Action
+
+* [[Password Input (Alter Method)\|ST-Password Input (Alter Method)]]
+
 # Page Last Updated
 
 MATT 10.15
