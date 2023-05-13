@@ -70,6 +70,12 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 Creates the token at an entity with the designated Tag. If there are multiple entities with identical Tags present, one is randomly selected. See Select Coordinates for valid entity types; attempting to use a type without Tagger as the destination will result in failure and errors.
 
+## Positioning
+
+This field only appears if a tile is directly targeted or a Tag is being used. It allows you select where the token will be created within the tile.
+
+* Random Within
+* Center
 
 ## Snap to Grid
 
@@ -89,4 +95,4 @@ Prevents tokens from stacking atop each other. This can place tokens through wal
 
 # Page Last Updated
 
-MATT 10.12
+MATT 10.16
