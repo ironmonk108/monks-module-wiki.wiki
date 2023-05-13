@@ -17,8 +17,9 @@ Add your desired click trigger method, then add the respective [[auto-landing|ht
 ### Actions
 
 * [[Run Macro|MATT-Run Macro]]
-  * Args: `image filepath`
-  * Run as: `Triggering Player`
+  * The macro is included in the Active Tiles compendium as `Hover Over Script`.
+    * Args: `image filepath`
+    * Run as: `Triggering Player`
 
 <div>
 
@@ -147,4 +148,4 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 10.12
+MATT 10.16
