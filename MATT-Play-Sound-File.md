@@ -32,7 +32,9 @@ If a tile is playing a looping sound, a new section is added to the tile configu
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/56d6c982e9a7d77080d04b27a43a207459616a64/MATT/Actions/Play_Sound_File/Play_Sound_File_Looping_Sound.png]]
 
-If you delete a tile with a looped sound while it is playing, you'll need to stop it with via a [[Stop Sounds|MATT-Stop Sounds]] action on another tile; or just reload Foundry.
+You can also stop them from the Playlists tab if you have [[Monk's Sound Enhancements]] installed.
+
+Barring those, if you delete a tile with a looped sound while it is playing, you'll need to stop it with via a [[Stop Sounds|MATT-Stop Sounds]] action on another tile; or just reload Foundry.
 
 ## Fade 
 
