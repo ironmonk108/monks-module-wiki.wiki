@@ -30,7 +30,6 @@
 | [[Footrints\|ST-Footprints]] | | | | | ✔️ | 
 | [[Lighthouse\|ST-Lighthouse]] | | | | | ✔️ | 
 | [[Light Switch\|ST-Light Switch]] | | | | | ✔️ | 
-| [[Password Input\|ST-Password Input]] | | | | | ✔️ | 
 | [[Phase Selector\|ST-Phase Selector]] | | | | | ✔️ | 
 | [[Open Item Pile\|ST-Open Item Pile]] | | | [[Item Piles\|https://foundryvtt.com/packages/item-piles]] | | ⛔ |
 | [[Random NPC Dialog\|ST-Random NPC Dialog]] | | | | | ✔️ | 
@@ -88,3 +87,11 @@ Only including commonly asked for filters here.
 | [[Request Roll, Basic Success & Failures\|ST-Request Roll Basic Success and Failures]] | PF2E | | | | ✔️ |
 | [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]] | PF2E | | | | ✔️ |
 | [[Request Roll, Critical Success & Failures\|ST-Request Roll Critical Success and Failures]] | PF2E | | | | ✔️ |
+
+## Deprecated Tiles
+
+Any sample tile pages that no longer work, are no longer needed, or have become drastically simpler will be moved here.
+
+| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[Password Input (Alter Method)\|ST-Password Input (Alter Method)]] | | | | | ✔️ | 
