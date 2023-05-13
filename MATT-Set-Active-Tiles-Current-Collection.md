@@ -8,7 +8,14 @@ Adds entities to the `Current Action Collection`.
 
 The following entity types are able to be targeted.
 
-* [[Tokens]]
+* [[Drawings|Core-Drawings]] <sup>Tagger</sup>
+* [[Lights|Core-Lights]] <sup>Tagger</sup>
+* [[Notes|Core-Notes]] <sup>Tagger</sup>
+* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
+* [[Templates|Core-Templates]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Walls|Core-Walls]] <sup>Tagger</sup>
 
 ### Tokens Within Triggering Tile
 
