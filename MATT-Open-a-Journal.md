@@ -30,11 +30,11 @@ By adding this action following a [[Roll Table|MATT-Roll Table]] action, if the 
 
 ## Page
 
-If the journal is one with multiple pages, the dropdown will be populated with the page names. Only works with journals directly targeted with ``Select Entity``.
+If the journal is one with multiple pages, the dropdown will be populated with the page names. Only works with journals directly targeted with ``Select Entity``. This field will not display if targeting a single page journal provided by [[Monk's Enhanced Journal]].
 
 ### Subsection
 
-You can enter the name of a heading here to have the journal open there.
+You can enter the name of a heading here to have the journal open there. This field will not display if targeting a single page journal provided by [[Monk's Enhanced Journal]].
 
 ## Check Permission
 
@@ -44,9 +44,9 @@ Checks whether the selected users have permission to view the sheet, and limits 
 
 ## Use Monk's Enhanced Journal
 
-If the journal is of a type added by [[Monk's Enhanced Journals]], check this box or it will open it in the default journal UI, which will cause viewing problems.
+If the journal is of a type added by [[Monk's Enhanced Journal]], check this box or it will open it in the default journal UI, which will cause viewing problems.
 
 ## Notes
 
 ## Page Last Updated
-MATT 10.10
+MATT 10.16
