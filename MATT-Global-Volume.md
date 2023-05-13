@@ -6,7 +6,7 @@ Adjusts the various volumes for all players.
 
 ### Ambient
 
-Sounds placed on the scene canvas; and sounds playing via a tile's [[Play Sound|MATT-Play Sound File]] action (if [[Monk's Sound Enhancements]] is not installed.
+Sounds placed on the scene canvas; and sounds playing via a tile's [[Play Sound|MATT-Play Sound File]] action (if [[Monk's Sound Enhancements]] is not installed).
 
 ### Interface
 
