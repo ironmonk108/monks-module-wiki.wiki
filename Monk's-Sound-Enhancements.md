@@ -18,13 +18,19 @@ Adds a new button in actor sheets & item sheets next to the name. Clicking this 
 
 This also adds the [[Play Actor Sound|MATT-Play Actor Sound]] action to [[Monk's Active Tile Triggers]].
 
-## Playlist Features
+## Playlists Tab Features
 
 ### Hide Track Name
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/cda0fd9f0a95da98c3e6034aef6f9289a24f92c6/Monks_Sound_Enhancement/Hide_Track_Name/Hide_Track_Name.png]]
 
 By right-clicking a track to open it's configuration, you can check `Hide Name`; doing so will hide the name from players when its playing if you'd like to avoid spoilers.
+
+### Sound Effects Slider
+
+Adds a new sound effects slider to control the volume of various sounds.
+
+* The [[Play Sound File|MATT-Play Sound File]] action from [[Monk's Active Tile Triggers]] uses this if Sound Enhancements is active.
 
 ### Sounds Tab
 
@@ -37,14 +43,6 @@ Adds the Sounds tab to the playlist configuration window. This is helpful when v
 * The checkboxes can be used to import the playlist from a compendium with only the checked tracks instead of having to import the entire playlist.
  * The checkboxes can also be used with the right-click context menu to bulk delete tracks.
 * If you are editing a sound file, dragging another sound file onto the sound config dialog will update all the information with the dropped sound information.
-
-## Playlists Tab
-
-### Sound Effects Slider
-
-Adds a new sound effects slider to control the volume of various sounds.
-
-* The [[Play Sound File|MATT-Play Sound File]] action from [[Monk's Active Tile Triggers]] uses this if Sound Enhancements is active.
 
 # Bug Reporting
 
