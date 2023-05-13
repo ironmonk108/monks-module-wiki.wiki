@@ -99,6 +99,10 @@ These are used with Door triggers for different actions based on how the door wa
 * ``_doorchecklock`` Whenever the locked door has an attempt to open it, run the code from this point.
   * Always place this in the action list after `_doorlock`, or it will go to this one first.
 
+#### Special Auto Landings
+
+* ``_failedlanding`` If you have a call to a landing and that landing doesn't exist, then it will jump to ``_failedlanding``.
+
 ## Stop When Reached in Code
 
 Checking the box will set a stop once the landing is reached via normal action sequencing; any actions following it will not be activated. This will display a black square in the action list after the landing name. This is functionally the same as adding a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] targeting the tile right above the landing.
@@ -137,4 +141,4 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-MATT 10.15
+MATT 10.16
