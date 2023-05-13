@@ -90,7 +90,7 @@ Only including commonly asked for filters here.
 
 ## Deprecated Tiles
 
-Any sample tile pages that no longer work, are no longer needed, or have become drastically simpler will be moved here.
+Any sample tile pages that no longer work, are no longer needed, or have been replaced with a drastically simpler setup will be moved here.
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
