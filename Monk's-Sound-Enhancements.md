@@ -38,6 +38,14 @@ Adds the Sounds tab to the playlist configuration window. This is helpful when v
  * The checkboxes can also be used with the right-click context menu to bulk delete tracks.
 * If you are editing a sound file, dragging another sound file onto the sound config dialog will update all the information with the dropped sound information.
 
+## Playlists Tab
+
+### Sound Effects Slider
+
+Adds a new sound effects slider to control the volume of various sounds.
+
+* The [[Play Sound File|MATT-Play Sound File]] action from [[Monk's Active Tile Triggers]] uses this if Sound Enhancements is active.
+
 # Bug Reporting
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
