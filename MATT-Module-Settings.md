@@ -37,6 +37,12 @@ Prevent players from triggering tiles when the game is paused.
 
 Allows Tiles underneath a door to still be triggered if the door is clicked on.
 
-## Page Last Updated
+## Show Landing Highlight
 
-MATT 10.12
+[[https://github.com/ironmonk88/monks-module-wiki/blob/d6f016986154e88ff6bcc473d1925c332f15455c/MATT/Show_Landing_Highlight/Show_Landing_Highlight.png]]
+
+Colors landings and actions within them to help display the action thread that will occur as part of that landing. This option has eight colors, your ninth or higher landings will all be gray.
+
+# Page Last Updated
+
+MATT 10.16
