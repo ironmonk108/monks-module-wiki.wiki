@@ -87,3 +87,4 @@ Only including commonly asked for filters here.
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[Request Roll, Basic Success & Failures\|ST-Request Roll Basic Success and Failures]] | PF2E | | | | ✔️ |
 | [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]] | PF2E | | | | ✔️ |
+| [[Request Roll, Critical Success & Failures\|ST-Request Roll Critical Success and Failures]] | PF2E | | | | ✔️ |
