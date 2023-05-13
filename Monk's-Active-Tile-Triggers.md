@@ -81,6 +81,7 @@ The action list is extremely long and can be scrolled through.
 * [[Chat Message|MATT-Chat Message]] - this action has additional functionality with the [[Polyglot|https://foundryvtt.com/packages/polyglot]] module.
 * [[Create Journal Note|MATT-Create Journal Note]]
 * [[Create Token|MATT-Create Token]]
+* [[Delay Actions|MATT-Delay Actions]]
 * [[Delete Entities|MATT-Delete Entities]]
 * [[Elevation|MATT-Elevation]]
 * [[Global Volume|MATT-Global Volume]]
@@ -130,7 +131,6 @@ The action list is extremely long and can be scrolled through.
 
 ## Action Flow
 
-* [[Delay Actions|MATT-Delay Actions]]
 * [[Jump to Landing|MATT-Jump to Landing]]
 * [[Landing|MATT-Landing]]
 * [[Redirect Based on Player Type|MATT-Redirect Based on Player Type]]
