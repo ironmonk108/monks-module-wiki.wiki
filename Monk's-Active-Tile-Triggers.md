@@ -126,7 +126,7 @@ The action list is extremely long and can be scrolled through.
 * [[Filter by Condition|MATT-Filter by Condition]]
 * [[Filter by Items in Inventory|MATT-Filter by Items in Inventory]]
 * [[Filter by Token Trigger Count|MATT-Filter by Token Trigger Count]]
-* [[Filter by Visibility|MATT-Filter by Visibility]]
+* ~~[[Filter by Visibility|MATT-Filter by Visibility]]~~ <sup>This action has been removed until an issue with Foundry can worked around.</sup>
 * [[Filter Tokens by Distance|MATT-Filter Tokens by Distance]]
 * [[Position in the List|MATT-Position in the List]]
 * [[Random Number|MATT-Random Number]]
