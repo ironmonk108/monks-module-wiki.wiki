@@ -81,7 +81,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 * You can do complex formula in the value field.
   * You can reference other attributes of the same entity in the formula; you will need the full datapath for the referenced attribute.
 * For arrays, enter them as ``= #,#,#,#,`` no spaces.
-* For strings, place them inside quotation marks; `= "Name"`,
+* For strings, place them inside quotation marks; `= "Name"`.
 
 ### Conditional Toggling
 
@@ -92,7 +92,7 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 * `= ("{{entity.tint}}" || "#ffffff") == "#ff0000" ? "#0000ff" : "#ff0000"`
 
 
-### Handlebar Expressions
+### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
 * Use `"{{value.text.[0]}}"` to use the result from a previous [[Roll Table|MATT-Roll Table]] action as the value.
   * If your results contain special characters, use triple handlebars on each side like this; ``"{{{value.text.[0]}}}"``.
@@ -117,4 +117,4 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 
 # Page Last Updated
 
-MATT 10.15
+MATT 10.18
