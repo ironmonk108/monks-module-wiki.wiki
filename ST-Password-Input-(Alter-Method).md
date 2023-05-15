@@ -12,7 +12,7 @@ This tile requires a dummy token on the scene to be used with several actions; t
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/5a0dd79e14a6e342c64b6f15769f98815996dc08/MATT/Sample_Tiles/Password_Input/Password_Input.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/bd9807c3887f5210254e678c3f662b46fd93b920/MATT/Sample_Tiles/Password_Input_Alter_Method/Password_Input_Alter_Method.png]]
 
 ### Actions
 
@@ -258,4 +258,4 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 10.12
+MATT 10.18
