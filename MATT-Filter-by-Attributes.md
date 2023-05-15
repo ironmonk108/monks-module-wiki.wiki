@@ -81,7 +81,6 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 * [[Language Filter, PF 2E\|ST-Language-Filter-PF-2E]]
 * [[Name Filter\|ST-Name Filter]]
 * [[Passive Skill Filter\|ST-Passive Skill Filter]]
-* [[Password Input (Basic)|ST-Password-Input-(Basic)]]
 * [[Tag Filter\|ST-Tag Filter]]
 
 # Page Last Updated
