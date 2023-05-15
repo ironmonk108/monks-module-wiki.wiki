@@ -2,7 +2,7 @@
 
 # DEPRECATED 
 
-This setup still works, but it has been made drastically simpler and has been replaced with [[Password Input\|ST-Password Input (Basic)]] as of MATT 10.16.
+This setup still works, but it has been made drastically simpler and has been replaced with [[Password Input (Basic)\|ST-Password Input (Basic)]] as of MATT 10.16.
 
 # Password Input (Alter Method)
 
