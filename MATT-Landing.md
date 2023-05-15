@@ -101,7 +101,7 @@ These are used with Door triggers for different actions based on how the door wa
 
 #### Special Auto Landings
 
-* ``_failedlanding`` If you have a call to a landing and that landing doesn't exist, then it will jump to ``_failedlanding``.
+* ``_failedlanding`` If you have a call to a landing and that landing doesn't exist, then it will jump to ``_failedlanding``. See [[Password Input (Basic)|ST-Password-Input-(Basic)]] for an example of this in use.
 
 ## Stop When Reached in Code
 
@@ -131,6 +131,7 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]]
 * [[Footrints\|ST-Footprints]]
 * [[Lighthouse\|ST-Lighthouse]]
+* [[Password Input (Basic)|ST-Password-Input-(Basic)]]
 * [[Phase Selector\|ST-Phase Selector]]
 * [[Randomized Actions\|ST-Randomized Actions]]
 * [[Reference Player Count\|ST-Reference Player Count]]
