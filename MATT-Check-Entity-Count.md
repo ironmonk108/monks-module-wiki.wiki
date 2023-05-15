@@ -98,7 +98,6 @@ Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the des
 * [[Language Filter, PF 2E\|ST-Language-Filter-PF-2E]]
 * [[Name Filter\|ST-Name Filter]]
 * [[Passive Skill Filter\|ST-Passive Skill Filter]]
-* [[Password Input (Basic)|ST-Password-Input-(Basic)]]
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
 * [[Reset Scene\|ST-Reset Scene]]
 * [[Tag Filter\|ST-Tag Filter]]
