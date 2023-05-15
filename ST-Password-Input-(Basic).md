@@ -13,7 +13,7 @@ A tile that prompts the triggering player to enter a password, then depending if
 * [[Landing|MATT-Landing]]
   * Name: `_failedlanding`
 * [[Show Dialog|MATT-Show Dialog]]
-  * On Yes Goto: Success landing
+  * On Yes Goto: `{{value.password}}` Replace password with your desired password.
 
 <div>
 
