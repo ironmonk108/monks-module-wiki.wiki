@@ -130,8 +130,9 @@ Put the name of a [[landing|MATT-Landing]] within the same tile here.
 
 # Sample Tiles That Use This Action
 
-* [[Password Input (Alter Method)\|ST-Password Input (Alter Method)]]
+* [[Password Input (Basic)|ST-Password-Input-(Basic)]]
+* [[Password Input (Old Method)\|ST-Password Input (Old Method)]]
 
 # Page Last Updated
 
-MATT 10.15
+MATT 10.18
