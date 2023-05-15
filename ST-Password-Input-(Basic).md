@@ -1,6 +1,6 @@
 [[https://github.com/ironmonk88/monks-module-wiki/blob/5a0dd79e14a6e342c64b6f15769f98815996dc08/MATT/Sample_Tiles/Password_Input/Password_Input_Example.gif]]
 
-# Password Input (Alter Method)
+# Password Input (Basic)
 
 A tile that prompts the triggering player to enter a password, then depending if they have the password right, runs different actions. This can be triggered however you want, though it was originally made for a [[door trigger|MATT-Triggering-a-Tile-via-Door]], but it could open a loot entity or anything else you want.
 
