@@ -111,7 +111,7 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 * [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]]
 * [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]]
 * [[Elevation Toggle\|ST-Elevation Toggle]]
-* [[Password Input (Alter Method)\|ST-Password Input (Alter Method)]]
+* [[Password Input (Basic)|ST-Password-Input-(Basic)]]
 * [[Tooltip on Hover\|ST-Tooltip on Hover]]
 
 
