@@ -20,17 +20,25 @@ Use this to directly target an entity; the following entity types are able to be
 
 Use this to deactivate the tile itself (the tile can't activate itself once its deactivated).
 
-### Lights & Sounds Within Tile
+### Entities Within Triggering Tile
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Tokens_Within_Tile.png]]
 
-Use this to activate or deactivate all lights and sounds within the tile. 
+Use this to activate or deactivate all entities of the chosen type within the tile.
+
+* Lights
+* Sounds
+* Tiles
 
 ### Current Action Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to activate or deactivate the current action collection.
+
+* Lights
+* Sounds
+* Tiles
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
@@ -61,4 +69,4 @@ Use this to activate or deactivate all entities of a valid type with a matching 
 * [[Reset Scene\|ST-Reset Scene]]
 
 # Page Last Updated
-MATT 10.16
+MATT 10.18
