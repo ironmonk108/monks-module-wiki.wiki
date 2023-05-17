@@ -32,6 +32,7 @@ Use this to add all player tokens on the scene to the `Current Action Collection
 ### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
 Use this to add all Tagged entities matching your [[Use Tagger|MATT-Use Tagger]] settings to the `Current Action Collection`.
 
 # Page Last Updated
