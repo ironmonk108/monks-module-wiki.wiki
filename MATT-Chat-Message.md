@@ -38,7 +38,7 @@ Both the flavor & text fields accept HTML formatting.
 
 The following entity types are able to be targeted.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ### Triggering Token
 
