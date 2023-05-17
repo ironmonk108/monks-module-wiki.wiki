@@ -52,7 +52,7 @@ The target number the roll needs to meet or beat to succeed. This is required if
 
 Flavor text that appears at the top of the chat card.
 
-### Handlebar Expressions
+### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
 This text field accepts handlebar expressions, which can be used to customize the message based on existing data.
 
