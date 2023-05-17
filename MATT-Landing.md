@@ -137,6 +137,7 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[Reference Player Count\|ST-Reference Player Count]]
 * [[Request Roll, Basic Success & Failures\|ST-Request Roll Basic Success and Failures]]
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
+* [[Request Roll, Critical Success & Failures\|ST-Request Roll Critical Success and Failures]]
 * [[Reset Scene\|ST-Reset Scene]]
 * [[Schrödinger's Mimic\|ST-Schrodingers Mimic]]
 * [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]]
