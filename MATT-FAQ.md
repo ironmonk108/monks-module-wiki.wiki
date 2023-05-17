@@ -38,3 +38,7 @@ Just like links everywhere else in Foundry, tile actions **will** break when clo
 ## Why does my cross-scene Teleport action not work when using Tagger?
 
 Double check that the Teleport action's [[Use Tagger|MATT-Use Tagger]] settings are `All Scenes`.
+
+## How do I make area-of-effect traps that hit targets outside their range?
+
+Use two tiles; a big one with just `Manually Triggered` and a smaller one that just triggers the bigger tile.
