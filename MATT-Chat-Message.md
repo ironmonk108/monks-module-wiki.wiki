@@ -12,7 +12,7 @@ Text that appears above the main body of text. Not affected by the `Language` se
 
 Main body of text to be shown.
 
-### Handlebar Expressions
+### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
 Both the flavor & text fields accept handlebar expressions, which can be used to customize the message based on existing data.
 
@@ -91,4 +91,4 @@ Having [[Polyglot|https://foundryvtt.com/packages/polyglot]] installed and activ
 * [[Random NPC Dialog\|ST-Random NPC Dialog]]
 
 # Page Last Updated
-MATT 10.15
+MATT 10.18
