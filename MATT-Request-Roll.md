@@ -92,6 +92,7 @@ Which tokens continue down the action thread.
 
 * [[Request Roll, Basic Success & Failures\|ST-Request Roll Basic Success and Failures]]
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
+* [[Request Roll, Critical Success & Failures\|ST-Request Roll Critical Success and Failures]]
 
 # Page Last Updated
 
