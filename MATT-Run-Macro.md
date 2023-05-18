@@ -8,11 +8,13 @@ Runs macros.
 
 Use this to target a specific entity; the following types can be targeted.
 
-* [[Macros]] in the directory or within a compendium.
+* [[Macros|Core-Macros]] in the directory or within a compendium.
 
 ### Current Macro Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+Use this following a [[Roll Table|MATT-Roll Table]] action to run the result if its a macro.
 
 ## Args
 
