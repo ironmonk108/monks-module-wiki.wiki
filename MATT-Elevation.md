@@ -44,7 +44,7 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 
 ## Value
 
-* Use `+` and `-` to set or modify your elevaion. [[Space is Important|MATT-Space is Important]].
+* Use `+` and `-` to set or modify your elevation. [[Space is Important|MATT-Space is Important]].
 
 ### Conditional Toggling
 
