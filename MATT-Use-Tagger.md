@@ -13,7 +13,7 @@ Targeting a Tag will add a new icon to the action list for that action, to show 
 Type your tags here; separate multiples using commas. Tag names need to match *exactly* on the entity or entities you're intending to be targeting.
 
 ### Tagger Rules 
-* `Tag Name {#}` The `{#}` gets gets replaced with a unique number, and the number depends on how many other objects in the scene also has that tag. Use this with prefabs to create actions that automatically increment when they are created on a scene using [[Token Attacher|https://foundryvtt.com/packages/token-attacher/]]. See Baileywiki's video [[here|https://www.youtube.com/watch?v=b3wh5n_kMrI]]. These also work on [[templates|MATT-Tile Templates]], though the functionality is limited there since the Tag isn't going to be created on any corresponding targets.
+* `Tag Name {#}` The `{#}` gets gets replaced with a unique number, and the number depends on how many other objects in the scene also has that tag. Use this with prefabs to create actions that automatically increment when they are created on a scene using [[Token Attacher|https://foundryvtt.com/packages/token-attacher/]]. See Baileywiki's video [[here|https://www.youtube.com/watch?v=b3wh5n_kMrI]]. These also work on [[tile templates|MATT-Tile Templates]], though the functionality is limited there since the Tag isn't going to be created on any corresponding targets.
 * `{id}` The `{id}` gets replaced with a unique ID.
 
 ## Match
@@ -41,6 +41,6 @@ It will attempt to search all scenes for entities that match your input.
 * Using Tags will allow action targets to still work after copying a scene or moving it between worlds. Any actions that don't accept Tags, unfortunately, will need to be manually fixed unless you use [[Scene Packer|https://foundryvtt.com/packages/scene-packer]].
 * If you're frequently using this cross-scene, it would be wise to keep a list of your frequently used Tags.
 
-## Page Last Updated
+# Page Last Updated
 
 MATT 10.12
