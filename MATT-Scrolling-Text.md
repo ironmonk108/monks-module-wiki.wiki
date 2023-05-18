@@ -6,7 +6,7 @@
 
 This field is for the text that will be displayhed.
 
-### Handlebar Expressions
+### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
 This field accepts handlebar expressions, which can be used to customize the message based on existing data.
 
@@ -20,11 +20,11 @@ This field accepts handlebar expressions, which can be used to customize the mes
 
 This action is used to add or remove conditions on tokens.
 
-## Select Entity
+## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-The following entity types are able to be targeted.
+Use this to directly target an entity; the following entity types are able to be targeted.
 
 * [[Tokens]] <sup>Tagger</sup>
 
@@ -83,5 +83,5 @@ Direction the text will scroll to.
 * This action continues to store its text information when swapped into another action, even if that action does not contain a text field. It's recommended just deleting this action instead if you need to replace it with something else to help keep data sizes down.
 * This action requires the core Foundry setting "Scrolling Status Text" to be enabled.
 
-## Page Last Updated
-MATT 10.10
+# Page Last Updated
+MATT 10.18
