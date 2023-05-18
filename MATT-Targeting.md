@@ -6,7 +6,8 @@ Most actions have multiple of the following targets; depending on the action, th
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/49d77f237239ba70a95c4126c3c8050acf21c0d8/MATT/MATT_Targeting/Select_Entity.png]]
 
-Used by almost all actions, once you click this button, the tile & action windows will minimize, allowing you select a target. If you want to select a token, you will have to swap to the token layer. Same goes for tiles, lights, sound, & [[terrain|Enhanced Terrain Layer]]. Some action types also allow you select an entity within the various directories (scenes, actors, etc), or within a compendium.
+Used by almost all actions, once you click this button, the tile & action windows will minimize, allowing you select a target. If you want to select a token, you will have to swap to the token layer. Same goes for tiles, lights, sound, & [[terrain|Enhanced Terrain Layer]]. Depending on the action, some of them will automatically swap to certain layers; if the action is only able to target a tile, it swaps to the tile layer.
+ Some action types also allow you select an entity within the various directories (scenes, actors, etc), or within a compendium.
 
 ## This Tile
 
@@ -27,6 +28,8 @@ Used by actions that can target tokens; the target will be set to the token that
 Used by actions that can target tokens; this will target all tokens within the triggering tile, not just the token that triggered it. 
 
 Please note, that this targeting option on the first action combined with an ``Enter`` trigger will **not** target the triggering token; when the code runs it generally will not be within the tile enough to be counted.
+
+This is also used with [[Activate/Deactivate|MATT-Activate Deactivate]] to select lights & sounds within the tile.
 
 ## Use Player Tokens
 
@@ -58,6 +61,6 @@ Only used with [[Playlist|MATT-Playlist]]. It affects the currently playing play
 
 Only used with [[Move|MATT-Move]] in conjunction with [[Stop Token Movement|MATT-Stop Token Movement]] to have the token continue to their original destination after their movement was stopped.
 
-## Page Last Updated
+# Page Last Updated
 
-MATT 10.12
+MATT 10.18
