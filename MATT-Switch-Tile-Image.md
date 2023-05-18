@@ -2,11 +2,11 @@
 
 Switches the current image on the tile to another of it's stored images; see [[Tile Images|Tile-Configuration-Window#images-tab]].
 
-## [[Select Entity|MATT-Select Entity]]
+# [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-The following entity types are able to be targeted.
+Use this to directly switch a tile's image.
 
 * [[Tiles]] <sup>Tagger</sup>
 
@@ -14,13 +14,13 @@ The following entity types are able to be targeted.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/This_Tile.png]]
 
-Use this to target the tile itself.
+Use this to switch the image on the tile itself.
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+Use this to switch the image on all tiles with a Tag matching your Use Tagger settings.
 
 ## Change To
 * Any number corresponding to an image from the [[images tab|Tile-Configuration-Window#images-tab]] of the targeted tile.
@@ -61,7 +61,9 @@ How many times to repeat the transition effect. When using `next`, `previous`, o
 
 ## Known Issues
 
-* There's known issues with transitions. They currently are stuck playing at Z-index 0; if you have tiles with a Z higher than this, the transition will be rendered below them.
+* There's known issues with transitions. 
+  * They currently are stuck playing at Z-index 0; if you have tiles with a Z higher than this, the transition will be rendered below them.
+  * They can occasionally cause a ghost image of the tile to appear on the players' screens. They will need to change scenes or refresh to fix it.
 
 ## Notes
 
@@ -69,5 +71,5 @@ How many times to repeat the transition effect. When using `next`, `previous`, o
 * Alternate images are not preloaded. The tile image may temporarily vanish from user's screens whenever a new image is loading depending on their download speed.
 * A second image transition cannot be loaded until a previous one has finished. You may need to delay any subsequent image transitions if you have multiple happening in rapid succession on a tile.
 
-## Page Last Updated
+# Page Last Updated
 MATT 10.15
