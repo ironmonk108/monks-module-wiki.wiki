@@ -8,15 +8,15 @@ Deletes entities.
 
 The following entity types are able to be targeted.
 
-* [[Drawings]] <sup>Tagger</sup>
-* [[Lights]] <sup>Tagger</sup>
-* [[Notes]] <sup>Tagger</sup>
-* [[Sounds]] <sup>Tagger</sup>
+* [[Drawings|Core-Drawings]] <sup>Tagger</sup>
+* [[Lights|Core-Lights]] <sup>Tagger</sup>
+* [[Notes|Core-Notes]] <sup>Tagger</sup>
+* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
 * [[Templates|Core-Templates]] <sup>Tagger</sup>
 * [[Terrain|Enhanced Terrain Layer]]
-* [[Tiles]] <sup>Tagger</sup>
-* [[Tokens]] <sup>Tagger</sup>
-* [[Walls]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Walls|Core-Walls]] <sup>Tagger</sup>
 
 ### This Tile
 
