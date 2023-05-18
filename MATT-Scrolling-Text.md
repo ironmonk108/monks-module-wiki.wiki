@@ -16,10 +16,6 @@ This field accepts handlebar expressions, which can be used to customize the mes
 * ``{{user.name}}`` Sends the name of the current user to the message.
 * ``{{value.items.0.name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the message.
 
-# Active Effect
-
-This action is used to add or remove conditions on tokens.
-
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
