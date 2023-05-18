@@ -8,8 +8,8 @@ Creates one or more tokens at the selected locations.
 
 The following entity types are able to be targeted.
 
-* [[Actors]] in the directory or within a compendium.
-* [[Journals]] (MEJ [[Encounters|MEJ-Encounter]]) in the directory or within a compendium.
+* [[Actors|Core-Actors]] in the directory or within a compendium.
+* [[Journals|Core-Journals]] (only MEJ [[Encounters|MEJ-Encounter]]) in the directory or within a compendium.
 
 ### Player Tokens
 
@@ -39,8 +39,8 @@ Use this following a [[roll table|MATT-Roll table]] action targeting a roll tabl
 
 You can select a specific location on the game canvas, or select the following entity types on the canvas to use them as the location.
 
-* [[Tiles]] <sup>Tagger</sup>
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 #### Please Select Location
 
@@ -64,7 +64,7 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9e68cd4620175c9965e536e954f902108c3ff94e/MATT/Actions/Pan_Canvas/Pan_Canvas_from_Roll_Table.png]]
 
-### Use Tagger
+### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
