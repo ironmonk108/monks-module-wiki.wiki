@@ -4,13 +4,13 @@
 
 Performs an attack using the selected attacker.
 
-## Select Entity
+## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-The following entity types are able to be targeted.
+Use this to directly attack a token.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ### Triggering Token
 
@@ -42,14 +42,14 @@ Use this to attack the current token collection.
 
 Use this to attack Tagged tokens.
 
-## Select Actor
+## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
 Use this to select the entity performing the attack.
 
-* [[Actors]] in the directory or within a compendium.
-* [[Tokens]]
+* [[Actors|Core-Actors]] in the directory or within a compendium.
+* [[Tokens|Core-Tokens]]
 
 ## Attack
 
@@ -74,4 +74,4 @@ Whether to have this setting on is just going to depend on your system. In D&D 5
 
 # Page Last Updated
 
-MATT 10.15
+MATT 10.18
