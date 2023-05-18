@@ -14,6 +14,6 @@ How fast the change in lighting occurs.
 
 ## Notes
 
-## Page Last Updated
+# Page Last Updated
 
 MATT 10.10
