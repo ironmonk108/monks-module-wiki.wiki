@@ -36,9 +36,9 @@ The name of the variable to be stored in the tile and referenced. Just give it a
 
 ## Value
 
-The value of the variable to be stored. 
+The value of the variable to be stored. Values will be stored as an integer if able, and a string if not able. 
 
-* Currently, it only sets the value, it will not increase or decrease it when using `+` or `-` in front of it. Reference itself and use `{{variable.valuename}} + 1` instead.
+* You can now use `+` or `-` in front of the value to increment or decrement the value.
 
 ### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
@@ -49,4 +49,4 @@ This field accepts handlebar expressions. You will need to include the source of
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
 
 # Page Last Updated
-MATT 10.15
+MATT 10.18
