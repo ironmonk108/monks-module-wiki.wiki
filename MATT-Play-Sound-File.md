@@ -11,7 +11,7 @@ Use the file browser to select a sound file from within your Foundry directory.
 
 ## For
 
-Who hears the sound
+Who hears the sound.
 
 * Everyone
 * GM
@@ -52,5 +52,5 @@ Check this to keep sounds from building up and overlapping if that sound file is
 
 * If a single instance of this action is run multiple times due to a loop, it will cancel the previously playing sound from this action.
 
-## Page Last Updated
+# Page Last Updated
 MATT 10.16
