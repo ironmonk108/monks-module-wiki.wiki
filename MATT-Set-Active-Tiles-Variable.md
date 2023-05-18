@@ -38,7 +38,7 @@ The name of the variable to be stored in the tile and referenced. Just give it a
 
 The value of the variable to be stored. Values will be stored as an integer if able, and a string if not able. 
 
-* You can now use `+` or `-` in front of the value to increment or decrement the value.
+* You can now use `+` or `-` in front of the value to increment or decrement the value; [[Space is Important|MATT-Space is Important]].
 
 ### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
