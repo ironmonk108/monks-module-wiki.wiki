@@ -42,8 +42,6 @@ Use this to attack the current token collection.
 
 Use this to attack all tokens with a Tag matching your Use Tagger settings.
 
-***
-
 ## [[Select Entity|MATT-Targeting#select-entity]] #2
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
