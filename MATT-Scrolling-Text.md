@@ -2,9 +2,11 @@
 
 # Scrolling Text
 
+Displays scrolling text above the selected tokens.
+
 ## Text
 
-This field is for the text that will be displayhed.
+This field is for the text that will be displayed.
 
 ### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
