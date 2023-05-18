@@ -80,7 +80,7 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/8a4db4d356488f5f5413ff1a2fce78d36a72008b/MATT/MATT_Targeting/Original_Location.png]]
 
-This location can be used in conjunction with [[Stop Token Movement|MATT-Stop Token Movement]] to have the triggering token continue to where they were moving prior to triggering the tile and having their movement stopped. This does a slight delay that observant players may notice.
+This location can be used in conjunction with [[Stop Token Movement|MATT-Stop Token Movement]] to have the triggering token continue to where they were moving prior to triggering the tile and having their movement stopped. This does have a slight delay that observant players may notice.
 
 ### Use Tagger
 
