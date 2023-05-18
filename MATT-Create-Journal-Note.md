@@ -8,7 +8,7 @@ Creates a journal note at the selected location.
 
 The following entity types are able to be targeted.
 
-* [[Journals]] in the directory or within a compendium.
+* [[Journals|Core-Journals]] in the directory or within a compendium.
 
 ### Current Journal
 
@@ -43,6 +43,6 @@ Icon to be used for the created note.
 
 ## Notes
 
-## Page Last Updated
+# Page Last Updated
 
 MATT 10.11
