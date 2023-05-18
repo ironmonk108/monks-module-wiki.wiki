@@ -14,5 +14,5 @@ Use the browse file button to select an image from within your Foundry data.
 
 ## Notes
 
-## Page Last Updated
+# Page Last Updated
 MATT 10.10
