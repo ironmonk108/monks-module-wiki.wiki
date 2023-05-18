@@ -8,8 +8,8 @@ When triggered, this will change the canvas view for the selected players.
 
 You can select a specific location on the game canvas, or select the following entity types on the canvas to use them as the location.
 
-* [[Tiles]]
-* [[Tokens]]
+* [[Tiles|Core-Tiles]]
+* [[Tokens|Core-Tokens]]
 
 #### Please Select Location
 
@@ -62,6 +62,6 @@ How long it takes the animation to reach the destination.
 
 ## Notes
 
-## Page Last Updated
+# Page Last Updated
 
 MATT 10.11
