@@ -6,7 +6,7 @@ When this action is reached in the action list, it jumps to a [[Landing|MATT-Lan
 
 The landing of the [[Landing|MATT-Landing]] to redirect to. Spaces, symbols, and capitalization all must match.
 
-### Handlebar Expressions
+### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
 * `{{{value.text.[0]}}` this can be used with this action following a [[Roll Table|MATT-Roll Table]] action to jump to a landing whose name matches the text result of that table; see the sample tile [[Randomized Actions|ST-Randomized Actions]].
 * `{{value.totalPlayers}}` this can be used to go a [[Landing|MATT-Landing]] based on the number of players, see the sample tile [[Reference Player Count|ST-Reference Player Count]].
@@ -28,4 +28,4 @@ Limits the jump to the landing to ``X`` loops, then continues down the action li
 * [[Reference Player Count\|ST-Reference Player Count]]
 
 # Page Last Updated
-MATT 10.12
+MATT 10.18
