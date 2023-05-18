@@ -10,7 +10,7 @@ Changes door states.
 
 The following entity types are able to be targeted.
 
-* [[Walls]] (only walls that are doors) <sup>Tagger</sup>
+* [[Walls|Core-Walls]] (only walls that are doors) <sup>Tagger</sup>
 
 ### Current Walls Collection
 
