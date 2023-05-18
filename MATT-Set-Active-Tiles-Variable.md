@@ -22,13 +22,13 @@ Use this to set a variable on the tile itself.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to target the current tiles collection.
+Use this to set a variable on the current tile collection.
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to set a variable all tiles with that Tag.
+Use this to set a variable on all tiles with a Tag matching your Use Tagger settings.
 
 ## Variable Name
 
