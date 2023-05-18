@@ -36,9 +36,10 @@ Separate arguments by spaces; if using an argument with multiple words, put it i
 # Sample Tiles That Use This Action
 
 * [[Reference Player Count\|ST-Reference Player Count]]
+* [[Request Roll, Critical Success & Failures\|ST-Request Roll Critical Success and Failures]]
 * [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]]
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
 
-MATT 10.15
+MATT 10.18
