@@ -51,7 +51,7 @@ Use this to hurt or heal all tokens with a Tag matching your Use Tagger setting.
   * ``-Math.floor({{entity.actor.system.attributes.hp.value}}/2)`` for taking away half of their current hp (v10 D&D 5E formula).
   * ``-[[(floor(1d8/2))]]`` for half damage rounded down. Replace ``floor`` with ``ceil`` to round up.
 
-### [[Handlebar Expressions]]
+### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
 * ``{{variable.valuename}}`` Hurt or heal an amount equal to a stored [[variable|MATT-Variable]].
 
