@@ -51,8 +51,12 @@ Use this to hurt or heal all tokens with a Tag matching your Use Tagger setting.
   * ``-Math.floor({{entity.actor.system.attributes.hp.value}}/2)`` for taking away half of their current hp (v10 D&D 5E formula).
   * ``-[[(floor(1d8/2))]]`` for half damage rounded down. Replace ``floor`` with ``ceil`` to round up.
 
+### [[Handlebar Expressions]]
+
+* ``{{variable.valuename}}`` Hurt or heal an amount equal to a stored [[variable|MATT-Variable]].
+
 ## Notes
 * There is currently no way to use damage types. I recommend following [[Tyreal74's guide|https://github.com/Tyreal74/FoundryStuff/wiki/Creating-Traps-with-Monks-Active-Tile-Triggers]] on setting up a Trap NPC Actor with a properly set up [[Attack action|MATT-Attack]]
 
 # Page Last Updated
-MATT 10.12
+MATT 10.18
