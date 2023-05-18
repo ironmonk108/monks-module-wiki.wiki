@@ -10,7 +10,7 @@ The variable set can be referenced with `{{variable.valuename}}`, replacing `val
 
 The following entity types are able to be targeted.
 
-* [[Tiles]]
+* [[Tiles]] <sup>Tagger</sup>
 
 ### This Tile
 
@@ -24,7 +24,7 @@ Use this to set a variable on the tile itself.
 
 Use this to target the current tiles collection.
 
-### Use Tagger
+### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
@@ -40,7 +40,7 @@ The value of the variable to be stored.
 
 * Currently, it only sets the value, it will not increase or decrease it when using `+` or `-` in front of it. Reference itself and use `{{variable.valuename}} + 1` instead.
 
-### Handlebar Expressions
+### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
 This field accepts handlebar expressions. You will need to include the source of the attribute in the handlebar expression; for example, setting a variable to be the triggering token's image would be ``{{token.texture.src}}``, while setting the variable to be the tile's image would be ``{{tile.texture.src}}``.
 
