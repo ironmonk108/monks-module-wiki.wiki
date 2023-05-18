@@ -25,6 +25,7 @@ If the target scene is already active, this action will do nothing with this che
 ## Notes
 
 * Activating a scene requires a Gamemaster level user logged in.
+* You can drag & drop a scene onto the canvas to create a tile button with this action for that scene.
 
 # Page Last Updated
-MATT 10.10
+MATT 10.19
