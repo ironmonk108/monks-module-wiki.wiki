@@ -62,4 +62,4 @@ Use this to hurt or heal all tokens with a Tag matching your Use Tagger setting.
 * There is currently no way to use damage types. I recommend following [[Tyreal74's guide|https://github.com/Tyreal74/FoundryStuff/wiki/Creating-Traps-with-Monks-Active-Tile-Triggers]] on setting up a Trap NPC Actor with a properly set up [[Attack action|MATT-Attack]].
 
 # Page Last Updated
-MATT 10.18
+MATT 10.19
