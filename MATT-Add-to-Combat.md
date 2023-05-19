@@ -11,7 +11,7 @@ This action is used to add or remove tokens from combat.
 
 Use this to directly target an entity; the following entity types are able to be targeted.
 
-* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
@@ -43,6 +43,8 @@ Use this to add the current token collection to combat.
 
 Use this to add all tokens with a Tag matching your Use Tagger settings to combat.
 
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+
 ## Add to Combat
 
 * Add
@@ -55,5 +57,5 @@ Check this to automatically start the combat and roll initiative for tokens.
 
 ## Notes
 
-## Page Last Updated
+# Page Last Updated
 MATT 10.14
