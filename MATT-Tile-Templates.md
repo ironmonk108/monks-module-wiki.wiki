@@ -2,10 +2,6 @@
 
 Monk's Active Tile Triggers includes a directory for saving tile data; you can then drag & drop them onto the canvas from here.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/5c0af547a3d94d050b747857cd8c16ed144f09ca/Misc/Warning.png]]
-
-Any templates created in a scene with Levels active currently will not function properly in a scene without Levels active.
-
 ## Saving a Template
 
 Click this button on the tile configuration window **AFTER** saving the tile and re-opening the tile configuration window. You will asked to name the template, and then the tile's data will be saved to the Tile Template directory.
@@ -47,6 +43,10 @@ Drag the template from the window to the canvas.
   * 
 * [[Multiple Document Selection]] works in this directory, allowing you to mass move, delete, or export & import templates between worlds.
   * Tile targets will still broken when importing. [[Use Tagger|MATT-Use Tagger]] for targets that accept Tags, and fix the ones that don't manually.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/5c0af547a3d94d050b747857cd8c16ed144f09ca/Misc/Warning.png]]
+
+* Any templates created in a scene with Levels active currently will not function properly in a scene without Levels active.
 
 # Page Last Updated
 
