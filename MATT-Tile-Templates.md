@@ -45,7 +45,7 @@ Drag the template from the window to the canvas.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/5c0af547a3d94d050b747857cd8c16ed144f09ca/Misc/Warning.png]]
 
-* Any templates created as part a scene with Levels active currently will not function properly in a scene without Levels active.
+* Any templates created as part a scene with Levels active will not function properly in a scene without Levels active.
 
 # Page Last Updated
 
