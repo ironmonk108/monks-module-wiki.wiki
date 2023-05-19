@@ -10,7 +10,7 @@ This action is used to add or remove conditions on tokens.
 
 Use this to directly target an entity; the following entity types are able to be targeted.
 
-* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
@@ -40,7 +40,9 @@ Use this to add or remove conditions on the current token collection.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+Use this to add or remove conditions on a token with a Tag matching your Use Tagger settings.
+
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 **Warning**. Toggling an effect using Tagger on a linked actor with multiple tokens on the scene will result in the effect toggling on each token a number of times equal to the number of tokens on the scene, and can **greatly** affect system performance.
 
