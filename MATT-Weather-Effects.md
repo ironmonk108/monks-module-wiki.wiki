@@ -30,5 +30,6 @@ Activates an FX Master effect on the current scene. I recommend reading their in
 * Requires [[FX Master|https://foundryvtt.com/packages/fxmaster]] to be installed and active.
 * Currently, this action is only able to play one effect at a time. Triggering a new one will overwrite any previously active ones.
 
-## Page Last Updated
-MATT 10.10
+# Page Last Updated
+MATT 10.19
+FX Master 3.6.0
