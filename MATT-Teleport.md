@@ -68,7 +68,7 @@ You can double-click this field to bring up the location details window. You can
 
 Using this action following a [[Roll Table|MATT-Roll Table]] action, if the table's result is text entries properly formatted to coordinates, the token will teleport to those coordinates. ``{"x": 100, "y": 100}`` will teleport the token to 100, 100 for example.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/9e68cd4620175c9965e536e954f902108c3ff94e/MATT/Actions/Pan_Canvas/Pan_Canvas_from_Roll_Table.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/91e117c95648075f013fd21c6e132b9b0b400f1c/MATT/Actions/Teleport/Teleport_from_Roll_Table.png]]
 
 ### Use Tagger
 
