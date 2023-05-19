@@ -10,6 +10,7 @@ The following actions all trigger a batch execute.
 * [[Add to Combat|MATT-Add to Combat]]
 * [[Create Journal Note|MATT-Create Journal Note]]
 * [[Create Token|MATT-Create Token]]
+* [[Delay Actions|MATT-Delay Actions]]
 * [[Delete Entities|MATT-Delete Entities]]
 * [[Move|MATT-Move]]
 * [[Playlist|MATT-Playlist]]
