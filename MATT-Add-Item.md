@@ -11,7 +11,7 @@ Adds one or more items to a token, and linked actor if available.
 
 Use this to directly target an entity to receive an item; the following entity types are able to be targeted.
 
-* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
@@ -42,6 +42,8 @@ Use this to add the item to the current token collection.
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
 Use this to add the item to all tokens with a Tag matching your Use Tagger settings.
+
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ***
 
