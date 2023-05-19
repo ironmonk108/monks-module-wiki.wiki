@@ -10,7 +10,7 @@ Performs an attack using the selected attacker.
 
 Use this to directly attack a token.
 
-* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
@@ -41,6 +41,8 @@ Use this to attack the current token collection.
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
 Use this to attack all tokens with a Tag matching your Use Tagger settings.
+
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ## [[Select Entity|MATT-Targeting#select-entity]] #2
 
