@@ -4,7 +4,7 @@ Monk's Active Tile Triggers includes a directory for saving tile data; you can t
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/5c0af547a3d94d050b747857cd8c16ed144f09ca/Misc/Warning.png]]
 
-Any templates created in a world with Levels active currently will not function properly in a world without Levels active.
+Any templates created in a scene with Levels active currently will not function properly in a scene without Levels active.
 
 ## Saving a Template
 
