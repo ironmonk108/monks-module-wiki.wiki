@@ -74,7 +74,7 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Teleports the target entity to another entity with the designated Tag. If there are multiple entities with identical Tags present, one is randomly selected. You can use the following entity types as a destination; attempting to use one not listed here as the destination will result in failure and errors.
+Teleports the target entity to another entity with a Tag matching your Use Tagger settings. If there are multiple entities with a valid Tag present, one is randomly selected. You can use the following entity types as a destination; attempting to use one not listed here as the destination will result in failure and errors.
 
 * [[Tiles]] <sup>Tagger</sup>
 * [[Tokens]] <sup>Tagger</sup>
