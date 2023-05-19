@@ -11,7 +11,7 @@ Teleports the selected tokens. If this targets a player owned token and the dest
 
 Use this to directly teleport an entity. 
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens]]
 
 ### Triggering Token
 
