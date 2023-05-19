@@ -6,19 +6,19 @@ Alters the attributes of the selected entities.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-Use this to directly target an entity; the following entity types are able to be targeted.
+Use this to directly alter an entity; the following entity types are able to be targeted.
 
 * [[Actors|Core-Actors]]
-* [[Drawings|Core-Drawings]] <sup>Tagger</sup>
-* [[Lights|Core-Lights]] <sup>Tagger</sup>
-* [[Notes|Core-Notes]] <sup>Tagger</sup>
+* [[Drawings|Core-Drawings]]
+* [[Lights|Core-Lights]]
+* [[Notes|Core-Notes]]
 * [[Scenes|Core-Scenes]]
-* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
+* [[Sounds|Core-Sounds]] 
 * [[Terrain|Enhanced Terrain Layer]]
-* [[Templates|Core-Templates]] <sup>Tagger</sup>
-* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
-* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
-* [[Walls|Core-Walls]] <sup>Tagger</sup>
+* [[Templates|Core-Templates]]
+* [[Tiles|Core-Tiles]]
+* [[Tokens|Core-Tokens]]
+* [[Walls|Core-Walls]]
 
 ### This Tile
 
@@ -64,7 +64,16 @@ Use this to alter the current action collection.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to alter all Tagged entities that are a valid target and possess the attribute being altered.
+Use this to alter all entities that have a Tag matching your Use Tagger settings and possess the attribute being altered.
+
+* [[Drawings|Core-Drawings]] <sup>Tagger</sup>
+* [[Lights|Core-Lights]] <sup>Tagger</sup>
+* [[Notes|Core-Notes]] <sup>Tagger</sup>
+* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
+* [[Templates|Core-Templates]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Walls|Core-Walls]] <sup>Tagger</sup>
 
 ## Attribute
 
