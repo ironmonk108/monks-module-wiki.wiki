@@ -38,7 +38,7 @@ Both the flavor & text fields accept HTML formatting.
 
 Use this to directly select a token as the speaker.
 
-* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
