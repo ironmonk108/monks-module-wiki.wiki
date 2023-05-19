@@ -10,9 +10,9 @@ This action is used to turn on/turn off [[lights|Lights]], [[sounds|Sounds]], an
 
 Use this to directly target an entity; the following entity types are able to be targeted.
 
-* [[Lights|Core-Lights]] <sup>Tagger</sup>
-* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
-* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Lights|Core-Lights]]
+* [[Sounds|Core-Sounds]]
+* [[Tiles|Core-Tiles]]
 
 ### This Tile
 
@@ -44,7 +44,11 @@ Use this to activate or deactivate the current action collection.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to activate or deactivate all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+Use this to activate or deactivate all entities of a valid type with a Tag matching your Use Tagger settings.
+
+* [[Lights|Core-Lights]] <sup>Tagger</sup>
+* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 
 ## State
 * Deactivate
