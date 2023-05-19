@@ -10,7 +10,7 @@ Used by almost all actions, once you click this button, the tile & action window
 
 Some action types also allow you select an entity within the various directories (scenes, actors, etc), or within a compendium.
 
-> There's very little reason to use Select Entity on most actions anymore except for the few that it isn't available for. Use Tagger targeting instead. -Crow
+> There's very little reason to use Select Entity on most actions anymore except for the few that Use Tagger isn't available for. -Crow
 
 ## This Tile
 
