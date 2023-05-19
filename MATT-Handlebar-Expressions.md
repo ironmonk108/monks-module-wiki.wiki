@@ -4,6 +4,8 @@ Handlebar expressions can be used to display data in the current action thread i
 
 You may need to include `[0]` if there is an array, such as more than one current token or more than one roll table result.
 
+If your result includes special characters, use triple handlebars on each side: `{{{{{{value.text.[0]}}}`.
+
 * ``{{actor.name}}`` The name of the associated actor of the current token.
 * ``{{method}}`` How the tile was triggered.
 * ``{{scene.name}}`` The name of the scene the triggered tile is on.
