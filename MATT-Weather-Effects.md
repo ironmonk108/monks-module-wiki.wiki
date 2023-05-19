@@ -31,5 +31,5 @@ Activates an FX Master effect on the current scene. I recommend reading their in
 * Currently, this action is only able to play one effect at a time. Triggering a new one will overwrite any previously active ones.
 
 # Page Last Updated
-MATT 10.19
-FX Master 3.6.0
+* MATT 10.19
+* FX Master 3.6.0
