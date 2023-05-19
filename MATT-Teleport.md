@@ -45,8 +45,8 @@ You can select a specific location on the game canvas, or select the following e
 
 To select a spot on a different scene, just click `Select Coordinates` then swap to the destination scene.
 
-* [[Tiles]] <sup>Tagger</sup>
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tiles]]
+* [[Tokens]]
 
 #### Please Select Location
 
@@ -70,11 +70,14 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/91e117c95648075f013fd21c6e132b9b0b400f1c/MATT/Actions/Teleport/Teleport_from_Roll_Table.png]]
 
-### Use Tagger
+### [[Use Tagger|MATT-Use Tagger]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Teleports the target entity to another entity with the designated Tag. If there are multiple entities with identical Tags present, one is randomly selected. See Select Coordinates for valid entity types; attempting to use a type not listed there as the destination will result in failure and errors.
+Teleports the target entity to another entity with the designated Tag. If there are multiple entities with identical Tags present, one is randomly selected. You can us the following entity types as a destination; attempting to use one not listed there as the destination will result in failure and errors.
+
+* [[Tiles]] <sup>Tagger</sup>
+* [[Tokens]] <sup>Tagger</sup>
 
 ## Positioning
 
