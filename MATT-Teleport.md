@@ -41,7 +41,7 @@ Use this to teleport the current token collection.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-You can select a specific location on the game canvas, or select the following entity types on the canvas to use them as the location.
+You can select a specific location on the game canvas, or select the following entity types on the canvas to use them as the location; attempting to use one not listed here as the destination will result in failure and errors.
 
 To select a spot on a different scene, just click `Select Coordinates` then swap to the destination scene.
 
@@ -74,7 +74,7 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Teleports the target entity to another entity with the designated Tag. If there are multiple entities with identical Tags present, one is randomly selected. You can us the following entity types as a destination; attempting to use one not listed there as the destination will result in failure and errors.
+Teleports the target entity to another entity with the designated Tag. If there are multiple entities with identical Tags present, one is randomly selected. You can us the following entity types as a destination; attempting to use one not listed here as the destination will result in failure and errors.
 
 * [[Tiles]] <sup>Tagger</sup>
 * [[Tokens]] <sup>Tagger</sup>
