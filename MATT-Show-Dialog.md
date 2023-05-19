@@ -19,11 +19,15 @@ Displays a message box with a check-mark that needs to be pressed before the til
 
 Text that displays in the header of the confirmation window.
 
+## Closing Dialog Triggers No Go To
+
+If checked, a player closing the window will jump the action thread to the [[landing|MATT-Landing]] specified in the `On No Go To` field.
+
 ## Content
 
 Text that appears in the body of the confirmation window.
 
-### Handlebar Expressions
+### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
 The text field here accepts handlebar expressions, which can be used to customize the message based on existing data.
 
@@ -106,6 +110,10 @@ This field accepts HTML that can be used to customize the dialog and display mor
 </p>
 </details>
 
+## HTML File
+
+Imports an HTML file.
+
 ## For
 
 Who gets to see the dialog when the action is run.
@@ -123,10 +131,9 @@ Put the name of a [[landing|MATT-Landing]] within the same tile here.
 
 ## Notes
 
-* It is currently not possible to replace or remove the `yes` or `no` buttons.
+* It is now possible to remove the `yes` or `no` buttons with custom HTML. I'll update with an example once I have one.
 * This action continues to store its text information when swapped into another action, even if that action does not contain a text field. It's recommended just deleting this action instead if you need to replace it with something else to help keep data sizes down.
 * The input window doesn't resize. I suggest copying your custom HTML to another text editor, then copying it back in after editing.
-* ~~Closing the window is the same as the user selecting `no` when not using custom HTML.~~ Not currently true. Might be added back as an optional toggle later.
 
 # Sample Tiles That Use This Action
 
@@ -134,4 +141,4 @@ Put the name of a [[landing|MATT-Landing]] within the same tile here.
 
 # Page Last Updated
 
-MATT 10.18
+MATT 10.19
