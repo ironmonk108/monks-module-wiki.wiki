@@ -17,6 +17,8 @@ If your result includes special characters, use triple handlebars on each side: 
 
 ## Using Handlebar Expressions
 
+These are just an example; all actions with value fields accept handlebar expressions now.
+
 * [[Alter|MATT-Alter]] can alter an attribute by referencing a stored variable.
 * [[Chat Message|MATT-Chat Message]] can display any of these in the chat message.
 * [[Send Notification|MATT-Send Notification]] can display any of these in the notification.
