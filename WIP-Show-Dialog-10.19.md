@@ -19,7 +19,7 @@ Displays a message box with a check-mark that needs to be pressed before the til
 
 ### Custom
 
-Allows custom button layouts to be made without custom HTML; 
+Allows custom button layouts to be made without custom HTML.
 
 
 ## Title
