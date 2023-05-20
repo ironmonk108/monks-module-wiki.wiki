@@ -123,7 +123,7 @@ Imports an HTML file.
 
 ## Options (Custom Dialog Type Only)
 
-Options for the dialog window; you can change things such as height & width here.
+Options for the dialog window; you can change things such as height & width here. `{width:500,height:'auto'}`
 
 ## Buttons (Custom Dialog Type Only)
 
