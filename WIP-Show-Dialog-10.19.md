@@ -1,0 +1,159 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/74fde4338081c9ba4aa4e405cfb8f13294fc3ca6/MATT/Actions/Show_Dialog/Show_Dialog_Example.gif]]
+
+# Show Dialog
+
+> I'll get this fully updated with the 10.16+ changes once I decide how I want to handle the layout for them. -Crow
+
+When triggered, prompts the selected user with a dialog box; following their input, the tile will jump to the appropriate [[landing|MATT-Landing]]
+Hitting the X to close the window is the same as hitting "No".
+
+## Dialog Type
+
+### Confirm
+
+Displays dialog with yes/no boxes
+
+### Alert
+
+Displays a message box with a check-mark that needs to be pressed before the tile will continue down the action list.
+
+### Custom
+
+Allows custom button layouts to be made without custom HTML; 
+
+
+## Title
+
+Text that displays in the header of the confirmation window.
+
+## Closing Dialog Triggers No Go To
+
+If checked, a player closing the window will jump the action thread to the [[landing|MATT-Landing]] specified in the `On No Go To` field.
+
+## Content
+
+Text that appears in the body of the confirmation window.
+
+### [[Handlebar Expressions|MATT-Handlebar Expressions]]
+
+The text field here accepts handlebar expressions, which can be used to customize the message based on existing data.
+
+* ``{{actor.name}}`` Sends the name of the actor of the current token to the dialog.
+* ``{{scene.name}}`` Sends the name of the scene to the dialog.
+* ``{{token.name}}`` Sends the name of the current token to the dialog.
+* ``{{user.name}}`` Sends the name of the current user to the dialog.
+* ``{{value.items.0.name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the dialog.
+
+### Custom HTML
+
+This field accepts HTML that can be used to customize the dialog and display more choices. Just place the HTML in the content field.
+* The user being prompted with the dialog must select one of the choices and then click yes; the tile will then continue to the appropriate [[landing|MATT-Landing]].
+* Several examples of some HTML will be provided below.
+* If using "row" or "column", replace them with "flexrow" or "flexcol" respectively. See Example 3.
+
+#### Example 01
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/74fde4338081c9ba4aa4e405cfb8f13294fc3ca6/MATT/Actions/Show_Dialog/Show_Dialog_01.png]]
+
+<details><summary>Click here to view HTML</summary>
+<p>
+
+```ruby
+   <form>
+  Choose your favorite dessert:
+<input type="hidden" id="dialog-redirect" name="goto" />
+  <button type="button" onclick="$('#dialog-redirect').val('Cake');">Cake</button>
+  <button type="button" onclick="$('#dialog-redirect').val('Pie');">Pie</button>
+</form>
+```
+
+</p>
+</details>
+
+#### Example 02
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/c4c9f59f3ad576490c8828ada7e48108518775aa/MATT/Actions/Show_Dialog/Show_Dialog_02.png]]
+
+<details><summary>Click here to view HTML</summary>
+<p>
+
+```ruby
+   <form>
+  Choose your favorite anchor:
+<input type="radio" name="goto" value="anchor1" />
+<label>Anchor1</label><br>
+<input type="radio" name="goto" value="anchor2" />
+<label>Anchor2</label><br>
+<input type="radio" name="goto" value="anchor3" />
+<label>Anchor3</label><br>
+</form>
+```
+
+</p>
+</details>
+
+#### Example 03
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/c4c9f59f3ad576490c8828ada7e48108518775aa/MATT/Actions/Show_Dialog/Show_Dialog_03.png]]
+
+<details><summary>Click here to view HTML</summary>
+<p>
+
+```ruby
+   <form>
+  Choose your favorite dessert:
+<input type="hidden" id="dialog-redirect" name="goto" />
+    <div class="flexrow">
+        <div class="flexcol" style="background-color:#FFB695;">
+  <button type="button" onclick="$('#dialog-redirect').val('Cake');">Cake</button>
+  <button type="button" onclick="$('#dialog-redirect').val('Ice Cream');">Ice Cream</button>
+        </div>
+        <div class="flexcol" style="background-color:#96D1CD;">
+  <button type="button" onclick="$('#dialog-redirect').val('Pie');">Pie</button>
+ <button type="button" onclick="$('#dialog-redirect').val('Cookies');">Cookies</button>
+</form>
+```
+
+</p>
+</details>
+
+## HTML File
+
+Imports an HTML file.
+
+## Options (Custom Dialog Type Only)
+
+Options for the dialog window; you can change things such as height & width here.
+
+## Buttons (Custom Dialog Type Only)
+
+Click `Add Button` to create a new button for the dialog. `Name` is the text displayed on the dialog, while `Landing` is the name of a [[Landing|MATT-Landing]] within the tile to jump to when the button is clicked.
+
+## For
+
+Who gets to see the dialog when the action is run.
+
+* GM Only
+* Triggering Player
+
+## On Yes Goto (Confirm Dialog Type Only)
+
+Put the name of a [[landing|MATT-Landing]] within the same tile here (leave this blank if you are using custom HTML).
+
+## On No Goto (Confirm Dialog Type Only)
+
+Put the name of a [[landing|MATT-Landing]] within the same tile here.
+
+## Notes
+
+* It is now possible to remove the `yes` or `no` buttons with custom HTML. I'll update with an example once I have one.
+* This action continues to store its text information when swapped into another action, even if that action does not contain a text field. It's recommended just deleting this action instead if you need to replace it with something else to help keep data sizes down.
+* The input window doesn't resize. I suggest copying your custom HTML to another text editor, then copying it back in after editing.
+
+# Sample Tiles That Use This Action
+
+* [[Password Input (Basic)|ST-Password-Input-(Basic)]]
+
+# Page Last Updated
+
+MATT 10.19
