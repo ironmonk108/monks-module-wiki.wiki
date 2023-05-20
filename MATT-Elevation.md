@@ -10,7 +10,7 @@ This action is used to modify the elevation of tokens.
 
 Use this to directly change the elevation of an entity; the following entity types are able to be targeted.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens]]
 
 ### Triggering Token
 
@@ -40,7 +40,9 @@ Use this to change the elevation of the current tokens collection.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+Use this to change the elevation of entities of a valid type with a Tag matching your Use Tagger settings.
+
+* [[Tokens]] <sup>Tagger</sup>
 
 ## Value
 
