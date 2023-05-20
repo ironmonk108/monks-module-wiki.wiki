@@ -26,8 +26,6 @@ See [[https://foundryvtt.com/article/tiles/]].
 
 ## Setup Tab
 
-## Actions Tab
-
 ### Tile Active
 
 Tiles are active by default; uncheck this to turn this off.
@@ -46,7 +44,7 @@ The history log window. It will track who, when, and how the tile was triggered.
 
 ### View Variables
 
-See [[Variables|MATT-Variable]]
+See [[Variables|MATT-Variable]].
 
 ### Restricted Tokens
 
@@ -145,5 +143,5 @@ Clicking this will bring up the file browser; you can select any image found wit
 
 All the images added to the tile will be shown here.
 
-## Page Last Updated
+# Page Last Updated
 MATT 10.12
