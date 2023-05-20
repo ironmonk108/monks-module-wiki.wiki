@@ -40,7 +40,7 @@ Use this to hurt or heal the current token collection.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to hurt or heal all tokens with a Tag matching your Use Tagger setting.
+Use this to hurt or heal all tokens with a Tag matching your Use Tagger settings.
 
 * [[Tokens]] <sup>Tagger</sup>
 
