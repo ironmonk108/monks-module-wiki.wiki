@@ -8,15 +8,15 @@ Deletes entities.
 
 Use this to directly delete an entity; the following entity types are able to be targeted.
 
-* [[Drawings|Core-Drawings]] <sup>Tagger</sup>
-* [[Lights|Core-Lights]] <sup>Tagger</sup>
-* [[Notes|Core-Notes]] <sup>Tagger</sup>
-* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
-* [[Templates|Core-Templates]] <sup>Tagger</sup>
+* [[Drawings|Core-Drawings]]
+* [[Lights|Core-Lights]]
+* [[Notes|Core-Notes]]
+* [[Sounds|Core-Sounds]]
+* [[Templates|Core-Templates]]
 * [[Terrain|Enhanced Terrain Layer]]
-* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
-* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
-* [[Walls|Core-Walls]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]]
+* [[Tokens|Core-Tokens]]
+* [[Walls|Core-Walls]]
 
 ### This Tile
 
@@ -53,6 +53,15 @@ Use this to delete the current action collection.
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
 Use this to delete all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+
+* [[Drawings|Core-Drawings]] <sup>Tagger</sup>
+* [[Lights|Core-Lights]] <sup>Tagger</sup>
+* [[Notes|Core-Notes]] <sup>Tagger</sup>
+* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
+* [[Templates|Core-Templates]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Walls|Core-Walls]] <sup>Tagger</sup>
 
 ## Notes
 
