@@ -209,7 +209,9 @@ If submitting a ticket, please do so on this module's GitHub [[here|https://gith
 
 ## Contact
 
-* This wiki is being maintained by Crowguard#7458. If you have questions, find a broken link or out-dated information, just message me and I'll fix it. 
+This wiki is being maintained by Crowguard#7458. If you have questions, find a broken link or out-dated information, just message me and I'll fix it. 
+
+Or come over to Ironmonk's Discord channel. https://discord.gg/6rgV5HNs4v
 
 ## Monk's Modules
 
