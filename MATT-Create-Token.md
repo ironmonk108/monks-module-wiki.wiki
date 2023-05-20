@@ -68,7 +68,7 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Creates the token at an entity with a Tag matching your Use Tagger settings.. If there are multiple entities with identical Tags present, one is randomly selected.
+Creates the token at an entity with a Tag matching your Use Tagger settings. If there are multiple entities with identical Tags present, one is randomly selected.
 
 * [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
