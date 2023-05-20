@@ -22,7 +22,7 @@
 | [[Alternating Triggers\|ST-Alternating Triggers]] | | | | | ✔️ | 
 | [[Boss Music\|ST-Boss Music]] | | | | | ✔️ | 
 | [[Chess Piece Capture\|ST-Chess Piece Capture]] | | | | | ✔️ | 
-| [[Clock\|ST-Clock]] | | | | | ✔️ | 
+| [[Clock\|ST-Clock]] | | | <a href="https://foundryvtt.com/packages/token-attacher">Token Attacher</a> | | ✔️ | 
 | [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]] | | | | | ✔️ | 
 | [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]] | | | | | ✔️ | 
 | [[Countdown\|ST-Countdown]] | | | | | ✔️ | 
