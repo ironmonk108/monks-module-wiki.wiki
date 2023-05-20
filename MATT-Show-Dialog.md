@@ -2,6 +2,8 @@
 
 # Show Dialog
 
+> I'll get this fully updated with the 10.16+ changes once I decide how I want to handle the layout for them. -Crow
+
 When triggered, prompts the selected user with a dialog box; following their input, the tile will jump to the appropriate [[landing|MATT-Landing]]
 Hitting the X to close the window is the same as hitting "No".
 
