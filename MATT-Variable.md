@@ -1,6 +1,6 @@
 # Variables
 
-The [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]] action allows you to store information in the tile, such as attribute values from the triggering token, and then reference them later in the action list, or even apply them to other entities.
+The [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]] action allows you to store information in the tile, such as attribute values from the triggering token, and then reference them later in the action list, or even apply them to other entities. You can also just use them to count various things, such as the number of successes or failures.
 
 ## Usage Examples
 
