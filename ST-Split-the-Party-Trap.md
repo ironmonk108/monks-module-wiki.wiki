@@ -67,49 +67,14 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
       "fileindex": 0,
       "actions": [
         {
-          "action": "anchor",
-          "data": {
-            "tag": "Start",
-            "stop": false
-          },
-          "id": "qlKdZK4FG5L4x7Vp"
-        },
-        {
-          "action": "setcurrent",
+          "action": "monks-tokenbar.requestroll",
           "data": {
             "entity": {
               "id": "within",
               "name": "Tokens within Tile"
-            }
-          },
-          "id": "WB8iDnFcUmQLirH8"
-        },
-        {
-          "action": "loop",
-          "data": {
-            "tag": "Perception",
-            "collection": "tokens",
-            "resume": ""
-          },
-          "id": "9TEQzgspMsLk89uT"
-        },
-        {
-          "action": "anchor",
-          "data": {
-            "tag": "Perception",
-            "stop": true
-          },
-          "id": "fEN9l5IUlh9LzVmP"
-        },
-        {
-          "action": "monks-tokenbar.requestroll",
-          "data": {
-            "entity": {
-              "id": "previous",
-              "name": "Current tokens"
             },
             "request": "attribute:perception",
-            "dc": 100,
+            "dc": 15,
             "flavor": "",
             "rollmode": "roll",
             "silent": true,
@@ -135,6 +100,23 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
             "stop": true
           },
           "id": "8VyeM1t1t721wAD5"
+        },
+        {
+          "action": "loop",
+          "data": {
+            "tag": "Teleport",
+            "collection": "tokens",
+            "resume": ""
+          },
+          "id": "9TEQzgspMsLk89uT"
+        },
+        {
+          "action": "anchor",
+          "data": {
+            "tag": "Teleport",
+            "stop": true
+          },
+          "id": "sC8PFJQGGY6KYVxP"
         },
         {
           "action": "chatmessage",
@@ -227,7 +209,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   },
   "hidden": false,
   "locked": false,
-  "id": "apEcPljafH0zGm6S",
+  "id": "Ajwtv3sBQ5rXAOyU",
   "name": "Split_the_Party_Trap",
   "visible": true,
   "img": null,
