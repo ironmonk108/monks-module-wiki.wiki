@@ -89,6 +89,12 @@ Only including commonly asked for filters here.
 | [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]] | PF2E | | | | ✔️ |
 | [[Request Roll, Critical Success & Failures\|ST-Request Roll Critical Success and Failures]] | PF2E | | | | ✔️ |
 
+## Traps
+
+| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[Split the Party Trap|ST-Split the Party Trap]] | PF2E | | ✔️ |
+
 ## Deprecated Tiles
 
 Any sample tile pages that no longer work, are no longer needed, or have been replaced with a drastically simpler setup will be moved here. Deprecated tiles will also be removed from the ``Sample Tiles That Use This Action`` section of the various actions.
