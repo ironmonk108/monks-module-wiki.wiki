@@ -21,8 +21,9 @@ The name of the [[Landing|MATT-Landing]]; this thread will run after the pass or
 
 # Sample Tiles That Use This Action
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
+* [[Split the Party Trap\|ST-Split the Party Trap]]
 
 # Page Last Updated
 
-* MATT 10.15
+* MATT 10.20
 * Tokenbar 10.10
