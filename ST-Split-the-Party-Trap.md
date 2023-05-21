@@ -6,7 +6,7 @@ Requests a roll from each token within the tile, one at a time, and teleports an
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/0f635bbb6e47b0bfe0caa21102325b2997e9c037/MATT/Sample_Tiles/Split_the_Party_Trap/Split_the_Party_Trap.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/1a3d1f479e8593acf610676319ac66da2f99d8ec/MATT/Sample_Tiles/Split_the_Party_Trap/Split_the_Party_Trap.png]]
 
 ### Actions
 
@@ -15,7 +15,6 @@ Requests a roll from each token within the tile, one at a time, and teleports an
 * [[Redirect Request Results|MATT-Redirect Request Results]]
 * [[Request Roll|MATT-Request Roll]]
 * [[Roll Table|MATT-Roll Table]]
-* [[Set Active Tiles Current Collection|MATT-Set Active Tiles Current Collection]]
 * [[Teleport|MATT-Teleport]]
 
 The [[Chat Message|MATT-Chat Message]] are for informative purposes only.
