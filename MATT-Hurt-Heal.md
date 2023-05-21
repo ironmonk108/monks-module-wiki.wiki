@@ -51,7 +51,7 @@ Use this to hurt or heal all tokens with a Tag matching your Use Tagger settings
 ## Value
 
 * Use a positive number to heal, and a negative number to hurt (add ``-`` in front of the number).
-* Do not use a space between the operator & the value.
+* Do **not** use a space between the operator & the value.
 * Accepts Foundry's advanced dice modifiers.
   * https://foundryvtt.com/article/dice-modifiers/
   * https://foundryvtt.com/article/dice-advanced/
