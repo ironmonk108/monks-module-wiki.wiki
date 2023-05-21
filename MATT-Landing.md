@@ -10,6 +10,7 @@ This is used in conjunction with other actions for various results, or on its ow
 The following actions require landings to be set up.
 
 * [[Jump to Landing|MATT-Jump to Landing]]
+* [[Loop Through Entities|MATT-Loop-Through-Entities]]
 * [[Redirect Based on Player Type|MATT-Redirect Based on Player Type]]
 * [[Redirect Request Results|MATT-Redirect Request Results]]
 * [[Show Dialog|MATT-Show Dialog]]
