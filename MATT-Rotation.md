@@ -4,15 +4,15 @@
 
 This action is used rotate entities on the canvas.
 
-## [[Select Entity|MATT-Select Entity]]
+## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-The following entity types are able to be targeted.
+Use this to directly rotate an entity; the following entity types are able to be targeted.
 
-* [[Lights]] <sup>Tagger</sup>
-* [[Tokens]] <sup>Tagger</sup>
-* [[Tiles]] <sup>Tagger</sup>
+* [[Lights|Core-Lights]]
+* [[Tokens|Core-Tokens]]
+* [[Tiles|Core-Tiles]]
 
 ### This Tile
 
@@ -48,7 +48,11 @@ Use this to target the current tokens as the action's target.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+Use this to target all entities of a valid type with a Tag matching your Use Tagger settings.
+
+* [[Lights|Core-Lights]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 
 ## Rotation
 
