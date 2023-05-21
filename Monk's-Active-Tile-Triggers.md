@@ -6,6 +6,10 @@ Also known MATT; a module for doing things as simple as setting up simple trigge
 
 Install the module via Foundry's Add-on Modules screen.
 
+# [[https://github.com/ironmonk88/monks-module-wiki/blob/a396e92614b2b89f9652c4be58e04f9a370063b8/Misc/Upcoming_Breaking_Changes.png]]
+
+* [[Hurt/Heal|MATT-Hurt/Heal]] will be updated at some point and no longer work if there is a space between the operator and the value. Please delete the space in any actions you may have with it.
+
 # For Former Users of Crow's Guide
 
 * Well, this has gone from a Google document titled "How to Abuse MATT" to the unofficial wiki, and now to the official wiki for MATT. Its been quite a journey.
