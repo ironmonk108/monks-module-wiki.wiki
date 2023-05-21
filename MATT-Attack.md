@@ -59,6 +59,19 @@ The dropdown list will be populated with a list of all valid items on the actor 
 
 * D&D 5th Edition: The action must be one of the following types: ``Weapon``, ``Spell``, or ``Consumable``.
 
+## Type of Action
+
+* Chat Card
+  * Just displays the chat card for the attack.
+* Attack
+  * Runs the attack using the attack settings of this action.
+* Use
+  * > No idea; I assume its here for some system or setting I don't know about. -Crow
+
+## Show Chat Card
+
+Shows the chat card for the item in addition to the attack roll.
+
 ## [[Roll Modes|https://foundryvtt.com/article/dice/]]
 
 Who can see the roll.
@@ -84,4 +97,4 @@ Attempts to roll if the attack roll exceeds the target's armor class.
 
 # Page Last Updated
 
-MATT 10.19
+MATT 10.20
