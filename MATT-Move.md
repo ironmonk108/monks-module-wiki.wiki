@@ -64,8 +64,8 @@ Use this to move all entities that have a Tag matching your Use Tagger settings.
 
 You can select a specific location on the game canvas, or select the following entity types on the canvas to use them as the location.
 
-* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
-* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]]
+* [[Tokens|Core-Tokens]]
 
 #### Please Select Location
 
@@ -99,11 +99,10 @@ This location can be used in conjunction with [[Stop Token Movement|MATT-Stop To
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Moves the target entity to another entity with the designated Tag. If there are multiple entities with identical Tags present, one is randomly selected. See Select Coordinates for valid entity types; attempting to use a type without Tagger as the destination will result in failure and errors.
-
+Moves the target entity to another entity with the designated Tag. If there are multiple entities with identical Tags present, one is randomly selected. 
 This option only works with ``Active Scene``; attempting to move to an off-scene tag will result in failure and errors.
 
-The following entity types may be used as a destination:
+The following Taggable entity types may be used as a destination, attempting to use a different type as the destination will result in failure and errors.
 
 * [[Tiles]] <sup>Tagger</sup>
 * [[Tokens]] <sup>Tagger</sup>
