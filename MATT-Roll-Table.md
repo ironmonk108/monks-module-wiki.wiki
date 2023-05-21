@@ -40,7 +40,8 @@ Example of an [[Add Item|MATT-Add Item]] that adds the rolled currency.
 
 * [[Random NPC Dialog\|ST-Random NPC Dialog]]
 * [[Randomized Actions\|ST-Randomized Actions]]
+* [[Split the Party Trap\|ST-Split the Party Trap]]
 
 # Page Last Updated
 
-MATT 10.11
+MATT 10.20
