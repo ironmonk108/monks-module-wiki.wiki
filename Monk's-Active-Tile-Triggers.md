@@ -134,6 +134,7 @@ The action list is extremely long and can be scrolled through.
 
 * [[Jump to Landing|MATT-Jump to Landing]]
 * [[Landing|MATT-Landing]]
+* [[Loop Through Entities|MATT Loop Through Entities]]
 * [[Redirect Based on Player Type|MATT-Redirect Based on Player Type]]
 * [[Run All Batch Actions|MATT-Run All Batch Actions]]
 * [[Stop Remaining Actions|MATT-Stop Remaining Actions]]
