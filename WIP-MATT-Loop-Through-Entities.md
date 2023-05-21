@@ -1,5 +1,6 @@
 # Loop Through Entities
 
+Loops the `current action collection` through a set of actions one at a time; this is useful if you need to have a different random outcome for each one.
 
 ## Name
 
@@ -14,14 +15,11 @@ The landing of the [[Landing|MATT-Landing]] to redirect to. Spaces, symbols, and
 
 ## Resume After Limit
 
-Limits the jump to the landing to ``X`` loops, then continues down the action list after that amount is reached.
+An optional [[Landing|MATT-Landing]]; this thread will run after the loop threads are completed, Spaces, symbols, and capitalization must match.
 
 ## Notes
 
-
 # Sample Tiles That Use This Action
-
-
 
 # Page Last Updated
 MATT 10.20
