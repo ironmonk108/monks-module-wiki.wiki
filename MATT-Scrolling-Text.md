@@ -24,7 +24,7 @@ This field accepts handlebar expressions, which can be used to customize the mes
 
 Use this to directly target an entity; the following entity types are able to be targeted.
 
-* [[Tokens]]
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
@@ -56,7 +56,7 @@ Use this to target the current tokens as the action's target.
 
 Use this to target all entities of a valid type with a Tag matching your Use Tagger settings.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ## For
 
