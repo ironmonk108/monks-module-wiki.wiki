@@ -21,5 +21,7 @@ An optional [[Landing|MATT-Landing]]; this thread will run after the loop thread
 
 # Sample Tiles That Use This Action
 
+* [[Split the Party Trap\|ST-Split the Party Trap]]
+
 # Page Last Updated
 MATT 10.20
