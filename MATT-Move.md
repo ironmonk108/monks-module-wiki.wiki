@@ -8,12 +8,12 @@ Moves the selected entities.
 
 Use this to directly move an entity; the following entity types are able to be targeted.
 
-* [[Drawings|Core-Drawings]] <sup>Tagger</sup>
-* [[Lights|Core-Lights]] <sup>Tagger</sup>
-* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
-* [[Templates|Core-Templates]] <sup>Tagger</sup>
-* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
-* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Drawings|Core-Drawings]]
+* [[Lights|Core-Lights]]
+* [[Sounds|Core-Sounds]]
+* [[Templates|Core-Templates]]
+* [[Tiles|Core-Tiles]]
+* [[Tokens|Core-Tokens]]
 
 ### This Tile
 
@@ -44,6 +44,19 @@ Use this to move all player tokens on the scene.
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to move the current action collection.
+
+### [[Use Tagger|MATT-Use Tagger]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+Use this to move all entities that have a Tag matching your Use Tagger settings.
+
+* [[Drawings|Core-Drawings]] <sup>Tagger</sup>
+* [[Lights|Core-Lights]] <sup>Tagger</sup>
+* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
+* [[Templates|Core-Templates]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ## Select Coordinates
 
@@ -89,6 +102,11 @@ This location can be used in conjunction with [[Stop Token Movement|MATT-Stop To
 Moves the target entity to another entity with the designated Tag. If there are multiple entities with identical Tags present, one is randomly selected. See Select Coordinates for valid entity types; attempting to use a type without Tagger as the destination will result in failure and errors.
 
 This option only works with ``Active Scene``; attempting to move to an off-scene tag will result in failure and errors.
+
+The following entity types may be used as a destination:
+
+* [[Tiles]] <sup>Tagger</sup>
+* [[Tokens]] <sup>Tagger</sup>
 
 ## Positioning
 
