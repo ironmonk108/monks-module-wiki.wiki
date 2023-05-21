@@ -4,7 +4,7 @@
 ## Contact
 
 
-If you have module questions or concerns, lease feel free to contact me on Discord. ironmonk88#4075
+If you have module questions or concerns, please feel free to contact me on Discord. ironmonk88#4075
 
 This wiki is being maintained by Crowguard#7458. If you have questions, find a broken link or out-dated information, just message me and I'll fix it. 
 
