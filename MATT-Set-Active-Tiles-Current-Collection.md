@@ -35,6 +35,10 @@ Use this to add all player tokens on the scene to the `Current Action Collection
 
 Use this to add all Tagged entities matching your [[Use Tagger|MATT-Use Tagger]] settings to the `Current Action Collection`.
 
+# Sample Tiles That Use This Action
+
+* [[Split the Party Trap\|ST-Split the Party Trap]]
+
 # Page Last Updated
 
-* MATT 10.16
+* MATT 10.20
