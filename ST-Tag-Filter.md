@@ -34,8 +34,6 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "offsetY": 0,
     "rotation": 0
   },
-  "x": 1700,
-  "y": 2700,
   "z": 100,
   "width": 100,
   "height": 100,
@@ -69,23 +67,10 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
               "name": "Triggering Token"
             },
             "collection": "tokens",
-            "attribute": "elevation",
-            "value": "> 10"
+            "attribute": "flags.tagger.tags",
+            "value": "\"Test Tag\""
           },
-          "id": "SjpijIjVVLIMjrit"
-        },
-        {
-          "action": "attribute",
-          "data": {
-            "entity": {
-              "id": "previous",
-              "name": "Current tokens"
-            },
-            "collection": "tokens",
-            "attribute": "elevation",
-            "value": "< 19"
-          },
-          "id": "akHTbGDRwjoYahUT"
+          "id": "lxYgkOpRAXSLRE0T"
         },
         {
           "action": "exists",
@@ -95,16 +80,16 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
             "count": "> 0",
             "none": ""
           },
-          "id": "RpwCoziTTAo4pF5A"
+          "id": "otYZBPfHrFjamW9j"
         }
       ],
       "files": []
     },
     "exportSource": {
-      "world": "matt-test",
-      "system": "dnd5e",
+      "world": "module-assembly",
+      "system": "pf2e",
       "coreVersion": "10.291",
-      "systemVersion": "2.1.5"
+      "systemVersion": "4.11.2"
     }
   },
   "overhead": false,
@@ -121,8 +106,8 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   },
   "hidden": false,
   "locked": false,
-  "id": "6QpMEnGvptk65dvF",
-  "name": "Elevation_Filter",
+  "id": "cyjyNKRGaETyvPuS",
+  "name": "Tag_Filter",
   "visible": true,
   "img": null,
   "thumbnail": "modules/monks-active-tiles/img/cube.svg"
