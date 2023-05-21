@@ -1,4 +1,4 @@
-# Split the Party Trap
+# Split the Party
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0f635bbb6e47b0bfe0caa21102325b2997e9c037/MATT/Sample_Tiles/Split_the_Party_Trap/Split_the_Party_Trap_Example.gif]]
 
