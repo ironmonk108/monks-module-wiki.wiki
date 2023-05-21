@@ -93,7 +93,7 @@ Only including commonly asked for filters here.
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[Split the Party Trap|ST-Split the Party Trap]] | PF2E | | ✔️ |
+| [[Split the Party Trap\|ST-Split the Party Trap]] | PF2E | | ✔️ |
 
 ## Deprecated Tiles
 
