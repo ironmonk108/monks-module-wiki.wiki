@@ -3,7 +3,13 @@
 
 ## Contact
 
-This wiki is being maintained by Crowguard#7458. If you have questions, find a broken link or out-dated information, just message me and I'll fix it. 
+### Module Questions & Concerns
+
+If you have module questions or concerns, lease feel free to contact me on Discord. `ironmonk88#4075`
+
+### Wiki Questions
+
+This wiki is being maintained by `Crowguard#7458`. If you have questions, find a broken link or out-dated information, just message me and I'll fix it. 
 
 Or come over to Ironmonk's Discord channel. https://discord.gg/6rgV5HNs4v
 
