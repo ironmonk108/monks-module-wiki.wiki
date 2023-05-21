@@ -56,11 +56,13 @@ Use this to target all entities of a valid type with a Tag matching your Use Tag
 
 ## Rotation
 
-Use `+` and `-` to increase or decrease the rotation by that amount (having a space between the operator and the value is not important here, unlike some other actions).
+Use `+` to increase rotation clockwise, and `-` to decrease rotation counterclockwise (having a space between the operator and the value is not important here, unlike some other actions).
 
 Use a value without an operator to set the rotation to that amount.
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/a396e92614b2b89f9652c4be58e04f9a370063b8/Misc/Important.png]]
 
+Foundry handles rotation by normalizes the value that gets set in rotation before it gets sent to the animation. So if your value is `181` or greater, it will instead do the opposite direction that you have set with the operator; a value of `360` will result in no rotation at all.
 
 ## Notes
 
