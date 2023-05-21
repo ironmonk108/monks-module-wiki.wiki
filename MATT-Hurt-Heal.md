@@ -4,6 +4,10 @@
 
 This action is used to hurt or heal tokens.
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/4bc6858007fa83904f52df94faa2159e7dcd43d9/Misc/Important.png]]
+
+While you can still use a space between the operator & the value in this action, it is going to be removed at some point in the future. Please make sure to update your tiles to remove the space.
+
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
@@ -62,4 +66,4 @@ Use this to hurt or heal all tokens with a Tag matching your Use Tagger settings
 * There is currently no way to use damage types. I recommend following [[Tyreal74's guide|https://github.com/Tyreal74/FoundryStuff/wiki/Creating-Traps-with-Monks-Active-Tile-Triggers]] on setting up a Trap NPC Actor with a properly set up [[Attack action|MATT-Attack]].
 
 # Page Last Updated
-MATT 10.19
+MATT 10.20
