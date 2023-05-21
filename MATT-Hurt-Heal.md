@@ -4,7 +4,7 @@
 
 This action is used to hurt or heal tokens.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/4bc6858007fa83904f52df94faa2159e7dcd43d9/Misc/Important.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/a396e92614b2b89f9652c4be58e04f9a370063b8/Misc/Upcoming_Breaking_Changes.png]]
 
 While you can still use a space between the operator & the value in this action, it is going to be removed at some point in the future. Please make sure to update your tiles to remove the space.
 
