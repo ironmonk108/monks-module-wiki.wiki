@@ -26,8 +26,8 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 You can select a specific location on the game canvas, or select the following entity types on the canvas to use them as the location.
 
-* [[Tiles]] <sup>Tagger</sup>
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]]
+* [[Tokens|Core-Tokens]]
 
 #### Please Select Location
 
@@ -47,7 +47,11 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to create the tokens at a Tagged entity of a valid type, see ``Select Coordinates`` above. If multiple entities with the same Tag exist, the created tokens will be randomly divided up between them.
+Use this to create the tokens at a Tagged entity of a valid type with a Tag matching your Use Tagger settings. If multiple entities with the same Tag exist, the created tokens will be randomly divided up between them.
+
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+
 
 ## Start Combat
 
