@@ -8,7 +8,7 @@ Controls the animation on the targeted tiles.
 
 Use this to directly control the animation on a tile.
 
-* [[Tiles]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]]
 
 ### This Tile
 
@@ -21,6 +21,8 @@ Use this to control the animation on the tile itself.
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
 Use this to control the animation on all tiles with a Tag matching your Use Tagger settings.
+
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 
 ## Animation
 
