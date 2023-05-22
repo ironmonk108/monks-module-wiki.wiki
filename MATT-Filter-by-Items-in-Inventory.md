@@ -75,6 +75,10 @@ Required quantity of that item in the quantity field.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/952f3b1b501f77318339a8ac21589a26a44e6f63/MATT/Filters/Filter_by_Items_in_Inventory/Filter_by_Items_Example.png]]
 
+# Sample Tiles That Use This Action
+
+* [[Chess Piece Capture\|ST-Chess Piece Capture]]
+
 # Page Last Updated
 
 MATT 10.12
