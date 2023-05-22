@@ -2,7 +2,7 @@
 
 # Activate/Deactivate
 
-This action is used to turn on/turn off [[lights|Lights]], [[sounds|Sounds]], and [[tiles|Tiles]].
+This action is used to turn on/turn off [[lights|Core-Lights]], [[sounds|Core-Sounds]], and [[tiles|Core-Tiles]].
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
@@ -68,7 +68,7 @@ Use this to activate or deactivate all entities of a valid type with a Tag match
 
 * [[Boss Music\|ST-Boss Music]]
 * [[Encounter Logger\|ST-Encounter Logger]]
-* [[Footrints\|ST-Footprints]]
+* [[Footprints\|ST-Footprints]]
 * [[Light Switch\|ST-Light Switch]]
 * [[Reset Scene\|ST-Reset Scene]]
 
