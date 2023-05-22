@@ -1,30 +1,23 @@
 # Stop Sounds
 
-Stops the selected sound type.
+Stops sounds being played by tiles.
 
-## Audio Type
+Use [[Activate/Deactivate|MATT-Activate Deactivate]] to stop ambient sounds.
+Use [[Playlist|MATT-Playlist]] to stop sounds from playlists.
 
-### Ambient Sounds
-
-Ambient sounds are placed on the canvas on the sounds layer.
-
-### Tile Sounds
-
-Sounds being played via a tile's [[Play Sound File|MATT-Play Sound File]] action.
-
-#### Select Entity
+## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-The following entity types are able to be targeted.
+Use this to directly stop a sound from a tile.
 
-* [[Tiles]]
+* [[Tiles|Core-Tiles]]
 
-#### This Tile
+### This Tile
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/This_Tile.png]]
 
-Use this to target the tile itself.
+Use this to stop a sound from the tile itself.
 
 ## For
 
@@ -35,5 +28,5 @@ Use this to target the tile itself.
 
 ## Notes
 
-## Page Last Updated
-MATT 10.10
+# Page Last Updated
+MATT 10.20
