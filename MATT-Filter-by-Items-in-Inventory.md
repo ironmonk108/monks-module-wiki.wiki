@@ -8,7 +8,7 @@ Filters tokens by items in their inventory
 
 The following entity types are able to be targeted.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
@@ -37,6 +37,10 @@ Use this to target the current tokens as the action's target.
 ### Use Tagger
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+
+
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ## Item
 
@@ -71,6 +75,6 @@ Required quantity of that item in the quantity field.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/952f3b1b501f77318339a8ac21589a26a44e6f63/MATT/Filters/Filter_by_Items_in_Inventory/Filter_by_Items_Example.png]]
 
-## Page Last Updated
+# Page Last Updated
 
 MATT 10.12
