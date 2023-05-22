@@ -100,7 +100,7 @@ Check this to have a tile only trigger once per token. Requires Tile History to 
 
 ### Min. Required to Trigger
 
-How many times the tile has to be triggered before it runs through its actions. Requires Tile History to be turned on. For more advanced functions, use [[Check Tile Trigger Count|MATT-Check Tile Trigger Count]]
+How many times the tile has to be triggered before it runs through its actions. Requires Tile History to be turned on. For more advanced functions, use [[Check Tile Trigger Count|MATT-Check Tile Trigger Count]].
 
 ### % Chance to Trigger
 
