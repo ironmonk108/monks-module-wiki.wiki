@@ -16,7 +16,7 @@ The following entity types are able to be targeted.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
 
-* This will open the oldest (no way to check this, sorry) journal that the selected player has ownership of.
+* This will open the oldest (no way to check this, sorry) journal that each player has ownership of.
 * It does nothing for the GM (they own everything).
 
 
