@@ -81,6 +81,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 
 # Sample Tiles That Use This Action
 
+* [[Boss Music\|ST-Boss Music]]
 * [[Death Save Script\|ST-Death Save Script]]
 * [[Door w/ Open, Closed, and Secret Images\|ST-Door with Open, Closed, and Secret Images]]
 * [[Elevation Filter\|ST-Elevation Filter]] 
