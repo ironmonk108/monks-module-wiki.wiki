@@ -2,7 +2,7 @@
 
 Requests a contested roll between two tokens.
 
-## Select Entity #1
+## [[Select Entity #1|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
@@ -40,7 +40,7 @@ The drop-down will be populated with a list of rolls available in your system, a
 
 ***
 
-## Select Entity #2
+## [[Select Entity #2|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
