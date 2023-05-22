@@ -33,9 +33,13 @@ Use this to switch the image on all tiles with a Tag matching your Use Tagger se
 * random
 
 ## Transition
+
 An effect to be applied during the image swap. 
 
-**Warning**: Due to V10's canvas changes, these currently still have a number of bugs that cannot be resolved until Foundry fixes a few bugs of their own.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/1a3d1f479e8593acf610676319ac66da2f99d8ec/Misc/Important.png]] 
+
+See `Known Issues` below.
 
 * None
 * Blur (Blur's effect extends beyond its tile border)
