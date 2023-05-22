@@ -24,7 +24,7 @@ The following entity types are able to be targeted.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-By adding this action following a [[Roll Table|MATT-Roll Table]] action, if the table's results are journals, they will opened.
+By adding this action following a [[Roll Table|MATT-Roll Table]] action, if the table's results are journals, they will be opened.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/2770fb1e42122134ef3be7eaa1aff2b360d563ce/MATT/Actions/Open_a_Journal/Open_Current_Journal_from_Rolltable.png]]
 
