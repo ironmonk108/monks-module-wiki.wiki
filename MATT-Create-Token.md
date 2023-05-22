@@ -70,6 +70,8 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 Creates the token at an entity with a Tag matching your Use Tagger settings. If there are multiple entities with identical Tags present, one is randomly selected.
 
+The following Taggable entity types may be used as a destination, attempting to use a different type as the destination will result in failure and errors.
+
 * [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
