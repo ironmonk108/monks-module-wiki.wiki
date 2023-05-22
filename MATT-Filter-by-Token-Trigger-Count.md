@@ -8,7 +8,7 @@ Filters tokens by how many times they've triggered the tile; this is a more adva
 
 The following entity types are able to be targeted.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
@@ -38,6 +38,8 @@ Use this to target the current tokens as the action's target.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+
 ## Token Trigger Count
 
 The number of times the token triggers the tile.
@@ -50,6 +52,6 @@ The number of times the token triggers the tile.
 * This action requires the `Tile History` setting to be active.
 * A section of filters must be following in the action list by a [[Check Entity Count|MATT-Check Entity Count]].
 
-## Page Last Updated
+# Page Last Updated
 
 MATT 10.11
