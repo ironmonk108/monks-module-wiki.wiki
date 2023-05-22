@@ -12,7 +12,7 @@ The example shown [[uses Tagger|MATT-Use Tagger]] to target the light & sound us
 
 ### Setup Tab
 
-* When `Double-click`
+* When `Double click`
 
 ### Actions
 
