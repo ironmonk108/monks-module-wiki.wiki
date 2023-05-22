@@ -16,7 +16,7 @@ The following entity types are able to be targeted.
 * [[Drawings|Core-Drawings]]
 * [[Lights|Core-Lights]]
 * [[Sounds|Core-Sounds]] 
-* [[Tiles||Core-Tiles]]
+* [[Tiles|Core-Tiles]]
 * [[Tokens|Core-Tokens]]
 * [[Walls|Core-Walls]]
 
