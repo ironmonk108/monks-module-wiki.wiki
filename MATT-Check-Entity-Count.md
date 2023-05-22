@@ -13,12 +13,12 @@ Depending on how you use this, it can be used to do slightly different things.
 
 The following entity types are able to be targeted.
 
-* [[Drawings]] <sup>Tagger</sup>
-* [[Lights]] <sup>Tagger</sup>
-* [[Sounds]] <sup>Tagger</sup>
-* [[Tiles]] <sup>Tagger</sup>
-* [[Tokens]] <sup>Tagger</sup>
-* [[Walls]] <sup>Tagger</sup>
+* [[Drawings|Core-Drawings]]
+* [[Lights|Core-Lights]]
+* [[Sounds|Core-Sounds]] 
+* [[Tiles||Core-Tiles]]
+* [[Tokens|Core-Tokens]]
+* [[Walls|Core-Walls]]
 
 > There's no reason to ever use Select Entity on this action that I can think of. If you can target the entity with this action, it exists, there isn't much need to check. -Crow
 
@@ -66,6 +66,14 @@ By default this starts on `Current Tokens`. Click the button again to have the d
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
 Use this to count the number of entities that exist with this Tag according to your [[Use Tagger|MATT-Use Tagger]] settings.
+
+* [[Drawings|Core-Drawings]] <sup>Tagger</sup>
+* [[Lights|Core-Lights]] <sup>Tagger</sup>
+* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
+* [[Tiles||Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Walls|Core-Walls]] <sup>Tagger</sup>
+
 
 ## Count
 
