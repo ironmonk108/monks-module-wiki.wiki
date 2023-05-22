@@ -42,10 +42,12 @@ Use this to play the sound of the `current action collection`.
 
 Use this to play the sound of all tokens with a Tag matching your Use Tagger settings.
 
+Targeting a Tag that results in multiple instances of the same sound will result in the sound volume increasing. 
+
+Targeting a Tag that results in multiple different sounds will queue the sounds in timestamp order of token creation.
+
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
-* Targeting a Tag that results in multiple instances of the same sound will result in the sound volume increasing. 
-* Targeting a Tag that results in multiple different sounds will queue the sounds in timestamp order of token creation.
 
 ## Notes
 
