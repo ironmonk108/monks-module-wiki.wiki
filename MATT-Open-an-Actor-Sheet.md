@@ -25,11 +25,11 @@ Opens the sheets of all tokens within the triggering tile.
 
 Open's each player's assigned character sheet for that player. Does nothing for the Gamemaster.
 
-### Current Actors
+### Current Actor Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to target the current actors as the action's target.
+By adding this action following a [[Roll Table|MATT-Roll Table]] action, if the table's results are actors, they will be opened.
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
