@@ -19,8 +19,7 @@ Displays a message box with a check-mark that needs to be pressed before the til
 
 ### Custom
 
-Allows custom button layouts to be made without custom HTML.
-
+Allows custom button layouts to be made without using custom HTML.
 
 ## Title
 
@@ -123,7 +122,15 @@ Imports an HTML file.
 
 ## Options (Custom Dialog Type Only)
 
-Options for the dialog window; you can change things such as height & width here. `{width:500,height:'auto'}`
+Options for the dialog window.
+
+## Width (Custom Dialog Type Only)
+
+Use this to set the width of the dialog window in pixels.
+
+## Height (Custom Dialog Type Only)
+
+Use this to set the height of the dialog window in pixels.
 
 ## Buttons (Custom Dialog Type Only)
 
@@ -153,7 +160,8 @@ Put the name of a [[landing|MATT-Landing]] within the same tile here.
 # Sample Tiles That Use This Action
 
 * [[Password Input (Basic)|ST-Password-Input-(Basic)]]
+* [[Phase Selector\|ST-Phase Selector]]
 
 # Page Last Updated
 
-MATT 10.19
+MATT 10.20
