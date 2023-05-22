@@ -70,7 +70,7 @@ Use this to count the number of entities that exist with this Tag according to y
 * [[Drawings|Core-Drawings]] <sup>Tagger</sup>
 * [[Lights|Core-Lights]] <sup>Tagger</sup>
 * [[Sounds|Core-Sounds]] <sup>Tagger</sup>
-* [[Tiles||Core-Tiles]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 * [[Walls|Core-Walls]] <sup>Tagger</sup>
 
