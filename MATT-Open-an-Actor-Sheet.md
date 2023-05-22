@@ -8,10 +8,10 @@ Opens the actor sheet of the targeted tokens or actors.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-Use this to directly target an actor or token.
+Use this to directly open the actor sheet of an actor or token.
 
-* [[Actors]] in the directory or within a compendium.
-* [[Tokens]] <sup>Tagger</sup>
+* [[Actors|Core-Actors]] in the directory or within a compendium.
+* [[Tokens|Core-Tokens]]
 
 ### Tokens Within Triggering Tile
 
@@ -37,6 +37,8 @@ Use this to target the current actors as the action's target.
 
 Opens the actor sheets of all tokens with a Tag matching your Use Tagger settings.
 
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+
 ## Show To
 
 * Everyone
@@ -51,6 +53,6 @@ Opens the actor sheets of all tokens with a Tag matching your Use Tagger setting
   * ``Observer`` Opens the full sheet. Unable to edit.
   * ``Owner`` Full permissions for the sheet.
 
-## Page Last Updated
+# Page Last Updated
 
 MATT 10.11
