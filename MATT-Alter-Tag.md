@@ -2,31 +2,32 @@
 
 This actions adds, removes, or toggles a [[Tagger|https://foundryvtt.com/packages/tagger]] Tag on the selected entities.
 
-## [[Select Entity|MATT-Select Entity]]
+## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-The following entity types are able to be targeted.
+Use this to directly alter a Tag on an entity; the following entity types are able to be targeted.
 
-* [[Drawings]] <sup>Tagger</sup>
-* [[Lights]] <sup>Tagger</sup>
-* [[Notes]] <sup>Tagger</sup>
-* [[Sounds]] <sup>Tagger</sup>
-* [[Tiles]] <sup>Tagger</sup>
-* [[Tokens]] <sup>Tagger</sup>
-* [[Walls]] <sup>Tagger</sup>
+* [[Drawings|Core-Drawings]]
+* [[Lights|Core-Lights]]
+* [[Notes|Core-Notes]]
+* [[Sounds|Core-Sounds]] 
+* [[Templates|Core-Templates]]
+* [[Tiles|Core-Tiles]]
+* [[Tokens|Core-Tokens]]
+* [[Walls|Core-Walls]]
 
 ### This Tile
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/This_Tile.png]]
 
-Use this to Tag the tile itself.
+Use this to alter a Tag on the tile itself.
 
 ### Triggering Token
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
 
-Use this to Tag the triggering token.
+Use this to alter a Tag on the triggering token.
 
 ### Tokens Within Triggering Tile
 
@@ -38,19 +39,28 @@ Use this to Tag all tokens within the triggering tile.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
 
-Use this to Tag all player tokens on the scene.
+Use this to alter a Tag on all player tokens on the scene.
 
-### Current Tokens
+### Current Action Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to Tag the current tokens.
+Use this to alter a Tag on the the `current action collection`.
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to Tag all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+Use this to alter a Tag on all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+
+* [[Drawings|Core-Drawings]] <sup>Tagger</sup>
+* [[Lights|Core-Lights]] <sup>Tagger</sup>
+* [[Notes|Core-Notes]] <sup>Tagger</sup>
+* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
+* [[Templates|Core-Templates]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Walls|Core-Walls]] <sup>Tagger</sup>
 
 ## Tag Name
 
@@ -73,5 +83,5 @@ This action accepts handlebar expressions, which can be used as is or to modify 
 * Requires [[Tagger|https://foundryvtt.com/packages/tagger]] to be installed and active.
 * This action was ``Add Tag`` prior to MATT 10.11.
 
-## Page Last Updated
-MATT 10.11
+# Page Last Updated
+MATT 10.20
