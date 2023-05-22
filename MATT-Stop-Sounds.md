@@ -3,6 +3,7 @@
 Stops sounds being played by tiles.
 
 Use [[Activate/Deactivate|MATT-Activate Deactivate]] to stop ambient sounds.
+
 Use [[Playlist|MATT-Playlist]] to stop sounds from playlists.
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
