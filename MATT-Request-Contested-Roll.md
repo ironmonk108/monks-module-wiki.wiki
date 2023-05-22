@@ -34,14 +34,6 @@ Use this to select all player tokens on the scene as the action's target.
 
 Use this to target the current tokens as the action's target.
 
-### [[Use Tagger|MATT-Use Tagger]]
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
-
-Use this to request a roll from all tokens with a Tag matching your Use Tagger settings.
-
-* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
-
 ## Request #1
 
 The drop-down will be populated with a list of rolls available in your system, along with basic dice rolls.
@@ -54,7 +46,7 @@ The drop-down will be populated with a list of rolls available in your system, a
 
 The following entity types are able to be targeted.
 
-* [[Tokens]]
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
