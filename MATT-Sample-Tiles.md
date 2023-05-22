@@ -101,4 +101,4 @@ Any sample tile pages that no longer work, are no longer needed, or have been re
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[Password Input (Alter Method)\|ST-Password Input (Alter Method)]] | | V10, MATT 10.15 | | | ✔️ | 
+| [[Password Input (Alter Method)\|ST-Password Input (Alter Method)]] | | V10, MATT 10.15 | | Replaced by [[Password Input (Basic)\|ST-Password Input (Basic)]] | ✔️ | 
