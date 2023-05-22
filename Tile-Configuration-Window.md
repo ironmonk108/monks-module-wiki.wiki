@@ -120,6 +120,8 @@ All actions on the tile will be found here; you can right-click on an action to 
 
 Actions can be dragged up or down in the action list to move them.
 
+Actions can be dragged & dropped from one tile to another.
+
 If an action depends on an integrated module that becomes deactivated or uninstalled, the action will display as `Unknown` in the list until that module is active again.
 
 ## Images Tab
@@ -144,4 +146,4 @@ Clicking this will bring up the file browser; you can select any image found wit
 All the images added to the tile will be shown here.
 
 # Page Last Updated
-MATT 10.12
+MATT 10.20
