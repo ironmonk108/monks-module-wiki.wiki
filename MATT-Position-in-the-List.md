@@ -4,11 +4,11 @@ This action is used to limit the current entities in an action thread.
 
 > If you have a bunch of tokens involved and only need something to happen to one of them, add this in. Or if you have a player controlling two tokens at once and they might trigger something with both of them selected like an Add Item that would give both tokens the item. -Crow
 
-## [[Select Entity|MATT-Select Entity]]
+## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-The following entity types are able to be targeted.
+Use this to directly target an entity; the following entity types are able to be targeted.
 
 * [[Tokens]] <sup>Tagger</sup>
 
@@ -58,6 +58,6 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 
 ## Notes
 
-## Page Last Updated
+# Page Last Updated
 
 MATT 10.12
