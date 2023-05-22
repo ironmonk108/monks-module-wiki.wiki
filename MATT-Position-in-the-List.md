@@ -10,7 +10,7 @@ This action is used to limit the current entities in an action thread.
 
 Use this to directly target an entity; the following entity types are able to be targeted.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
@@ -34,21 +34,23 @@ Use this to select all player tokens on the scene as the action's target.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-* [[Actors]] 
-* [[Drawings]]
-* [[Items]]
-* [[Journals]]
-* [[Macros]]
-* [[Scenes]]
-* [[Tiles]]
-* [[Tokens]]
-* [[Walls]]
+* [[Actors|Core-Actors]] 
+* [[Drawings|Core-Drawings]]
+* [[Items|Core-Items]]
+* [[Journals|Core-Journals]]
+* [[Macros|Core-Macros]]
+* [[Scenes|Core-Scenes]]
+* [[Tiles|Core-Tiles]]
+* [[Tokens|Core-Tokens]]
+* [[Walls|Core-Walls]]
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
 Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ## Position
 
