@@ -10,11 +10,10 @@ Changes visibility of the selected entities.
 
 Use this to directly show or hide an entity; the following entity types are able to be targeted.
 
-
-* [[Drawings]] <sup>Tagger</sup>
-* [[Templates|Core-Templates]] <sup>Tagger</sup>
-* [[Tiles]] <sup>Tagger</sup>
-* [[Tokens]] <sup>Tagger</sup>
+* [[Drawings|Core-Drawings]]
+* [[Templates|Core-Templates]]
+* [[Tiles|Core-Tiles]]
+* [[Tokens|Core-Tokens]]
 
 ### This Tile
 
@@ -51,6 +50,11 @@ Use this to show or hide the current action collection.
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
 Use this show or hide all valid entities with a Tag matching your Use Tagger settings.
+
+* [[Drawings|Core-Drawings]] <sup>Tagger</sup>
+* [[Templates|Core-Templates]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ## State
 * Show
