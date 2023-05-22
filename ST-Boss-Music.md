@@ -4,7 +4,7 @@ Place this tile over the entrance to your boss fight; upon being triggered by en
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/8b10875ff877ccc5e97951cb33586f4e48929264/MATT/Sample_Tiles/Boss_Music/Boss_Music.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/cbf95b9d129e0a8eca8aa3d484fd88d14331c278/MATT/Sample_Tiles/Boss_Music/Boss_Music.png]]
 
 ### Setup Tab
 
@@ -13,10 +13,11 @@ Place this tile over the entrance to your boss fight; upon being triggered by en
 ### Actions
 
 * [[Activate/Deactivate|MATT-Activate Deactivate]]
-* [[Alter Tag|MATT-Alter Tag]]
 * [[Check Entity Count|MATT-Check Entity Count]]
+* [[Filter by Attributes|MATT-Filter by Attributes]]
 * [[Landing|MATT-Landing]]
 * [[Playlist|MATT-Playlist]]
+* [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]]
 
 ## [[Tile Template|MATT-Tile Templates]]
 
@@ -88,31 +89,39 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "id": "78yMrdeSesUKGtev"
         },
         {
-          "action": "exists",
-          "data": {
-            "entity": {
-              "id": "tagger:Boss Music",
-              "match": "all",
-              "scene": "_active",
-              "name": "<i class=\"fas fa-tag fa-sm\"></i> Boss Music"
-            },
-            "collection": "tokens",
-            "count": "= 0",
-            "none": ""
-          },
-          "id": "m3JXHq2JDwjXZQCr"
-        },
-        {
-          "action": "tagger.execute",
+          "action": "attribute",
           "data": {
             "entity": {
               "id": "tile",
               "name": "This Tile"
             },
-            "tag": "Boss Music",
-            "state": "add"
+            "collection": "tokens",
+            "attribute": "flags.monks-active-tiles.variables.RipAndTear",
+            "value": "= 0"
           },
-          "id": "p8mTWVRrzqiar12V"
+          "id": "2f5qAe2Zgj1fMMIp"
+        },
+        {
+          "action": "exists",
+          "data": {
+            "entity": {
+              "id": "previous",
+              "name": "Current tokens"
+            },
+            "collection": "tiles",
+            "count": "> 0",
+            "none": ""
+          },
+          "id": "4JesT5SySa7TYhtz"
+        },
+        {
+          "action": "setvalue",
+          "data": {
+            "entity": "",
+            "name": "RipAndTear",
+            "value": "1"
+          },
+          "id": "HXpgjnyzD9MzT2T6"
         },
         {
           "action": "anchor",
@@ -123,19 +132,30 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "id": "Np5fwn0Kqtig1hZq"
         },
         {
+          "action": "attribute",
+          "data": {
+            "entity": {
+              "id": "tile",
+              "name": "This Tile"
+            },
+            "collection": "tokens",
+            "attribute": "flags.monks-active-tiles.variables.RipAndTear",
+            "value": "= 1"
+          },
+          "id": "MTcpP96GMALITJyd"
+        },
+        {
           "action": "exists",
           "data": {
             "entity": {
-              "id": "tagger:Boss Music",
-              "match": "all",
-              "scene": "_active",
-              "name": "<i class=\"fas fa-tag fa-sm\"></i> Boss Music"
+              "id": "previous",
+              "name": "Current tokens"
             },
-            "collection": "tokens",
+            "collection": "tiles",
             "count": "> 0",
             "none": ""
           },
-          "id": "4JesT5SySa7TYhtz"
+          "id": "FQ1r0jVFDUUqQkiv"
         },
         {
           "action": "playlist",
@@ -151,16 +171,13 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "id": "SEvk5zFsn3UlqDLF"
         },
         {
-          "action": "tagger.execute",
+          "action": "setvalue",
           "data": {
-            "entity": {
-              "id": "tile",
-              "name": "This Tile"
-            },
-            "tag": "Boss Music",
-            "state": "remove"
+            "entity": "",
+            "name": "RipAndTear",
+            "value": "0"
           },
-          "id": "tIiXB2WlolSiYBhp"
+          "id": "RhJA3yW8ee2v7wCb"
         },
         {
           "action": "activate",
@@ -172,7 +189,10 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
         }
       ],
       "fileindex": 0,
-      "files": []
+      "files": [],
+      "variables": {
+        "RipAndTear": "1"
+      }
     },
     "tile-scroll": {
       "enableScroll": false,
@@ -186,10 +206,10 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
       "offsety": 0
     },
     "exportSource": {
-      "world": "matt-test",
-      "system": "dnd5e",
+      "world": "module-assembly",
+      "system": "pf2e",
       "coreVersion": "10.291",
-      "systemVersion": "2.1.5"
+      "systemVersion": "4.12.0"
     }
   },
   "texture": {
@@ -202,7 +222,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "rotation": 0
   },
   "roof": false,
-  "id": "frsfQxsymwwdy5SB",
+  "id": "wS0q4XkdddQKvYC6",
   "name": "Boss_Music",
   "visible": true,
   "img": null,
@@ -215,4 +235,4 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 10.12
+MATT 10.20
