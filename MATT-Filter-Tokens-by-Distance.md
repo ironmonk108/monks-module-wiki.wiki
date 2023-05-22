@@ -8,7 +8,7 @@ Filters tokens based on their location relative to the tile.
 
 The following entity types are able to be targeted.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
@@ -37,6 +37,8 @@ Use this to target the current tokens as the action's target.
 ### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ## Measure
 
