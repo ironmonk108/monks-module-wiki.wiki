@@ -7,11 +7,11 @@ Depending on how you use this, it can be used to do slightly different things.
 * Counts the number of tokens within the tile.
 * Counts the number of entities with a specific [[Use Tagger|MATT-Use Tagger]] Tag.
 
-## Select Entity
+## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-The following entity types are able to be targeted.
+Use this to directly target an entity; the following entity types are able to be targeted.
 
 * [[Drawings|Core-Drawings]]
 * [[Lights|Core-Lights]]
