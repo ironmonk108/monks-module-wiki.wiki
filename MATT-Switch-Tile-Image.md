@@ -8,7 +8,7 @@ Switches the current image on the tile to another of it's stored images; see [[T
 
 Use this to directly switch a tile's image.
 
-* [[Tiles]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]]
 
 ### This Tile
 
@@ -21,6 +21,8 @@ Use this to switch the image on the tile itself.
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
 Use this to switch the image on all tiles with a Tag matching your Use Tagger settings.
+
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 
 ## Change To
 * Any number corresponding to an image from the [[images tab|Tile-Configuration-Window#images-tab]] of the targeted tile.
