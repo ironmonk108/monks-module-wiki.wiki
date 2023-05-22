@@ -8,7 +8,7 @@ Filters tokens by conditions.
 
 The following entity types are able to be targeted.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
@@ -40,6 +40,8 @@ Use this to target the current tokens as the action's target.
 
 Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
 
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+
 ## Effect 
 
 The dropdown will be populated with all effects currently in you world's system.
@@ -48,6 +50,6 @@ The dropdown will be populated with all effects currently in you world's system.
 
 * A section of filters must be followed in the action list by a [[Check Entity Count|MATT-Check Entity Count]].
 
-## Page Last Updated
+# Page Last Updated
 
 MATT 10.11
