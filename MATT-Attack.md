@@ -66,7 +66,7 @@ The dropdown list will be populated with a list of all valid items on the actor 
 * Attack
   * Runs the attack using the attack settings of this action.
 * Use
-  * > No idea; I assume its here for some system or setting I don't know about. -Crow
+  * Uses the item if its consumable.
 
 ## Show Chat Card
 
