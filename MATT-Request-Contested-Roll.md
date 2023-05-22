@@ -8,7 +8,7 @@ Requests a contested roll between two tokens.
 
 The following entity types are able to be targeted.
 
-* [[Tokens]]
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
@@ -33,6 +33,14 @@ Use this to select all player tokens on the scene as the action's target.
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to target the current tokens as the action's target.
+
+### [[Use Tagger|MATT-Use Tagger]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+Use this to request a roll from all tokens with a Tag matching your Use Tagger settings.
+
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ## Request #1
 
@@ -101,6 +109,7 @@ Which tokens continue down the action thread.
 * This action probably will not work in [[Sandbox System Builder|https://foundryvtt.com/packages/sandbox]]
 * If on Pathfinder 2E, the "Preview D20 Rolls" setting can override auto roll settings from the tile for the Gamemaster. You need to uncheck it. This window is found by clicking "PF2e Player Settings" in the Game Settings tab.
 
-## Page Last Updated
+# Page Last Updated
 
-MATT 10.11
+* MATT 10.20
+* Tokenbar 10.11
