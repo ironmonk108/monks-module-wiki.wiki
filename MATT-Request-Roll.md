@@ -1,6 +1,6 @@
 # Request Roll
 
-Requests a roll from the selected tokens [[Monk's Tokenbar]].
+Requests a roll from the selected tokens.
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
