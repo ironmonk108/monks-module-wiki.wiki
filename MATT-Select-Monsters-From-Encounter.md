@@ -10,7 +10,7 @@ Selects the tokens from the targeted [[Encounter|MEJ-Encounter]] for the Gamemas
 
 The following entity types are able to be targeted.
 
-* [[Journals]] in the directory or within a compendium.
+* [[Journals|Core-Journals]] in the directory or within a compendium.
 
 ### Current Journals
 
@@ -24,6 +24,6 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 You can target non-Encounter journals with this, but it won't do anything.
 
-## Page Last Updated
+# Page Last Updated
 
 MATT 10.11
