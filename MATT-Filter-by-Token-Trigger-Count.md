@@ -2,11 +2,11 @@
 
 Filters tokens by how many times they've triggered the tile; this is a more advanced version of the `Once Per Token` setting.
 
-## Select Entity
+## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-The following entity types are able to be targeted.
+Use this to directly target an entity; the following entity types are able to be targeted.
 
 * [[Tokens|Core-Tokens]]
 
