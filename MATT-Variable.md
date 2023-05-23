@@ -4,7 +4,9 @@ The [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]] action allows y
 
 ## Usage Examples
 
-Here's a few examples of a variable being used; these are not the only actions that can make use of these, they're just intended as a demonstration. Any action with value or text fields can reference them.
+Here's a few examples of a variable being used; these are not the only actions that can make use of these, they're just intended as a demonstration. Most* actions with value or text fields can reference them.
+
+* The `Location Details` window from Move, Pan Canvas, and Teleport does not.
 
 ### [[Alter|MATT-Alter]]
 The Alter action can adjust non-variable attributes relative to stored variables using the handlebar expression ``{{variable.valuename}}``, replacing `valuename` with the name entered. 
@@ -26,4 +28,4 @@ To filter a tile by a saved variable, use `flags.monks-active-tiles.variables.Va
 [[https://github.com/ironmonk88/monks-module-wiki/blob/294ede97f410c501b1604041084f1c7d0dbd0333/MATT/Set_Variable_Examples/Set_Variable_Filter_Attribute_Example.png]]
 
 # Page Last Updated
-* MATT 10.15
+* MATT 10.20
