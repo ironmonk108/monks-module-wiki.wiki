@@ -76,8 +76,8 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 Teleports the target entity to another entity with a Tag matching your Use Tagger settings. If there are multiple entities with a valid Tag present, one is randomly selected. You can use the following entity types as a destination; attempting to use one not listed here as the destination will result in failure and errors.
 
-* [[Tiles]] <sup>Tagger</sup>
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ## Positioning
 
