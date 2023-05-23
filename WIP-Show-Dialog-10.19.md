@@ -115,7 +115,9 @@ This field accepts HTML that can be used to customize the dialog and display mor
 
 ## HTML File
 
-Accepts an HTML file to further customize the dialog window.
+Accepts an HTML file to further customize the dialog window. 
+
+The yes/no buttons can be removed from the `Confirm` type dialog by excluding them from your HTML file. Make sure its wrapped in a `form` tag, and use Javascript to submit that form. MATT will listen for a submit call to the form and use that instead of a button click.
 
 ## Options (Custom Dialog Type Only)
 
@@ -150,7 +152,6 @@ Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here
 
 ## Notes
 
-* It is now possible to remove the `yes` or `no` buttons with custom HTML. I'll update with an example once I have one.
 * This action continues to store its text information when swapped into another action, even if that action does not contain a text field. It's recommended just deleting this action instead if you need to replace it with something else to help keep data sizes down.
 * The input window doesn't resize. I suggest copying your custom HTML to another text editor, then copying it back in after editing.
 
