@@ -11,7 +11,7 @@ Hitting the X to close the window is the same as hitting "No".
 
 ### Confirm
 
-Displays dialog with yes/no boxes
+Displays dialog with yes/no boxes. This one can be customized to have additional buttons with custom HTML; once an option has been selected the yes button still needs to be pressed to confirm it.
 
 ### Alert
 
