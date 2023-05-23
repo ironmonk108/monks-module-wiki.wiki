@@ -118,7 +118,7 @@ This field accepts HTML that can be used to customize the dialog and display mor
 
 ## HTML File
 
-Imports an HTML file.
+Accepts an HTML file to further customize the dialog window.
 
 ## Options (Custom Dialog Type Only)
 
