@@ -119,7 +119,7 @@ Accepts an HTML file to further customize the dialog window.
 
 ## Options (Custom Dialog Type Only)
 
-Options for the dialog window.
+Addition HTML options for the dialog window.
 
 ## Width (Custom Dialog Type Only)
 
