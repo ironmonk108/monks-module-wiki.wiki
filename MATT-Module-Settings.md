@@ -15,7 +15,7 @@ Some actions still require a Gamemaster user to be logged in, even with this set
 
 ## Drop Items on Canvas
 
-Allows for items to be dragged onto the canvas; this will create an interactive tile that adds the item to the triggering token's inventory.
+Allows for items to be dragged onto the canvas; this will create an interactive tile that [[adds the item|MATT-Add Item]] to the triggering token's inventory.
 
 ## Drop Item Size
 
