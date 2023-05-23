@@ -21,6 +21,10 @@ Allows for items to be dragged onto the canvas; this will create an interactive 
 
 Size of the tile created when dropping an item on the canvas; the size is relative to your scene's grid size.
 
+## Drop Scene on Canvas
+
+Allows for scenes to be dragged onto the canvas; this will create an interactive tile that [[changes the scene|MATT-Change Scene]] to that scene.
+
 ## Door Triggers 
 
 Allows for state changes of [[doors|MATT-Triggering a Tile via Door]] to trigger a tile.
