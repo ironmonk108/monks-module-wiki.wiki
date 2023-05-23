@@ -2,25 +2,27 @@
 
 # Show Dialog
 
-> I'll get this fully updated with the 10.16+ changes once I decide how I want to handle the layout for them. -Crow
-
-When triggered, prompts the selected user with a dialog box; following their input, the tile will jump to the appropriate [[landing|MATT-Landing]]
+When triggered, prompts the selected user with a dialog box; following their input, the tile will jump to the appropriate [[landing|MATT-Landing]].
 
 ## Dialog Type
 
 ### Confirm
 
-Displays dialog with yes/no boxes
+Displays dialog with yes/no boxes. This one can be customized to have additional buttons with custom HTML; once an option has been selected the yes button still needs to be pressed to confirm it.
 
 ### Alert
 
 Displays a message box with a check-mark that needs to be pressed before the tile will continue down the action list.
 
+### Custom
+
+Allows custom button layouts to be made without using custom HTML.
+
 ## Title
 
 Text that displays in the header of the confirmation window.
 
-## Closing Dialog Triggers No Go To
+## Closing Dialog Triggers No Go To (Confirm Dialog Type Only)
 
 If checked, a player closing the window will jump the action thread to the [[landing|MATT-Landing]] specified in the `On No Go To` field.
 
@@ -113,7 +115,25 @@ This field accepts HTML that can be used to customize the dialog and display mor
 
 ## HTML File
 
-Imports an HTML file.
+Accepts an HTML file to further customize the dialog window. 
+
+The yes/no buttons can be removed from the `Confirm` type dialog by excluding them from your HTML file. Make sure its wrapped in a `form` tag, and use Javascript to submit that form. MATT will listen for a submit call to the form and use that instead of a button click.
+
+## Options (Custom Dialog Type Only)
+
+Addition HTML options for the dialog window.
+
+## Width (Custom Dialog Type Only)
+
+Use this to set the width of the dialog window in pixels.
+
+## Height (Custom Dialog Type Only)
+
+Use this to set the height of the dialog window in pixels.
+
+## Buttons (Custom Dialog Type Only)
+
+Click `Add Button` to create a new button for the dialog. `Name` is the text displayed on the dialog, while `Landing` is the name of a [[Landing|MATT-Landing]] within the tile to jump to when the button is clicked.
 
 ## For
 
@@ -122,24 +142,24 @@ Who gets to see the dialog when the action is run.
 * GM Only
 * Triggering Player
 
-## On Yes Goto
+## On Yes Go To (Confirm Dialog Type Only)
 
 Put the name of a [[landing|MATT-Landing]] within the same tile here (leave this blank if you are using custom HTML).
 
-## On No Goto
+## On No Go To (Confirm Dialog Type Only)
 
-Put the name of a [[landing|MATT-Landing]] within the same tile here.
+Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here.
 
 ## Notes
 
-* It is now possible to remove the `yes` or `no` buttons with custom HTML. I'll update with an example once I have one.
 * This action continues to store its text information when swapped into another action, even if that action does not contain a text field. It's recommended just deleting this action instead if you need to replace it with something else to help keep data sizes down.
 * The input window doesn't resize. I suggest copying your custom HTML to another text editor, then copying it back in after editing.
 
 # Sample Tiles That Use This Action
 
 * [[Password Input (Basic)|ST-Password-Input-(Basic)]]
+* [[Phase Selector\|ST-Phase Selector]]
 
 # Page Last Updated
 
-MATT 10.19
+MATT 10.20
