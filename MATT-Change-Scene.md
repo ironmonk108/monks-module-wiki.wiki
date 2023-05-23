@@ -25,7 +25,7 @@ If the target scene is already active, this action will do nothing with this che
 ## Notes
 
 * Activating a scene requires a Gamemaster level user logged in.
-* You can drag & drop a scene onto the canvas to create a tile button with this action for that scene.
+* If the module setting `Drop Scene on Canvas` is enabled, you can drag a scene from the directory onto the canvas to create a tile that changes to that scene when clicked; it will be created with its image being the scene preview.
 
 # Page Last Updated
-MATT 10.19
+MATT 10.20
