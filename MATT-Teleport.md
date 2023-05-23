@@ -11,7 +11,7 @@ Teleports the selected tokens. If this targets a player owned token and the dest
 
 Use this to directly teleport an entity. 
 
-* [[Tokens]]
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
@@ -45,8 +45,8 @@ You can select a specific location on the game canvas, or select the following e
 
 To select a spot on a different scene, just click `Select Coordinates` then swap to the destination scene.
 
-* [[Tiles]]
-* [[Tokens]]
+* [[Tiles|Core-Tiles]]
+* [[Tokens|Core-Tokens]]
 
 #### Please Select Location
 
