@@ -16,7 +16,7 @@ Use this to directly trigger a tile.
 
 Use this to trigger the tile itself.
 
-**Warning** This will cause an [[infinite loop|MATT-Infinite Loops]]. Use with caution.
+[[https://github.com/ironmonk88/monks-module-wiki/blob/cbf95b9d129e0a8eca8aa3d484fd88d14331c278/Misc/Warning.png]] This will cause an [[infinite loop|MATT-Infinite Loops]]. Use with caution.
 
 ### Current Tiles
 
@@ -90,7 +90,7 @@ Allows the triggered tile to be triggered even when its disabled.
 
 * Triggering a tile via itself or a secondary tile is not tracked in the history log.
   * If the trigger tile results in an [[infinite loop|MATT-Infinite Loops]] with a token involved, there can be situations where it is tracked.
-* Does not trigger deactivated tiles.
+* Does not trigger deactivated tiles unless the `Allow Disabled` setting is checked.
 
 # Page Last Updated
 
