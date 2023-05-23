@@ -2,19 +2,19 @@
 
 Triggers the targeted tiles.
 
-## Select Tile
+## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-The following entity types are able to be targeted.
+Use this to directly trigger a tile.
 
-* [[Tiles]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]]
 
 ### This Tile
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/This_Tile.png]]
 
-Use this to target the tile itself.
+Use this to trigger the tile itself.
 
 **Warning** This will cause an [[infinite loop|MATT-Infinite Loops]]. Use with caution.
 
@@ -22,51 +22,57 @@ Use this to target the tile itself.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/f3e7b90a5f763905df86b898d9d2da1873c65781/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
+Use this to trigger the `current tile collection`.
+
 ### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to target all entities of a valid type with a matching Tag; see ``Select Tile`` above.
+Use this trigger all tiles with a Tag matching your Use Tagger settings.
+
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 
 ## Select Entity
 
-Which tokens will be used added to the returned data.
+Which tokens will be used added to the triggered tile's data.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-The following entity types are able to be targeted.
+Use this to directly add a token to the triggered tile's data.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ### Triggering Token
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
 
-Use this to select the triggering token as the action's target
+Use this to add the triggering token to the triggered tile's data.
 
 ### Tokens Within Triggering Tile
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Tokens_Within_Tile.png]]
 
-Use this to select all tokens within the triggering tile as the action's target.
+Use this to add the tokens within the tile to the triggered tile's data.
 
 ### Player Tokens
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
 
-Use this to select all player tokens on the scene as the action's target.
+Use this to add all player tokens on the scene to the triggered tile's data.
 
 ### Current Tokens
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to target the current tokens as the action's target.
+Use this to add the `current token  collection` to the triggered tile's data.
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to target all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+Use this to add all tokens on with a Tag matching your Use Tagger settings to the triggered tile's data.
+
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ## Landing
 
@@ -86,6 +92,6 @@ Allows the triggered tile to be triggered even when its disabled.
   * If the trigger tile results in an [[infinite loop|MATT-Infinite Loops]] with a token involved, there can be situations where it is tracked.
 * Does not trigger deactivated tiles.
 
-## Page Last Updated
+# Page Last Updated
 
-MATT 10.15
+MATT 10.20
