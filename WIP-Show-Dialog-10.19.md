@@ -25,7 +25,7 @@ Allows custom button layouts to be made without using custom HTML.
 
 Text that displays in the header of the confirmation window.
 
-## Closing Dialog Triggers No Go To
+## Closing Dialog Triggers No Go To (Confirm Dialog Type Only)
 
 If checked, a player closing the window will jump the action thread to the [[landing|MATT-Landing]] specified in the `On No Go To` field.
 
