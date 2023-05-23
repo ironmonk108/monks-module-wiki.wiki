@@ -53,7 +53,7 @@ Use this to add the item to all tokens with a Tag matching your Use Tagger setti
 
 Use this to directly target an entity; the following entity types are able to be targeted.
 
-* [[Items]] in the directory or within a compendium
+* [[Items|Core-Items]] in the directory or within a compendium.
 
 ### Current Action Collection
 
