@@ -86,5 +86,7 @@ Set to blank to use the item's original quantity. If the item is a type that has
 
 ## Notes
 
+* If the module setting `Drop Items on Canvas` is enabled, you can drag items from the directory or a compendium onto the canvas to create a tile that will add the item when triggered.
+
 # Page Last Updated
 MATT 10.12
