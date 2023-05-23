@@ -4,6 +4,14 @@
 
 First, check the action list on the main page. If it involves modifying an attribute that doesn't have a specific action, its [[Alter|MATT-Alter]] . If it still isn't there, it probably involves multiple actions or macros, so check [[Sample Tiles|MATT-Sample Tiles]].
 
+## How do I change the light source on a token?
+
+The best way is to make use of either your system or another module.
+
+* Pathfinder 2E lets you build-in lighting on their effects using rules elements; you can use [[Add Item|MATT-Add Item]] to just add the effect to the tokens.
+* D&D 5E has the [[DFred's Convenient Effects|https://foundryvtt.com/packages/dfreds-convenient-effects]] module, which can can apply lighting changes to tokens and is integrated into MATT.
+
+
 ## How do I have different actions on the same tile for different trigger methods?
 
 See [[auto-landings|MATT-Landing#automatic-landings]].
