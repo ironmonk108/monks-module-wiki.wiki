@@ -44,9 +44,13 @@ The tile is triggered from a user double-clicking within the tile.
 
 The tile is triggered whenever a token is created within the tile.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/cbf95b9d129e0a8eca8aa3d484fd88d14331c278/Misc/Warning.png]] I personally recommend against having this trigger on any tile that creates tokens. See [[infinite loops|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash and bloats your world with token data, you may be in trouble.
+[[https://github.com/ironmonk88/monks-module-wiki/blob/cbf95b9d129e0a8eca8aa3d484fd88d14331c278/Misc/Warning.png]] 
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/cbf95b9d129e0a8eca8aa3d484fd88d14331c278/Misc/Important.png]] This trigger method doesn't respect the game paused settings, and can be triggered regardless of whether its allowed.
+I personally recommend against having this trigger on any tile that creates tokens. See [[infinite loops|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash and bloats your world with token data, you may be in trouble.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/cbf95b9d129e0a8eca8aa3d484fd88d14331c278/Misc/Important.png]] 
+
+This trigger method doesn't respect the game paused settings, and can be triggered regardless of whether its allowed.
 
 ## Hover In
 
@@ -80,7 +84,9 @@ This triggers a tile after combat is ended.
 
 Runs the tile actions when the scene is loaded; this includes when a player initially logs into Foundry.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/cbf95b9d129e0a8eca8aa3d484fd88d14331c278/Misc/Warning.png]] I personally recommend against having this trigger on any tile that runs an [[infinite loop|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash, you may be in trouble.
+[[https://github.com/ironmonk88/monks-module-wiki/blob/cbf95b9d129e0a8eca8aa3d484fd88d14331c278/Misc/Warning.png]] 
+
+I personally recommend against having this trigger on any tile that runs an [[infinite loop|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash, you may be in trouble.
 
 ## Manually Activate
 
