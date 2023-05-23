@@ -10,6 +10,7 @@ The best way is to make use of either your system or another module.
 
 * Pathfinder 2E lets you build-in lighting on their effects using rules elements; you can use [[Add Item|MATT-Add Item]] to just add the effect to the tokens.
 * D&D 5E has the [[DFred's Convenient Effects|https://foundryvtt.com/packages/dfreds-convenient-effects]] module, which can can apply lighting changes to tokens and is integrated into MATT.
+* If your system has no built-in method or module for changing lights, you'll have to use the [[Alter|MATT-Alter]] action to manually adjust the lighting attributes.
 
 
 ## How do I have different actions on the same tile for different trigger methods?
