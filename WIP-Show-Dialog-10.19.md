@@ -140,13 +140,13 @@ Who gets to see the dialog when the action is run.
 * GM Only
 * Triggering Player
 
-## On Yes Goto (Confirm Dialog Type Only)
+## On Yes Go To (Confirm Dialog Type Only)
 
 Put the name of a [[landing|MATT-Landing]] within the same tile here (leave this blank if you are using custom HTML).
 
-## On No Goto (Confirm Dialog Type Only)
+## On No Go To (Confirm Dialog Type Only)
 
-Put the name of a [[landing|MATT-Landing]] within the same tile here.
+Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here.
 
 ## Notes
 
