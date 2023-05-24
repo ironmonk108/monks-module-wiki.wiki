@@ -4,7 +4,7 @@ Requests a roll from the triggering token, then redirects to the appropriate lan
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/abc80d406740b25df26d0d6347ab59a2fec7f869/MATT/Sample_Tiles/Request_Roll_Critical_Success_Failure/Request_Roll_Critical_Success_Failure.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/eb35c46bc8da6924f26ed0121b53051dca146a83/MATT/Sample_Tiles/Request_Roll_Tiered_Results/Request_Roll_Tiered_Results.png]]
 
 ### Actions
 
