@@ -1,4 +1,4 @@
-# Request Roll, Critical Success & Failures
+# Request Roll, Degrees of Success
 
 Requests a roll from the triggering token, then redirects to the appropriate landing based on the result. Supports Pathfinder 2nd Edition's critical system of +10/-10 and natural 1/20s.
 
