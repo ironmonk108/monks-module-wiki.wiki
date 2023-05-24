@@ -6,7 +6,7 @@ A slot machine that runs different sets of actions depending on which images mat
 
 ## Setup Required (Main Tile)
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e12b95c749d25d6cb8675d1fb65cdeccd9e89f2d/MATT/Sample_Tiles/Slot_Machine_Basic/Slot_Machine_Basic_Main_Tile.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/c4f0bf4c58cbc633941f29d115f899737d2c9e3e/MATT/Sample_Tiles/Slot_Machine_Basic/Slot_Machine_Basic_Main_Tile.png]]
 
 ### Actions
 
