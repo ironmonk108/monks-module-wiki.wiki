@@ -6,6 +6,7 @@ A slot machine that runs different sets of actions depending on which images mat
 
 ## Setup Required (Main Tile)
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/91ea9219ad87f0191f0207311d128df95dc8d270/MATT/Sample_Tiles/Slot_Machine_Basic/Slot_Machine_Basic_Main_Tile.png]]
 
 ### Actions
 
@@ -13,8 +14,12 @@ A slot machine that runs different sets of actions depending on which images mat
   * Only needed if the Switch Tile Image has transitions.
 * [[Landing|MATT-Landing]]
   * Name: `_failedlanding`
+  * Name: A set of numbers separated by periods that corresponds with images on the wheel tiles. The tile index numbering starts at 0, not 1. Use as many numbers as you have "wheel" tiles.
+    * You can add more landings with different matches if you want to get in-depth.
 * [[Jump to Landing|MATT-Jump to Landing]]
+  * Use as many `{{variable.valuename}}` as you have wheel tiles. Separate them with periods.
 * [[Switch Tile Image|MATT-Switch Tile Image]]
+  * Needs to switch all the "wheel" tiles at once [[using Tagger|MATT-Use Tagger]].
 * [[Trigger Tile|MATT-Trigger Tile]]
   * This needs to trigger all of the "wheel" tiles via [[Tagger|MATT-Use Tagger]].
 
