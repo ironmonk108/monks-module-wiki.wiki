@@ -14,7 +14,7 @@ While you can still use a space between the operator & the value in this action,
 
 Use this to directly hurt or heal a token.
 
-* [[Tokens]]
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
@@ -46,7 +46,7 @@ Use this to hurt or heal the current token collection.
 
 Use this to hurt or heal all tokens with a Tag matching your Use Tagger settings.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ## Value
 
