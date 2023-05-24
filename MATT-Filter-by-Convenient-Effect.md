@@ -59,7 +59,7 @@ The dropdown will be populated with all Convenient Effects currently in you worl
 ## Notes
 
 * Requires [[DFreds Convenient Effects|https://foundryvtt.com/packages/dfreds-convenient-effects]] to be installed and active.
-
+  * Since [[DFreds Convenient Effects|https://foundryvtt.com/packages/dfreds-convenient-effects]] is for D&D 5th Edition only, so is this action.
 # Page Last Updated
 
 MATT 10.15
