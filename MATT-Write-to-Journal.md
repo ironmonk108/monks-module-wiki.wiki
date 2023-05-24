@@ -18,7 +18,9 @@ Use this to directly target an entity; the following entity types are able to be
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Writes to a random journal result from a preceding [[Roll Table|MATT-Roll Table]] action.
+Writes to the current journal collection.
+
+Use this following a [[Roll Table|MATT-Roll Table]] action to write to the result if its a journal.
 
 > I have no idea why you would want to write to a random journal every time, but the option is there. -Crow
 
