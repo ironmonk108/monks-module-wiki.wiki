@@ -21,34 +21,6 @@ Add your desired click trigger method, then add the respective [[auto-landing|ht
     * Args: `image filepath`
     * Run as: `Triggering Player`
 
-<div>
-
-<details><summary>Click here to view the Macro</summary>
-<p>
-
-The macro is included in the Active Tiles Macros compendium as "Hover Over Script".
-
-```js
-// Use this macro to swap out an image when hovering over a Tile, so that it only shows for the player that hovers over and not everyone
-// Use the run macro action, and put the hover over filepath as the arguments for the Macro.
-// And set the trigger action to be Hover
-
-let t = arguments[0].tile;
-let filename = t.document.texture.src;
-if (arguments[0].method == "hoverin") filename = args[0];
-
-let texture = await loadTexture(filename);
-t.texture = texture;
-t.mesh.texture = texture;
-t.mesh.scale.x = t.width / t.texture.width;
-t.mesh.scale.y = t.height / t.texture.height;
-t.mesh.refresh();
-```
-
-</p>
-</details>
-</div>
-
 ## [[Tile Template|MATT-Tile Templates]]
 
 <div>
