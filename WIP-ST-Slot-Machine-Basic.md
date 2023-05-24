@@ -19,7 +19,7 @@ A slot machine that runs different sets of actions depending on which images mat
 * [[Jump to Landing|MATT-Jump to Landing]]
   * Use as many `{{variable.valuename}}` as you have secondary tiles. Separate them with periods.
 * [[Switch Tile Image|MATT-Switch Tile Image]]
-  * Needs to switch all the secondary tiles at once [[using Tagger|MATT-Use Tagger]].
+  * Needs to switch all the secondary tiles at once via [[Tagger|MATT-Use Tagger]].
 * [[Trigger Tile|MATT-Trigger Tile]]
   * This needs to trigger all of the secondary tiles via [[Tagger|MATT-Use Tagger]].
 
