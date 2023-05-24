@@ -6,7 +6,7 @@ A slot machine that runs different sets of actions depending on which images mat
 
 ## Setup Required (Main Tile)
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/91ea9219ad87f0191f0207311d128df95dc8d270/MATT/Sample_Tiles/Slot_Machine_Basic/Slot_Machine_Basic_Main_Tile.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e12b95c749d25d6cb8675d1fb65cdeccd9e89f2d/MATT/Sample_Tiles/Slot_Machine_Basic/Slot_Machine_Basic_Main_Tile.png]]
 
 ### Actions
 
@@ -46,8 +46,8 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "offsetY": 0,
     "rotation": 0
   },
-  "x": 2300,
-  "y": 2600,
+  "x": 700,
+  "y": 800,
   "z": 100,
   "width": 100,
   "height": 100,
@@ -55,7 +55,9 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   "alpha": 1,
   "flags": {
     "tagger": {
-      "tags": ""
+      "tags": [
+        "Slot_Machine"
+      ]
     },
     "monks-active-tiles": {
       "active": true,
@@ -63,7 +65,8 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
       "restriction": "all",
       "controlled": "all",
       "trigger": [
-        "enter"
+        "",
+        "dblclick"
       ],
       "allowpaused": false,
       "usealpha": false,
@@ -74,37 +77,66 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
       "fileindex": 0,
       "actions": [
         {
-          "action": "dialog",
+          "action": "tileimage",
           "data": {
-            "dialogtype": "confirm",
-            "title": "",
-            "content": "<form>\nPlease enter the password.\n<input name=\"password\" />\n</form>",
-            "for": "token",
-            "yes": "{{value.password}}",
-            "no": ""
+            "entity": {
+              "id": "tagger:Slot_Wheels",
+              "match": "all",
+              "scene": "_active",
+              "name": "<i class=\"fas fa-tag fa-sm\"></i> Slot_Wheels"
+            },
+            "select": "random",
+            "transition": "none",
+            "speed": 1,
+            "loop": 1
           },
-          "id": "TQw09jmnUbbANguY"
+          "id": "lzk3rJyrh8t7JzvK"
+        },
+        {
+          "action": "trigger",
+          "data": {
+            "entity": {
+              "id": "tagger:Slot_Wheels",
+              "match": "all",
+              "scene": "_active",
+              "name": "<i class=\"fas fa-tag fa-sm\"></i> Slot_Wheels"
+            },
+            "token": "",
+            "landing": "",
+            "return": true,
+            "allowdisabled": false
+          },
+          "id": "yP5Kejbf34yIWvLl"
+        },
+        {
+          "action": "goto",
+          "data": {
+            "tag": "{{variable.Wheel1}}.{{variable.Wheel2}}.{{variable.Wheel3}}.{{variable.Wheel4}}",
+            "limit": null,
+            "resume": false
+          },
+          "id": "GXgWLqXWAW8R5fx3"
         },
         {
           "action": "anchor",
           "data": {
-            "tag": "Password",
+            "tag": "0.0.0.0",
             "stop": true
           },
-          "id": "PFxeF0jeNWotO8Lb"
+          "id": "xe6Zc7hw3Vc5NiLY"
         },
         {
           "action": "chatmessage",
           "data": {
             "flavor": "",
-            "text": "Success",
+            "text": "Winner",
             "entity": "",
             "incharacter": false,
             "chatbubble": "true",
             "for": "all",
             "language": ""
           },
-          "id": "N2yTsIR1ytjssO65"
+          "id": "8kU9QRoIVxauRtG3"
         },
         {
           "action": "anchor",
@@ -112,29 +144,35 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
             "tag": "_failedlanding",
             "stop": true
           },
-          "id": "Jtv2hC3x4k6uiWif"
+          "id": "UIvNkJiXnYwadMHG"
         },
         {
           "action": "chatmessage",
           "data": {
             "flavor": "",
-            "text": "Failure",
+            "text": "Loser",
             "entity": "",
             "incharacter": false,
             "chatbubble": "true",
             "for": "all",
             "language": ""
           },
-          "id": "usdwNkQYsiRIG08A"
+          "id": "03nkYC8rBSCTLG14"
         }
       ],
-      "files": []
+      "files": [],
+      "variables": {
+        "Wheel1": 0,
+        "Wheel2": 0,
+        "Wheel3": 0,
+        "Wheel4": 1
+      }
     },
     "exportSource": {
       "world": "module-assembly",
       "system": "pf2e",
       "coreVersion": "10.291",
-      "systemVersion": "4.11.2"
+      "systemVersion": "4.12.1"
     }
   },
   "overhead": false,
@@ -151,8 +189,8 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   },
   "hidden": false,
   "locked": false,
-  "id": "7kcPZyjuwaqaNL9O",
-  "name": "10.16 Password Tile",
+  "id": "99gzmSW2b7XaLmCJ",
+  "name": "Slot_Machine_Basic_Main",
   "visible": true,
   "img": null,
   "thumbnail": "modules/monks-active-tiles/img/cube.svg"
@@ -162,6 +200,19 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </p>
 </details>
 </div>
+
+## Setup Required (Secondary Tiles)
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e12b95c749d25d6cb8675d1fb65cdeccd9e89f2d/MATT/Sample_Tiles/Slot_Machine_Basic/Slot_Machine_Basic_Tile_Secondary_Tile.png]]
+
+### Actions
+
+* [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]]
+  * Variable Name: Needs to increment on each tile.
+  * Value: `{{tile.flags.monks-active-tiles.fileindex}}`
+
+
+
 
 # Page Last Updated
 MATT 10.20
