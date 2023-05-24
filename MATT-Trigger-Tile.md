@@ -92,6 +92,10 @@ Allows the triggered tile to be triggered even when its disabled.
   * If the trigger tile results in an [[infinite loop|MATT-Infinite Loops]] with a token involved, there can be situations where it is tracked.
 * Does not trigger deactivated tiles unless the `Allow Disabled` setting is checked.
 
+# Sample Tiles That Use This Action
+
+* [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
+
 # Page Last Updated
 
 MATT 10.20
