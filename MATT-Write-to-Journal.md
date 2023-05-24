@@ -8,7 +8,7 @@ Adds text to a journal entry.
 
 Use this to directly target an entity; the following entity types are able to be targeted.
 
-* [[Journals]] in the directory or within a compendium.
+* [[Journals|Core-Journals]] in the directory or within a compendium.
 
 ### Player Tokens
 
@@ -74,4 +74,4 @@ The text field here accepts custom HTML formatting that will be used when writin
 * [[Encounter Logger\|ST-Encounter Logger]]
 
 # Page Last Updated
-MATT 10.15
+MATT 10.20
