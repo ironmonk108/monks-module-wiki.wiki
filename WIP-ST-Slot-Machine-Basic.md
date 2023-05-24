@@ -17,11 +17,11 @@ A slot machine that runs different sets of actions depending on which images mat
   * Name: A set of numbers separated by periods that corresponds with images on the wheel tiles. The tile index numbering starts at 0, not 1. Use as many numbers as you have "wheel" tiles.
     * You can add more landings with different matches if you want to get in-depth.
 * [[Jump to Landing|MATT-Jump to Landing]]
-  * Use as many `{{variable.valuename}}` as you have wheel tiles. Separate them with periods.
+  * Use as many `{{variable.valuename}}` as you have secondary tiles. Separate them with periods.
 * [[Switch Tile Image|MATT-Switch Tile Image]]
-  * Needs to switch all the "wheel" tiles at once [[using Tagger|MATT-Use Tagger]].
+  * Needs to switch all the secondary tiles at once [[using Tagger|MATT-Use Tagger]].
 * [[Trigger Tile|MATT-Trigger Tile]]
-  * This needs to trigger all of the "wheel" tiles via [[Tagger|MATT-Use Tagger]].
+  * This needs to trigger all of the secondary tiles via [[Tagger|MATT-Use Tagger]].
 
 The [[Chat Message|MATT-Chat Message]] are for informative purposes only.
 
