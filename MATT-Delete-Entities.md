@@ -52,7 +52,7 @@ Use this to delete the current action collection.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to delete all entities of a valid type with a matching Tag; see ``Select Entity`` above.
+Use this to delete all entities with a Tag matching your Use Tagger settings.
 
 * [[Drawings|Core-Drawings]] <sup>Tagger</sup>
 * [[Lights|Core-Lights]] <sup>Tagger</sup>
