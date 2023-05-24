@@ -10,7 +10,7 @@ A slot machine that runs different sets of actions depending on which images mat
 
 ### Actions
 
-* [[Delay Actions|MATT-Delay Actions]]
+* Optional: [[Delay Actions|MATT-Delay Actions]]
   * Only needed if the Switch Tile Image has transitions.
 * [[Landing|MATT-Landing]]
   * Name: `_failedlanding`
