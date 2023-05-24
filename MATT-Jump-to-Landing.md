@@ -27,6 +27,7 @@ Limits the jump to the landing to ``X`` loops, then continues down the action li
 * [[Footrints\|ST-Footprints]]
 * [[Randomized Actions\|ST-Randomized Actions]]
 * [[Reference Player Count\|ST-Reference Player Count]]
+* [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 
 # Page Last Updated
-MATT 10.18
+MATT 10.20
