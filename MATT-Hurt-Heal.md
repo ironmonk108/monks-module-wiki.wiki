@@ -55,6 +55,7 @@ Use this to hurt or heal all tokens with a Tag matching your Use Tagger settings
 * Accepts Foundry's advanced dice modifiers.
   * https://foundryvtt.com/article/dice-modifiers/
   * https://foundryvtt.com/article/dice-advanced/
+* Accepts math & attribute references.
   * ``-Math.floor({{entity.actor.system.attributes.hp.value}}/2)`` for taking away half of their current hp (v10 D&D 5E formula).
   * ``-[[(floor(1d8/2))]]`` for half damage rounded down. Replace ``floor`` with ``ceil`` to round up.
 
