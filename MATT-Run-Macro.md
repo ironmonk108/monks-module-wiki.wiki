@@ -36,9 +36,10 @@ Separate arguments by spaces; if using an argument with multiple words, put it i
 
 * [[Reference Player Count\|ST-Reference Player Count]]
 * [[Request Roll, Degrees of Success\|ST-Request Roll Degrees of Success]]
+* [[Request Roll, Tiered Results\|ST-Request-Roll-Tiered-Results]]
 * [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]]
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
 
-MATT 10.18
+MATT 10.20
