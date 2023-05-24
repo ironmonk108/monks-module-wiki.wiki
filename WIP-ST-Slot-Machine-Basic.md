@@ -23,6 +23,8 @@ A slot machine that runs different sets of actions depending on which images mat
 * [[Trigger Tile|MATT-Trigger Tile]]
   * This needs to trigger all of the "wheel" tiles via [[Tagger|MATT-Use Tagger]].
 
+The [[Chat Message|MATT-Chat Message]] are for informative purposes only.
+
 ## Main [[Tile Template|MATT-Tile Templates]]
 
 <div>
