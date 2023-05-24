@@ -50,6 +50,7 @@ This field accepts handlebar expressions. You will need to include the source of
 
 * [[Boss Music\|ST-Boss Music]]
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
+* [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 
 # Page Last Updated
 MATT 10.20
