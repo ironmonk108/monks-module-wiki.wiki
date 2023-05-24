@@ -38,6 +38,7 @@
 | [[Reference Player Count\|ST-Reference Player Count]] | | | | | ⛔ | 
 | [[Reset Scene\|ST-Reset Scene]] | | | | | ✔️ | 
 | [[Schrödinger's Mimic\|ST-Schrodingers Mimic]] | | | | | ✔️ | 
+| [[Slot Machine (Basic)\|ST-Slot Machine Basic]] | | | | | ✔️ | 
 | [[Stop Right There\|ST-Stop Right There]] | | | | | ✔️ | 
 | [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]] | | | [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] | | ⛔ |
 | [[Tooltip on Hover\|ST-Tooltip on Hover]] | | | | | ✔️ | 
