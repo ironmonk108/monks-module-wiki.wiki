@@ -12,5 +12,9 @@ Delays any following actions by the specified amount; **except** for [[Stop Toke
 
 ## Notes
 
+# Sample Tiles That Use This Action
+
+* [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
+
 # Page Last Updated
 MATT 10.20
