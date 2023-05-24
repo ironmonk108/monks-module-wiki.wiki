@@ -8,8 +8,6 @@ Deletes entities.
 
 Use this to directly delete an entity; the following entity types are able to be targeted.
 
-By default this starts on `Current Tokens`. Click the button again to have the dropdown appear to select other collections.
-
 * [[Drawings|Core-Drawings]]
 * [[Lights|Core-Lights]]
 * [[Notes|Core-Notes]]
@@ -48,8 +46,7 @@ Use this to delete all player tokens on the scene.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to delete the current action collection. Click the button if you need to select a collection other than tokens.
-
+Use this to delete the current action collection.
 
 * Current [[Drawings|Core-Drawings]] Collection
 * Current [[Notes|Core-Notes]] Collection
