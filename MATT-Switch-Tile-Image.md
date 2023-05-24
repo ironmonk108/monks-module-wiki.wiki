@@ -77,5 +77,9 @@ How many times to repeat the transition effect. When using `next`, `previous`, o
 * Alternate images are not preloaded. The tile image may temporarily vanish from user's screens whenever a new image is loading depending on their download speed.
 * A second image transition cannot be loaded until a previous one has finished. You may need to delay any subsequent image transitions if you have multiple happening in rapid succession on a tile.
 
+# Sample Tiles That Use This Action
+
+* [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
+
 # Page Last Updated
-MATT 10.15
+MATT 10.20
