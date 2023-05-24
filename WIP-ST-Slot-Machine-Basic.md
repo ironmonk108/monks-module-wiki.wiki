@@ -211,8 +211,9 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   * Variable Name: Needs to increment on each tile.
   * Value: `{{tile.flags.monks-active-tiles.fileindex}}`
 
+### Images
 
-
+Images should be loaded into each secondary tile in the same order.
 
 # Page Last Updated
 MATT 10.20
