@@ -205,7 +205,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   "x": 4100,
   "y": 1800,
   "id": "LXiwKMsi1VaM1HKB",
-  "name": "Request_Roll_Critical_Success_Failure",
+  "name": "Request_Roll_Degrees_of_Success",
   "visible": true,
   "img": null,
   "thumbnail": "modules/monks-active-tiles/img/cube.svg"
@@ -217,4 +217,4 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 10.16
+MATT 10.20
