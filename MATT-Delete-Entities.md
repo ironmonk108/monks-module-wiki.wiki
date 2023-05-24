@@ -8,6 +8,8 @@ Deletes entities.
 
 Use this to directly delete an entity; the following entity types are able to be targeted.
 
+By default this starts on `Current Tokens`. Click the button again to have the dropdown appear to select other collections.
+
 * [[Drawings|Core-Drawings]]
 * [[Lights|Core-Lights]]
 * [[Notes|Core-Notes]]
