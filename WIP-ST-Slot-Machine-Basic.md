@@ -1,36 +1,24 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/91ea9219ad87f0191f0207311d128df95dc8d270/MATT/Sample_Tiles/Slot_Machine_Basic/Slot_Machine_Basic_Example.gif]]
 
 # Slot Machine (Basic)
 
 A slot machine that runs different sets of actions depending on which images match.
 
-## Setup Required
+## Setup Required (Main Tile)
 
 
 ### Actions
 
+* [[Delay Actions|MATT-Delay Actions]]
+  * Only needed if the Switch Tile Image has transitions.
 * [[Landing|MATT-Landing]]
   * Name: `_failedlanding`
+* [[Jump to Landing|MATT-Jump to Landing]]
+* [[Switch Tile Image|MATT-Switch Tile Image]]
+* [[Trigger Tile|MATT-Trigger Tile]]
+  * This needs to trigger all of the "wheel" tiles via [[Tagger|MATT-Use Tagger]].
 
-
-<div>
-
-<details><summary>Click here to view the Show Dialog HTML</summary>
-<p>
-
-Copy & paste the code block into the Show Dialog's content field.
-
-```
-<form>
-Please enter the password.
-<input name="password" />
-</form>
-```
-
-</p>
-</details>
-</div>
-
-## [[Tile Template|MATT-Tile Templates]]
+## Main [[Tile Template|MATT-Tile Templates]]
 
 <div>
 
