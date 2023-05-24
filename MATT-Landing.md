@@ -141,6 +141,7 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[Request Roll, Critical Success & Failures\|ST-Request Roll Critical Success and Failures]]
 * [[Reset Scene\|ST-Reset Scene]]
 * [[Schrödinger's Mimic\|ST-Schrodingers Mimic]]
+* [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 * [[Split the Party Trap\|ST-Split the Party Trap]]
 * [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]]
 * [[Trigger Happy\|ST-Trigger Happy]]
