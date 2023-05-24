@@ -46,7 +46,18 @@ Use this to delete all player tokens on the scene.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to delete the current action collection.
+Use this to delete the current action collection. Click the button if you need to select a collection other than tokens.
+
+
+* Current [[Drawings|Core-Drawings]] Collection
+* Current [[Notes|Core-Notes]] Collection
+* Current [[Lights|Core-Lights]] Collection
+* Current [[Scenes|Core-Scenes]] Collection
+* Current [[Sounds|Core-Sounds]] Collection
+* Current [[Terrain|Enhanced Terrain Layer]] Collection
+* Current [[Tiles|Core-Tiles]] Collection
+* Current [[Tokens|Core-Tokens]] Collection 
+* Current [[Walls|Core-Walls]] Collection 
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
