@@ -6,7 +6,7 @@ Runs macros.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-Use this to target a specific macro.
+Use this to target a specific macro. Attempting to target a macro on the hotbar will do nothing.
 
 * [[Macros|Core-Macros]] in the directory or within a compendium.
 
@@ -30,7 +30,6 @@ Separate arguments by spaces; if using an argument with multiple words, put it i
 
 ## Notes
 
-* Attempting to target a macro on the hotbar will do nothing; target them in the directory.
 * While this action doesn't specifically require a Gamemaster level user logged in, your macro may.
 
 # Sample Tiles That Use This Action
