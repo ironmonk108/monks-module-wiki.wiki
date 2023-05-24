@@ -16,7 +16,9 @@ Use this to directly trigger a tile.
 
 Use this to trigger the tile itself.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/cbf95b9d129e0a8eca8aa3d484fd88d14331c278/Misc/Warning.png]] This will cause an [[infinite loop|MATT-Infinite Loops]]. Use with caution.
+[[https://github.com/ironmonk88/monks-module-wiki/blob/cbf95b9d129e0a8eca8aa3d484fd88d14331c278/Misc/Warning.png]] 
+
+This will cause an [[infinite loop|MATT-Infinite Loops]]. Use with caution.
 
 ### Current Tiles
 
