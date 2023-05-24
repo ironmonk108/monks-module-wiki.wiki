@@ -14,7 +14,7 @@ A slot machine that runs different sets of actions depending on which images mat
   * Only needed if the Switch Tile Image has transitions.
 * [[Landing|MATT-Landing]]
   * Name: `_failedlanding`
-  * Name: A set of numbers separated by periods that corresponds with images on the wheel tiles. The tile index numbering starts at 0, not 1. Use as many numbers as you have "wheel" tiles.
+  * Name: A set of numbers separated by periods that corresponds with images on the secondary tiles. The tile index numbering starts at 0, not 1. Use as many numbers as you have secondary tiles.
     * You can add more landings with different matches if you want to get in-depth.
 * [[Jump to Landing|MATT-Jump to Landing]]
   * Use as many `{{variable.valuename}}` as you have secondary tiles. Separate them with periods.
