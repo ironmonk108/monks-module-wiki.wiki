@@ -4,7 +4,7 @@
 
 Changes the image of the tile for the triggering player only. Other players will still see the original image unless they trigger the tile themselves.
 
-Add your desired click trigger method, then add the respective [[auto-landing|https://github.com/ironmonk88/monks-module-wiki/wiki/MATT-Landing#automatic-landings]] after the [[Run Macro|MATT-Run Macro]] action to make it into a button; make sure the `Stop When Reached In Code` box is checked on the landing.
+Add your desired click trigger method, then add the respective [[auto-landing|https://github.com/ironmonk88/monks-module-wiki/wiki/MATT-Landing#automatic-landings]] for that click trigger after the [[Run Macro|MATT-Run Macro]] action to make it into a button; make sure the `Stop When Reached In Code` box is checked on the landing.
 
 ## Setup Required
 
