@@ -1,4 +1,4 @@
-# Request Roll, Degrees of Success
+# Request Roll, Tiered Results
 
 Requests a roll from the triggering token, then redirects to the appropriate landing based on the result.
 
