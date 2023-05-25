@@ -26,7 +26,7 @@ The version here assumes your footprint assets are pointing upwards.
 * [[Landing|MATT-Landing]]
 * [[Show/Hide|MATT-Show/Hide]]
 
-> You could use [[Rotation|MATT-Rotation]] instead of [[Alter|MATT-Alter]]  now; I just don't want to replace all the actions in the tile. -Crow
+> You could use [[Rotation|MATT-Rotation]] instead of [[Alter|MATT-Alter]] now, but the rotation animation is unnecessary since it won't even be visible until the token has left the square. -Crow
 
 ## [[Tile Template|MATT-Tile Templates]]
 
