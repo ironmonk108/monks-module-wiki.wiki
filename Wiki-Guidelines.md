@@ -6,3 +6,4 @@
   * Assets named are formatted as ``Action_Name``, with ``_Example`` and ``_##`` being as added as needed. Not a big deal if something deviates, but we really should avoid ``chrome_03489352923.gif`` like I left a few recordings as on my wiki.
 * If an action or page from a module gets updated due to module changes, update the ``Page Last Updated`` at the bottom of that page.
 * If a page becomes deprecated for whatever reason, adjust the page header to `DEPRECATED-Header`
+  * If a sample tile becomes deprecated, remove it from the `Sample Tiles That Use This Action` section of its various actions.
