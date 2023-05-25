@@ -131,6 +131,7 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]]
 * [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]]
 * [[Footrints\|ST-Footprints]]
+* [[Hidden Path\|ST-Hidden Path]]
 * [[Lighthouse\|ST-Lighthouse]]
 * [[Password Input (Basic)|ST-Password-Input-(Basic)]]
 * [[Phase Selector\|ST-Phase Selector]]
