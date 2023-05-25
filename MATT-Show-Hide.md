@@ -70,6 +70,11 @@ How long it takes to fade in/out. Set to 0 for instantaneous.
 * Technically lights & sounds use the attribute `hidden` to control whether they're on or not. MATT does some stuff behind the scenes to target them with [[Activate/Deactivate|MATT-Activate Deactivate]] instead.
 * The issue with ``Fade`` is known.
 
+# Sample Tiles That Use This Action
+
+* [[Footrints\|ST-Footprints]]
+* [[Hidden Path\|ST-Hidden Path]]
+
 # Page Last Updated
 
-MATT 10.13
+MATT 10.20
