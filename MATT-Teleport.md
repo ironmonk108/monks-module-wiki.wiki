@@ -120,7 +120,7 @@ Overrides the default teleport wash color for this tile. Leave it blank to use t
 * Cross-scene teleporting requires a Gamemaster level user to be logged in.
 * Cross-scene teleporting with `Delete Source Token` is going to mess up your combat tracker initiatives if its used in-combat. Its just how Foundry works, initiative is tied to the original token, which was deleted. There is no way around it besides not deleting the token.
 * If the destination cannot be found, the token will instead continue to the original location.
-* Teleporting into a tile **does not** trigger `enter `triggers; teleporting out of a tile **does not** trigger `exit` triggers.
+* Teleporting into a tile **does not** trigger `enter` triggers; teleporting out of a tile **does not** trigger `exit` triggers.
 
 # Page Last Updated
 
