@@ -122,6 +122,10 @@ Overrides the default teleport wash color for this tile. Leave it blank to use t
 * If the destination cannot be found, the token will instead continue to the original location.
 * Teleporting into a tile **does not** trigger `enter` triggers; teleporting out of a tile **does not** trigger `exit` triggers.
 
+# Sample Tiles That Use This Action
+
+* [[Split the Party Trap\|ST-Split the Party Trap]]
+
 # Page Last Updated
 
-MATT 10.16
+MATT 10.20
