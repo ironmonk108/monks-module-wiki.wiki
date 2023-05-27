@@ -4,7 +4,7 @@ Monk's Active Tile Triggers includes a directory for saving tile data; you can t
 
 ## Saving a Template
 
-Click this button on the tile configuration window **AFTER** saving the tile and re-opening the tile configuration window. You will asked to name the template, and then the tile's data will be saved to the Tile Template directory.
+Click this button on the tile configuration window **AFTER** saving the tile and re-opening the tile configuration window. You will be asked to name the template, and then the tile's data will be saved to the Tile Template directory.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/8484fbe8d20686e02bedd15124319de0433c6c3a/MATT/Tile_Templates_Guide/Tile_Config_Template_Button.png]]
 
