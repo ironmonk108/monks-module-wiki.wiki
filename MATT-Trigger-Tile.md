@@ -78,7 +78,7 @@ Use this to add all tokens on with a Tag matching your Use Tagger settings to th
 
 ## Landing
 
-Enter the name of a [[Landing|MATT-Landing]] here that can be used as the starting action thread. This will override any automatic [[Landings|MATT-Landing]] on the targeted tiles.
+Enter the name of a [[Landing|MATT-Landing]] here that can be used as the starting action thread. This will override any [[automatic Landings|MATT-Landing#automatic-landings]] on the targeted tiles.
 
 ## Use Returned Data
 
