@@ -96,6 +96,7 @@ Allows the triggered tile to be triggered even when its disabled.
 
 # Sample Tiles That Use This Action
 
+* [[Reset Scene\|ST-Reset Scene]]
 * [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 
 # Page Last Updated
