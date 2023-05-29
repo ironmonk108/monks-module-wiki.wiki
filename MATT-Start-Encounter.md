@@ -10,9 +10,9 @@ This action acts as a combination of [[Create Token|MATT-Create Token]], [[Selec
 
 The following entity types are able to be targeted.
 
-* [[Journals]] in the directory or within a compendium.
+* [[Journals|Core-Journals]] in the directory or within a compendium.
 
-### Current Journals
+### Current Journals Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
