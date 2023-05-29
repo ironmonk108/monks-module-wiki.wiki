@@ -82,7 +82,7 @@ Enter the name of a [[Landing|MATT-Landing]] here that can be used as the starti
 
 ## Use Returned Data
 
-Adds any data such as tokens or trigger method to the action thread on the triggered tile.
+Adds any data such as tokens or trigger method to the action thread on the triggering tile. This includes `Stop Remaining Actions`, if the triggered tile includes this action, the triggering tile will be stopped as well.
 
 ## Allow Disabled
 
