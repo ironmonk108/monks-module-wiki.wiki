@@ -4,11 +4,11 @@
 
 Install the module via Foundry's Add-on Modules screen. Requires [[Library: Chat Commands|https://foundryvtt.com/packages/_chatcommands]] installed.
 
-## Features
+# Features
 
 This module adds a variety of journal related quality-of-life features as well as several new and specialized journal types.
 
-### Background Music
+## Background Music
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0fbc7c6231ec6ee878bd653716756ca83bc82a2e/Monks_Enhanced_Journal/Background_Music/Background_Music_Icon.png]]
 
@@ -20,7 +20,7 @@ This feature uses the Interface volume by default; if [[Monk's Sound Enhancement
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0fbc7c6231ec6ee878bd653716756ca83bc82a2e/Monks_Enhanced_Journal/Background_Music/Background_Music_Toggle.png]]
 
-### Bookmarks Bar
+## Bookmarks Bar
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/421e9faa4d6613e4f2289af624a23bd63258d158/Monks_Enhanced_Journal/Bookmarks_Bar/Bookmarks_Bar.png]]
 
@@ -28,17 +28,17 @@ Adds a bookmarks tab across the top of the journal window; clicking the star wil
 
 The bookmarks bar can be toggled in the module settings.
 
-### Custom Currency
+## Custom Currency
 
 Add info here.
 
-### Dynamic Fonts
+## Dynamic Fonts
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9c021548364ad3816400e1685462b8f1b1b9d8e0/Monks_Enhanced_Journal/Dynamic_Fonts/Dynamic_Fonts.png]]
 
 To use fonts that scale with Foundry's core font sizes, you will need to format them as `dynamic fonts` in the menu.
 
-### Find Note
+## Find Note
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/2433ab66addb2517223d9eb74050bded01f6eade/Monks_Enhanced_Journal/Jump_to_Pin/Jump_to_Pin.gif]]
 
@@ -46,29 +46,29 @@ Clicking the `Jump to Pin` button will pan the scene canvas to a note pin on the
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/4bc1fb5e37b3ee45c9ca18063ac62ea09543e43f/Monks_Enhanced_Journal/Jump_to_Pin/Jump_to_Pin_Button.png]]
 
-### Forward & Backwards Buttons
+## Forward & Backwards Buttons
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/94b2823c57f8f71a178b52f1153f074ad5e92316/Monks_Enhanced_Journal/Forwards_Backwards_Buttons/Forwards_Backwards_Buttons.png]]
 
 Adds buttons to move to the previous or next journal in the journal directory on the left and right sides of the window respectively. 
 
-### Hide Inline Links
+## Hide Inline Links
 
 Hides inline links to any documents the viewing player doesn't have access to.
 
 This can be toggled in the module settings.
 
-### Hide Notes from Note HUD
+## Hide Notes from Note HUD
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/41683aa856d07dc0d0d9efbf0bd4fbbb07b7f7ba/Monks_Enhanced_Journal/Hide_Notes_from_Notes_HUD/Hide_Notes_from_Notes_HUD.png]]
 
 Adds a toggle button on a note's HUD to show or hide it from the players; it does this by toggling permission levels of the associated journal.
 
-### Inline Roll Requests
+## Inline Roll Requests
 
 This feature requires [[Monk's Tokenbar]] installed and active.
 
-### Monk's Active Tile Triggers Integration
+## Monk's Active Tile Triggers Integration
 
 Having Enhanced Journal installed adds new functionality related to the new journal types to [[MATT|Monk's Active Tile Triggers]].
 
@@ -76,13 +76,13 @@ Having Enhanced Journal installed adds new functionality related to the new jour
 * [[Select Monsters From Encounter|MATT-Select Monsters From Encounter]]
 * [[Start Encounter|MATT-Start Encounter]]
 
-### Right-Click Context Menu
+## Right-Click Context Menu
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b352ff133ff20c98fb569d6d69265c6036b01619/Monks_Enhanced_Journal/Right_Click_Context_Menu/Right_Click_Context_Menu.png]]
 
 By selecting a section of text within an Enhanced Journal, you can right-click that text to either send it to the chat window as a chat message, or extract it to a new journal entry. Extracting it will create a new journal named `Extracted Journal Entry` along with of all of the extracted text.
 
-### Quest Tracker
+## Quest Tracker
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/12ae62f80c250fd63b8eff1dcc3cd896655242c2/Monks_Enhanced_Journal/Quest/Quest_Objectives_Tracker.png]]
 
@@ -90,17 +90,17 @@ Displays any [[Quests|MEJ-Quest]] and associated objects in your world. Visibili
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/12ae62f80c250fd63b8eff1dcc3cd896655242c2/Monks_Enhanced_Journal/Quest/Quest_Objectives_Button.png]]
 
-### Quick Open Last Journal
+## Quick Open Last Journal
 
 Changes the action of right-clicking on the journal directory tab; now it will open the last viewed journal.
 
-### Searchbar
+## Searchbar
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7efcfe9e254e2139e9692004ef3c254b3f5234a8/Monks_Enhanced_Journal/Searchbar/Searchbar.png]]
 
 Adds a searchbar to the top of most journal types.
 
-### Show Player Permissions
+## Show Player Permissions
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e0c50843d666b19a1dd8dce5f6887d1ee166fb80/Monks_Enhanced_Journal/Show_Player_Permissions/Show_Player_Permissions_01.png]]
 
@@ -108,13 +108,13 @@ Adds icons in the journals directory & on journal sub-pages indicating which pla
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/740f7a50e00fdc6301c14c6e59a5e3373e9b4c3f/Monks_Enhanced_Journal/Show_Player_Permissions/Show_Player_Permissions_02.png]]
 
-### Sidebar
+## Sidebar
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/40753cf9c9dec4184e05eba6f2c34034a5e786ed/Monks_Enhanced_Journal/Enhanced_Sidebar/Enhanced_Sidebar.png]]
 
 Adds a collapsible sidebar to the journal window that will keep your journal directory a little closer to your working area.
 
-### Tabs Bar
+## Tabs Bar
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/470adc766b32f07c2f5844e32a6424ca1de703ef/Monks_Enhanced_Journal/Tabs_Bar/Tabs_Bar.png]]
 
@@ -126,33 +126,35 @@ Adds tabs across the top of the journal window; opening a blank tab with the `+`
 * `Shift + Click` to quickly close a tab.
 
 
-#### Actor Tab
+### Actor Tab
 
 By dragging an actor onto a blank tab, it will add that actor to the journal window if you need to reference it during encounters.
 
-### Token Dialog
+## Token Dialog
 
-### New Journal Types
+Add info here.
+
+## New Journal Types
 
 Monk's Enhanced Journals adds the following types of journals; these are in addition to the core journal types and do not replace them.
 
 These journal types can be converted to another type by clicking the clipboard icon in the upper-right; any shared fields will have their data transferred, and unshared data will remain but will be hidden.
 
-#### [[Checklist|MEJ-Checklist]]
-#### [[Encounter|MEJ-Encounter]]
-#### [[Event|MEJ-Event]]
-#### [[Journal Entry|MEJ-Journal Entry]] (Single page)
-#### [[Loot|MEJ-Loot]]
-#### [[Organization|MEJ-Organization]]
-#### [[Person|MEJ-Person]]
-#### [[Picture|MEJ-Picture]]
-#### [[Place|MEJ-Place]]
-#### [[Point of Interest|MEJ-Point of Interest]]
-#### [[Quest|MEJ-Quest]]
-#### [[Shop|MEJ-Shop]]
-#### [[Slideshow|MEJ-Slideshow]]
+### [[Checklist|MEJ-Checklist]]
+### [[Encounter|MEJ-Encounter]]
+### [[Event|MEJ-Event]]
+### [[Journal Entry|MEJ-Journal Entry]] (Single page)
+### [[Loot|MEJ-Loot]]
+### [[Organization|MEJ-Organization]]
+### [[Person|MEJ-Person]]
+### [[Picture|MEJ-Picture]]
+### [[Place|MEJ-Place]]
+### [[Point of Interest|MEJ-Point of Interest]]
+### [[Quest|MEJ-Quest]]
+### [[Shop|MEJ-Shop]]
+### [[Slideshow|MEJ-Slideshow]]
 
-#### Enhanced Journal Tabs
+### Enhanced Journal Tabs
 
 These additional tabs are available for various journal types.
 
