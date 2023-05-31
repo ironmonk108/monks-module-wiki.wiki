@@ -10,8 +10,8 @@ A normal, text entry tab.
 * [[Quest|MEJ-Quest]]
 * [[Person|MEJ-Person]]
 * [[Place|MEJ-Place]]
-* [[Place of Interest|MEJ-Place of Interest]]
+* [[Point of Interest|MEJ-Point of Interest]]
 * [[Shop|MEJ-Shop]]
 
-## Page Last Updated
+# Page Last Updated
 MEJ 10.12
