@@ -1,0 +1,91 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9a086ad0e4a0ce87f21c109df795d8b2189dcef0/Monks_Enhanced_Journal/Shop/Shop.png]]
+
+# Shop
+
+A journal for selling items to players, or for them to be able to sell their stock of ill-gotten loot. Purchased or sold items will automatically be added or removed from their [[assigned actor|Core-Assigning a User an Owned Actor|]], as well as having currency added or subtracted.
+
+## Generate Name
+
+Generates a random name from the roll tables includes with MEJ.
+
+## Shop Owner
+
+You can drag an actor sheet from the sidebar or a compendium to this journal to add that actor as the shop owner. Right-clicking the shop owner gives you several options. 
+
+* `Delete`
+* `Import Items`: This will attempt to import all valid items from that actor sheet to the shop's inventory.
+* `Open Actor Sheet`
+
+## Player Purchasing
+
+Use this dropdown to control whether players are able to buy items from the shop. A player needs to have `Observer` level permissions to the shop, an [[assigned actor|Core-Assigning a User an Owned Actor|]], and a Gamemaster level user needs to be logged in in for for players to do so.
+
+* Closed
+  * `Hidden`
+  * `Visible`
+* Open
+  * `GM Only`: Players can look but not purchase
+  * `Anyone`: Players can freely purchase items from the shop.
+  * `Request Purchase`: Players can attempt to purchase items, which will create a chat card that the GM can approve or disapprove.
+
+## Player Selling
+
+Use this dropdown to control whether players are able to sell items to the shop. A player needs to have `Observer` level permissions to the shop, an [[assigned actor|Core-Assigning a User an Owned Actor|]], and a Gamemaster level user needs to be logged in for for players to do so.
+
+* `Won't purchase from players`
+* `Anyone`:" Players can freely purchase sell to the shop.
+* `Make an offer`: Players can attempt to sell items, which will create a chat card that the GM can approve or disapprove.
+
+## Items Tab
+
+Any `spell` items will be converted to scrolls when added to the shop in D&D 5th Edition.
+
+Items sold to the shop by players are automatically locked in order for the GM to decide if it's okay to sell again.
+
+### Populate from Rolltable
+
+Use this to import a selection of random items from a rolltable.
+
+### Adjust All Prices
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0af1b64b59c72e2fb892e201146498faa4c641fe/Monks_Enhanced_Journal/Shop/Adjust_All_Prices_Button.png]]
+
+Click this to bring up the Adjust Prices window.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0af1b64b59c72e2fb892e201146498faa4c641fe/Monks_Enhanced_Journal/Shop/Adjust_Prices_Window.png]]
+
+Adjust the price multiplier of items here; make sure to hit the `Convert` button before you hit `yes` to push the change to the cost.
+
+### Items
+
+Drag items from the directory or a compendium to add them here.
+
+Use the lock button to prevent players from purchasing that item.
+
+Use the eye button to hide it from players; orange means its hidden.
+
+Item data is stored entirely inside the journal instead of just being linked to.
+#### Rarity
+
+The rarity of the item, if your system uses it.
+
+#### Consume
+
+Click the consumable button to have the item "consumed" when purchased; it will not be added to the player's inventory after they buy it. Use this for food/drinks/services/etc. 
+
+#### Price
+
+Default price of the item.
+
+#### Cost
+
+Actual cost the players have to pay. Default price adjusted by the price multiplier.
+
+## Additional Tabs
+
+* [[Description|MEJ-Description]]
+* [[Notes|MEJ-Notes]]
+* [[Relationships|MEJ-Relationships Shops and Townsfolk]]
+
+# Page Last Updated
+MEJ 10.15
