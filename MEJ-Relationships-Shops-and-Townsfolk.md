@@ -14,7 +14,7 @@ Click the picture to bring up the picture of the related journal; clicking the n
 
 ## Relationships Field
 
-Type your description of the relationship here; this is not synced with the relationship tab of the target journal, so you can have different descriptions here.
+Type your description of the relationship here; this is not synced with the relationship tab of the target journal, so you can have different descriptions here to keep things secret from players.
 
 ## Toggle Visibility
 
@@ -49,4 +49,4 @@ The following types of journals can be added to the relationships tab of other j
 * [[Shop|MEJ-Shop]]
 
 ## Page Last Updated
-MEJ 10.12
+MEJ 10.15
