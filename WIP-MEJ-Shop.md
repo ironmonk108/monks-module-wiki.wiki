@@ -22,9 +22,16 @@ You can drag an actor sheet from the sidebar or a compendium to this journal to 
 
 ### Hours
 
+Range of hours the shop will be open between if `Open Based on World Clock` is checked.
+
 ### Shop Open
 
+* Open
+* Closed
+
 ### Open Based on World Clock
+
+Check this to have the use shop only be availale based on the `Hours` range based on the world clock.
 
 ### Player Purchasing
 
