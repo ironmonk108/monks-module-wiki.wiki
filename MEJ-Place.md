@@ -12,7 +12,7 @@ See [[Description|MEJ-Description]].
 
 See [[Details|MEJ-Details]].
 
-## Relationships Tab
+## Townsfolk, Shops, & Relationships Tabs
 
 See [[Relationships|MEJ-Relationships Shops and Townsfolk]].
 
