@@ -4,12 +4,25 @@
 
 A journal for storing information about large locations in your world such as towns and cities.
 
-## Additional Tabs
+## Description Tab
 
-* [[Description|MEJ-Description]]
-* [[Details|MEJ-Details]]
-* [[Notes|MEJ-Notes]]
-* [[Relationships, Shops, and Townsfolk|MEJ-Relationships Shops and Townsfolk]]
+See [[Description|MEJ-Description]].
 
-## Page Last Updated
-MEJ 10.12
+## Details Tab
+
+See [[Details|MEJ-Details]].
+
+## Relationships Tab
+
+See [[Relationships|MEJ-Relationships Shops and Townsfolk]].
+
+## Offerings Tab
+
+See [[Offerings|MEJ-Offerings]].
+
+## Notes Tab
+
+See [[Notes|MEJ-Notes]].
+
+# Page Last Updated
+MEJ 10.15
