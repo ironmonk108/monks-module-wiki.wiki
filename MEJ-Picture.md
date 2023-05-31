@@ -4,5 +4,7 @@
 
 A single picture; similar to the pre-V10 image journal.
 
+The picture can be zoomed with `Ctrl + mouse wheel`.
+
 ## Page Last Updated
-MEJ 10.12
+MEJ 10.15
