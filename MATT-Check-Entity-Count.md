@@ -61,7 +61,7 @@ By default this starts on `Current Tokens`. Click the button again to have the d
 * Current [[Walls|Core-Walls]] Collection 
   * This one can be used with [[door triggers|MATT-Triggering a Tile via Door]] for various effects.
 
-### Use Tagger
+### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
