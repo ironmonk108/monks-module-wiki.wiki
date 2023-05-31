@@ -16,6 +16,10 @@ You can drag an actor sheet from the sidebar or a compendium to this journal to 
 * `Import Items`: This will attempt to import all valid items from that actor sheet to the shop's inventory.
 * `Open Actor Sheet`
 
+## Description Tab
+
+See [[Description|MEJ-Description]].
+
 ## Details Tab
 
 ### Hours
@@ -102,11 +106,13 @@ Default price of the item.
 
 Actual cost the players have to pay. Default price adjusted by the price multiplier.
 
-## Additional Tabs
+## Relationships Tab
 
-* [[Description|MEJ-Description]]
-* [[Notes|MEJ-Notes]]
-* [[Relationships|MEJ-Relationships Shops and Townsfolk]]
+See [[Relationships|MEJ-Relationships Shops and Townsfolk]].
+
+## Notes Tab
+
+See [[Notes|MEJ-Notes]].
 
 # Page Last Updated
 MEJ 10.15
