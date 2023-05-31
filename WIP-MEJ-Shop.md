@@ -4,8 +4,6 @@
 
 A journal for selling items to players, or for them to be able to sell their stock of ill-gotten loot. Purchased or sold items will automatically be added or removed from their [[assigned actor|Core-Assigning a User an Owned Actor|]], as well as having currency added or subtracted.
 
-You can drag one shop onto another to either replace or add items to the store.
-
 ## Generate Name
 
 Generates a random name from the roll tables includes with MEJ.
@@ -62,6 +60,8 @@ Logs any items purchased by players or sold to the shop.
 Any `spell` items will be converted to scrolls when added to the shop in D&D 5th Edition.
 
 Items sold to the shop by players are automatically locked in order for the GM to decide if it's okay to sell again.
+
+You can drag one shop onto another to either replace or add items to the store from the dragged shop's inventory.
 
 ### Populate from Rolltable
 
