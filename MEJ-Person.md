@@ -38,7 +38,6 @@ See [[Relationships|MEJ-Relationships Shops and Townsfolk]].
 
 See [[Offerings|MEJ-Offerings]].
 
-
 ## Notes Tab
 
 See [[Notes|MEJ-Notes]].
