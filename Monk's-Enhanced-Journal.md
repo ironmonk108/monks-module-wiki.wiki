@@ -16,6 +16,8 @@ Pressing this button will bring up a filepicker; here you can add a sound file a
 
 The sound can be toggled on and off using this button that will appear if a sound has been added.
 
+This feature uses the Interface volume by default; if [[Monk's Sound Enhancements]] is installed, it instead uses the Sound Effects volume provided.
+
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0fbc7c6231ec6ee878bd653716756ca83bc82a2e/Monks_Enhanced_Journal/Background_Music/Background_Music_Toggle.png]]
 
 ### Bookmarks Bar
@@ -118,7 +120,11 @@ Adds a collapsible sidebar to the journal window that will keep your journal dir
 
 Adds tabs across the top of the journal window; opening a blank tab with the `+` button will make the next journal you open from the directory open in that tab.
 
-`Shift + Click` to quickly close a tab.
+* Journals can be dragged directly to the tab bar to open them.
+* Tabs can be dragged & dropped to reorder them.
+* `Alt + Click` to open a tab outside the MEJ browser.
+* `Shift + Click` to quickly close a tab.
+
 
 #### Actor Tab
 
