@@ -4,6 +4,10 @@
 
 A journal for storing information and a collection of actor data for quickly creating encounters.
 
+## Description Tab
+
+See [[Description|MEJ-Description]].
+
 ## Monsters Tab
 
 Drag an actor from the directory or a compendium to add them to the list of monsters in this encounter. You can also click the `Populate from Rolltable` button to configure importing monsters directly from a roll table.
@@ -30,18 +34,19 @@ This also accessible by right-clicking a note on the canvas that is linked to an
 
 If the `remaining` is less than the `quantity`, increases it to match.
 
-
 ## DCs
 
 Click the `Add` button to bring the DC Configuration window; here you can select a type of roll, set the difficulty, and give it a name; saving it will add it to the list of DCs for quick reference.
 
 If you have [[Monk's Tokenbar]] installed, clicking the dice icon will initiate a Request Roll from your selected tokens.
 
-## Additional Tabs
+## Relationships Tab
 
-* [[Description|MEJ-Description]]
-* [[Notes|MEJ-Notes]]
-* [[Relationships|MEJ-Relationships Shops and Townsfolk]]
+See [[Relationships|MEJ-Relationships Shops and Townsfolk]].
 
-## Page Last Updated
-MEJ 10.12
+## Notes Tab
+
+See [[Notes|MEJ-Notes]].
+
+# Page Last Updated
+MEJ 10.15
