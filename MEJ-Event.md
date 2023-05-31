@@ -4,10 +4,17 @@
 
 Intended for notable or otherwise events in your world.
 
-## Additional Tabs
+## Description Tab
 
-* [[Notes|MEJ-Notes]]
-* [[Relationships|MEJ-Relationships]]
+See [[Description|MEJ-Description]].
 
-## Page Last Updated
-MEJ 10.12
+## Relationships Tab
+
+See [[Relationships|MEJ-Relationships Shops and Townsfolk]].
+
+## Notes Tab
+
+See [[Notes|MEJ-Notes]].
+
+# Page Last Updated
+MEJ 10.15
