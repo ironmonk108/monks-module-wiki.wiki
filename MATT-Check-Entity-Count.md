@@ -46,6 +46,8 @@ Use this to count the number of player tokens on the scene, then continue based 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
+Use this to check whether an entity exists that meets any filters preceding this action.
+
 By default this starts on `Current Tokens`. Click the button again to have the dropdown appear to select other collections.
 
 * Current [[Actors|Core-Actors]] Collection
