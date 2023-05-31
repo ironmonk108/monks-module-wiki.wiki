@@ -18,7 +18,15 @@ You can drag an actor sheet from the sidebar or a compendium to this journal to 
 * `Import Items`: This will attempt to import all valid items from that actor sheet to the shop's inventory.
 * `Open Actor Sheet`
 
-## Player Purchasing
+## Details Tab
+
+### Hours
+
+### Shop Open
+
+### Open Based on World Clock
+
+### Player Purchasing
 
 Use this dropdown to control whether players are able to buy items from the shop. A player needs to have `Observer` level permissions to the shop, an [[assigned actor|Core-Assigning a User an Owned Actor|]], and a Gamemaster level user needs to be logged in in for for players to do so.
 
@@ -37,6 +45,8 @@ Use this dropdown to control whether players are able to sell items to the shop.
 * `Won't purchase from players`
 * `Anyone`:" Players can freely purchase sell to the shop.
 * `Make an offer`: Players can attempt to sell items, which will create a chat card that the GM can approve or disapprove.
+
+### Interaction Log
 
 ## Items Tab
 
