@@ -29,6 +29,11 @@ If checked, players can see the quest.
 
 If checked, this quest shows in the Quest Tracker.
 
+
+## Description Tab
+
+See [[Description|MEJ-Description]].
+
 ## Objectives Tab
 
 Click the `Add` button to bring up the objectives configuration window.
@@ -45,11 +50,13 @@ Depending on your module settings, this will either add to the already set entit
 
 This also accessible by right-clicking a note on the canvas that is linked to a quest journal.
 
-## Additional Tabs
+## Relationships Tab
 
-* [[Description|MEJ-Description]]
-* [[Notes|MEJ-Notes]]
-* [[Relationships|MEJ-Relationships Shops and Townsfolk]]
+See [[Relationships|MEJ-Relationships Shops and Townsfolk]].
 
-## Page Last Updated
-MEJ 10.12
+## Notes Tab
+
+See [[Notes|MEJ-Notes]].
+
+# Page Last Updated
+MEJ 10.15
