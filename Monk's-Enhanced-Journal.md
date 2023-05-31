@@ -118,6 +118,8 @@ Adds a collapsible sidebar to the journal window that will keep your journal dir
 
 Adds tabs across the top of the journal window; opening a blank tab with the `+` button will make the next journal you open from the directory open in that tab.
 
+`Shift + Click` to quickly close a tab.
+
 #### Actor Tab
 
 By dragging an actor onto a blank tab, it will add that actor to the journal window if you need to reference it during encounters.
