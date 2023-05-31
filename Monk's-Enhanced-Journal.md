@@ -76,6 +76,10 @@ Having Enhanced Journal installed adds new functionality related to the new jour
 * [[Select Monsters From Encounter|MATT-Select Monsters From Encounter]]
 * [[Start Encounter|MATT-Start Encounter]]
 
+## Page Anchor
+
+Adds a field to canvas notes to jump to a specific section of text when the note is opened.
+
 ## Right-Click Context Menu
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b352ff133ff20c98fb569d6d69265c6036b01619/Monks_Enhanced_Journal/Right_Click_Context_Menu/Right_Click_Context_Menu.png]]
