@@ -36,5 +36,5 @@ Drag items from the directory or within a compendium to the sheet to add them he
 
 Item data is stored entirely inside the journal instead of just being linked to.
 
-## Page Last Updated
-MEJ 10.12
+# Page Last Updated
+MEJ 10.15
