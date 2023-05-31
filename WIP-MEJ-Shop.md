@@ -55,6 +55,8 @@ Use this dropdown to control whether players are able to sell items to the shop.
 
 ### Interaction Log
 
+Logs any items purchased by players or sold to the shop.
+
 ## Items Tab
 
 Any `spell` items will be converted to scrolls when added to the shop in D&D 5th Edition.
