@@ -81,11 +81,15 @@ Click this to bring up the Adjust Prices window.
 
 Adjust the price multiplier of items here; make sure to hit the `Convert` button before you hit `yes` to push the change to the cost.
 
+### Clear All Items
+
+Deletes the shops inventory, except for locked items. Hold `Ctrl` to clear locked items as well.
+
 ### Items
 
 Drag items from the directory or a compendium to add them here.
 
-Use the lock button to prevent players from purchasing that item.
+Use the lock button to prevent players from purchasing that item. This also locks items from being cleared with `Clear All Items`.
 
 Use the eye button to hide it from players; orange means its hidden.
 
