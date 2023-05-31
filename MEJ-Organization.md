@@ -4,12 +4,21 @@
 
 A journal for storing information about groups, religions, gaming groups, and companies within your world.
 
-## Additional Tabs
+## Description Tab
 
-* [[Description|MEJ-Description]]
-* [[Notes|MEJ-Notes]]
-* [[Offerings|MEJ-Offerings]]
-* [[Relationships|MEJ-Relationships Shops and Townsfolk]]
+See [[Description|MEJ-Description]].
 
-## Page Last Updated
-MEJ 10.12
+## Offerings Tab
+
+See [[Offerings|MEJ-Offerings]].
+
+## Relationships Tab
+
+See [[Relationships|MEJ-Relationships Shops and Townsfolk]].
+
+## Notes Tab
+
+See [[Notes|MEJ-Notes]].
+
+# Page Last Updated
+MEJ 10.15
