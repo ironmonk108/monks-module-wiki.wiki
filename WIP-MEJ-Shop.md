@@ -55,7 +55,7 @@ Use this dropdown to control whether players are able to sell items to the shop.
 * `Anyone`:" Players can freely purchase sell to the shop.
 * `Make an offer`: Players can attempt to sell items, which will create a chat card that the GM can approve or disapprove.
 
-### Interaction Log
+### Transaction Log
 
 Logs any items purchased by players or sold to the shop.
 
