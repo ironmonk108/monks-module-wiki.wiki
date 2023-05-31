@@ -1,6 +1,6 @@
 # Description
 
-A normal, text entry tab.
+A normal text entry tab.
 
 # Available For
 
