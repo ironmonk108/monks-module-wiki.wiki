@@ -2,7 +2,7 @@
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/70433ca61af707f17ceec3c3ac04a913e2cc5709/MATT/Use_Tagger/Use_Tagger.png]]
 
-Allows the inputting of [[Tagger|https://foundryvtt.com/packages/tagger]] Tags as the target of actions. Any entities of valid types with matching Tags will be affected.
+Allows the inputting of [[Tagger|https://foundryvtt.com/packages/tagger]] Tags as the target of actions. Any entities of valid types for that particular action with matching Tags will be affected.
 
 Targeting a Tag will add a new icon to the action list for that action, to show that it's targeting a Tag instead of directly targeting a Tagged entity. Directly targeting something will display the first Tag on that entity in the action list, instead of displaying the random ID of it.
 
