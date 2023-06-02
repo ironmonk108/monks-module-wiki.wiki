@@ -53,3 +53,19 @@ How long each slide takes to complete.
 ## Slides Tab
 
 Click the `+` button to add a new slide; each slide can adjusted to have their own settings independent from the slideshow defaults.
+
+### Slide Image
+
+Filepath for the slide.
+
+### Sizing
+
+* Contain
+  * Displays the full image in the center; if it doesn't fill the screen it displays a stretched double of the image behind the main one.
+* Cover
+  * Centers & crops the image to fit the screen.
+* Stretch
+  * Stretches the image to fit the screen.
+
+# Page Last Updated
+* MEJ 10.15
