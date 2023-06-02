@@ -67,5 +67,9 @@ Filepath for the slide.
 * Stretch
   * Stretches the image to fit the screen.
 
+### Text
+
+Drag & draw a text box on top of the slide image.
+
 # Page Last Updated
 * MEJ 10.15
