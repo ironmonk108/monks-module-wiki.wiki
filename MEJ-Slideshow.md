@@ -16,6 +16,8 @@ If checked, the slideshow will loop continuously.
 
 ### Canvas Color
 
+Fill color for any slides using the `Contain` sizing.
+
 ### Audio
 
 #### Audio File
