@@ -61,7 +61,7 @@ Filepath for the slide.
 ### Sizing
 
 * `Contain`
-  * Displays the full image in the center; if it doesn't fill the screen it displays a stretched double of the image behind the main one.
+  * Displays the full image in the center; if it doesn't fill the screen it displays a stretched double of the image behind the main one, or fills it with the background color if one is picked.
 * `Cover`
   * Centers & crops the image to fit the screen.
 * `Stretch`
