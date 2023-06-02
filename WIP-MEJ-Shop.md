@@ -67,6 +67,8 @@ Items sold to the shop by players are automatically locked in order for the GM t
 
 You can drag one shop onto another to either replace or add items to the store from the dragged shop's inventory.
 
+You can drag and drop a folder of items to add all of them to the shop.
+
 ### Populate from Rolltable
 
 Use this to import a selection of random items from a rolltable.
