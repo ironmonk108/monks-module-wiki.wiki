@@ -104,6 +104,10 @@ Changes the action of right-clicking on the journal directory tab; now it will o
 
 Adds a searchbar to the top of most journal types.
 
+## Show to Chat
+
+Adds the option on the `Show to Players` window to send journal images to the chat window.
+
 ## Show Player Permissions
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e0c50843d666b19a1dd8dce5f6887d1ee166fb80/Monks_Enhanced_Journal/Show_Player_Permissions/Show_Player_Permissions_01.png]]
