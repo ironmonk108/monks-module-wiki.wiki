@@ -60,11 +60,11 @@ Filepath for the slide.
 
 ### Sizing
 
-* Contain
+* `Contain`
   * Displays the full image in the center; if it doesn't fill the screen it displays a stretched double of the image behind the main one.
-* Cover
+* `Cover`
   * Centers & crops the image to fit the screen.
-* Stretch
+* `Stretch`
   * Stretches the image to fit the screen.
 
 ### Text
