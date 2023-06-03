@@ -61,13 +61,19 @@ Logs any items purchased by players or sold to the shop.
 
 ## Items Tab
 
-Any `spell` items will be converted to scrolls when added to the shop in D&D 5th Edition.
-
-Items sold to the shop by players are automatically locked in order for the GM to decide if it's okay to sell again.
+The GM can drag items from the item directory or a compendium to add them to the shop. Players can drag items from an owned actor here to sell them.
 
 You can drag one shop onto another to either replace or add items to the store from the dragged shop's inventory.
 
 You can drag and drop a folder of items to add all of them to the shop.
+
+* Any `spell` items will be converted to scrolls when added to the shop in D&D 5th Edition.
+* Items sold to the shop by players are automatically locked in order for the GM to decide if it's okay to sell again.
+* You can sort columns by item name, cost, or price. 
+
+
+
+
 
 ### Populate from Rolltable
 
@@ -96,6 +102,7 @@ Use the lock button to prevent players from purchasing that item. This also lock
 Use the eye button to hide it from players; orange means its hidden.
 
 Item data is stored entirely inside the journal instead of just being linked to.
+
 #### Rarity
 
 The rarity of the item, if your system uses it.
