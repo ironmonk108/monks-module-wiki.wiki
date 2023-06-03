@@ -69,7 +69,8 @@ You can drag and drop a folder of items to add all of them to the shop.
 
 * Any `spell` items will be converted to scrolls when added to the shop in D&D 5th Edition.
 * Items sold to the shop by players are automatically locked in order for the GM to decide if it's okay to sell again.
-* You can sort columns by item name, cost, or price. 
+* You can sort columns by item name, cost, or price.
+  * You cannot sort by rarity.
 
 
 
