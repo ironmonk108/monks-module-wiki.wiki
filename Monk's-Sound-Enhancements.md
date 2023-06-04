@@ -31,6 +31,7 @@ By right-clicking a track to open it's configuration, you can check `Hide Name`;
 Adds a new sound effects slider to control the volume of various sounds.
 
 * The [[Play Sound File|MATT-Play Sound File]] action from [[Monk's Active Tile Triggers]] uses this if Sound Enhancements is active.
+* The journal sounds from [[Monk's Enhanced Journals]] uses this setting if Sound Enhancements is active.
 
 ### Sounds Tab
 
