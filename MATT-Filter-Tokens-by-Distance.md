@@ -67,7 +67,7 @@ Use this to filter all tokens with a Tag matching your Use Tagger settings.
 
 ## Notes
 
-* This filter action has the `Continue If` built in, and does not need to be followed with a [[Check Entity Count|MATT-Check Entity Count]], unlike most other filters.
+* This filter action has the `Continue If` built in, and does not need to be followed with a [[Check Entity Count|MATT-Check Entity Count]], unlike most other filters. Though if you want a "Not Close Enough" redirect for your triggering player, you will still need one.
 * This does **not** let tokens trigger a tile by movement from outside the tile borders. 
 
 # Page Last Updated
