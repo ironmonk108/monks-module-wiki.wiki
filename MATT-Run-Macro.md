@@ -6,9 +6,9 @@ Runs macros.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-Use this to target a specific macro. Attempting to target a macro on the hotbar will do nothing.
+Use this to target a specific macro.
 
-* [[Macros|Core-Macros]] in the directory or within a compendium.
+* [[Macros|Core-Macros]] on the macro bar, in the directory, or within a compendium.
 
 ### Current Macro Collection
 
@@ -42,4 +42,4 @@ Separate arguments by spaces; if using an argument with multiple words, put it i
 
 # Page Last Updated
 
-MATT 10.20
+MATT 10.21
