@@ -48,6 +48,8 @@ Use this to alter all player tokens on the scene.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
+Use this to alter the current action collection.
+
 * Current [[Actors|Core-Actors]] Collection
 * Current [[Drawings|Core-Drawings]] Collection
 * Current [[Items|Core-items]] Collection
@@ -57,8 +59,6 @@ Use this to alter all player tokens on the scene.
 * Current [[Tiles|Core-Tiles]] Collection
 * Current [[Tokens|Core-Tokens]] Collection 
 * Current [[Walls|Core-Walls]] Collection 
-
-Use this to alter the current action collection.
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
