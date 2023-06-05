@@ -98,7 +98,7 @@ Toggles the attributes between the values; if the attribute is neither value whe
 * `= ({{entity.elevation}} || 0) == 10 ? 20 : 10`
 
 When toggling hexcodes, the letters need to be lowercase, the handlebars & codes need to be inside quotation marks, and the "0" inside the parentheses needs to be replaced with ""#ffffff". Example below.
-* `= ("{{entity.tint}}" || "#ffffff") == "#ff0000" ? "#0000ff" : "#ff0000"`
+* `= ("{{entity.texture.tint}}" || "#ffffff") == "#ff0000" ? "#0000ff" : "#ff0000"`
 
 
 ### [[Handlebar Expressions|MATT-Handlebar Expressions]]
