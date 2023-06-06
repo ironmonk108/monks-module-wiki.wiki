@@ -55,7 +55,7 @@ Toggles the attributes between the values; if the attribute is neither value whe
 
 ### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
-* ``{{variable.valuename}}``Sets or modifies elevation an amount equal to a stored [[variable|MATT-Variable]].
+* ``{{variable.valuename}}`` Sets or modifies elevation an amount equal to a stored [[variable|MATT-Variable]].
 
 ## Notes
 
