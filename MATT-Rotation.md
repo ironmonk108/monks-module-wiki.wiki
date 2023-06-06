@@ -56,9 +56,7 @@ Use this to rotate all entities of a valid type with a Tag matching your Use Tag
 
 ## Rotation
 
-Use `+` to increase rotation clockwise, and `-` to decrease rotation counterclockwise (having a space between the operator and the value is not important here, unlike some other actions).
-
-Use a value without an operator to set the rotation to that amount.
+* Use `+` and `-` to set or modify your rotation. [[Space is Important|MATT-Space is Important]].
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/a396e92614b2b89f9652c4be58e04f9a370063b8/Misc/Important.png]]
 
@@ -67,4 +65,4 @@ Foundry handles rotation by normalizing the value that gets set in rotation befo
 ## Notes
 
 # Page Last Updated
-MATT 10.20
+MATT 10.21
