@@ -39,6 +39,7 @@ The text field here accepts handlebar expressions, which can be used to customiz
 * ``{{token.name}}`` Sends the name of the current token to the dialog.
 * ``{{user.name}}`` Sends the name of the current user to the dialog.
 * ``{{value.items.0.name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the dialog.
+* ``{{variable.valuename}}`` References a stored [[variable|MATT-Variable]].
 
 ### Custom HTML
 
@@ -157,9 +158,11 @@ Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here
 
 # Sample Tiles That Use This Action
 
+* [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]]
+* [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]]
 * [[Password Input (Basic)|ST-Password-Input-(Basic)]]
 * [[Phase Selector\|ST-Phase Selector]]
 
 # Page Last Updated
 
-MATT 10.20
+MATT 10.21
