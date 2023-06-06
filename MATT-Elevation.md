@@ -10,7 +10,7 @@ This action is used to modify the elevation of tokens.
 
 Use this to directly change the elevation of an entity; the following entity types are able to be targeted.
 
-* [[Tokens]]
+* [[Tokens|Core-Tokens]]
 
 ### Triggering Token
 
@@ -42,7 +42,7 @@ Use this to change the elevation of the current tokens collection.
 
 Use this to change the elevation of entities of a valid type with a Tag matching your Use Tagger settings.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ## Value
 
