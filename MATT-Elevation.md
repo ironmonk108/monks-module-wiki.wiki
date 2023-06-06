@@ -53,6 +53,10 @@ Use this to change the elevation of entities of a valid type with a Tag matching
 Toggles the attributes between the values; if the attribute is neither value when triggered, it will turn into the first one here, `10`. 
 * `= ({{entity.elevation}} || 0) == 10 ? 20 : 10`
 
+### [[Handlebar Expressions|MATT-Handlebar Expressions]]
+
+* ``{{variable.valuename}}``Sets or modifies elevation an amount equal to a stored [[variable|MATT-Variable]].
+
 ## Notes
 
 # Page Last Updated
