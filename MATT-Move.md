@@ -104,8 +104,8 @@ This option only works with ``Active Scene``; attempting to move to an off-scene
 
 The following Taggable entity types may be used as a destination, attempting to use a different type as the destination will result in failure and errors.
 
-* [[Tiles]] <sup>Tagger</sup>
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ## Positioning
 
@@ -137,4 +137,4 @@ Turn this on to have a moved token trigger further tiles along the path.
 
 # Page Last Updated
 
-MATT 10.15
+MATT 10.21
