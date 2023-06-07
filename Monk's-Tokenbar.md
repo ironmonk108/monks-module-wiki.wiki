@@ -32,7 +32,7 @@ The attributes shown in the tokenbar can be modified in the module settings.
 
 * The datapath is trimmed, you just need the attribute code.
 * You can use math and combine attributes in the attribute fields; `[[spells.spell1+spells.spell2+spells.spell3+spells.spell4+spells.spell5+spells.spell6+spells.spell7+spells.spell8+spells.spell9]]` will show how many total spell slots the tokens have for example (D&D 5th Edition).
-* You can display multiple attributes in the same line using `:`; `attributes.hp.value:attributes.hp.max`
+* You can display multiple attributes in the same line using `:`; `attributes.hp.value:attributes.hp.max` or `attributes.hp.value + "/" + attributes.hp.max`.
 * If using an attribute that displays `undefined` when empty instead of 0, use `'{{resources.secondary.value}}' || 0` to make it display `0`.
 
 # Additional Features
