@@ -10,21 +10,20 @@ Install the module via Foundry's Add-on Modules screen.
 
 * [[Hurt/Heal|MATT-Hurt/Heal]] will be updated at some point and no longer work if there is a space between the operator and the value. Please delete the space in any actions you may have with it.
 
-# For Former Users of Crow's Guide
+# MATT is Not a Replacement for a GM
 
-* Well, this has gone from a Google document titled "How to Abuse MATT" to the unofficial wiki, and now to the official wiki for MATT. Its been quite a journey.
-* I am not updating every action with a screenshot of the action window anymore; that was too much work keeping that updated.
-* Any macros meant to by run by tiles are now included in the [[Sample Tile|MATT-Sample Tiles]] itself. 
-* I am currently not going to be maintaining a list of attributes for each entity type; the links to each entity type now include instructions on finding the attributes in the console. I may revisit this if I can find a way to automate it in the future.
+You're going to need a Gamemaster logged in to utilize some of MATT's functionality. There is no way around this due to the way Foundry handles permissions. In general, if its something a player cannot do on their own, it's going to require a GM as MATT just routes things players lack permission for through the GM.
+
+<sup>GM</sup> next to an action means it requires a Gamemaster level user to be logged in on Foundry. Some other actions may require a GM for secondary options; please double-check an action's notes if you have issues (these may not be 100% up to date in this area, and can depend on your player settings as well). 
+
 
 # Miscellaneous MATT Notes
 
-* <sup>GM</sup> next to an action means it requires a Gamemaster level user to be logged in on Foundry. Some other actions may require a GM for secondary options; please double-check an action's notes if you have issues. In general, if its something a player cannot do on their own, its going to require a GM as MATT just routes things players lack permission for through the GM.
 * Actions with text fields, such as Chat Message & Notification continue to store their text data when swapped into another action. While not a big deal, this could still add up in your data. I recommend just deleting these actions if you decide you need to replace them with a different one.
 * You can duplicate actions in the list by right clicking on them.
 * When setting up complex tiles involving landings & redirects, it is recommended to add "feedback" actions; IE, a chat message to show where the thread went. This makes it much easier to diagnose problems. You'll see these in some of the [[Sample Tiles|MATT-Sample Tiles]].
 * There is no limit on the number of actions per tile; though the more you add, the more data it adds to your tile and scene. Our currently known record is 600 separate actions on one tile.
-* You can now drag & drop an action from one tile to another tile.
+* [[https://github.com/ironmonk88/monks-module-wiki/blob/296376e206795278c73cb7c89a0d6203caaf7cc3/Misc/New.png]] You can now drag & drop an action from one tile to another tile.
 
 # Starting Area
 
