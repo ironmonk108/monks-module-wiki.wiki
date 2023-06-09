@@ -32,7 +32,7 @@ Use this to reset the tile history on all tiles with a Tag matching your Use Tag
 
 This section controls which tokens have their history reset.
 
-* [[Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ### Triggering Token
 
@@ -56,7 +56,7 @@ Use this to reset history for all player tokens on the scene.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to reset history for the current tokens collection. If used by the GM with no token selected, it will reset all history.
+Use this to reset history for the current tokens collection.
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
@@ -67,4 +67,4 @@ Use this to reset history for all tokens with a Tag matching your Use Tagger set
 ## Notes
 
 # Page Last Updated
-MATT 10.11
+MATT 10.21
