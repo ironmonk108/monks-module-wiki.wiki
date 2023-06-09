@@ -50,7 +50,7 @@ Check this to keep sounds from building up and overlapping if that sound file is
 
 ## Notes
 
-* If a single instance of this action is run multiple times due to a loop, it will cancel the previously playing sound from this action.
+* If a single instance of this action is run multiple times due to a loop or quickly being triggered again, it will cancel the previously playing sound from this action.
 
 # Page Last Updated
-MATT 10.16
+MATT 10.21
