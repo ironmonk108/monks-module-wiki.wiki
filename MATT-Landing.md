@@ -96,7 +96,7 @@ These are used with Door triggers for different actions based on how the door wa
 * ``_dooropen`` Whenever the door state is changed to opened, run the code from this point.
 * ``_doorclose`` Whenever the door state is changed to closed, run the code from this point.
 * ``_doorlock`` Whenever the door state is changed to locked, run the code from this point.
-* ``_doorsecret`` Whenever the door state is changed to secret, run the code from this point.
+* ``_doorsecret`` Whenever the door state is changed to or from secret, run the code from this point.
 * ``_doorchecklock`` Whenever the locked door has an attempt to open it, run the code from this point.
   * Always place this in the action list after `_doorlock`, or it will go to this one first.
 
@@ -150,4 +150,4 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-MATT 10.20
+MATT 10.21
