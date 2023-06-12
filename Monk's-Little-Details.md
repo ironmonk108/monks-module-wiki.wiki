@@ -44,6 +44,8 @@ It will search folder 1 for any matching art, then search folder 2 for any match
 
 Adds a row of shortcut buttons to jump to each section of the compendium types.
 
+Also adds `Type` & `Source` sorting to the compendium directory, as well as allowing folders to have their own sorting.
+
 ### Core CSS Changes
 
 #### Image Changes
