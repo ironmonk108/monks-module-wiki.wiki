@@ -83,7 +83,7 @@ You can double-click this field to bring up the location details window. You can
 
 ### Current Location
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/2b172d48052e43b6a1516cc0f78e5d40991558a6/MATT/Actions/Move/Move_from_Roll_Table.png]]
 
 Using this action following a [[Roll Table|MATT-Roll Table]] action, if the table's result is text entries properly formatted to coordinates, the entity will move to those coordinates. ``{"x": 100, "y": 100}`` will move the entity to 100, 100 for example.
 
