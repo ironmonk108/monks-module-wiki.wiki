@@ -44,10 +44,6 @@ See [[Space is Important|MATT-Space is Important]].
 
 Add a [[Delay|MATT-Delay Actions]] between setting the attribute and filtering for the attribute. 
 
-## Why do my actions break when I copy tiles or scenes?
-
-Just like links everywhere else in Foundry, tile actions **will** break when cloned/copied because the IDs are not the same as the original. Either [[Use Tagger|MATT-Use Tagger]] for the actions that Tagger works with and fix the ones that don't, or use [[Scene Packer|https://foundryvtt.com/packages/scene-packer]]'s ability to maintain IDs.
-
 ## Why does my cross-scene Teleport action not work when using Tagger?
 
 Double check that the Teleport action's [[Use Tagger|MATT-Use Tagger]] settings are `All Scenes`.
