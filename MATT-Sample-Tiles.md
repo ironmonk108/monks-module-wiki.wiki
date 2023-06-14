@@ -71,6 +71,7 @@ Only including commonly asked for filters here.
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[Elevation Filter\|ST-Elevation Filter]] | | | | | ✔️ | 
+| [[Item Filter\|ST-Item Filter]] | | | | | ✔️ | 
 | [[Language Filter, D&D 5E\|ST-Language-Filter-DnD-5E]] | D&D 5E | | | | ✔️ | 
 | [[Language Filter, PF 2E\|ST-Language-Filter-PF-2E]] | PF 2E | | | | ✔️ | 
 | [[Name Filter\|ST-Name Filter]] | | | | | ✔️ | 
