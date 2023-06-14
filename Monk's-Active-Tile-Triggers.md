@@ -16,6 +16,11 @@ You're going to need a Gamemaster logged in to utilize some of MATT's functional
 
 <sup>GM</sup> next to an action means it requires a Gamemaster level user to be logged in on Foundry. Some other actions may require a GM for secondary options; please double-check an action's notes if you have issues (these may not be 100% up to date in this area, and can depend on your player settings as well). 
 
+# Don't Put Scenes In Compendiums Without Either Tagger or Scene Packer
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/d08174a89469b2679420fc6134343d4ed47665eb/Misc/Important.png]]
+
+Just like links everywhere else in Foundry, tile actions **will** break when cloned/copied because the IDs are not the same as the original. Either [[Use Tagger|MATT-Use Tagger]] for the actions that Tagger works with and fix the ones that don't, or use [[Scene Packer|https://foundryvtt.com/packages/scene-packer]]'s ability to maintain IDs.
 
 # Miscellaneous MATT Notes
 
