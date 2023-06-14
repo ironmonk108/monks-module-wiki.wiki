@@ -7,6 +7,8 @@ Depending on how you use this, it can be used to do slightly different things.
 * Counts the number of tokens within the tile.
 * Counts the number of entities with a specific [[Use Tagger|MATT-Use Tagger]] Tag.
 
+When running a basic filter on the triggering token, just leave this at `Current Tokens` with a value of `> 0`.
+
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
@@ -95,7 +97,6 @@ Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the des
 ## Notes
 
 * This action used to display as `Continue if` in the action list; you may still see this in older screenshots or videos.
-* When running a basic attribute filter on the triggering token, just leave this at `Current Tokens` with a value of `> 0`.
 
 # Sample Tiles That Use This Action
 
