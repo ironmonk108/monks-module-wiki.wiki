@@ -105,6 +105,7 @@ Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the des
 * [[Door w/ Open, Closed, and Secret Images\|ST-Door with Open, Closed, and Secret Images]]
 * [[Elevation Filter\|ST-Elevation Filter]]
 * [[Hidden Path\|ST-Hidden Path]]
+* [[Item Filter\|ST-Item Filter]]
 * [[Language Filter, D&D 5E\|ST-Language-Filter-DnD-5E]]
 * [[Language Filter, PF 2E\|ST-Language-Filter-PF-2E]]
 * [[Name Filter\|ST-Name Filter]]
@@ -117,4 +118,4 @@ Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the des
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-MATT 10.20
+MATT 10.21
