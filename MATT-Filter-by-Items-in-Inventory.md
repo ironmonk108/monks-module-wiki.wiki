@@ -78,7 +78,8 @@ Required quantity of that item in the quantity field.
 # Sample Tiles That Use This Action
 
 * [[Chess Piece Capture\|ST-Chess Piece Capture]]
+* [[Item Filter\|ST-Item Filter]]
 
 # Page Last Updated
 
-MATT 10.12
+MATT 10.21
