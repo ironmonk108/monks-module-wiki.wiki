@@ -16,7 +16,7 @@ To get the tile ID, click the little book icon in the upper left of the tile con
 
 ## Specific Scene
 
-If you're trying to trigger a tile on a scene other than the currently viewed one, use `@Tile[Scene.sceneIDhere.Tile.tileIDhere]{Tile Trigger}` instead; you need to `sceneIDhere` with the ID of the scene that has the tile you want triggered.
+If you're trying to trigger a tile on a scene other than the currently viewed one, use `@Tile[Scene.sceneIDhere.Tile.tileIDhere]{Tile Trigger}` instead; you need to replace `sceneIDhere` with the ID of the scene that has the tile you want triggered.
 
 ## Check if Active
 
