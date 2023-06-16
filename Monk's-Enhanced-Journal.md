@@ -140,7 +140,11 @@ By dragging an actor onto a blank tab, it will add that actor to the journal win
 
 ## Token Dialog
 
-Add info here.
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7825b6c8d0fdd4e33ea24cabb1519a3bab427838/Monks_Enhanced_Journal/Token_Dialog/Token_Dialog_Example.gif]]
+
+By putting text inside a [[List|MEJ-List]], or just a regular journal with dialog options in a bullet list, tokens can display random sayings when they're clicked on. 
+
+Add a journal to a token by using the dropdown on the token configuration window.
 
 ## New Journal Types
 
