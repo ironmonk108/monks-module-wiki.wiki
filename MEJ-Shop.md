@@ -47,7 +47,7 @@ Use this dropdown to control whether players are able to buy items from the shop
   * `Anyone`: Players can freely purchase items from the shop.
   * `Request Purchase`: Players can attempt to purchase items, which will create a chat card that the GM can approve or disapprove.
 
-## Player Selling
+### Buy Back
 
 Use this dropdown to control whether players are able to sell items to the shop. A player needs to have `Observer` level permissions to the shop, an [[assigned actor|Core-Assigning a User an Owned Actor|]], and a Gamemaster level user needs to be logged in for for players to do so.
 
