@@ -52,7 +52,7 @@ Use this dropdown to control whether players are able to buy items from the shop
 Use this dropdown to control whether players are able to sell items to the shop. A player needs to have `Observer` level permissions to the shop, an [[assigned actor|Core-Assigning a User an Owned Actor|]], and a Gamemaster level user needs to be logged in for for players to do so.
 
 * `Won't purchase from players`
-* `Anyone`:" Players can freely purchase sell to the shop.
+* `Anyone`: Players can freely purchase sell to the shop.
 * `Make an offer`: Players can attempt to sell items, which will create a chat card that the GM can approve or disapprove.
 
 ### Transaction Log
