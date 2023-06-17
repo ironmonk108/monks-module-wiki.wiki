@@ -152,10 +152,10 @@ Monk's Enhanced Journals adds the following types of journals; these are in addi
 
 These journal types can be converted to another type by clicking the clipboard icon in the upper-right; any shared fields will have their data transferred, and unshared data will remain but will be hidden.
 
-### [[Checklist|MEJ-Checklist]]
 ### [[Encounter|MEJ-Encounter]]
 ### [[Event|MEJ-Event]]
 ### [[Journal Entry|MEJ-Journal Entry]] (Single page)
+### [[List|MEJ-List]]
 ### [[Loot|MEJ-Loot]]
 ### [[Organization|MEJ-Organization]]
 ### [[Person|MEJ-Person]]
