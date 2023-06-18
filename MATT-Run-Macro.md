@@ -31,6 +31,7 @@ Separate arguments by spaces; if using an argument with multiple words, put it i
 ## Notes
 
 * While this action doesn't specifically require a Gamemaster level user logged in, your macro may.
+* If your macros won't run, try unchecking the [[Use Core Macro Execute|MATT-Module-Settings#use-core-macro-execute]] module setting.
 
 # Sample Tiles That Use This Action
 
