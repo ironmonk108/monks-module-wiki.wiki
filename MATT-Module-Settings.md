@@ -7,6 +7,8 @@ Select a type of trigger to be used as a default on newly created tiles. See [[T
 ## Use Core Macro Execute
 Checking this box uses foundry core system to execute a macro. With this box unchecked the Macros are Handled by Active tiles primarily.
 
+> You'll usually to leave this off. -Crow
+
 ## Allow Players
 
 This setting allows for players to trigger active tiles when the GM isn't present. Most useful for landing pages and journals. Some Modules will keep changelogs on your behalf if a player logs in and changes something.
