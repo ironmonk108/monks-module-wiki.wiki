@@ -30,7 +30,7 @@ The bookmarks bar can be toggled in the module settings.
 
 ## Custom Currency
 
-Add info here.
+> I've got no real idea how this works, sorry. -Crow
 
 ## Dynamic Fonts
 
