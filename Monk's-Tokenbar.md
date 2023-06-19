@@ -69,6 +69,8 @@ By selecting one or more tokens and hitting the request roll button, you can sen
 
 Please note that the PF 2e setting `Preview D20 Rolls` interferes with auto-rolling requests. It will need to be disabled for each user on in the player configuration window.
 
+The flavor text field in the Request Roll configuration accepts custom HTML styling.
+
 ### Allow Players to Request Rolls
 
 If this setting is enabled, players can initiate rolls using predefined macros the Gamemaster has set up (see below).
