@@ -61,6 +61,10 @@ This text field accepts handlebar expressions, which can be used to customize th
 * ``{{token.name}}`` Sends the name of the current token to the message.
 * ``{{user.name}}`` Sends the name of the current user to the message.
 
+### Custom HTML
+
+This field can be stylized with custom HTML.
+
 ## [[Roll Modes|https://foundryvtt.com/article/dice/]]
 
 Who can see the roll.
