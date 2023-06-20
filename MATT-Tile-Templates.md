@@ -41,7 +41,7 @@ Drag the template from the window to the canvas.
   * [[Token Attacher|https://foundryvtt.com/packages/token-attacher/]] data is included in this; if the tile was attached to a token when it was saved, it will be created as a broken link and will be unable to be moved until you fix this via Token Attacher's macros.
   * Z-Index is another issue; if your template is saved at Z 0, and you drop it where there is another tile at Z 100, you will be placing it below the other tile and be unable to see it.
 * [[Multiple Document Selection]] works in this directory, allowing you to mass move, delete, or export & import templates between worlds.
-  * Tile targets will still broken when importing. [[Use Tagger|MATT-Use Tagger]] for targets that accept Tags, and fix the ones that don't manually.
+  * Tile targets will still be broken when importing. [[Use Tagger|MATT-Use Tagger]] for targets that accept Tags, and fix the ones that don't manually.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/5c0af547a3d94d050b747857cd8c16ed144f09ca/Misc/Warning.png]]
 
