@@ -135,6 +135,7 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[Lighthouse\|ST-Lighthouse]]
 * [[Password Input (Basic)|ST-Password-Input-(Basic)]]
 * [[Phase Selector\|ST-Phase Selector]]
+* [[Random Gravestone Generator\|ST-Random Gravestone Generator]]
 * [[Randomized Actions\|ST-Randomized Actions]]
 * [[Reference Player Count\|ST-Reference Player Count]]
 * [[Request Roll, Basic Success & Failures\|ST-Request Roll Basic Success and Failures]]
