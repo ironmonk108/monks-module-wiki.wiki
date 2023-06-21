@@ -34,7 +34,8 @@
 | [[Password Input\|ST-Password Input (Basic)]] | | | | | ✔️ | 
 | [[Phase Selector\|ST-Phase Selector]] | | | | | ✔️ | 
 | [[Open Item Pile\|ST-Open Item Pile]] | | | [[Item Piles\|https://foundryvtt.com/packages/item-piles]] | | ⛔ |
-| [[Random NPC Dialog\|ST-Random NPC Dialog]] | | | | | ✔️ | 
+| [[Phase Selector\|ST-Phase Selector]] | | | | | ✔️ | 
+| [[Random Gravestone Generator\|ST-Random Gravestone Generator]] | | | | | ✔️ | 
 | [[Randomized Actions\|ST-Randomized Actions]] | | | | | ✔️ | 
 | [[Reference Player Count\|ST-Reference Player Count]] | | | | | ⛔ | 
 | [[Reset Scene\|ST-Reset Scene]] | | | | | ✔️ | 
