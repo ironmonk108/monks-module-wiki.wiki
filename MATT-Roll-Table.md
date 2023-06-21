@@ -38,6 +38,7 @@ Example of an [[Add Item|MATT-Add Item]] that adds the rolled currency.
 
 # Sample Tiles That Use This Action
 
+* [[Random Gravestone Generator\|ST-Random Gravestone Generator]]
 * [[Random NPC Dialog\|ST-Random NPC Dialog]]
 * [[Randomized Actions\|ST-Randomized Actions]]
 * [[Split the Party Trap\|ST-Split the Party Trap]]
