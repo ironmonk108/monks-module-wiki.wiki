@@ -49,7 +49,8 @@ This field accepts handlebar expressions. You will need to include the source of
 # Sample Tiles That Use This Action
 
 * [[Boss Music\|ST-Boss Music]]
+* [[Random Gravestone Generator\|ST-Random Gravestone Generator]]
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
 
 # Page Last Updated
-MATT 10.20
+MATT 10.21
