@@ -2,7 +2,7 @@
 
 # Random Gravestone Generator
 
-When interacted with, it randomly generates a person from one of your roll tables and manner of death from another. 
+When interacted with, it randomly generates a person from one of your roll tables and manner of death from another; then saves the inscription for continuity.
 
 ## Setup Required
 
