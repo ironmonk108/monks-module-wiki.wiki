@@ -8,14 +8,14 @@ Adds entities to the `Current Action Collection`.
 
 The following entity types are able to be targeted.
 
-* [[Drawings|Core-Drawings]] <sup>Tagger</sup>
-* [[Lights|Core-Lights]] <sup>Tagger</sup>
-* [[Notes|Core-Notes]] <sup>Tagger</sup>
-* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
-* [[Templates|Core-Templates]] <sup>Tagger</sup>
-* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
-* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
-* [[Walls|Core-Walls]] <sup>Tagger</sup>
+* [[Drawings|Core-Drawings]]
+* [[Lights|Core-Lights]]
+* [[Notes|Core-Notes]]
+* [[Sounds|Core-Sounds]]
+* [[Templates|Core-Templates]]
+* [[Tiles|Core-Tiles]]
+* [[Tokens|Core-Tokens]]
+* [[Walls|Core-Walls]]
 
 ### Tokens Within Triggering Tile
 
@@ -34,6 +34,15 @@ Use this to add all player tokens on the scene to the `Current Action Collection
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
 Use this to add all Tagged entities matching your [[Use Tagger|MATT-Use Tagger]] settings to the `Current Action Collection`.
+
+* [[Drawings|Core-Drawings]] <sup>Tagger</sup>
+* [[Lights|Core-Lights]] <sup>Tagger</sup>
+* [[Notes|Core-Notes]] <sup>Tagger</sup>
+* [[Sounds|Core-Sounds]] <sup>Tagger</sup>
+* [[Templates|Core-Templates]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Walls|Core-Walls]] <sup>Tagger</sup>
 
 # Sample Tiles That Use This Action
 
