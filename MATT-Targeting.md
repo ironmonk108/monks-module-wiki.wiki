@@ -2,7 +2,7 @@
 
 Most actions have multiple of the following targets; depending on the action, the types of entity able to selected will differ.
 
-## Select Entity
+## Select Entity / Select Location
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/49d77f237239ba70a95c4126c3c8050acf21c0d8/MATT/MATT_Targeting/Select_Entity.png]]
 
