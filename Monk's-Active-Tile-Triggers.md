@@ -117,8 +117,8 @@ The action list is extremely long and can be scrolled through.
 * [[Show Dialog|MATT-Show Dialog]]
 * [[Show Image|MATT-Show Image]]
 * [[Show/Hide|MATT-Show/Hide]] <sup>GM</sup>
-* [[Stop Token Movement|MATT-Stop Token Movement]]
 * [[Stop Sounds|MATT-Stop Sounds]]
+* [[Stop Token Movement|MATT-Stop Token Movement]]
 * [[Switch Tile Image|MATT-Switch Tile Image]] <sup>GM</sup>
 * [[Target|MATT-Target]]
 * [[Teleport|MATT-Teleport]]
