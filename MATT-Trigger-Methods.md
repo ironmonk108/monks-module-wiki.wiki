@@ -104,5 +104,13 @@ This can be triggered in several ways. Technically it just means the tile won't 
 
 This one is specifically used with the ``Tiles Under Door`` targeting option of [[door triggers|MATT-Triggering a Tile via Door]].
 
+## Lighting Change
+
+This triggers whenever the scene's global lighting value changes.
+
+## Time Change
+
+This triggers whenever the world's time clock changes. You will likely need a separate module to adjust this, unless you're on PF2E, which has it integrated.
+
 ## Page Last Updated
-MATT 10.12
+MATT 11.01
