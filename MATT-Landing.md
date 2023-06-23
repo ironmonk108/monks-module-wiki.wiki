@@ -66,6 +66,8 @@ When used on a tile with their corresponding [[triggers|MATT-Trigger Methods]], 
 * ``_ready``(on scene load)
 * ``_manual``
 * ``_door`` Only including this one for comprehensiveness; there really isn't any valid reason to use this one that I can think of; use the specific Door Trigger landings below.
+* ``_darkness#`` Accepts a number in the range of 0-100. It will trigger when the darkness level hits that percentage exactly.
+* ``_time#`` Accepts numbers; this is the number of minutes after midnight it will trigger at.
 
 #### Direction Based Landings
 
@@ -151,4 +153,4 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-MATT 10.21
+MATT 11.01
