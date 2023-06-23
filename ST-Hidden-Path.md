@@ -8,7 +8,7 @@ The tiles need to be at least 2x1, and need to overlap each other.
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e8343e97ab2f531b5da13d55a7612963a321d8a3/MATT/Sample_Tiles/Hidden_Path/Hidden_Path.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/51972444cf5c7e031d7f5acd551850927ee8bd2e/MATT/Sample_Tiles/Hidden_Path/Hidden_Path.png]]
 
 ### Setup Tab
 
@@ -79,19 +79,6 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "id": "ECN2bUn9sa9wonIw"
         },
         {
-          "action": "exists",
-          "data": {
-            "entity": {
-              "id": "within",
-              "name": "Tokens within Tile"
-            },
-            "collection": "tokens",
-            "count": ">= 0",
-            "none": ""
-          },
-          "id": "pmEpUPI17lREWsoY"
-        },
-        {
           "action": "showhide",
           "data": {
             "entity": {
@@ -144,8 +131,8 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "exportSource": {
       "world": "module-assembly",
       "system": "pf2e",
-      "coreVersion": "10.291",
-      "systemVersion": "4.12.2"
+      "coreVersion": "11.302",
+      "systemVersion": "5.0.0-beta2"
     }
   },
   "overhead": false,
@@ -162,7 +149,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   },
   "hidden": true,
   "locked": false,
-  "id": "cP9DCPvNHpTl27qs",
+  "id": "8iGn8MqiabVOpNIN",
   "name": "Hidden_Path",
   "visible": true,
   "img": null,
