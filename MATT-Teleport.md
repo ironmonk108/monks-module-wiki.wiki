@@ -121,6 +121,7 @@ Overrides the default teleport wash color for this tile. Leave it blank to use t
 * Cross-scene teleporting with `Delete Source Token` is going to mess up your combat tracker initiatives if its used in-combat. Its just how Foundry works, initiative is tied to the original token, which was deleted. There is no way around it besides not deleting the token.
 * If the destination cannot be found, the token will instead continue to the original location.
 * Teleporting into a tile **does not** trigger `enter` triggers; teleporting out of a tile **does not** trigger `exit` triggers.
+* [[https://github.com/ironmonk88/monks-module-wiki/blob/1697a5b8aba4e2f4bba5f5c116be004507818cb2/Misc/Important.png]] There's a glitch with this action when its triggered by entering a tile from the bottom-right; the token is moved, but it isn't visually updated on the canvas until another change modifies or accesses it's token document.
 
 # Sample Tiles That Use This Action
 
@@ -128,4 +129,4 @@ Overrides the default teleport wash color for this tile. Leave it blank to use t
 
 # Page Last Updated
 
-MATT 10.20
+MATT 11.01
