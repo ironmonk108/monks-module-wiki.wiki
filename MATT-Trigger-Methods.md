@@ -8,6 +8,8 @@ This triggers when a token enters the tile.
 
 This does NOT include the triggering token when used with "Tokens Within Tile" as your first action's target unless you add a small [[delay|MATT-Delay Actions]] before the first action. The token _is_ entering, the tile triggers, and it hasn't fully finished entering yet without the delay.
 
+This trigger doesn't work if the token's endpoint is adjacent to the edge of the scene canvas. The easiest fix is just leave scene padding on and don't put tiles in the edge of the scene.
+
 ## Exit
 
 This triggers when a token exits the tile.
