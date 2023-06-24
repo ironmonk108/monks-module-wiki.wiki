@@ -48,7 +48,7 @@ If the journal is of a type added by [[Monk's Enhanced Journal]], check this box
 
 ## Notes
 
-* This action overrides permissions on the selected journal; this not apply to any pages in the journal when selecting a multi-page journal.
+* This action overrides permissions on the selected journal; this currently does not apply to any pages in the journal when selecting a multi-page journal.
 
 # Page Last Updated
 MATT 11.01
