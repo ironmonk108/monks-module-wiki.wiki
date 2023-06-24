@@ -56,6 +56,7 @@ If you have [[Monk's Wall Enhancement]] installed, you can use `Ctrl + right-cli
 
 * The core setting `Left-Click to Release Objects` may interfere with these triggers.
 * The MATT setting `Allow Door Click-Through` may interfere with these triggers. As this setting was originally added as a placeholder until proper door triggers could be added, this setting can usually be left disabled.
+* You can set up [[auto-landings|MATT-Landing#door-trigger-landings]] to have different sets of actions for each different door trigger.
 
 ## Page Last Updated
 * MATT 10.15
