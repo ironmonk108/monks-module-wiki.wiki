@@ -10,7 +10,7 @@ Opens a journal for the selected players.
 
 Use this to directly select a journal to be opened.
 
-* [[Journals]] in the directory or within a compendium.
+* [[Journals|Core-Journals]] in the directory or within a compendium.
 
 ### Player Tokens
 
@@ -48,5 +48,7 @@ If the journal is of a type added by [[Monk's Enhanced Journal]], check this box
 
 ## Notes
 
+* This action overrides permissions on the selected journal; this not apply to any pages in the journal when selecting a multi-page journal.
+
 # Page Last Updated
-MATT 10.16
+MATT 11.01
