@@ -176,6 +176,10 @@ These additional tabs are available for various journal types.
 #### [[Offerings|MEJ-Offerings]]
 #### [[Relationships, Shops, and Townsfolk|MEJ-Relationships Shops and Townsfolk]]
 
+## Misc Notes
+
+* `Shift + Click` to clear saved images from the various journals types.
+
 # Bug Reporting
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
