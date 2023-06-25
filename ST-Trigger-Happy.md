@@ -1,6 +1,6 @@
 # Trigger Happy
 
-Just a tile with all of the trigger based [[auto-landings|MATT-Landing#trigger-method-landings]] besides `_door` on it. Not really recommended, but its available anyway.
+Just a tile with all of the trigger based [[auto-landings|MATT-Landing#trigger-method-landings]] besides `_door` on it as of the time it was created. Not really recommended, but its available anyway.
 
 ## Setup Required
 
