@@ -81,7 +81,7 @@ Teleports the target entity to another entity with a Tag matching your Use Tagge
 
 ## Positioning
 
-This field only appears if a tile is directly targeted or a Tag is being used. It allows you select where the token will be teleported to within the destination tile.
+This field only appears if a tile is directly targeted or a Tag is being used. It allows you select where the token will be teleported to within the destination tile. If your destination is a Tagged token, this field does nothing.
 
 * Random Within
 * Center
