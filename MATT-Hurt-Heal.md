@@ -64,7 +64,7 @@ Use this to hurt or heal all tokens with a Tag matching your Use Tagger settings
 * ``{{variable.valuename}}`` Hurt or heal an amount equal to a stored [[variable|MATT-Variable]].
 
 ## Notes
-* There is currently no way to use damage types. I recommend following [[Tyreal74's guide|https://github.com/Tyreal74/FoundryStuff/wiki/Creating-Traps-with-Monks-Active-Tile-Triggers]] on setting up a Trap NPC Actor with a properly set up [[Attack action|MATT-Attack]].
+* There is currently no way to use damage types. I recommend following [[Tyreal74's guide|https://github.com/Tyreal74/FoundryStuff/wiki/Creating-Traps-with-Monks-Active-Tile-Triggers]] on setting up a Trap NPC Actor with a properly set up [[Attack action|MATT-Attack]] if you need damage types.
 
 # Page Last Updated
 MATT 10.20
