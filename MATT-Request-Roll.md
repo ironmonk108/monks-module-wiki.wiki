@@ -46,6 +46,8 @@ Use this to request a roll from all tokens with a Tag matching your Use Tagger s
 
 The drop-down will be populated with a list of rolls available in your system, along with basic dice rolls.
 
+* D&D 5th Edition: Tool rolls are **not** available through the MATT UI.
+
 ## DC
 
 The target number the roll needs to meet or beat to succeed. This is required if this action is preceding a [[Redirect Request Results|MATT-Redirect Request Results]] action.
