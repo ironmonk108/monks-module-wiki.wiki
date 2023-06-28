@@ -8,8 +8,8 @@ Using a space between the operator and the number, ``+ 100``, will increase/decr
 
 Not using a space, ``+100``, will set the attribute to that amount.
 
-Most actions with value fields will make use of this.
+Most actions with value fields will make use of this. [[Hurt/Heal|MATT-Hurt Heal]] being an exception.
 
 # Page Last Updated
 
-MATT 10.15
+MATT 11.01
