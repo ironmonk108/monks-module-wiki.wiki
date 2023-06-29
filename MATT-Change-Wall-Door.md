@@ -44,7 +44,7 @@ Leave this blank to not change this status.
 * Toggle
 
 ## Notes
-* Despite the name, it can't currently target regular walls. Use [[Alter|MATT-Alter]] instead for now.
+* Despite the name, it can't currently target regular walls. Use [[Alter|MATT-Alter]] instead for now if you need to change other wall attributes.
 
 # Page Last Updated
 MATT 10.15
