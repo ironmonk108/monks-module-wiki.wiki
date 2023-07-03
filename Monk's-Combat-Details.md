@@ -34,11 +34,11 @@ These features all specifically apply to combat turns starting or ending.
 
 ### Show Next Up/Your Turn Notification
 
-Sends a notification to a player when their turn is up next or starting.
+Sends a notification to a player when their turn is up next or starting. The message can be customized in the module settings.
 
 ### Next Turn/Current Turn/New Round Sounds
 
-Plays a sound for a player when their turn is up next or starting.
+Plays a sound for a player when their turn is up next or starting. The message can be customized in the module settings.
 
 ### Automatically Clear Targets
 
@@ -56,9 +56,17 @@ Adds a chat message to make tracking which round chat cards were created in easi
 
 If enabled, the GM's screen will pan to each combatant as their turn starts.
 
+## Jump to Combatant
+
+Adds the option to right-click a combatant in the combat tracker and jump to their turn without having to scroll through each combatant in-between.
+
 ## Hide Enemies
 
 Hides enemies in the combat tracker until either combat has started, or until they've had their first turn.
+
+## Placeholder Combatants
+
+Adds the option to right-click a combatant in the combat tracker and create a placeholder combatant based on them, with its own name & initiative. Useful for hazards or lair actions.
 
 ## Prevent Combat Without Initiative
 
