@@ -10,6 +10,10 @@ Install the module via Foundry's Add-on Modules screen.
 
 All features can toggled in the module settings.
 
+## Automatic Pop Out
+
+Adds an option to automatically pop out the combat tracker when combat is created or combat starts.
+
 ## Automatically Mark Defeated
 
 This feature automatically marks tokens defeated when their HP either reaches 0 or goes negative while the combat tracker is active.
