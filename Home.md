@@ -1,4 +1,8 @@
-Welcome to Monk's Module Wiki.
+# Welcome to Monk's Module Wiki.
+
+### Important
+
+Please do not open bug tickets here; any issues should be opened on their module's respective GitHub. 
 
 ## [[Always HP]]
 ## [[Breaktime]]
