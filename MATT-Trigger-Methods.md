@@ -84,7 +84,7 @@ This triggers a tile after combat is ended.
 
 ## Scene Change
 
-Runs the tile actions when the scene is loaded; this includes when a player initially logs into Foundry.
+Runs the tile actions when the scene is loaded by a player. If the scene is activated, it will trigger for each player loading in without any extra filtering.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/cbf95b9d129e0a8eca8aa3d484fd88d14331c278/Misc/Warning.png]] 
 
