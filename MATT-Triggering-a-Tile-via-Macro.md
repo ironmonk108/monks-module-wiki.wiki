@@ -29,6 +29,8 @@ tile.document.trigger({options: { landing: "test2"}});
 
 ## ID Trigger at Specific Landing, Requires Token
 
+This one passes the selected token to the tile.
+
 ```js
 // Replace the tile ID with the ID of the tile to be triggered.
 // Requires a token to be selected when activated.
