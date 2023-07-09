@@ -19,7 +19,7 @@ canvas.tiles.get("tile ID").document.trigger({tokens:[canvas.tokens.controlled[0
 
 ## ID Trigger at Specific Landing
 
-Triggers the tile at a specific [[Landing|MATT-Landing]].
+Triggers the tile at a specific [[Landing|MATT-Landing]]; it instead triggers it at the start of the tile actions if the landing doesn't exist.
 
 ```js
 // Replace the tile ID with the ID of the tile to be triggered.
@@ -29,7 +29,7 @@ tile.document.trigger({options: { landing: "test2"}});
 
 ## ID Trigger at Specific Landing, Requires Token
 
-This one passes the selected token to the tile.
+This one passes the selected token to the tile. Triggers the tile at a specific [[Landing|MATT-Landing]]; it instead triggers it at the start of the tile actions if the landing doesn't exist.
 
 ```js
 // Replace the tile ID with the ID of the tile to be triggered.
@@ -41,7 +41,7 @@ canvas.tiles.get("tile ID").document.trigger({tokens:[canvas.tokens.controlled[0
 
 ```js
 
-// Replace the tile ID with the ID of the tile to be triggered.
+// Replace the first tile ID with the ID of the tile to be triggered.
 // Requires a token to be selected when activated.
 let tileID = "tile ID";
 let tileb = canvas.tiles.get(tileID);
