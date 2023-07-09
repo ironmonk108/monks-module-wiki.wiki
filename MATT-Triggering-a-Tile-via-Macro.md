@@ -41,7 +41,7 @@ canvas.tiles.get("tile ID").document.trigger({tokens:[canvas.tokens.controlled[0
 
 // Replace the tile ID with the ID of the tile to be triggered.
 // Requires a token to be selected when activated.
-let tileID = "gSvPNJWtmBnjGI64";
+let tileID = "tile ID";
 let tileb = canvas.tiles.get(tileID);
 let landingName = "test 2b";
 
