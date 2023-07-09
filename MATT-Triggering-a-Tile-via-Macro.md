@@ -27,6 +27,45 @@ let tile = canvas.tiles.get("tile ID);
 tile.document.trigger({options: { landing: "test2"}});
 ```
 
+## ID Trigger at Specific Landing, Requires Token
+
+```js
+// Replace the tile ID with the ID of the tile to be triggered.
+// Requires a token to be selected when activated.
+canvas.tiles.get("tile ID").document.trigger({tokens:[canvas.tokens.controlled[0].document], method: 'trigger', options: { landing: "test2"}})
+```
+
+### Fancier Version of ID Trigger at Specific Landing, Requires Token
+
+```js
+
+// Replace the tile ID with the ID of the tile to be triggered.
+// Replace the tile ID with the ID of the tile to be triggered.
+// Requires a token to be selected when activated.
+let tileID = "gSvPNJWtmBnjGI64";
+let tileb = canvas.tiles.get(tileID);
+let landingName = "test 2b";
+
+if (tileb) {
+  let token = canvas.tokens.controlled[0];
+  if (token) {
+    // Check if the landing name exists
+    if (tileb.document.flags?.['monks-active-tiles']?.actions?.some(action => action.data.tag === landingName)) {
+      tileb.document.trigger({
+        tokens: [token.document],
+        method: 'trigger',
+        options: { landing: landingName }
+      });
+    } else {
+      ui.notifications.error("Landing not found.");
+    }
+  } else {
+    ui.notifications.error("No token selected.");
+  }
+} else {
+  ui.notifications.error("Tile not found.");
+}
+
 ## Tagger Trigger
 
 ```js
