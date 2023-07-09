@@ -40,7 +40,6 @@ canvas.tiles.get("tile ID").document.trigger({tokens:[canvas.tokens.controlled[0
 ```js
 
 // Replace the tile ID with the ID of the tile to be triggered.
-// Replace the tile ID with the ID of the tile to be triggered.
 // Requires a token to be selected when activated.
 let tileID = "gSvPNJWtmBnjGI64";
 let tileb = canvas.tiles.get(tileID);
