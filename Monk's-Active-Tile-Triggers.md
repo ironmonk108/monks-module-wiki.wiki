@@ -28,7 +28,8 @@ Just like links everywhere else in Foundry, tile actions **will** break when clo
 * You can duplicate actions in the list by right clicking on them.
 * When setting up complex tiles involving landings & redirects, it is recommended to add "feedback" actions; IE, a chat message to show where the thread went. This makes it much easier to diagnose problems. You'll see these in some of the [[Sample Tiles|MATT-Sample Tiles]].
 * There is no limit on the number of actions per tile; though the more you add, the more data it adds to your tile and scene. Our currently known record is 600 separate actions on one tile.
-* [[https://github.com/ironmonk88/monks-module-wiki/blob/296376e206795278c73cb7c89a0d6203caaf7cc3/Misc/New.png]] You can now drag & drop an action from one tile to another tile.
+* You can now drag & drop an action from one tile to another tile.
+* [[https://github.com/ironmonk88/monks-module-wiki/blob/296376e206795278c73cb7c89a0d6203caaf7cc3/Misc/New.png]] You can now insert actions above or below another action by right-clicking.
 
 # Starting Area
 
@@ -144,6 +145,7 @@ The action list is extremely long and can be scrolled through.
 * [[Jump to Landing|MATT-Jump to Landing]]
 * [[Landing|MATT-Landing]]
 * [[Loop Through Entities|MATT Loop Through Entities]]
+* [[Redirect Based on Method|MATT Redirect Based on Method]]
 * [[Redirect Based on Player Type|MATT-Redirect Based on Player Type]]
 * [[Run All Batch Actions|MATT-Run All Batch Actions]]
 * [[Stop Remaining Actions|MATT-Stop Remaining Actions]]
