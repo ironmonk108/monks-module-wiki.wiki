@@ -18,6 +18,10 @@ The dropdown controls who can loot the sheet when viewing it.
 
 Enter your currency amounts here; click `Distribute` to bring up a window to set up the currency split.
 
+### Transfer
+
+Drag an actor here to transfer between the actor & the loot journal.
+
 ## Populate from Rolltable
 
 You can use the `Populate from Rolltable` button to import randomized loot from a rolltable.
@@ -37,4 +41,4 @@ Drag items from the directory or within a compendium to the sheet to add them he
 Item data is stored entirely inside the journal instead of just being linked to.
 
 # Page Last Updated
-MEJ 10.15
+MEJ 11.03
