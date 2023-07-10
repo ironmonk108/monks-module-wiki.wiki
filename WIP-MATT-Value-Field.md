@@ -9,4 +9,4 @@ Value fields accept Foundry's rolling syntax and advanced dice modifiers.
 
 ### Handlebar Expressions
 
-All value fields accept [[Handlebar Expressinons|MATT-Handlebar Expressions]].
+All value fields accept [[Handlebar Expressions|MATT-Handlebar Expressions]].
