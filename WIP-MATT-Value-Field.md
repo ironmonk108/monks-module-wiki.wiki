@@ -1,8 +1,6 @@
 ### Dice Notation
 
-``[[/publicroll 1d4]]{label}]]``
-
-Value fields accept Foundry's advanced dice modifiers.
+Value fields accept Foundry's rolling syntax and advanced dice modifiers.
   * https://foundryvtt.com/article/dice/
   * https://foundryvtt.com/article/dice-modifiers/
   * https://foundryvtt.com/article/dice-advanced/
