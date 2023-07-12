@@ -208,7 +208,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 ### Actions
 
 * [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]]
-  * Variable Name: Needs to increment on each tile.
+  * Variable Name: Needs to increment on each tile and needs to target the main tile.
   * Value: `{{tile.flags.monks-active-tiles.fileindex}}`
 
 ### Images
