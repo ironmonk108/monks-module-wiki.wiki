@@ -59,6 +59,8 @@ These all have one of the various combat triggers, and are only intended to be u
 
 ## Door Triggers
 
+Tiles intended to be [[triggered by doors|MATT-Triggering a Tile via Door]].
+
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[Door w/ Open and Closed Images\|ST-Door with Open and Closed Images]] | | | | | ✔️ |
@@ -86,6 +88,7 @@ Various `enter` & `exit` triggers or combination of.
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[Hidden Path\|ST-Hidden Path]] | | | | | ✔️ | 
+| [[Motion Activated Door\|ST‐Motion Activated Door]] | | | | | ✔️ | 
 | [[Pressure Plate, Basic On/Off\|ST‐Pressure-Plate-Basic-On-Off]] | | | | | ✔️ | 
 
 ## Request Roll Variations
