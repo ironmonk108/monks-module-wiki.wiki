@@ -136,8 +136,10 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[Footrints\|ST-Footprints]]
 * [[Hidden Path\|ST-Hidden Path]]
 * [[Lighthouse\|ST-Lighthouse]]
+* [[Motion Activated Door\|ST‐Motion Activated Door]]
 * [[Password Input (Basic)|ST-Password-Input-(Basic)]]
 * [[Phase Selector\|ST-Phase Selector]]
+* [[Pressure Plate, Basic On/Off\|ST‐Pressure-Plate-Basic-On-Off]]
 * [[Random Gravestone Generator\|ST-Random Gravestone Generator]]
 * [[Randomized Actions\|ST-Randomized Actions]]
 * [[Reference Player Count\|ST-Reference Player Count]]
@@ -154,4 +156,4 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-MATT 11.01
+MATT 11.02
