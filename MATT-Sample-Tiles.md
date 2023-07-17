@@ -86,7 +86,7 @@ Various `enter` & `exit` triggers or combination of.
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[Hidden Path\|ST-Hidden Path]] | | | | | ✔️ | 
-| [[Pressure Plate Basic On Off\|ST‐Pressure-Plate-Basic-On-Off]] | | | | | ✔️ | 
+| [[Pressure Plate, Basic On/Off\|ST‐Pressure-Plate-Basic-On-Off]] | | | | | ✔️ | 
 
 ## Request Roll Variations
 
