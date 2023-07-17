@@ -4,7 +4,7 @@
 
 If a token is rotated to the proper degree inside the tile, it runs the success actions.
 
-The initial [[Delay|MATT-Delay Actions]] is needed, though it may be able to be adjusted down slightly.
+The initial [[Delay|MATT-Delay Actions]] is needed because the tile triggers when the rotation action starts, not when it finishes rotation, though it may be able to be adjusted down slightly.
 
 ## Setup Required
 
