@@ -14,7 +14,6 @@ Use this to directly alter an entity; the following entity types are able to be 
 * [[Notes|Core-Notes]]
 * [[Scenes|Core-Scenes]]
 * [[Sounds|Core-Sounds]] 
-* [[Terrain|Enhanced Terrain Layer]]
 * [[Templates|Core-Templates]]
 * [[Tiles|Core-Tiles]]
 * [[Tokens|Core-Tokens]]
@@ -126,4 +125,4 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 
 # Page Last Updated
 
-MATT 10.18
+MATT 11.02
