@@ -14,6 +14,7 @@ Delays any following actions by the specified amount; **except** for [[Stop Toke
 
 # Sample Tiles That Use This Action
 
+* [[Rotation Puzzle, Basic\|ST-Rotation Puzzle Basic]]
 * [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 
 # Page Last Updated
