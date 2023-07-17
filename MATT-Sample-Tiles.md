@@ -91,6 +91,12 @@ Various `enter` & `exit` triggers or combination of.
 | [[Motion Activated Door\|ST‐Motion Activated Door]] | | | | | ✔️ | 
 | [[Pressure Plate, Basic On/Off\|ST‐Pressure-Plate-Basic-On-Off]] | | | | | ✔️ | 
 
+## Puzzles
+
+| Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[Rotation Puzzle, Basic\|ST-Rotation Puzzle Basic]] | | | | | ✔️ | 
+
 ## Request Roll Variations
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
