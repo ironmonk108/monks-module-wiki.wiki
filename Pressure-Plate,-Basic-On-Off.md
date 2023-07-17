@@ -4,7 +4,7 @@ A basic pressure plate that runs actions when a token enters the tile & runs dif
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/51972444cf5c7e031d7f5acd551850927ee8bd2e/MATT/Sample_Tiles/Hidden_Path/Hidden_Path.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/ecec5dc469dd545ebb069b8db5b25cc5a9f38a6f/MATT/Sample_Tiles/Pressure_Plate_Basic_On_Off/Pressure_Plate_Basic_On_Off.png]]
 
 ### Setup Tab
 
