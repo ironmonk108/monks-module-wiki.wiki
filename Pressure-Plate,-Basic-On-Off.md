@@ -1,5 +1,3 @@
-[[https://github.com/ironmonk88/monks-module-wiki/blob/ef652e356c77ece7ff21935ad7853b380d45179e/MATT/Sample_Tiles/Hidden_Path/Hidden_Path_Example.gif]]
-
 # Pressure Plate, Basic On/Off
 
 A basic pressure plate that runs actions when a token enters the tile & runs different actions when a token leaves the tile.
