@@ -80,11 +80,14 @@ Only including commonly asked for filters here.
 | [[Passive Skill Filter\|ST-Passive Skill Filter]] | D&D 5E | | | | ✔️ | 
 | [[Tag Filter\|ST-Tag Filter]] | | | | | ✔️ | 
 
-## Pressure Plates, Levers, & Puzzle Buttons
+## Pressure Plates
+
+Various `enter` & `exit` triggers or combination of.
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| | | | |
+| [[Hidden Path\|ST-Hidden Path]] | | | | | ✔️ | 
+| [[Pressure Plate Basic On Off\|ST-Pressure Plate Basic On Off]] | | | | | ✔️ | 
 
 ## Request Roll Variations
 
