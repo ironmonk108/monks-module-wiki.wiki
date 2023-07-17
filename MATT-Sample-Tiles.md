@@ -28,7 +28,6 @@
 | [[Countdown\|ST-Countdown]] | | | | | ✔️ | 
 | [[Elevation Toggle\|ST-Elevation Toggle]] | | | | | ✔️ | 
 | [[Footrints\|ST-Footprints]] | | | | | ✔️ | 
-| [[Hidden Path\|ST-Hidden Path]] | | | | | ✔️ | 
 | [[Lighthouse\|ST-Lighthouse]] | | | | | ✔️ | 
 | [[Light Switch\|ST-Light Switch]] | | | | | ✔️ | 
 | [[Password Input\|ST-Password Input (Basic)]] | | | | | ✔️ | 
