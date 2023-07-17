@@ -18,4 +18,4 @@ Delays any following actions by the specified amount; **except** for [[Stop Toke
 * [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 
 # Page Last Updated
-MATT 10.20
+MATT 11.02
