@@ -46,5 +46,9 @@ Leave this blank to not change this status.
 ## Notes
 * Despite the name, it can't currently target regular walls. Use [[Alter|MATT-Alter]] instead for now if you need to change other wall attributes.
 
+# Sample Tiles That Use This Action
+
+* [[Motion Activated Door\|ST‐Motion Activated Door]]
+
 # Page Last Updated
-MATT 10.15
+MATT 11.02
