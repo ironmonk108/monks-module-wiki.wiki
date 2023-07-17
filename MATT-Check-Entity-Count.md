@@ -115,6 +115,7 @@ Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the des
 * [[Random Gravestone Generator\|ST-Random Gravestone Generator]]
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
 * [[Reset Scene\|ST-Reset Scene]]
+* [[Rotation Puzzle, Basic\|ST-Rotation Puzzle Basic]]
 * [[Tag Filter\|ST-Tag Filter]]
 * [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]]
 * [[Trigger Happy\|ST-Trigger Happy]]
