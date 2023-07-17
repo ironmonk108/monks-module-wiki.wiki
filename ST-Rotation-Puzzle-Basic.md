@@ -4,6 +4,8 @@
 
 If a token is rotated to the proper degree inside the tile, it runs the success actions.
 
+The initial [[Delay|MATT-Delay Actions]] is needed, though it may be able to be adjusted down slightly.
+
 ## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e8e6bf459a2fc3c86a029841832a6756d5f939b4/MATT/Sample_Tiles/Rotation_Puzzle_Basic/Rotation_Puzzle_Basic.png]]
@@ -15,7 +17,7 @@ If a token is rotated to the proper degree inside the tile, it runs the success 
 ### Actions
 
 * [[Check Entity Count|MATT-Check Entity Count]]
-* [[Delay Actions|MATT-Delay Actions
+* [[Delay Actions|MATT-Delay Actions]]
 * [[Filter by Attributes|MATT-Filter by Attributes]]
   * Attribute: `rotation`
 * [[Landing|MATT-Landing]]
