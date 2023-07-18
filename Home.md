@@ -2,7 +2,7 @@
 
 ### Important
 
-Please do not open bug tickets here; any issues should be opened on their module's respective GitHub. 
+Please do not open bug tickets for modules here; any issues should be opened on their module's respective GitHub. Feel free to open tickets if you find something on here that's incorrect however.
 
 ## [[Always HP]]
 ## [[Breaktime]]
