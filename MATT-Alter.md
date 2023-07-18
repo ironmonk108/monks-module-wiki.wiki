@@ -79,7 +79,7 @@ Use this to alter all entities that have a Tag matching your Use Tagger settings
 Put the **exact** name of the attribute to be used here. Capitalization matters.
 * On supported systems, for basic operations, you don't need to include the full datapath; the attribute name is enough. 
   * For example, you don't need to use `tile.data.document.rotation` to rotate a tile; just use `rotation`.
-* The auto-fill may not always be up-to-date or include all possible attributes.
+* The auto-fill may not always be up-to-date or include all possible attributes. You can just manually type other attributes in.
 
 ## Value
 
