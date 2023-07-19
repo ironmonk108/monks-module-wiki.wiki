@@ -7,7 +7,7 @@ Select a type of trigger to be used as a default on newly created tiles. See [[T
 ## Use Core Macro Execute
 Checking this box uses foundry core system to execute a macro. With this box unchecked the Macros are Handled by Active tiles primarily.
 
-> You'll usually to leave this off. -Crow
+> You'll usually want to leave this off. -Crow
 
 ## Allow Players
 
