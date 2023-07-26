@@ -80,10 +80,6 @@ Who can see the roll.
 
 Rolls without the prompt window popping up.
 
-## Roll as Attack
-
-Whether to have this setting on is just going to depend on your system. In D&D 5e, if using the [[MIDI-Quality of Life|https://foundryvtt.com/packages/midi-qol]] module and you want the attack to run using your MIDI settings, turn this on.
-
 ## Roll Damage
 
 Attempts to roll if the attack roll exceeds the target's armor class.
