@@ -67,7 +67,7 @@ How many times to repeat the transition effect. When using `next`, `previous`, o
 
 ## Known Issues
 
-* There's known issues with transitions. 
+* There's known issues with transitions since the start of V10.
   * They currently are stuck playing at Z-index 0; if you have tiles with a Z higher than this, the transition will be rendered below them.
   * They can occasionally cause a ghost image of the tile to appear on the players' screens. They will need to change scenes or refresh to fix it.
 
