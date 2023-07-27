@@ -66,7 +66,7 @@ The dropdown list will be populated with a list of all valid items on the actor 
 * Attack
   * Runs the attack using the attack settings of this action.
 * Use
-  * Uses the item if its consumable.
+  * Uses the item. Select this if using MIDI.
 
 ## Show Chat Card
 
@@ -93,4 +93,4 @@ Attempts to roll if the attack roll exceeds the target's armor class.
 
 # Page Last Updated
 
-MATT 10.20
+MATT 11.02
