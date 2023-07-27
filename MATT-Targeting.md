@@ -12,7 +12,7 @@ Some action types also allow you select an entity within the various directories
 
 To select a location, just click a valid entity type or click a blank spot on the canvas; if the location is covered by a tile, just swap to the token layer to be able to select a grid spot on the canvas.
 
-> There's very little reason to use Select Entity on most actions anymore except for the few that Use Tagger isn't available for. -Crow
+> There's very little reason to use Select Entity on most actions anymore except for the few that Use Tagger isn't available for, or for specific grid coordinates. -Crow
 
 ## This Tile
 
