@@ -76,7 +76,7 @@ The flavor text field in the Request Roll configuration accepts custom HTML styl
 
 The chat cards can be right-clicked to reroll with various options.
 
-## Anonymous Integration
+### Anonymous Integration
 
 With the help of the [Anonymous](https://foundryvtt.com/packages/anonymous) module, tokenbar will hide the names of NPCs in the chat cards.
 
