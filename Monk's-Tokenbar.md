@@ -78,7 +78,7 @@ The chat cards can be right-clicked to reroll with various options.
 
 ## Anonymous Integration
 
-With the help of the [https://foundryvtt.com/packages/anonymous](Anonymous) module, tokenbar will hide the names of NPCs in the chat cards.
+With the help of the [Anonymous](https://foundryvtt.com/packages/anonymous) module, tokenbar will hide the names of NPCs in the chat cards.
 
 ### Allow Players to Request Rolls
 
