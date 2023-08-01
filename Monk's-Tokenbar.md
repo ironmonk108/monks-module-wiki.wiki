@@ -26,6 +26,8 @@ Right-clicking a token on the tokenbar can be used to do the following:
 * Target the token.
 * Change movement for that specific token (see below).
 
+Tokens be dragged off of the tokenbar onto the scene as well.
+
 ## Attributes
 
 The attributes shown in the tokenbar can be modified in the module settings.
@@ -36,6 +38,7 @@ The attributes shown in the tokenbar can be modified in the module settings.
 * If using an attribute that displays `undefined` when empty instead of 0, use `'{{resources.secondary.value}}' || 0` to make it display `0`; or just check the module setting to change how all `undefined` attributes display.
 
 # Additional Features
+
 
 ## Assign XP
 
@@ -71,11 +74,17 @@ Please note that the PF 2e setting `Preview D20 Rolls` interferes with auto-roll
 
 The flavor text field in the Request Roll configuration accepts custom HTML styling.
 
+The chat cards can be right-clicked to reroll with various options.
+
+## Anonymous Integration
+
+With the help of the [[https://foundryvtt.com/packages/anonymous|Anonymous]] module, Tokenbar will hide the names of NPCs in the chat cards.
+
 ### Allow Players to Request Rolls
 
 If this setting is enabled, players can initiate rolls using predefined macros the Gamemaster has set up (see below).
 
-### Chat Card Out
+### Chat Card Pop Out
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/6d75c0df1bc17aad1b769de962ebf4944dbe4d06/Monks_Tokenbar/Request_Roll/Request_Roll_Card_Popout.png]]
 
