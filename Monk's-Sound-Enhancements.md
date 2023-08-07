@@ -26,6 +26,8 @@ This also adds the [[Play Actor Sound|MATT-Play Actor Sound]] action to [[Monk's
 
 By right-clicking a track to open it's configuration, you can check `Hide Name`; doing so will hide the name from players when its playing if you'd like to avoid spoilers.
 
+Hiding the playlist will hide all the sounds within that playlist.
+
 ### Sound Effects Slider
 
 Adds a new sound effects slider to control the volume of various sounds.
