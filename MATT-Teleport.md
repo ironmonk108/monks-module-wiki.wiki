@@ -2,7 +2,7 @@
 
 # Teleport
 
-Teleports the selected tokens. If this targets a player assigned token and the destination is on a different scene, it will include a [[Change Scene|MATT-Change Scene]] for that player and a notification for the GM.
+Teleports the selected tokens. If this targets a [[player assigned token|Core-Assigning-a-User-an-Owned-Actor]] and the destination is on a different scene, it will include a [[Change Scene|MATT-Change Scene]] for that player and a notification for the GM.
 
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
