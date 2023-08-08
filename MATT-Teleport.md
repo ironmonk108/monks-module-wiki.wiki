@@ -2,7 +2,7 @@
 
 # Teleport
 
-Teleports the selected tokens. If this targets a player owned token and the destination is on a different scene, it will include a [[Change Scene|MATT-Change Scene]] for that player and a notification for the GM.
+Teleports the selected tokens. If this targets a player assigned token and the destination is on a different scene, it will include a [[Change Scene|MATT-Change Scene]] for that player and a notification for the GM.
 
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
@@ -128,4 +128,4 @@ Overrides the default teleport wash color for this tile. Leave it blank to use t
 
 # Page Last Updated
 
-MATT 11.01
+MATT 11.02
