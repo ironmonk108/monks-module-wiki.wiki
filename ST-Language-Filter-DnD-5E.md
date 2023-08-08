@@ -4,14 +4,14 @@ Filters the triggering token based on whether they know a specific language; the
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/684ea4f07bd2cbe735dc3e240f84d071172f802b/MATT/Sample_Tiles/Language_Filter/Language_Filter_5E.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/ead678fdbf8931afee3cd64b65781074ea916054/MATT/Sample_Tiles/Language_Filter/Language_Filter_5E.png]]
 
 ### Actions
 
 * [[Check Entity Count|MATT-Check Entity Count]]
 * [[Filter by Attributes|MATT-Filter by Attributes]]
-  * Attribute: `traits.languages.selected.draconic`
-    * Value: `= "Draconic"`
+  * Attribute: `traits.languages.value`
+    * Value: `"draconic"`
 
 ## [[Tile Template|MATT-Tile Templates]]
 
@@ -34,15 +34,26 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "offsetY": 0,
     "rotation": 0
   },
+  "x": 3000,
+  "y": 3900,
   "z": 100,
   "width": 100,
   "height": 100,
   "rotation": 0,
   "alpha": 1,
+  "overhead": false,
+  "roof": false,
+  "occlusion": {
+    "mode": 1,
+    "alpha": 0,
+    "radius": null
+  },
+  "video": {
+    "loop": true,
+    "autoplay": true,
+    "volume": 0
+  },
   "flags": {
-    "tagger": {
-      "tags": ""
-    },
     "monks-active-tiles": {
       "active": true,
       "record": false,
@@ -67,10 +78,10 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
               "name": "Triggering Token"
             },
             "collection": "tokens",
-            "attribute": "traits.languages.selected.draconic",
-            "value": "= \"Draconic\""
+            "attribute": "traits.languages.value",
+            "value": "\"draconic\""
           },
-          "id": "SjpijIjVVLIMjrit"
+          "id": "wdnLZpZ02FwSkw9P"
         },
         {
           "action": "exists",
@@ -80,35 +91,21 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
             "count": "> 0",
             "none": ""
           },
-          "id": "RpwCoziTTAo4pF5A"
+          "id": "KVNDTuVMbpSEKQv0"
         }
       ],
       "files": []
     },
     "exportSource": {
-      "world": "matt-test",
+      "world": "module-assembly",
       "system": "dnd5e",
-      "coreVersion": "10.291",
-      "systemVersion": "2.1.5"
+      "coreVersion": "11.307",
+      "systemVersion": "2.2.2"
     }
-  },
-  "overhead": false,
-  "roof": false,
-  "occlusion": {
-    "mode": 1,
-    "alpha": 0,
-    "radius": null
-  },
-  "video": {
-    "loop": true,
-    "autoplay": true,
-    "volume": 0
   },
   "hidden": false,
   "locked": false,
-  "x": 1800,
-  "y": 3400,
-  "id": "snlftpJHabL6Au3y",
+  "id": "SrOtmrAUt4Z2lVe5",
   "name": "Language_Filter_5E",
   "visible": true,
   "img": null,
@@ -121,5 +118,5 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-* MATT 10.14
-* D&D 5th Edition 2.1.5
+* MATT 11.02
+* D&D 5th Edition 2.2.2
