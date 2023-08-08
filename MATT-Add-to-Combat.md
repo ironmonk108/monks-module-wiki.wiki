@@ -53,7 +53,7 @@ Use this to add all tokens with a Tag matching your Use Tagger settings to comba
 
 ## Start Combat
 
-Check this to automatically start the combat and prompts a initiative roll for tokens.
+Check this to automatically start the combat and prompt a initiative roll for combatants.
 
 ## Notes
 
