@@ -15,7 +15,7 @@ A tile that prompts the triggering player to enter a password, then depending if
   * The `Password` landing needs to be renamed to whatever your desired password is.
 * [[Show Dialog|MATT-Show Dialog]]
   * On Yes Goto: `{{value.password}}`
-  * Leave the dialog alone, `password` doesn't need to be replaced in it.
+  * Leave the HTML alone, `password` doesn't need to be replaced in it.
 
 <div>
 
