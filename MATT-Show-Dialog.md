@@ -18,6 +18,10 @@ Displays a message box with a check-mark that needs to be pressed before the til
 
 Allows custom button layouts to be made without using custom HTML. This option does not include the confirmation, so users must choose their options carefully.
 
+## ID
+
+A unique identifier for the dialog window; this is used with the [[Close Dialog|MATT-Close Dialog]] action to close the dialog window.
+
 ## Title
 
 Text that displays in the header of the confirmation window.
@@ -166,4 +170,4 @@ Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here
 
 # Page Last Updated
 
-MATT 10.21
+MATT 11.06
