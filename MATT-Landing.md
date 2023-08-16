@@ -51,7 +51,7 @@ When used on a tile with their corresponding [[triggers|MATT-Trigger Methods]], 
 * ``_exit``
 * ``_movement``
 * ``_stop``
-* ``_elevation``
+* ``_elevation#`` Optionally appending this with a number will make it so that the action thread starts here when a token is changed to that specific elevation.
 * ``_rotation``
 * ``_click``
 * ``_rightclick``
@@ -157,4 +157,4 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-MATT 11.02
+MATT 11.06
