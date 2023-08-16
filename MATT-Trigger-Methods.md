@@ -110,7 +110,7 @@ This triggers whenever the scene's global lighting value changes.
 
 ## Time Change
 
-This triggers whenever the world's time clock changes. You will likely need a separate module to adjust this, unless you're on PF2E, which has it integrated.
+This triggers whenever the world's time clock changes. You will likely need a separate module to adjust this, unless you're on PF2E, which has the world clock integrated.
 
 ## Page Last Updated
 MATT 11.01
