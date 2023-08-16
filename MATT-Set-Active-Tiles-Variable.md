@@ -36,6 +36,14 @@ Use this to set a variable on all tiles with a Tag matching your Use Tagger sett
 
 The name of the variable to be stored in the tile and referenced. Just give it a normal name with no special characters.
 
+### Wildcards
+
+Appending the name with a `*` will update all existing variables with a partial name match.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/796af66e074e8bdeae3add30a7ee4335fb94ae7d/MATT/Set_Variable_Examples/Set_Variable_Wildcard.png]]
+
+In the above example, when the tile is triggered, both `test1` and `test2` will be incremented by one.
+
 ## Value
 
 The value of the variable to be stored. Values will be stored as an integer if able, and a string if not able. 
