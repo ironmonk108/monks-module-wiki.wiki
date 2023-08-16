@@ -20,7 +20,7 @@ Allows custom button layouts to be made without using custom HTML. This option d
 
 ## ID
 
-A unique identifier for the dialog window; this is used with the [[Close Dialog|MATT-Close Dialog]] action to close the dialog window.
+A unique identifier for the dialog window; this is used with the [[Close Dialog|MATT-Close Dialog]] action to remotely close the dialog window.
 
 ## Title
 
