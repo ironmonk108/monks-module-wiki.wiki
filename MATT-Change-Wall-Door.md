@@ -2,7 +2,7 @@
 
 # Change Wall/Door
 
-Changes door states.
+Changes wall & door states.
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
