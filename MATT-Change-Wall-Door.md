@@ -10,7 +10,7 @@ Changes door states.
 
 Use this to directly change a door.
 
-* [[Walls|Core-Walls]] (only walls that are doors) <sup>Tagger</sup>
+* [[Walls|Core-Walls]] <sup>Tagger</sup>
 
 ### Current Walls Collection
 
