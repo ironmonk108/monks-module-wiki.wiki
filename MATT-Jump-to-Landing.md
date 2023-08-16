@@ -15,7 +15,7 @@ The landing of the [[Landing|MATT-Landing]] to redirect to. Spaces, symbols, and
 
 ## Limit
 
-Limits the jump to the landing to ``X`` loops, then continues down the action list after that amount is reached.
+Limits the jump to the landing to ``X`` loops, then continues down the action list after that amount is reached. Leave this field blank to have no limit.
 
 * Also accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] if you need a variable amount of jumps.
 
