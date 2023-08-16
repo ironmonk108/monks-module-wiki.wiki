@@ -38,6 +38,7 @@ Use this to filter all player tokens on the scene.
 
 * Current [[Tiles|Core-Tiles]] Collection
 * Current [[Tokens|Core-Tokens]] Collection 
+* Current [[Users|Core-Users]] Collection
 * Current [[Walls|Core-Walls]] Collection 
 
 Use this to filter the `current action collection`.
@@ -97,4 +98,4 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 
 # Page Last Updated
 
-MATT 11.02
+MATT 11.06
