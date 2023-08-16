@@ -24,12 +24,12 @@ Use this to target the current walls collection.
 
 Use this to target doors with a Tag matching your Use Tagger settings.
 
-* [[Walls|Core-Walls]] (only walls that are doors) <sup>Tagger</sup>
+* [[Walls|Core-Walls]] <sup>Tagger</sup>
 
 ## Wall Configuration
 
 * No Change
-* Toggle (Between door & secret door)
+* Toggle (door & secret door)
 * None (wall)
 * Door
 * Secret Door
