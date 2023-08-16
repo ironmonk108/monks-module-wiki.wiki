@@ -133,6 +133,7 @@ The action list is extremely long and can be scrolled through.
 
 * [[Check Entity Count|MATT-Check Entity Count]]
 * [[Check Tile Trigger Count|MATT-Check Tile Trigger Count]]
+* [[Check Variable|MATT-Check Variable]]
 * [[Filter by Attributes|MATT-Filter by Attributes]]
 * [[Filter by Condition|MATT-Filter by Condition]]
 * [[Filter by Items in Inventory|MATT-Filter by Items in Inventory]]
