@@ -79,6 +79,7 @@ This sets the privacy level of the chat message.
 * Everyone
 * GM Only
 * Token Owner
+* `Current User Collection`
 
 ## Language
 
@@ -94,4 +95,4 @@ Having [[Polyglot|https://foundryvtt.com/packages/polyglot]] installed and activ
 * [[Random NPC Dialog\|ST-Random NPC Dialog]]
 
 # Page Last Updated
-MATT 10.20
+MATT 11.06
