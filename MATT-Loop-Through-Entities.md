@@ -57,6 +57,8 @@ Use this to loop all players through the action thread.
 
 Use this to loop the current action collection through the action thread.
 
+By default this starts on `Current Tokens`. Click the button again to have the dropdown appear to select other collections.
+
 * Current [[Actors|Core-Actors]] Collection
 * Current [[Drawings|Core-Drawings]] Collection
 * Current [[Items|Core-Items]] Collection
