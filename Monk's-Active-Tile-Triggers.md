@@ -88,6 +88,7 @@ The action list is extremely long and can be scrolled through.
 * [[Change Scene|MATT-Change Scene]]
 * [[Change Wall/Door|MATT-Change Wall/Door]]
 * [[Chat Message|MATT-Chat Message]] - this action has additional functionality with the [[Polyglot|https://foundryvtt.com/packages/polyglot]] module.
+* [[Close Dialog|MATT-Close Dialog]]
 * [[Create Journal Note|MATT-Create Journal Note]]
 * [[Create Token|MATT-Create Token]]
 * [[Delay Actions|MATT-Delay Actions]]
@@ -96,6 +97,7 @@ The action list is extremely long and can be scrolled through.
 * [[Global Volume|MATT-Global Volume]]
 * [[Hurt/Heal|MATT-Hurt/Heal]]
 * [[Move|MATT-Move]]
+* [[Open URL|MATT-Open URL]]
 * [[Open a Journal|MATT-Open a Journal]]
 * [[Open an Actor Sheet|MATT-Open an Actor Sheet]]
 * [[Pan Canvas|MATT-Pan Canvas]]
