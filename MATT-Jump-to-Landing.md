@@ -17,6 +17,8 @@ The landing of the [[Landing|MATT-Landing]] to redirect to. Spaces, symbols, and
 
 Limits the jump to the landing to ``X`` loops, then continues down the action list after that amount is reached.
 
+* Also accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] if you need a variable amount of jumps.
+
 ## Notes
 
 * **Warning**: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
@@ -30,4 +32,4 @@ Limits the jump to the landing to ``X`` loops, then continues down the action li
 * [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 
 # Page Last Updated
-MATT 10.20
+MATT 11.06
