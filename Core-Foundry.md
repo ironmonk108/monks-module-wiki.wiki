@@ -17,4 +17,5 @@
 * [[Templates|Core-Templates]]
 * [[Tiles|Core-Tiles]]
 * [[Tokens|Core-Tokens]]
+* [[Users|Core-Users]]
 * [[Walls|Core-Walls]]
