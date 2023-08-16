@@ -29,6 +29,14 @@ Use this to add all tokens within the triggering tile to the `Current Action Col
 
 Use this to add all player tokens on the scene to the `Current Action Collection`.
 
+### Players
+
+Use this to add all players to the `Current Action Collection`. 
+
+#### Active
+
+Check this to only add logged in players to the `Current Action Collection`.
+
 ### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
@@ -50,4 +58,4 @@ Use this to add all Tagged entities matching your [[Use Tagger|MATT-Use Tagger]]
 
 # Page Last Updated
 
-* MATT 10.20
+* MATT 11.06
