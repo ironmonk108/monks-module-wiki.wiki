@@ -26,29 +26,65 @@ Use this to target doors with a Tag matching your Use Tagger settings.
 
 * [[Walls|Core-Walls]] (only walls that are doors) <sup>Tagger</sup>
 
-## State
+## Wall Configuration
 
-Leave this blank to not change this status.
+* No Change
+* Toggle (Between door & secret door)
+* None (wall)
+* Door
+* Secret Door
 
+## Door State
+
+
+* No Change
+* Toggle (open/closed)
 * Open
 * Closed
 * Locked (This includes closing the door; Foundry doesn't have open & locked as a door state)
-* Toggle (open/closed)
 
-## Type
+## Movement Restriction
 
-Leave this blank to not change this status.
-
-* Door
-* Secret
+* No Change
 * Toggle
+* None
+* Normal
+
+## Light Restriction
+
+* No Change
+* Toggle (none/normal)
+* None
+* Limited
+* Normal
+* Proximity
+* Reverse Proximity
+
+## Sight Restriction
+
+* No Change
+* Toggle (none/normal)
+* None
+* Limited
+* Normal
+* Proximity
+* Reverse Proximity
+
+## Sound Restriction
+
+* No Change
+* Toggle (none/normal)
+* None
+* Limited
+* Normal
+* Proximity
+* Reverse Proximity
 
 ## Notes
-* Despite the name, it can't currently target regular walls. Use [[Alter|MATT-Alter]] instead for now if you need to change other wall attributes.
 
 # Sample Tiles That Use This Action
 
 * [[Motion Activated Door\|ST‐Motion Activated Door]]
 
 # Page Last Updated
-MATT 11.02
+MATT 11.06
