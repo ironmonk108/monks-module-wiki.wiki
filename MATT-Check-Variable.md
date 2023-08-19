@@ -35,8 +35,11 @@ Use this to check the variable on all tiles with a Tag matching your Use Tagger 
 ## Filter Type
 
 * All
+  * Continue if all of the target tiles meet the required value.
 * Any
+  * Continue if any of the target tiles meet the required value.
 * None
+  * Continue if none of the target tiles meet the required value.
 
 ## Variable Name
 
