@@ -1,6 +1,6 @@
 # Check Variable
 
-Checks variables on the selected tile(s).
+Checks a [[Variable|MATT-variable]] on the selected tile(s).
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
