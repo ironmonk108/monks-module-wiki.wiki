@@ -47,7 +47,7 @@ Put the **exact** name of the [[Variable|MATT-Variable]] to be used here. Capita
 
 ## Value
 
-* You need an operator unless filtering an array.
+* You need an operator.
 * `< > =` are all operators that can be used to tune your tile trigger.
   * `≤ ≥` Do not work.
 * You need a space between the operators and the value.
