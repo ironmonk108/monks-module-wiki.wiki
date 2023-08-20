@@ -3,10 +3,10 @@
 This is used in conjunction with other actions for various results, or on its own for several functions.
 
 * You can use this action on it's own as a simple label for different sections of the action thread.
+* The various `Checks` can specify a landing to go to if their desired count isn't met.
 * [[Jump to Landing|MATT-Jump to Landing]] can be used to jump to different sections of the action thread, or to create [[infinite loops|MATT-Infinite Loops]].
 * [[Redirect Request Results|MATT-Redirect Request Results]] redirects tokens to different action threads based on the results of a [[requested roll|MATT-Request Roll]].
 * Lastly, these can be used as ``Auto-Landings`` to have the tile action sequence start at a particular spot based on certain parameters. See ``Automatic Landings`` below.
-* The various `Checks` can specify a landing to go to if their desired count isn't met.
 
 The following actions require landings to be set up.
 
