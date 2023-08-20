@@ -20,6 +20,7 @@ The following actions optionally require landings to be set up.
 
 * [[Check Entity Count|MATT-Check Entity Count]]
 * [[Check Tile Trigger Count|MATT-Check Tile Trigger Count]]
+* [[Check Variable|MATT-Check Variable]]
 * [[Random Number|MATT-Random Number]]
 * [[Trigger Tile|MATT-Trigger Tile]]
 
