@@ -72,6 +72,8 @@ Hides enemies in the combat tracker until either combat has started, or until th
 
 Adds the option to right-click a combatant in the combat tracker and create a placeholder combatant based on them, with its own name & initiative. Useful for hazards or lair actions.
 
+Placeholders can also be set to automatically delete after X rounds.
+
 ## Prevent Combat Without Initiative
 
 Prompts for a confirmation if you attempt to start combat before all tokens have rolled initiative.
@@ -79,6 +81,10 @@ Prompts for a confirmation if you attempt to start combat before all tokens have
 ## Prevent Spell Changes
 
 This prevents prepared spells from being changed while a token is in the combat tracker. Please note, this checks whether combat is started on any scene, not just the active one.
+
+## Reroll Initiative
+
+Rerolls initiative every round.
 
 ## Show Encounter Challenge Rating
 
