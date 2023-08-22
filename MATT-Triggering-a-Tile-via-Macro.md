@@ -23,7 +23,7 @@ Triggers the tile at a specific [[Landing|MATT-Landing]]; it instead triggers it
 
 ```js
 // Replace the tile ID with the ID of the tile to be triggered.
-let tile = canvas.tiles.get("tile ID);
+let tile = canvas.tiles.get("tile ID");
 tile.document.trigger({options: { landing: "test2"}});
 ```
 
