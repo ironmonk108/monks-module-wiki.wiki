@@ -40,7 +40,7 @@ This is also used with [[Activate/Deactivate|MATT-Activate Deactivate]] to selec
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/49d77f237239ba70a95c4126c3c8050acf21c0d8/MATT/MATT_Targeting/Use_Player_Tokens.png]]
 
-Used by actions that can target tokens; this will target all Player Character tokens on the scene. It will not affect Non-Player Character tokens that are owned by players (e. g. it won't affect tokens such as companions or pets being controlled by player users).
+Used by actions that can target tokens; this will target all Player Character [[assigned tokens|Core-Assigning-a-User-an-Owned-Actor]] on the scene. 
 
 ## Use Current Action Collection
 
