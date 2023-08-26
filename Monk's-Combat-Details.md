@@ -86,6 +86,8 @@ This prevents prepared spells from being changed while a token is in the combat 
 
 Rerolls initiative every round.
 
+This adds a setting both under Combat Details & the Combat Tracker configuration; either will enable it.
+
 ## Show Encounter Challenge Rating
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b5974edfa34162c9a4d9ca884a30bd752e1481ac/Monks_Combat_Details/Show_Combat_CR/Show_Combat_CR.png]]
