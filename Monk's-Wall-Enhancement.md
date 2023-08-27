@@ -46,6 +46,14 @@ This option can enabled or disabled in the module settings.
 
 Toggle this setting on and when you draw a wall you can draw it like you would a line.  When you release the button, it will try and find the most economical use of line segments to create the wall.  This is great for cave walls, you can draw along the edge of the cavern image and have a very reasonable approximation. The tolerance can adjusted in the module settings.
 
+### Manually Edit Endpoints
+
+Adds the option to manually input the endpoints of a wall on it's configuration window.
+
+### Move Walls
+
+Adds the option to allow positioning of wall using arrow keys.  If you hold down the `Shift` key you can move one of the points, and `Ctrl + Shift` to move the other one.
+
 ### Toggle Secret Door
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/ff589e5389aef6a7acdc011e93790a533492eaa4/Monks_Wall_Enhancement/Toggle_Secret_Door_Example.gif]]
@@ -73,6 +81,12 @@ When changing a scene's grid or canvas size, this adds a prompt asking if you wa
 Replaces the default wall names and icons with ones intended to be more clear; ``invisible walls`` becomes ``windows``, ``ethereal walls`` becomes ``curtains``.
 
 This option can enabled or disabled in the module settings.
+
+### One Way Doors
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/f5e621a559baf7aaf2dcf559645cebda03b28e73/Monks_Wall_Enhancement/One_Way_Door.gif]]
+
+Adds the option for one way doors. If your door has a direction on it, then players can walk through the door one way, but it becomes a wall on the way back.
 
 ### Wall Hotkeys Support
 
