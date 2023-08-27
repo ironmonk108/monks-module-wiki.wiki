@@ -69,6 +69,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 * Flags on tokens that reference their actor do need to specify that its looking at the actor.
   * Add `actor.` to the front of the datapath for actor flags. Example: `actor.flags.tidy5e-sheet.weight`
 * To filter by a saved [[Variable|MATT-Variable]], use `flags.monks-active-tiles.variables.VariableName`.
+  * You can also instead use the [[Check Variable|MATT-Check Variable]] action.
 
 ### D&D 5th Edition
 
