@@ -35,7 +35,7 @@ When used, this will pan the canvas to the triggering token.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/43591015e040d06d1ceb5af697423411600ed20d/MATT/MATT_Targeting/Use_Player_Tokens.png]]
 
-When used, this will pan the canvas to the first created token belonging to each player's assigned actor. Does nothing for the Gamemaster.
+When used, this will pan each player's canvas to a token belonging to their assigned actor. Does nothing for the Gamemaster.
 
 ### Current Location
 
@@ -64,4 +64,4 @@ How long it takes the animation to reach the destination.
 
 # Page Last Updated
 
-MATT 10.11
+MATT 11.06
