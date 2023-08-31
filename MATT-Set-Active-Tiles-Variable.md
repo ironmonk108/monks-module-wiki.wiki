@@ -53,7 +53,7 @@ The value of the variable to be stored. Values will be stored as an integer if a
 
 ### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
-This field accepts handlebar expressions. You will need to include the source of the attribute in the handlebar expression; for example, setting a variable to be the triggering token's image would be ``{{token.texture.src}}``, while setting the variable to be the tile's image would be ``{{tile.texture.src}}``.
+This field accepts handlebar expressions. If you set it to be an attribute from an entity, you will need to include the source of the attribute in the handlebar expression; for example, setting a variable to be the triggering token's image would be ``{{token.texture.src}}``, while setting the variable to be the tile's image would be ``{{tile.texture.src}}``.
 
 # Sample Tiles That Use This Action
 
