@@ -47,8 +47,8 @@ Allows Tiles underneath a door to still be triggered if the door is clicked on.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d6f016986154e88ff6bcc473d1925c332f15455c/MATT/Show_Landing_Highlight/Show_Landing_Highlight.png]]
 
-Colors landings and actions within them to help display the action thread that will occur as part of that landing. This option has eight colors, your ninth or higher landings will all be gray.
+Colors [[landings|MATT-Landing]] and actions within them to help display the action thread that will occur as part of that landing. This option has eight colors, your ninth or higher landings will all be gray.
 
 # Page Last Updated
 
-MATT 10.20
+MATT 11.06
