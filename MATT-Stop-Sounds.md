@@ -1,6 +1,6 @@
 # Stop Sounds
 
-Stops sounds being played by tile's [[Play Sounds|MATT-Play Sounds]] actions.
+Stops sounds being played by a tile's [[Play Sound File|MATT-Play Sound File]] action.
 
 Use [[Activate/Deactivate|MATT-Activate Deactivate]] to stop ambient sounds.
 
