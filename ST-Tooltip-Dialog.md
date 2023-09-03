@@ -1,4 +1,4 @@
-[[https://github.com/ironmonk88/monks-module-wiki/blob/4b4d764160d14334e7386d38ee6c86fa704c07b6/MATT/Sample_Tiles/Tooltop_on_Hover/Tooltip_on_Hover_Example.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/327ffbbfb86690c4e7f602681d070bb366a836eb/MATT/Sample_Tiles/Tooltip_Dialog/Tooltip_Dialog.gif]]
 
 # Tooltip on Hover
 
@@ -6,7 +6,7 @@ Shows a dialog for the triggering user while their mouse cursor is within the ti
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/4b4d764160d14334e7386d38ee6c86fa704c07b6/MATT/Sample_Tiles/Tooltop_on_Hover/Tooltip_on_Hover.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/327ffbbfb86690c4e7f602681d070bb366a836eb/MATT/Sample_Tiles/Tooltip_Dialog/Tooltip_Dialog.png]]
 
 ### Setup Tab
 
