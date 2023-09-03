@@ -43,6 +43,7 @@
 | [[Slot Machine (Basic)\|ST-Slot Machine Basic]] | | | | | ✔️ | 
 | [[Stop Right There\|ST-Stop Right There]] | | | | | ✔️ | 
 | [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]] | | | [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] | | ⛔ |
+| [[Tooltip (Dialog)\|ST-Tooltip Dialog]] | | | | | ✔️ | 
 | [[Tooltip (Drawing)\|ST-Tooltip Drawing]] | | | | | ✔️ | 
 | [[Trigger Happy\|ST-Trigger Happy]] | | | | | ✔️ | 
 | [[UI Button\|ST-UI Button]] | | | | | ✔️ | 
