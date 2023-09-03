@@ -27,6 +27,8 @@ Who has the window closed when this action runs.
 
 # Sample Tiles That Use This Action
 
+* [[Tooltip (Dialog)\|ST-Tooltip Dialog]]
+
 # Page Last Updated
 
 MATT 11.06
