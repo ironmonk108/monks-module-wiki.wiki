@@ -155,6 +155,7 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 * [[Split the Party Trap\|ST-Split the Party Trap]]
 * [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]]
+* [[Tooltip (Dialog)\|ST-Tooltip Dialog]]
 * [[Trigger Happy\|ST-Trigger Happy]]
 * [[UI Button\|ST-UI Button]]
 
