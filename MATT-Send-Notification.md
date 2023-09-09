@@ -8,7 +8,7 @@ This action will send one of Foundry's notifications to the selected players.
 
 Type out your text here.
 
-### Handlebar Expressions
+### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
 The text field here accepts handlebar expressions, which can be used to customize the message based on existing data.
 
