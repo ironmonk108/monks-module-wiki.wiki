@@ -52,6 +52,7 @@ Currently in no particular order.
 15. [[Hiding Tiles|Core-Hiding Tiles]]
 16. [[MATT Macro Arguments|MATT-Macro Arguments]]
 17. [[Handlebar Expressions|MATT-Handlebar Expressions]]
+18. [[MATT Variables|MATT-Variables]]
 
 # [[Tagger|https://foundryvtt.com/packages/tagger]]
 
