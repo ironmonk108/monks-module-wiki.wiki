@@ -18,6 +18,8 @@ Right-clicking on an unselected entry will cancel the multiple selection, as wil
 
 Selecting and exporting multiple documents will combine them into one JSON file. This can then imported on one document of the base type to create each individual one in your world.
 
+This feature does not work in PF2E.
+
 ## Monk's Active Tile Triggers Integration
 
 This feature now works in [[MATT's|Monk's Active Tile Triggers]] tile template [[directory|MATT-Tile Templates]].
