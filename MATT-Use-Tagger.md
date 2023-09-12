@@ -34,7 +34,7 @@ The dropdown list will be populated with all the scenes currently in your world,
 
 ### Active Scene
 
-It will search the scene the **Gamemaster** is on for entities that match your input.
+It will search the scene the **Gamemaster is on** for entities that match your input.
 
 This does not mean the currently Activated Scene; the name here is a bit of a misnomer.
 
