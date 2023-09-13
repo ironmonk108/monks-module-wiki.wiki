@@ -4,6 +4,8 @@ By going to the `Triggers` tab of a door's configuration window, you can set up 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b7613f9fca1e74d3eaedfcb15484a05ffe4836e4/MATT/Triggering_Tile_via_Door/Door_Config_Trigger_Tab.png]]
 
+You can set up [[auto-landings|MATT-Landing#door-trigger-landings]] to have different sets of actions for each different door trigger.
+
 ## Select Entity
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
@@ -56,7 +58,6 @@ If you have [[Monk's Wall Enhancement]] installed, you can use `Ctrl + right-cli
 
 * The core setting `Left-Click to Release Objects` may interfere with these triggers.
 * The MATT setting `Allow Door Click-Through` may interfere with these triggers. As this setting was originally added as a placeholder until proper door triggers could be added, this setting can usually be left disabled.
-* You can set up [[auto-landings|MATT-Landing#door-trigger-landings]] to have different sets of actions for each different door trigger.
 
 ## Page Last Updated
 * MATT 10.15
