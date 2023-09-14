@@ -1,6 +1,6 @@
 # Token Sizes and Tiles
 
-Tokens trigger tiles based on their center point; ou will have to account for the center point of the token & adjust your tiles & setups accordingly.
+Tokens trigger tiles based on their center point; you will have to account for the center point of the token & adjust your tiles & setups accordingly.
 
 The example below is a 3x1 token. It triggers when it's center square enters the tile, and again when it exits; the left & right squares are basically dead for the purposes of triggering tiles.
 
