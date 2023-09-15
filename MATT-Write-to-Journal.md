@@ -44,7 +44,7 @@ The text to be added to the journal
 
 The text field here accepts handlebar expressions, which can be used to customize the message based on existing data.
 
-* ``{{actor.name}}`` Sends the name of the actor of the current token to the journal.
+* ``{{actor.name}}`` Sends the name of the actor of the current actor to the journal.
 * ``{{scene.name}}`` Sends the name of the scene to the journal.
 * ``{{timestamp}}`` Adds a timestamp to the journal.
 * ``{{token.name}}`` Sends the name of the current token to the journal.
