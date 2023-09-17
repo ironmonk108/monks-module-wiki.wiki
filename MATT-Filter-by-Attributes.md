@@ -9,7 +9,7 @@ Filters entities by attributes.
 Use this to directly target an entity; the following entity types are able to be targeted.
 
 * [[Tiles|Core-Tiles]]
-* [[Tokens|Core-Tokens]]
+* [[Tokens|Core-Tokens]] & by extension, [[Actors|Core-Actors]]
 * [[Walls|Core-Walls]]
 
 Please note that technically any type of entity on the canvas can be targeted with this action, but any not listed here currently won't work.
