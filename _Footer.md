@@ -28,4 +28,4 @@ Also not necessary but greatly appreciated.
 
 ## Credits
 
-Many of assets shown in the tutorial images & GIFs are from [[https://www.forgotten-adventures.net/]].
+Many of the assets shown in the tutorial images & GIFs are from [[https://www.forgotten-adventures.net/]].
