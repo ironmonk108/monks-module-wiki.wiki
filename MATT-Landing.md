@@ -96,6 +96,8 @@ These are either based on the user's permission level, or their user-name.
 
 #### [[Door Trigger|MATT-Triggering a Tile via Door]] Landings
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/a0420e65f45d6938235ae48542f9b5499dd7b4a6/MATT/Logic/Landing/Automatic_Landings_Example_Door_Triggers.png]]
+
 These are used with Door triggers for different actions based on how the door was interacted with.
 
 * ``_dooropen`` Whenever the door state is changed to opened, run the code from this point.
