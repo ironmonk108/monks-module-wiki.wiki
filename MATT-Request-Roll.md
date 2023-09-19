@@ -77,6 +77,8 @@ If this is checked, it skips the Tokenbar dialog box.
 
 If this is unchecked, the GM can select multiple skills when the dialog window is shown after triggering by `CTRL + right-click`, or `META + right-click` on Mac; the player will then be able to choose from among the selected skills which one to roll with.
 
+* Doesn't work in Starfinder as of 0.5.2; they don't have an option in the system to bypass this.
+
 ## Auto-Roll
 
 If this is checked, the dice automatically roll when the request is run.
