@@ -69,7 +69,7 @@ When used on a tile with their corresponding [[triggers|MATT-Trigger Methods]], 
 * ``_ready``(on scene load)
 * ``_manual``
 * ``_door`` Only including this one for comprehensiveness; there really isn't any valid reason to use this one that I can think of; use the specific Door Trigger landings below.
-* ``_darkness#`` Accepts a number in the range of 0-100. It will trigger when the darkness level hits that percentage exactly. Keep in mind that core Foundry's darkness slider only accepts 5% increments.
+* ``_darkness#`` Accepts a number in the range of 0-100. It will trigger when the scene's darkness level hits that percentage exactly. Keep in mind that core Foundry's darkness slider only accepts 5% increments.
 * ``_time#`` Accepts numbers; this is the number of minutes after midnight it will trigger at.
 
 #### Direction Based Landings
