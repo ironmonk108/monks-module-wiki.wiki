@@ -90,6 +90,7 @@ Attempts to roll if the attack roll exceeds the target's armor class.
 * This action does not work in the Basic Fantasy PRG system.
 * This action may or may not work in [[Pathfinder 2E|https://foundryvtt.com/packages/pf2e]]. Currently there are issues and it tends to break when it does due to how often PF2 updates.
 * If you're using D&D 5th Edition, running MIDI QoL, and this action fails, its probably because MIDI is enforcing weapon range. Disable it in MIDI's settings or place a token belonging to the attacker on the scene within the expected attack range.
+* https://foundryvtt.com/packages/autoanimations requires a token placed on the scene for animations to function.
 
 # Page Last Updated
 
