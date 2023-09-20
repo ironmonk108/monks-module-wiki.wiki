@@ -26,11 +26,11 @@ Use this to switch the image on all tiles with a Tag matching your Use Tagger se
 
 ## Change To
 * Any number corresponding to an image from the [[images tab|Tile-Configuration-Window#images-tab]] of the targeted tile.
-* next
-* previous
-* first
-* last
-* random
+* `next`
+* `previous`
+* `first`
+* `last`
+* `random`
 * Also accepts [[Handlebar Expression|MATT-Handlebar Expressions]] values.
 
 ## Transition
