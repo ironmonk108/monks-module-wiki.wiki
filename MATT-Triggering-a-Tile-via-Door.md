@@ -6,6 +6,8 @@ By going to the `Triggers` tab of a door's configuration window, you can set up 
 
 You can set up [[auto-landings|MATT-Landing#door-trigger-landings]] to have different sets of actions for each different door trigger.
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/a0420e65f45d6938235ae48542f9b5499dd7b4a6/MATT/Logic/Landing/Automatic_Landings_Example_Door_Triggers.png]]
+
 ## Select Entity
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
