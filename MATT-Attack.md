@@ -82,7 +82,7 @@ Rolls without the prompt window popping up.
 
 ## Roll Damage
 
-Attempts to roll if the attack roll exceeds the target's armor class.
+Automatically rolls damage if the attack roll exceeds the target's armor class.
 
 ## Notes
 
