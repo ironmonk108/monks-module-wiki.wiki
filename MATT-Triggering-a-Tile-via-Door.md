@@ -48,8 +48,6 @@ The tile will trigger whenever the door is locked.
 
 The tile will trigger whenever an attempt is made to open the door while locked.
 
-This currently has a conflict with the Arms Reach module.
-
 ### On Secret Door
 
 Whenever the door is changed to or from the "Secret" state, the tile will trigger.
