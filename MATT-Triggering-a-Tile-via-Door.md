@@ -60,4 +60,4 @@ If you have [[Monk's Wall Enhancement]] installed, you can use `Ctrl + right-cli
 * The MATT setting `Allow Door Click-Through` may interfere with these triggers. As this setting was originally added as a placeholder until proper door triggers could be added, this setting can usually be left disabled.
 
 ## Page Last Updated
-* MATT 10.15
+* MATT 11.06
