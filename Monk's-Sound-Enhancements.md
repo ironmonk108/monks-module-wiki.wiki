@@ -21,7 +21,8 @@ This also adds the [[Play Actor Sound|MATT-Play Actor Sound]] action to [[Monk's
 ## Embedded Journal Sounds
 
 Allows you embed buttons inside journals to play a sound file using the following formatting: 
-<p>`@Sound[filepath allowpause]{displayed text}`.</p>
+
+`@Sound[filepath allowpause]{displayed text}`.
 
 * `allowpause` is optional and determines if clicking the link while the sound is playing causes the file to pause or to stop.
 * `{displayed text}` can be used to display text in the journal rather than the actual file path.
