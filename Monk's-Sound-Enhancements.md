@@ -18,6 +18,10 @@ Adds a new button in actor sheets & item sheets next to the name. Clicking this 
 
 This also adds the [[Play Actor Sound|MATT-Play Actor Sound]] action to [[Monk's Active Tile Triggers]].
 
+## Embedded Journal Sounds
+
+Allows you embed buttons inside journals to play a sound file using the following formatting: `@Sound[filepath allowpause]{displayed text}`.
+
 ## Playlists Tab Features
 
 ### Hide Track Name
