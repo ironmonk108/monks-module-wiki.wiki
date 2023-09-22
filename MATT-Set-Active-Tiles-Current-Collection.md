@@ -54,7 +54,15 @@ Use this to add all Tagged entities matching your [[Use Tagger|MATT-Use Tagger]]
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 * [[Walls|Core-Walls]] <sup>Tagger</sup>
 
-## Owners/Active Users
+
+
+## Owners
+
+IF checked, it adds the owners of the entities being targeted to the `current users collection`.
+
+### Active Users
+
+Only available for targeting Players; if checked, it limits the `current users collection` to currently logged in players.
 
 # Sample Tiles That Use This Action
 
