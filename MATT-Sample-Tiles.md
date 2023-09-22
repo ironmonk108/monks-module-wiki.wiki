@@ -2,7 +2,7 @@
 
 * Many tiles are just starting examples; some don't do anything on their own and need their own actions set up in them at various points, especially the `Filters` section of tiles.
 * If a tile screenshot includes a [[landing|MATT-Landing]] with a large black box in it, that means the ``Stop When Reached in Code`` box on that landing is checked.
-* Any [[Tile Templates|MATT-Tile Templates]] used will need any direct targets fixed.
+* Any [[Tile Templates|MATT-Tile Templates]] used will need any direct targets fixed, such as Rolltable targets.
 * All tile examples are made with [[Use Tagger|MATT-Use Tagger]] for any applicable targets, if Use Tagger was available at the time they were made. Most of these can instead directly target things...but why would you want to.
   * The exception to this is [[Check Entity Count|MATT-Check Entity Count]]; any examples of this action in tiles will **not** work the same directly targeting an entity. 
 
