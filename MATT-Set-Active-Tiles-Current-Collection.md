@@ -58,7 +58,7 @@ Use this to add all Tagged entities matching your [[Use Tagger|MATT-Use Tagger]]
 
 ## Owners
 
-IF checked, it adds the owners of the entities being targeted to the `current users collection`.
+If checked, it adds the owners of the entities being targeted to the `current users collection`.
 
 ### Active Users
 
