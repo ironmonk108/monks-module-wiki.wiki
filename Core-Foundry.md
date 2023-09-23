@@ -13,7 +13,7 @@
 * [[Lights|Core-Lights]]
 * [[Macros|Core-Macros]]
 * [[Notes|Core-Notes]]
-* [[Playlists|Core-Playsts]]
+* [[Playlists|Core-Playlists]]
 * [[Sounds|Core-Sounds]]
 * [[Templates|Core-Templates]]
 * [[Tiles|Core-Tiles]]
