@@ -68,7 +68,7 @@ The name of the Tag to be modified.
 
 ### Handlebar Expressions
 
-This action accepts [[handlebar expressions|MATT-Handlebar Expressions]].
+This field accepts [[handlebar expressions|MATT-Handlebar Expressions]].
 
 * ``{{tile._id}}`` Uses the ID of the triggered tile as the Tag.
 
