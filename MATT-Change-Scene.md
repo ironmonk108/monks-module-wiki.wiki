@@ -16,6 +16,10 @@ Use Current Scene Collection with this action following a [[Roll Table|MaTT-Roll
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/3c73acbb85d20dbb3dc38e6f7ca8aa2e0aa6258e/MATT/Actions/Change_Scene/Change_Scenes_from_Roll_Table.png]]
 
+### Triggering Token's Scene
+
+Changes to the scene the token that triggered this action is on.
+
 ## Activate
 
 If this is not checked, it will only change the scene for the triggering player. If it is checked, the scene will be activated and all users will be moved to that scene.
