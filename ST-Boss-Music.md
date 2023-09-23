@@ -1,6 +1,6 @@
 # Boss Music
 
-Place this tile over the entrance to your boss fight; upon being triggered by entering, the variable will be added, and once combat is initiated (which should be with the boss at this point), it will trigger again now be able to continue and start your selected track.
+Place this tile over the entrance to your boss fight; upon being triggered by entering, the variable will be added, and once combat is initiated (which should be with the boss at this point), it will trigger again and now be able to continue and start your selected track.
 
 ## Setup Required
 
