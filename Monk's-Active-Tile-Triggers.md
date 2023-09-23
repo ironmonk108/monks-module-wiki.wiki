@@ -134,6 +134,7 @@ The action list is extremely long and can be scrolled through.
 
 * [[Check Entity Count|MATT-Check Entity Count]]
 * [[Check Tile Trigger Count|MATT-Check Tile Trigger Count]]
+* [[Check Value|MATT-Check Value]]
 * [[Check Variable|MATT-Check Variable]]
 * [[Filter by Attributes|MATT-Filter by Attributes]]
 * [[Filter by Condition|MATT-Filter by Condition]]
@@ -146,6 +147,7 @@ The action list is extremely long and can be scrolled through.
 
 ## Action Flow
 
+* [[Check Data|MATT-Check Data]]
 * [[Jump to Landing|MATT-Jump to Landing]]
 * [[Landing|MATT-Landing]]
 * [[Loop Through Entities|MATT Loop Through Entities]]
