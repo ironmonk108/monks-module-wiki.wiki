@@ -12,6 +12,7 @@ Use this to directly alter an entity; the following entity types are able to be 
 * [[Drawings|Core-Drawings]]
 * [[Lights|Core-Lights]]
 * [[Notes|Core-Notes]]
+* [[Playlists|Core-Playlists]]
 * [[Scenes|Core-Scenes]]
 * [[Sounds|Core-Sounds]] 
 * [[Templates|Core-Templates]]
@@ -54,6 +55,7 @@ Use this to alter the current action collection.
 * Current [[Items|Core-items]] Collection
 * Current [[Journals|Core-Journals]] Collection
 * Current [[Macros|Core-Macros]] Collection
+* Current [[Playlists|Core-Playlists]]
 * Current [[Scenes|Core-Scenes]] Collection
 * Current [[Tiles|Core-Tiles]] Collection
 * Current [[Tokens|Core-Tokens]] Collection 
@@ -126,4 +128,4 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 
 # Page Last Updated
 
-MATT 11.06
+MATT 11.07
