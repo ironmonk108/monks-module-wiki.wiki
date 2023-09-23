@@ -12,8 +12,9 @@ If your result includes special characters, use triple handlebars on each side: 
 * ``{{token.name}}`` The name of the `current token`.
 * ``{{user.name}}`` The name of the triggering user.
 * ``{{value.items.[0].name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will use the item name.
-* ``{{value.round}}`` The current combat round when triggered by the Combat Round trigger.
+* ``{{value.round}}`` The combat round value when triggered by the Combat Round trigger.
 * ``{{{value.text.[0]}}}`` If used following a [[Roll Table|MATT-Roll Table]] action, it will use the result if it was a text entry; see the [[Random NPC Dialog|ST-Random-NPC-Dialog]] sample tile.
+* ``{{value.turn}}`` The combat turn value when triggered by the Combat Round trigger.
 * ``{{variable.valuename}}`` References a stored [[variable|MATT-Variable]].
 
 ## Using Handlebar Expressions
