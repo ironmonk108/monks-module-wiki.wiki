@@ -42,6 +42,10 @@ The tile is triggered from a user right-clicking within the tile.
 
 The tile is triggered from a user double-clicking within the tile.
 
+## Double Right-Click
+
+The tile is triggered from a user double right-clicking within the tile.
+
 ## Token Create
 
 The tile is triggered whenever a token is created within the tile.
@@ -113,4 +117,4 @@ This triggers whenever the scene's global lighting value changes.
 This triggers whenever the world's time clock changes. You will likely need a separate module to adjust this, unless you're on PF2E, which has the world clock integrated.
 
 ## Page Last Updated
-MATT 11.01
+MATT 11.07
