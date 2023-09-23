@@ -58,6 +58,7 @@ When used on a tile with their corresponding [[triggers|MATT-Trigger Methods]], 
 * ``_click``
 * ``_rightclick``
 * ``_dblclick``
+* ``_dblrightclick``
 * ``_create``
 * ``_hoverin``
 * ``_hoverout``
@@ -162,4 +163,4 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-MATT 11.06
+MATT 11.07
