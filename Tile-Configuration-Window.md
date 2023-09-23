@@ -102,6 +102,10 @@ Check this to have a tile only trigger once per token. Requires Tile History to 
 
 How many times the tile has to be triggered before it runs through its actions. Requires Tile History to be turned on. For more advanced functions, use [[Check Tile Trigger Count|MATT-Check Tile Trigger Count]].
 
+### Cooldown
+
+Prevents the tile from being triggered again until the entered time has elapsed.
+
 ### % Chance to Trigger
 
 Use this slider to select the percentage chance for the tile to be triggered.
@@ -146,4 +150,4 @@ Clicking this will bring up the file browser; you can select any image found wit
 All the images added to the tile will be shown here.
 
 # Page Last Updated
-MATT 10.20
+MATT 11.07
