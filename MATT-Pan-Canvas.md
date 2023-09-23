@@ -45,6 +45,12 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9e68cd4620175c9965e536e954f902108c3ff94e/MATT/Actions/Pan_Canvas/Pan_Canvas_from_Roll_Table.png]]
 
+### [[Use Tagger|MATT-Use Tagger]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+Pans the canvas to an entity with a Tag matching your Use Tagger settings. If there are multiple entities with a valid Tag present, it pans to the newest one. 
+
 ## Animate
 
 If checked, the pan the canvas will be animated to that location. If unchecked, the canvas move is instantaneous.
@@ -64,4 +70,4 @@ How long it takes the animation to reach the destination.
 
 # Page Last Updated
 
-MATT 11.06
+MATT 11.07
