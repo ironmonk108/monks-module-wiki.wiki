@@ -84,9 +84,13 @@ Set to blank to use the item's original quantity. If the item is a type that has
 * All items distributed amongst characters
 * Evenly distributed, leftovers are passed on
 
+## Use Player
+
+Routes the Add Item action through the player so they are technically the user adding the item. This can be used with [[Automated Animations|https://foundryvtt.com/packages/autoanimations]] and [[Sequencer|https://foundryvtt.com/packages/sequencer]] to apply animation macros as that player instead of as the GM.
+
 ## Notes
 
 * If the module setting `Drop Items on Canvas` is enabled, you can drag items from the directory or a compendium onto the canvas to create a tile that will add the item when triggered; it will be created with the same image as the item.
 
 # Page Last Updated
-MATT 10.20
+MATT 11.07
