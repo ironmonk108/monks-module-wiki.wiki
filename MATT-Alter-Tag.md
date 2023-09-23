@@ -77,12 +77,6 @@ This action accepts [[handlebar expressions|MATT-Handlebar Expressions]].
 * `Tag Name {#}` The `{#}` gets gets replaced with a unique number, and the number depends on how many other objects in the scene also has that tag. Use this with prefabs to create actions that automatically increment when they are created on a scene using [[Token Attacher|https://foundryvtt.com/packages/token-attacher/]]. See Baileywiki's video [[here|https://www.youtube.com/watch?v=b3wh5n_kMrI]]. These also work on [[tile templates|MATT-Tile Templates]], though the functionality is limited there since the Tag isn't going to be created on any corresponding targets.
 * `{id}` The `{id}` gets replaced with a unique ID.
 
-### Handlebar Expressions
-
-**Being added in 11.07. Not available yet.**
-
-Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
-
 ## State
 
 * Add
