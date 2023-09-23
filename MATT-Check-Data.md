@@ -4,11 +4,11 @@ Functions as a combination of [[Filter by Attributes|MATT-Filter by Attributes]]
 
 ## Attribute
 
-See [[https://github.com/ironmonk88/monks-module-wiki/wiki/MATT-Filter-by-Attributes#attribute]].
+See [[Filter by Attributes#attribute|MATT-Filter-by-Attributes#attribute]].
 
 ## Value
 
-See [[https://github.com/ironmonk88/monks-module-wiki/wiki/MATT-Filter-by-Attributes#value]].
+See [[Filter by Attributes#value|MATT-Filter-by-Attributes#value]].
 
 ## Go To Landing on Fail
 
