@@ -55,7 +55,7 @@ Put the **exact** name of the [[Variable|MATT-Variable]] to be used here. Capita
 
 ## Go To Landing on Fail
 
-Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the desired count isn't found.
+Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped to if the desired count isn't found.
 
 ## Notes
 
