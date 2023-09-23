@@ -4,7 +4,7 @@ This action is used to move to another scene.
 
 ## Scene
 
-The dropdown list will populated with a list of scenes in your current Foundry world, along with Active Scene and Current Scene Collection.
+The dropdown list will populated with a list of scenes in your current Foundry world, along with Active Scene, Triggering Token Scene, and Current Scene Collection.
 
 ### Active Scene
 
@@ -16,7 +16,7 @@ Use Current Scene Collection with this action following a [[Roll Table|MaTT-Roll
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/3c73acbb85d20dbb3dc38e6f7ca8aa2e0aa6258e/MATT/Actions/Change_Scene/Change_Scenes_from_Roll_Table.png]]
 
-### Triggering Token's Scene
+### Triggering Token Scene
 
 Changes to the scene the token that triggered this action is on.
 
