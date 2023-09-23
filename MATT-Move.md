@@ -110,7 +110,7 @@ The following Taggable entity types may be used as a destination, attempting to 
 
 ## Positioning
 
-This field only appears if a tile is directly targeted or a Tag is being used. It allows you select where the token will be moved to within the destination tile.
+This field only appears if a tile is directly targeted or a Tag is being used. It allows you select where the token will be moved to within the destination tile. If your destination is a Tagged token, this field does nothing.
 
 * Random Within
 * Center
