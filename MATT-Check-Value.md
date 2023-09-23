@@ -1,18 +1,29 @@
 # Check Value
 
-Checks to see if a particular key was pressed while the tile was triggered by a click trigger, then continues, stops, or redirects based on the result.
+Checks to see if a value was met while triggering, such as checking whether a key was pressed while the tile was triggered by a click trigger.
 
 ## Value Name
 
+There are various types of values being passed. First code block is the value name, subsequent code blocks are accepted values.
+
+### Keys
+
 The name of the key you want to require being held down while clicked; it accepts the following keys:
 
-* `event.shiftKey`
-* `event.ctrlKey`
-* `event.altKey`
+* `event.shiftKey`  `true`
+* `event.ctrlKey`  `true`
+* `event.altKey`  `true`
+
+### Direction
+
+The direction the triggering token was moving.
+
+* `direction.x` `= "left"` or `= "right"`
+* `direction.y` `= "up"` or `= "down"`
 
 ## Value
 
-This is going to depend on the value you're using; for the three key-press ones above, use `true`.
+This is going to depend on the value you're using.
 
 ## Go To Landing on Fail
 
