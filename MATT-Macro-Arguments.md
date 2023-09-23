@@ -16,8 +16,6 @@
 * `*pt`
 * `actionId`
 * `changes` this has a very specific use for walls
-* `round`
-* `turn`
 
 `*` are ones that get automatically provided to the macro script, the others need to go through arguments[0]
 <p>
