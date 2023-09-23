@@ -13,26 +13,6 @@ The landing of the [[Landing|MATT-Landing]] to have the loop start at. Spaces, s
 * `{{value.totalPlayers}}` this can be used to go a [[Landing|MATT-Landing]] based on the number of players, see the sample tile [[Reference Player Count|ST-Reference Player Count]].
 * `{{variable.valuename}}` can be used to jump to a [[Landing|MATT-Landing]] matching a stored [[Variable|MATT-Variable]] in the tile.
 
-## Select Entity
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
-
-Use this to select a specific entity to be looped through the action thread; the following entity types are able to be targeted.
-
-* [[Tiles|Core-Tiles]]
-
-### This Tile
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/This_Tile.png]]
-
-Use this to loop this tile through the action thread.
-
-### Triggering Token
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
-
-Use this to loop the triggering token through the action thread.
-
 ### Tokens Within Triggering Tile
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Tokens_Within_Tile.png]]
@@ -100,4 +80,4 @@ An optional [[Landing|MATT-Landing]]; this thread will run after the loop thread
 * [[Split the Party Trap\|ST-Split the Party Trap]]
 
 # Page Last Updated
-MATT 11.06
+MATT 11.07
