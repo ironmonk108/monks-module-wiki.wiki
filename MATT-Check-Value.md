@@ -12,7 +12,7 @@ The name of the key you want to require being held down while clicked; it accept
 
 ## Value
 
-Use `true`.
+This is going to depend on the value you're using; for the three key-press ones above, use `true`.
 
 ## Go To Landing on Fail
 
