@@ -22,10 +22,18 @@ If this is not checked, it will only change the scene for the triggering player.
 
 If the target scene is already active, this action will do nothing with this checked.
 
+## For
+
+If the scene is not being activated, you can select which users will be pulled to the target scene.
+
+* Everyone
+* Players Only
+* Triggering Player
+
 ## Notes
 
 * Activating a scene requires a Gamemaster level user logged in.
 * If the module setting `Drop Scene on Canvas` is enabled, you can drag a scene from the directory onto the canvas to create a tile that changes to that scene when clicked; it will be created with its image being the scene preview.
 
 # Page Last Updated
-MATT 10.20
+MATT 11.07
