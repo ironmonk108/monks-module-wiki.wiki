@@ -27,6 +27,8 @@ Use this to control the currently active playlist.
 * Play
 * Pause
 * Stop
+* Next Track
+* Previous Track
 
 ## Volume
 
@@ -44,4 +46,4 @@ Check this to have the track loop once it has finished.
 
 # Page Last Updated
 
-MATT 10.20
+MATT 11.07
