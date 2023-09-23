@@ -18,8 +18,6 @@ Type your tags here; separate multiples using commas. Tag names need to match *e
 
 ### Handlebar Expressions
 
-**Being added in 11.07. Not available yet.**
-
 Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 
 ## Match
@@ -49,4 +47,4 @@ It will attempt to search all scenes for entities that match your input.
 
 # Page Last Updated
 
-MATT 11.06
+MATT 11.07
