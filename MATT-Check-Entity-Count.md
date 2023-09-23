@@ -62,6 +62,7 @@ By default this starts on `Current Tokens`. Click the button again to have the d
   * Use this if you're [[filtering an attribute|MATT-Filter by Attributes]] on tiles.
 * Current [[Tokens|Core-Tokens]] Collection 
   * 95% of the time, ``Current Tokens`` is what you'll want to leave this on.
+* Current [[Users|Core-Users]] Collection
 * Current [[Walls|Core-Walls]] Collection 
   * This one can be used with [[door triggers|MATT-Triggering a Tile via Door]] for various effects.
 
@@ -122,4 +123,4 @@ Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the des
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-MATT 11.02
+MATT 11.07
