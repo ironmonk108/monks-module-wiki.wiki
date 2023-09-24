@@ -49,6 +49,14 @@ Put the **exact** name of the item you want checked here.
 * Spaces do matter, but this action will trim any leading or trailing spaces.
 * It checks all tabs on the character sheet, such `Spellbook` or `Features` tabs.
 
+### Wildcards
+
+Appending the name with a * will search for any items with a partial name match.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/295cf232515b26b7eb28cd335e32e72722d7284c/MATT/Filters/Filter_by_Items_in_Inventory/Filter_by_Items_Wildcard.png]]
+
+In the above example, any of the `Thieves' Tools` available will pass the check.
+
 ## Item Count
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/952f3b1b501f77318339a8ac21589a26a44e6f63/MATT/Filters/Filter_by_Items_in_Inventory/Filter_by_Items_Item_Count.png]]
@@ -82,4 +90,4 @@ Required quantity of that item in the quantity field.
 
 # Page Last Updated
 
-MATT 10.21
+MATT 11.09
