@@ -51,7 +51,7 @@ Put the **exact** name of the item you want checked here.
 
 ### Wildcards
 
-Appending the name with a * will search for any items with a partial name match.
+Appending the name with a `*` will search for any items with a partial name match.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/295cf232515b26b7eb28cd335e32e72722d7284c/MATT/Filters/Filter_by_Items_in_Inventory/Filter_by_Items_Wildcard.png]]
 
