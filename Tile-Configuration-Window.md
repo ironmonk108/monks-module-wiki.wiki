@@ -88,7 +88,7 @@ Type ``CONFIG.debug.tiletriggers = true`` into the console to see your trigger b
 
 ### Hoverover Pointer
 
-Changes the appearance of the mouse cursor when hovering over the tile to indicate interactivity. Left side is off, right side is on. Warning, this currently does not respect fog of war, and the icon will change even when the player is not able to view the tile. This may lead to your players finding things before they should.
+Changes the appearance of the mouse cursor when hovering over the tile to indicate interactivity. Left side is off, right side is on. The cursor respects fog of war, and only changes if a player controls a token that has line of sight to the tile.
 
 It respects the user level of a tile; So if it's a tile that can only be triggered by a GM, the hoverover will only show for the GM.
 
