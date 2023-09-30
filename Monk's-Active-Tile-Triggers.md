@@ -67,7 +67,6 @@ This module deserves it's own section here; it allows for actions to target mult
 
 These modules don't directly add additional functions to MATT, but they can still be useful for various reasons.
 
-* [[Advanced Macros|https://foundryvtt.com/packages/advanced-macros]] May or may not be required for some macros run by some [[Sample Tiles|MATT-Sample Tiles]].
 * [[Director|https://foundryvtt.com/packages/director]] adds a dashboard for quickly adding or removing Tags, showing or hiding tiles, triggering tiles based on various hooks, and adds a UI for creating [[Sequencer|https://foundryvtt.com/packages/sequencer]] macros.
 * [[Find the Culprit|https://foundryvtt.com/packages/find-the-culprit/]] This doesn't interact with MATT in any way, but its still probably the most useful module in Foundry for troubleshooting.
 * [[Pushable Tokens|https://foundryvtt.com/packages/pushable]] This module allows your players to push or pull tokens onto MATT tiles to create puzzles.
