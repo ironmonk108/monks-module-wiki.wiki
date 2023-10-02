@@ -4,7 +4,7 @@ If you need a little more range than the darkness numbered [[auto-landings|MATT-
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/ae8c2b57976b6e5bb8a8fea83f0c58caee53995c/MATT/Sample_Tiles/Alternating_Triggers/Alternating_Triggers.png]]
+[[image]]
 
 ### Setup Tab
 
