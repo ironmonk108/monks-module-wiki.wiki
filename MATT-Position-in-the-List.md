@@ -39,6 +39,7 @@ Use this to select all player tokens on the scene as the action's target.
 * [[Items|Core-Items]]
 * [[Journals|Core-Journals]]
 * [[Macros|Core-Macros]]
+* Rolls
 * [[Scenes|Core-Scenes]]
 * [[Tiles|Core-Tiles]]
 * [[Tokens|Core-Tokens]]
@@ -57,9 +58,15 @@ Use this to target all entities of a valid type with a matching Tag; see ``Selec
 * first
 * last
 * random
+* min
+* max
+
+## Reset Collection
+
+Clears the `current action collection` after the entity is selected from it.
 
 ## Notes
 
 # Page Last Updated
 
-MATT 10.12
+MATT 11.11
