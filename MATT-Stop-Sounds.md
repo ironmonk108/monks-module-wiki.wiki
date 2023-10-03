@@ -20,6 +20,14 @@ Use this to directly stop a sound from a tile.
 
 Use this to stop a sound from the tile itself.
 
+### [[Use Tagger|MATT-Use Tagger]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+Use this to stop a sound from a tile with a Tag matching your Use Tagger settings.
+
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+
 ## For
 
 * Everyone
@@ -30,4 +38,4 @@ Use this to stop a sound from the tile itself.
 ## Notes
 
 # Page Last Updated
-MATT 10.20
+MATT 11.11
