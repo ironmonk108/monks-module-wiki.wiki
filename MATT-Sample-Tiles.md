@@ -26,6 +26,7 @@
 | [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]] | | | | | ✔️ | 
 | [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]] | | | | | ✔️ | 
 | [[Countdown\|ST-Countdown]] | | | | | ✔️ | 
+| [[Darkness Activated Tile\|ST-Darkness Activated Tile]] | | | | | ✔️ | 
 | [[Elevation Toggle\|ST-Elevation Toggle]] | | | | | ✔️ | 
 | [[Footrints\|ST-Footprints]] | | | | | ✔️ | 
 | [[Lighthouse\|ST-Lighthouse]] | | | | | ✔️ | 
