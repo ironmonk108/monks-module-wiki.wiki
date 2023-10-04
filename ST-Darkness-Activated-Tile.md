@@ -6,7 +6,7 @@ The `Check Value` in Day needs to jump to the Dusk/Dawn landing, and the checks 
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/af213ba887d46b825ed0723914b5c7b776a339ba/MATT/Sample_Tiles/Darkness_Activated_Tile/Darkness_Activated_Tile.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/6345f08353553c3df981c8461df759263ab184a3/MATT/Sample_Tiles/Darkness_Activated_Tile/Darkness_Activated_Tile.png]]
 
 ### Setup Tab
 
@@ -77,7 +77,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
         {
           "action": "anchor",
           "data": {
-            "tag": "Dawn",
+            "tag": "Day",
             "stop": false
           },
           "id": "pXDwkReUFW8tsm6Z"
@@ -87,7 +87,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "data": {
             "name": "darkness",
             "value": "< 0.25",
-            "fail": "Day"
+            "fail": "Dusk / Dawn"
           },
           "id": "Zu2Yh6AdOxe7QevP"
         },
@@ -95,7 +95,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "action": "chatmessage",
           "data": {
             "flavor": "",
-            "text": "Morning stuff",
+            "text": "Day stuff",
             "entity": "",
             "incharacter": false,
             "chatbubble": "true",
@@ -107,7 +107,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
         {
           "action": "anchor",
           "data": {
-            "tag": "Day",
+            "tag": "Dusk / Dawn",
             "stop": true
           },
           "id": "cOS30bv8SL2QrcW9"
@@ -134,7 +134,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "action": "chatmessage",
           "data": {
             "flavor": "",
-            "text": "Day stuff",
+            "text": "Dusk / Dawn stuff",
             "entity": "",
             "incharacter": false,
             "chatbubble": "true",
@@ -197,9 +197,9 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   },
   "hidden": false,
   "locked": false,
-  "x": 100,
-  "y": 4800,
-  "id": "73JQfNce4eJKmUi5",
+  "x": 200,
+  "y": 5000,
+  "id": "wyTD2q0noxBZKljR",
   "name": "Darkness_Activated_Tile",
   "visible": true,
   "img": null,
