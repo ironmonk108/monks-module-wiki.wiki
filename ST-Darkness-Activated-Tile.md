@@ -2,7 +2,7 @@
 
 If you need a little more range than the darkness numbered [[auto-landings|MATT-Landing#trigger-method-landings]] provide on their own, you can use this setup to run different action threads depending on the scene darkness range.
 
-The `Check Value` in Day needs to jump to the Dusk/Dawn landing, and the checks in Dusk/Dawn need to jump to the Night landing.
+The `Check Value` in Day needs to jump to the Dusk/Dawn landing, and the checks in Dusk/Dawn need to jump to the Night landing. Or Delete the Dusk/Dawn thread and go straight to Night if its unneeded. 
 
 ## Setup Required
 
