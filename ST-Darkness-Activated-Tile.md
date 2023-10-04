@@ -2,13 +2,15 @@
 
 If you need a little more range than the darkness numbered [[auto-landings|MATT-Landing#trigger-method-landings]] provide on their own, you can use this setup to run different action threads depending on the scene darkness range.
 
+The `Check Value` in Day needs to jump to the Dusk/Dawn landing, and the checks in Dusk/Dawn need to jump to the Night landing.
+
 ## Setup Required
 
-[[image]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/af213ba887d46b825ed0723914b5c7b776a339ba/MATT/Sample_Tiles/Darkness_Activated_Tile/Darkness_Activated_Tile.png]]
 
 ### Setup Tab
 
-* When: `Darkness`
+* When: `Lighting Change`
 
 ### Actions
 
@@ -42,6 +44,145 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   "height": 100,
   "rotation": 0,
   "alpha": 1,
+  "flags": {
+    "tagger": {
+      "tags": ""
+    },
+    "monks-active-tiles": {
+      "active": true,
+      "record": false,
+      "restriction": "all",
+      "controlled": "all",
+      "trigger": [
+        "",
+        "darkness"
+      ],
+      "allowpaused": false,
+      "usealpha": false,
+      "pointer": false,
+      "pertoken": false,
+      "minrequired": 0,
+      "cooldown": null,
+      "chance": 100,
+      "fileindex": 0,
+      "actions": [
+        {
+          "action": "anchor",
+          "data": {
+            "tag": "_darkness",
+            "stop": true
+          },
+          "id": "ZgI3dWDbGcJSI4wh"
+        },
+        {
+          "action": "anchor",
+          "data": {
+            "tag": "Dawn",
+            "stop": false
+          },
+          "id": "pXDwkReUFW8tsm6Z"
+        },
+        {
+          "action": "checkvalue",
+          "data": {
+            "name": "darkness",
+            "value": "< 0.25",
+            "fail": "Day"
+          },
+          "id": "Zu2Yh6AdOxe7QevP"
+        },
+        {
+          "action": "chatmessage",
+          "data": {
+            "flavor": "",
+            "text": "Morning stuff",
+            "entity": "",
+            "incharacter": false,
+            "chatbubble": "true",
+            "for": "all",
+            "language": ""
+          },
+          "id": "B2qb1AjbWKLVgYYU"
+        },
+        {
+          "action": "anchor",
+          "data": {
+            "tag": "Day",
+            "stop": true
+          },
+          "id": "cOS30bv8SL2QrcW9"
+        },
+        {
+          "action": "checkvalue",
+          "data": {
+            "name": "darkness",
+            "value": "> 0.24",
+            "fail": "Night"
+          },
+          "id": "P2PmtsOE9lGJ7pku"
+        },
+        {
+          "action": "checkvalue",
+          "data": {
+            "name": "darkness",
+            "value": "< 0.76",
+            "fail": "Night"
+          },
+          "id": "NOjl1iqX6R6kygyo"
+        },
+        {
+          "action": "chatmessage",
+          "data": {
+            "flavor": "",
+            "text": "Day stuff",
+            "entity": "",
+            "incharacter": false,
+            "chatbubble": "true",
+            "for": "all",
+            "language": ""
+          },
+          "id": "mWXUaA12WwZeYWhQ"
+        },
+        {
+          "action": "anchor",
+          "data": {
+            "tag": "Night",
+            "stop": true
+          },
+          "id": "xhH57y0BfXrcyOGs"
+        },
+        {
+          "action": "checkvalue",
+          "data": {
+            "name": "darkness",
+            "value": "> 0.75",
+            "fail": ""
+          },
+          "id": "jiwGEwooC2hTkcJi"
+        },
+        {
+          "action": "chatmessage",
+          "data": {
+            "flavor": "",
+            "text": "Night stuff",
+            "entity": "",
+            "incharacter": false,
+            "chatbubble": "true",
+            "for": "all",
+            "language": ""
+          },
+          "id": "sn7P6XpK3DMbkmlr"
+        }
+      ],
+      "files": []
+    },
+    "exportSource": {
+      "world": "module-assembly",
+      "system": "pf2e",
+      "coreVersion": "11.313",
+      "systemVersion": "5.6.2"
+    }
+  },
   "overhead": false,
   "roof": false,
   "occlusion": {
@@ -54,88 +195,12 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "autoplay": true,
     "volume": 0
   },
-  "flags": {
-    "monks-active-tiles": {
-      "active": true,
-      "record": true,
-      "restriction": "all",
-      "controlled": "all",
-      "trigger": [
-        "enter"
-      ],
-      "allowpaused": false,
-      "usealpha": false,
-      "pointer": false,
-      "pertoken": false,
-      "minrequired": 0,
-      "chance": 100,
-      "fileindex": 0,
-      "actions": [
-        {
-          "action": "triggercount",
-          "data": {
-            "count": "% 2 == 0",
-            "unique": false,
-            "none": "Odd"
-          },
-          "id": "XkgoGDwu4cRFe9Mo"
-        },
-        {
-          "action": "anchor",
-          "data": {
-            "tag": "Even",
-            "stop": false
-          },
-          "id": "ZtJ4x31t59rcIRWr"
-        },
-        {
-          "action": "chatmessage",
-          "data": {
-            "flavor": "",
-            "text": "Even",
-            "entity": "",
-            "incharacter": false,
-            "chatbubble": false,
-            "for": "all",
-            "language": ""
-          },
-          "id": "ZM3dRyNp3l9QdSmo"
-        },
-        {
-          "action": "anchor",
-          "data": {
-            "tag": "Odd",
-            "stop": true
-          },
-          "id": "h0LHZhzEJi6vE5kt"
-        },
-        {
-          "action": "chatmessage",
-          "data": {
-            "flavor": "",
-            "text": "Odd",
-            "entity": "",
-            "incharacter": false,
-            "chatbubble": false,
-            "for": "all",
-            "language": ""
-          },
-          "id": "K7oppchZcXSFEWdc"
-        }
-      ],
-      "files": []
-    },
-    "exportSource": {
-      "world": "matt-test",
-      "system": "dnd5e",
-      "coreVersion": "10.291",
-      "systemVersion": "2.1.5"
-    }
-  },
   "hidden": false,
   "locked": false,
-  "id": "x4hRVQj9xgPsgewG",
-  "name": "Alternating_Triggers",
+  "x": 100,
+  "y": 4800,
+  "id": "73JQfNce4eJKmUi5",
+  "name": "Darkness_Activated_Tile",
   "visible": true,
   "img": null,
   "thumbnail": "modules/monks-active-tiles/img/cube.svg"
@@ -147,4 +212,4 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 10.12
+MATT 11.11
