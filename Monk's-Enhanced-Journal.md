@@ -179,6 +179,7 @@ These additional tabs are available for various journal types.
 ## Misc Notes
 
 * `Shift + Click` to clear saved images from the various journals types.
+* `game.MonksEnhancedJournal.openJournalEntry(game.journal.getName("Special Documents TOC"))` opens a journal inside the MEJ window.
 
 # Bug Reporting
 
