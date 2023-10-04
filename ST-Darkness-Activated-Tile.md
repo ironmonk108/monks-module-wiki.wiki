@@ -17,6 +17,7 @@ The `Check Value` in Day needs to jump to the Dusk/Dawn landing, and the checks 
 * [[Check Value|MATT-Check Value]]
 * [[Landing|MATT-Landing]]
 
+The [[Chat Message|MATT-Chat Message]] are for informative purposes only.
 
 ## [[Tile Template|MATT-Tile Templates]]
 
