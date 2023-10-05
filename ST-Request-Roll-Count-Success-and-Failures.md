@@ -102,7 +102,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "id": "75d4vhOctaJvlLys"
         },
         {
-          "action": "setvalue",
+          "action": "setvariable",
           "data": {
             "entity": "",
             "name": "Success",
@@ -186,7 +186,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "id": "w4EbI8qf6B2gxDpe"
         },
         {
-          "action": "setvalue",
+          "action": "setvariable",
           "data": {
             "entity": "",
             "name": "Failure",
@@ -288,10 +288,10 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   },
   "hidden": false,
   "locked": false,
-  "id": "15uR49eE9S6PfzBr",
   "name": "Request_Roll_Count_Success_Failures",
   "visible": true,
   "img": null,
+  "id": "AD1f3fc0augDkMEa",
   "thumbnail": "modules/monks-active-tiles/img/cube.svg"
 }
 ```
