@@ -61,7 +61,7 @@ Use this to display scrolling text over the `current token collection.`
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to display scrolling text over all entities of a valid type with a Tag matching your Use Tagger settings.
+Use this to display scrolling text over all entities of a valid type with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
 
 * [[Drawings|Core-Drawings]] <sup>Tagger</sup>
 * [[Lights|Core-Lights]] <sup>Tagger</sup>
