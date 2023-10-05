@@ -2,7 +2,7 @@
 
 # Scrolling Text
 
-Displays scrolling text above the selected tokens.
+Displays scrolling text above the selected entities.
 
 ## Text
 
