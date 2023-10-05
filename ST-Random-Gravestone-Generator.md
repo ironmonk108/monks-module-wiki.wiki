@@ -40,8 +40,6 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "offsetY": 0,
     "rotation": 0
   },
-  "x": 2200,
-  "y": 1700,
   "z": 100,
   "width": 100,
   "height": 100,
@@ -49,7 +47,10 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   "alpha": 1,
   "flags": {
     "tagger": {
-      "tags": ""
+      "tags": [
+        "Gravestone_{#}",
+        "Gravestone"
+      ]
     },
     "monks-active-tiles": {
       "active": true,
@@ -66,7 +67,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
       "pertoken": false,
       "minrequired": 0,
       "chance": 100,
-      "fileindex": 1,
+      "fileindex": 0,
       "actions": [
         {
           "action": "distance",
@@ -81,6 +82,14 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
             "continue": "within"
           },
           "id": "zn70eCYxD7A9CLFo"
+        },
+        {
+          "action": "anchor",
+          "data": {
+            "tag": "_gm",
+            "stop": false
+          },
+          "id": "JRKNygtY879NvDCN"
         },
         {
           "action": "attribute",
@@ -109,7 +118,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "id": "1CEjKNUpGfoAjChp"
         },
         {
-          "action": "setvalue",
+          "action": "setvariable",
           "data": {
             "entity": "",
             "name": "Triggered",
@@ -130,7 +139,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "id": "HTn7WuBjBTRUDHsK"
         },
         {
-          "action": "setvalue",
+          "action": "setvariable",
           "data": {
             "entity": "",
             "name": "Person",
@@ -151,7 +160,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "id": "Djsm3IKFmmDkXi3r"
         },
         {
-          "action": "setvalue",
+          "action": "setvariable",
           "data": {
             "entity": "",
             "name": "Death",
@@ -186,13 +195,19 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "id": "7TL8O6YSIa5Osjq0"
         }
       ],
-      "files": []
+      "files": [],
+      "variables": {
+        "Triggered": 1,
+        "Person": "Hugo",
+        "Death": "an unplanned boulder"
+      },
+      "cooldown": null
     },
     "exportSource": {
       "world": "module-assembly",
       "system": "pf2e",
-      "coreVersion": "11.302",
-      "systemVersion": "5.0.0-beta2"
+      "coreVersion": "11.313",
+      "systemVersion": "5.6.2"
     }
   },
   "overhead": false,
@@ -209,7 +224,9 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   },
   "hidden": false,
   "locked": false,
-  "id": "UZV7oBEFoGzHSJKI",
+  "x": 5400,
+  "y": 6200,
+  "id": "oknaAmmRAK5Jt1FV",
   "name": "Random_Gravestone_Generator",
   "visible": true,
   "img": null,
