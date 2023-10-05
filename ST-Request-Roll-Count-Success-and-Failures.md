@@ -40,8 +40,6 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "offsetY": 0,
     "rotation": 0
   },
-  "x": 2000,
-  "y": 2200,
   "z": 100,
   "width": 100,
   "height": 100,
@@ -272,8 +270,8 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "exportSource": {
       "world": "module-assembly",
       "system": "pf2e",
-      "coreVersion": "10.291",
-      "systemVersion": "4.10.4"
+      "coreVersion": "11.313",
+      "systemVersion": "5.6.2"
     }
   },
   "overhead": false,
@@ -290,7 +288,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   },
   "hidden": false,
   "locked": false,
-  "id": "75FkvEQghQNgRZ1L",
+  "id": "15uR49eE9S6PfzBr",
   "name": "Request_Roll_Count_Success_Failures",
   "visible": true,
   "img": null,
