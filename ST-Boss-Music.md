@@ -115,7 +115,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "id": "4JesT5SySa7TYhtz"
         },
         {
-          "action": "setvalue",
+          "action": "setvariable",
           "data": {
             "entity": "",
             "name": "RipAndTear",
@@ -171,7 +171,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "id": "SEvk5zFsn3UlqDLF"
         },
         {
-          "action": "setvalue",
+          "action": "setvariable",
           "data": {
             "entity": "",
             "name": "RipAndTear",
@@ -235,4 +235,4 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 10.20
+MATT 11.11
