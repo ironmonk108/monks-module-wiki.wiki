@@ -37,11 +37,11 @@ Use this to add all player tokens on the scene to combat.
 
 Use this to add the current token collection to combat.
 
-### [[Use Tagger|MATT-Use Tagger]]
+### Use Tagger
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to add all tokens with a Tag matching your Use Tagger settings to combat.
+Use this to add all tokens with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings to combat.
 
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
