@@ -40,11 +40,11 @@ Use this to activate or deactivate the current action collection.
 * Sounds
 * Tiles
 
-### [[Use Tagger|MATT-Use Tagger]]
+### Use Tagger
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to activate or deactivate all entities of a valid type with a Tag matching your Use Tagger settings.
+Use this to activate or deactivate all entities of a valid type with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
 
 * [[Lights|Core-Lights]] <sup>Tagger</sup>
 * [[Sounds|Core-Sounds]] <sup>Tagger</sup>
