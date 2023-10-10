@@ -1,5 +1,7 @@
 # [[Monk's PF2E Encounter Aftermath|https://github.com/ironmonk88/monks-pf2e-encounter-aftermath]]
 
+Add description later. -Crow
+
 # Installation
 
 Install the module via Foundry's Add-on Modules screen.
