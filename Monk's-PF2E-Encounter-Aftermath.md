@@ -11,7 +11,7 @@ Install the module via Foundry's Add-on Modules screen.
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d44054822d6cbadcb3afd37c89ecbd96baa46ff0/Monks_PF2_Encounter_Aftermath/Aftermath_Tab.png]]
 Adds a new tab to the Party actor sheet called `Activities`.
 
-Users can drag & drop `actions`, `feats`, `items, `macros`, or `spells` to their activity slot and set how long that action will take to perform.
+Users can drag & drop `actions`, `feats`, `items, `macros`, or `spells` to their activity slot and set how long that action will take to perform. 
 
 The Gamemaster can then click the `Advance Time` button to advance game time in 10 minute increments; once an activity is ready to be completed, that player or the GM can use the `Run` button to perform that action.
 
