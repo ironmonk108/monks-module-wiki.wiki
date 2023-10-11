@@ -1,6 +1,6 @@
 # [[Monk's PF2E Encounter Aftermath|https://github.com/ironmonk88/monks-pf2e-encounter-aftermath]]
 
-Add description later. -Crow
+A module for tracking post-combat activities and how long it takes to perform those activities.
 
 # Installation
 
