@@ -23,7 +23,7 @@ Statistics are also kept for the total time it's taken to complete all actions, 
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
 
-If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/monks-pf2e-encounter-aftermath/issues].
+If submitting a ticket, please do so on this module's GitHub [[here|https://github.com/ironmonk88/monks-pf2e-encounter-aftermath/issues]].
 
 # License
 This Foundry VTT module, written by Ironmonk, is licensed under [GNU GPLv3.0](https://www.gnu.org/licenses/gpl-3.0.en.html), supplemented by [Commons Clause](https://commonsclause.com/).
