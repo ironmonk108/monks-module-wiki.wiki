@@ -52,11 +52,11 @@ Select this to use the triggering token as the speaker.
 
 Select this to use the current token collection as the speaker.
 
-### [[Use Tagger|MATT-Use Tagger]]
+### Use Tagger
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Select this to use one or more tokens with a Tag matching your Use Tagger settings to be the speaker(s).
+Select this to use one or more tokens with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings to be the speaker(s).
 
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
