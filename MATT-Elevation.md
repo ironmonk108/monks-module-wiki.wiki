@@ -36,11 +36,11 @@ Use this to select all player tokens on the scene as the action's target.
 
 Use this to change the elevation of the current tokens collection.
 
-### [[Use Tagger|MATT-Use Tagger]]
+### Use Tagger
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to change the elevation of entities of a valid type with a Tag matching your Use Tagger settings.
+Use this to change the elevation of entities of a valid type with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
 
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
