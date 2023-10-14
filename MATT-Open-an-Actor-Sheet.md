@@ -31,11 +31,11 @@ Open's each player's assigned character sheet for that player. Does nothing for 
 
 By adding this action following a [[Roll Table|MATT-Roll Table]] action, if the table's results are actors, they will be opened.
 
-### [[Use Tagger|MATT-Use Tagger]]
+### Use Tagger
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Opens the actor sheets of all tokens with a Tag matching your Use Tagger settings.
+Opens the actor sheets of all tokens with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
 
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
