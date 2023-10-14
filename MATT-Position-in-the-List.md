@@ -49,7 +49,7 @@ Use this to select all player tokens on the scene as the action's target.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to select select an entity from entities that exist with this Tag according to your [[Use Tagger|MATT-Use Tagger]] settings.
+Use this to select select an entity from among entities that exist with this Tag according to your [[Use Tagger|MATT-Use Tagger]] settings.
 
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
