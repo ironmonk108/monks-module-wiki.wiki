@@ -24,8 +24,8 @@ To do this, add this action following a [[Roll Table|MATT-Roll-Table]] action. I
 
 You can select a specific location on the game canvas, or select the following entity types on the canvas to use them as the location.
 
-* [[Tiles]]
-* [[Tokens]]
+* [[Tiles|Core-Tiles]]
+* [[Tokens|Core-Tokens]]
 
 #### Please Select Location
 
