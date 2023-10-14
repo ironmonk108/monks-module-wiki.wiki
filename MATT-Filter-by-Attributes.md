@@ -53,7 +53,7 @@ Use this to filter the `current action collection`.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to filter all valid entities with a Tag matching your Use Tagger settings.
+Use this to filter all valid entities with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
 
 * [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
