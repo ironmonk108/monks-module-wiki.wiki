@@ -16,11 +16,11 @@ Use this to directly switch a tile's image.
 
 Use this to switch the image on the tile itself.
 
-### [[Use Tagger|MATT-Use Tagger]]
+### Use Tagger
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to switch the image on all tiles with a Tag matching your Use Tagger settings.
+Use this to switch the image on all tiles with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
 
 * [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 
