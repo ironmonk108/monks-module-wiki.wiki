@@ -64,11 +64,11 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9e68cd4620175c9965e536e954f902108c3ff94e/MATT/Actions/Pan_Canvas/Pan_Canvas_from_Roll_Table.png]]
 
-### [[Use Tagger|MATT-Use Tagger]]
+### Use Tagger
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Creates the token at an entity with a Tag matching your Use Tagger settings. If there are multiple entities with identical Tags present, one is randomly selected.
+Creates the token at an entity with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings. If there are multiple entities with identical Tags present, one is randomly selected.
 
 The following Taggable entity types may be used as a destination, attempting to use a different type as the destination will result in failure and errors.
 
