@@ -32,7 +32,7 @@ Use this to assign XP to all player tokens on the scene.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to assign XP to the `current token collection.
+Use this to assign XP to the `current token collection`.
 
 ## XP
 
