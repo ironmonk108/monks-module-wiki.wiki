@@ -51,7 +51,7 @@ Use this to alter a Tag on the the `current action collection`.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to alter a Tag all entities that have a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
+Use this to alter a Tag on all entities that have a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
 
 * [[Drawings|Core-Drawings]] <sup>Tagger</sup>
 * [[Lights|Core-Lights]] <sup>Tagger</sup>
