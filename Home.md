@@ -16,6 +16,7 @@ Please do not open bug tickets for modules here; any issues should be opened on 
 ## [[Monk's Enhanced Journal]]
 ## [[Monk's Hotbar Expansion]]
 ## [[Monk's Little Details]]
+## [[Monk's PF2E Encounter Aftermath]]
 ## [[Monk's Player Settings]]
 ## [[Monk's Scene Navigation]]
 ## [[Monk's Shops]]
