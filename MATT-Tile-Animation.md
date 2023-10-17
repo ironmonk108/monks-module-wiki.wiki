@@ -40,7 +40,7 @@ Use this to control the animation on all tiles with a Tag matching [[Use Tagger|
 
 * This action only triggers when a Gamemaster-level user is logged in.
 * If this action fails when using JB2A assets, you might have likely selected their WEBP preview instead of the actual animation.
-* Foundry randomizes the starting frame of tile animations when the scene is loaded. 
+* Foundry randomizes the starting frame of tile animations when the scene is loaded. This is not a MATT issue, it is Foundry working as intended.
 
 # Page Last Updated
 MATT 10.12
