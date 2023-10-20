@@ -19,6 +19,12 @@ Displays the current value of the variable using the handlebar expression ``{{va
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/02f3d277a3e8d1c045ab98036b9e0c3ab3d4fa6e/MATT/Set_Variable_Examples/Set_Variable_Chat_Message_Example.gif]]
 
+### [[Check Variable|MATT-Check Variable]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/092097533ae981be3c53173c4776d6f425ced9bd/MATT/Set_Variable_Examples/Check_Variable_Example.png]]
+
+A simplified combination of `Filter by Attributes` and `Check Entity Count` that only checks the variable; just put the same name as the variable you're checking against.
+
 ### [[Filter by Attributes|MATT-Filter by Attributes]]
 
 To filter a tile by a saved variable, use `flags.monks-active-tiles.variables.Valuename` as the attribute path.
