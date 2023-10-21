@@ -8,6 +8,10 @@ Targeting a Tag will add a new icon to the action list for that action, to show 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/4f9c39d0e3470e62dd6cc77f41a52fe21b181ff1/MATT/Use_Tagger/Use_Tagger_Action_List.png]]
 
+### Checkbox Button
+
+Converts `{#}` to it's proper number.
+
 ## Enter Tag Name
 
 Type your tags here; separate multiples using commas. Tag names need to match *exactly* on the entity or entities you're intending to be targeting.
