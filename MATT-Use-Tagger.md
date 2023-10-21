@@ -10,7 +10,7 @@ Targeting a Tag will add a new icon to the action list for that action, to show 
 
 ### Checkbox Button
 
-Converts `{#}` to it's proper number.
+Converts `{#}` to it's proper number using Tagger Rules (see below).
 
 ## Enter Tag Name
 
