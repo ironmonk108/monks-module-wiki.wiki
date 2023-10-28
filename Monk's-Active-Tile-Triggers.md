@@ -71,7 +71,7 @@ These modules don't directly add additional functions to MATT, but they can stil
 * [[Lock & Key|https://foundryvtt.com/packages/locknkey]]
   * Adds additional Lock & Key related triggers for doors and lockable tokens (adds a new triggers tab to lockable tokens)
   * Adds a textbox to enter the tile which should be triggered for lockable tokens
-  * The following [[landings|MATT-landings]] can be optionally used to differentiate between the different Lock & Key triggers: LockuseKey, LockusePasskey, LockusePick, LockuseBreak, LockuseFree
+  * The following [[landings|MATT-landing]] can be optionally used to differentiate between the different Lock & Key triggers: LockuseKey, LockusePasskey, LockusePick, LockuseBreak, LockuseFree
 * [[Token Attacher|https://foundryvtt.com/packages/token-attacher/]] allows you to attach anything on the canvas to a single token, save that token to an actor, and then you can drag & drop that token onto the scene with new copies of all the attached objects. Check out Baileywiki's video [[here|https://www.youtube.com/watch?v=b3wh5n_kMrI]].
 
 # Action List
