@@ -63,6 +63,12 @@ You can double-click this field to bring up the location details window. You can
   * You can use dice notation to move a random amount.
   * Accepts [[variables|MATT-Variable]].
 
+### This Tile
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/This_Tile.png]]
+
+Teleports the target entity to this tile.
+
 ### Current Location
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
@@ -129,4 +135,4 @@ Overrides the default teleport wash color for this tile. Leave it blank to use t
 
 # Page Last Updated
 
-MATT 11.06
+MATT 11.12
