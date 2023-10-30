@@ -1,0 +1,108 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/f0adf9e78b2da4e873e77e0694b978af86048fa3/MATT/Actions/Chat_Message/Chat_Message_Text_Comparison.png]]
+
+# Chat Message
+
+Sends a pre-written message to the chat window.
+
+## Flavor 
+
+Text that appears above the main body of text. Not affected by the `Language` setting below.
+
+## Text
+
+Main body of text to be shown.
+
+### [[Handlebar Expressions|MATT-Handlebar Expressions]]
+
+Both the flavor & text fields accept handlebar expressions, which can be used to customize the message based on existing data.
+
+* ``{{actor.name}}`` Sends the name of the actor of the current token to the message.
+* ``{{scene.name}}`` Sends the name of the scene to the message.
+* ``{{token.name}}`` Sends the name of the current token to the message.
+* ``{{user.name}}`` Sends the name of the current user to the message.
+* ``{{value.items.[0].name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the message.
+* ``{{{value.text.[0]}}}`` If used following a [[Roll Table|MATT-Roll Table]] action, it will use the result if it was a text entry for the chat message; see the [[Random NPC Dialog|ST-Random-NPC-Dialog]] sample tile.
+* ``{{variable.valuename}}`` Displays a stored [[variable|MATT-Variable]].
+
+### HTML
+
+Both the flavor & text fields accept HTML formatting.
+
+* ``<p>`` Add this to the start of a text block to have it appear on its own line.
+
+## Speaker
+
+## [[Select Entity|MATT-Targeting#select-entity]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+Use this to directly select a token as the speaker.
+
+* [[Tokens|Core-Tokens]]
+
+### Triggering Token
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
+
+Select this to use the triggering token as the speaker.
+
+### Current Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+Select this to use the current token collection as the speaker.
+
+### Use Tagger
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+Select this to use one or more tokens with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings to be the speaker(s).
+
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+
+## In Character
+
+Out of character uses your player color; in character is gray.
+
+## Chat Bubble
+
+Displays a chat bubble of the entered text (not ``Flavor Text``) next to the selected token.
+
+* Chat Message & Chat Bubble
+* Chat Message Only
+* Chat Bubble Only
+
+## For
+
+This sets the privacy level of the chat message.
+
+* Everyone
+* Players Only
+* GM Only
+* Triggering Player
+* Triggering Token Owner
+* Current Tokens Owner
+* Current Users
+
+### [[Select Entity|MATT-Targeting#select-entity]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+Use this to directly target a user in the player list to have them receive the chat message.
+
+
+## Language
+
+Having [[Polyglot|https://foundryvtt.com/packages/polyglot]] installed and active adds this dropdown; it will be populated by a list of languages in your world's settings. Leave it blank to have it visible regardless of language.
+
+## Notes
+
+* This action continues to store its text information when swapped into another action, even if that action does not contain a text field. It's recommended just deleting this action instead if you need to replace it with something else to help keep data sizes down.
+* PF2E's rules elements don't currently work in this action.
+
+# Sample Tiles That Use This Action
+
+* [[Random NPC Dialog\|ST-Random NPC Dialog]]
+
+# Page Last Updated
+MATT 11.12
