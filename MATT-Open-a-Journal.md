@@ -36,6 +36,10 @@ If the journal is one with multiple pages, the dropdown will be populated with t
 
 You can enter the name of a heading here to have the journal open there. This field will not display if targeting a single page journal provided by [[Monk's Enhanced Journal]].
 
+## As Image
+
+If the journal is just an image, it attempts to show it as just an image window instead of a journal.
+
 ## Check Permission
 
 Checks whether the selected users have permission to view the sheet, and limits the action to only those with with permission.
@@ -51,4 +55,4 @@ If the journal is of a type added by [[Monk's Enhanced Journal]], check this box
 * This action overrides permissions on the selected journal; this currently does not apply to any pages in the journal when selecting a multi-page journal.
 
 # Page Last Updated
-MATT 11.01
+MATT 11.12
