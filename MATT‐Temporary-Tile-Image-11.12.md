@@ -48,6 +48,8 @@ Which users see the temporary image.
 
 ## Notes
 
+* Any change, refresh, or canvas redraw will remove the temporary image.
+
 # Sample Tiles That Use This Action
 
 # Page Last Updated
