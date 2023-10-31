@@ -25,13 +25,13 @@ You can double-click this field to bring up the location details window. You can
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/43591015e040d06d1ceb5af697423411600ed20d/MATT/MATT_Targeting/Use_Current_View.png]]
 
-When used, this button sets the ping coordinates to the centerpoint of your current view.
+When used, this button sets the ping coordinates to the center-point of your current view.
 
 ### Triggering Token
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/43591015e040d06d1ceb5af697423411600ed20d/MATT/MATT_Targeting/Triggering_Token.png]]
 
-When used, this will ping the canvas to the triggering token.
+When used, this will ping the canvas at the triggering token.
 
 ### Player Tokens
 
@@ -52,6 +52,9 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
 Pings the canvas on an entity with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings. If there are multiple entities with a valid Tag present, it pings them all in order of oldest to newest.
+
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ## Ping Style
 
