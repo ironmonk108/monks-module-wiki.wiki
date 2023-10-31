@@ -26,16 +26,15 @@ Who has the window closed when this action runs.
 
 Use this to directly target a user in the player list to have their dialog closed.
 
-
 ## Trigger
+
+Whether to trigger the closed confirmation dialog's yes/no landings. 
 
 * None
 * Yes
 * No
 
-
 ## Notes
-
 
 # Sample Tiles That Use This Action
 
