@@ -51,7 +51,7 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Pings the canvas on an entity with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings. If there are multiple entities with a valid Tag present, it pings them all in order of oldest to newest.
+Pings the canvas on any valid entity with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings. 
 
 * [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
