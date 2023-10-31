@@ -1,3 +1,5 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/1ff8ff20fbcab584a78bfa1929b3645808cb38bf/MATT/Actions/Ping/Ping_Example.gif]]
+
 # Ping
 
 When triggered, plays a Foundry mouse ping animation at the specified locations.
