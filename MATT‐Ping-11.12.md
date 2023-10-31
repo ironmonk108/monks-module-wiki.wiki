@@ -65,6 +65,8 @@ Pings the canvas on any valid entity with a Tag matching your [[Use Tagger|MATT-
 
 ## Notes
 
+# Sample Tiles That Use This Action
+
 # Page Last Updated
 
 * MATT 11.12
