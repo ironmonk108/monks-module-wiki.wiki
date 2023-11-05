@@ -8,7 +8,7 @@ The variable set can be referenced with `{{variable.valuename}}`, replacing `val
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-Use this to directly set a variable a tile.
+Use this to directly set a variable on a tile.
 
 * [[Tiles|Core-Tiles]] 
 
