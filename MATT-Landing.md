@@ -52,7 +52,7 @@ When used on a tile with their corresponding [[triggers|MATT-Trigger Methods]], 
 * ``_enter``
 * ``_exit``
 * ``_movement``
-* ``_stop``
+* ``_stop`` (stop within tile)
 * ``_elevation#`` Optionally appending this with a number will make it so that the action thread starts here when a token is changed to that specific elevation.
 * ``_rotation``
 * ``_click``
