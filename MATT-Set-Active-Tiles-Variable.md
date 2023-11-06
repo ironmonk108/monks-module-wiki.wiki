@@ -34,7 +34,9 @@ Use this to set a variable on all tiles with a Tag matching your [[Use Tagger|MA
 
 ## Variable Name
 
-The name of the variable to be stored in the tile and referenced. Just give it a normal name with no special characters.
+The name of the variable to be stored in the tile and referenced. Just give it a normal name with no special characters. 
+
+This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] for customizable names.
 
 ### Wildcards
 
