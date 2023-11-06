@@ -8,7 +8,7 @@ Stops any running or queued actions within the current thread on the selected ti
 
 The following entity types are able to be targeted.
 
-* [[Tiles]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 
 ### This Tile
 
