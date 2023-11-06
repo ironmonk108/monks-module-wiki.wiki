@@ -45,6 +45,8 @@ Use this to check the variable on all tiles with a Tag matching your [[Use Tagge
 
 Put the **exact** name of the [[Variable|MATT-Variable]] to be used here. Capitalization matters.
 
+This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] if your variable name was created using one.
+
 ## Value
 
 * You need an operator.
@@ -52,6 +54,7 @@ Put the **exact** name of the [[Variable|MATT-Variable]] to be used here. Capita
   * `≤ ≥` Do not work.
 * You need a space between the operators and the value.
 * Filtering by a string requires a equals sign at the start, then use a set of quotation marks around the value to properly filter by it. Example: ``= "name"``. 
+* This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 
 ## Go To Landing on Fail
 
