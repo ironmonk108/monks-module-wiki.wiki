@@ -229,7 +229,7 @@ These all require their respective module to be installed and active in order to
 ### [[Perceptive|https://foundryvtt.com/packages/perceptive]]
 
 * [[Filter Objects Spotted By|MATT-Filter Objects Spotted By]]
-* [[Filter Tokens Having Spotted|MATT-Filter Tokens Having Spotted
+* [[Filter Tokens Having Spotted|MATT-Filter Tokens Having Spotted]]
 * [[Spot Object|MATT-Spot Object]]
 
 ### [[Rideable|https://foundryvtt.com/packages/rideable]]
