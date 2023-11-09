@@ -166,13 +166,12 @@ These all require their respective module to be installed and active in order to
 
 * [[Open Book|MATT-Open Book]]
 
-### Lock & Key
+### [[Lock & Key|https://foundryvtt.com/packages/locknkey]]
 
 * [[Filter by Lock State|MATT-Filter by Lock State]]
 * [[Lock|MATT-Lock]]
 * [[Toggle Lock|MATT-Toggle Lock]]
 * [[Unlock|MATT-Unlock]]
-
 
 ### [[Forien's Quest Log|https://foundryvtt.com/packages/forien-quest-log]] Additions
 
@@ -227,13 +226,13 @@ These all require their respective module to be installed and active in order to
 * [[Request Contested Roll|MATT-Request Contested Roll]]
 * [[Request Roll|MATT-Request Roll]]
 
-### Perceptive
+### [[Perceptive|https://foundryvtt.com/packages/perceptive]]
 
 * [[Filter Objects Spotted By|MATT-Filter Objects Spotted By]]
 * [[Filter Tokens Having Spotted|MATT-Filter Tokens Having Spotted
 * [[Spot Object|MATT-Spot Object]]
 
-### Rideable
+### [[Rideable|https://foundryvtt.com/packages/rideable]]
 
 * [[Filter Ridden|MATT-Filter Ridden]]
 * [[Filter Riders|MATT-Filter Riders]]
