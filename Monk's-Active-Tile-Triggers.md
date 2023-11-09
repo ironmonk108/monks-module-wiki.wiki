@@ -126,6 +126,7 @@ The action list is extremely long and can be scrolled through.
 * [[Stop Token Movement|MATT-Stop Token Movement]]
 * [[Switch Tile Image|MATT-Switch Tile Image]] <sup>GM</sup>
 * [[Target|MATT-Target]]
+* [[Temporary Tile Image|MATT-Temporary Tile Image]]
 * [[Teleport|MATT-Teleport]]
 * [[Tile Animation|MATT-Tile Animation]] <sup>GM</sup>
 * [[Trigger Tile|MATT-Trigger Tile]]
@@ -164,6 +165,14 @@ These all require their respective module to be installed and active in order to
 ### [[Forge Compendium Browser|https://foundryvtt.com/packages/forge-compendium-browser]] Additions. Only available on [[Forge|https://forge-vtt.com/]].
 
 * [[Open Book|MATT-Open Book]]
+
+### Lock & Key
+
+* [[Filter by Lock State|MATT-Filter by Lock State]]
+* [[Lock|MATT-Lock]]
+* [[Toggle Lock|MATT-Toggle Lock]]
+* [[Unlock|MATT-Unlock]]
+
 
 ### [[Forien's Quest Log|https://foundryvtt.com/packages/forien-quest-log]] Additions
 
@@ -217,6 +226,23 @@ These all require their respective module to be installed and active in order to
 * [[Redirect Request Results|MATT-Redirect Request Results]]
 * [[Request Contested Roll|MATT-Request Contested Roll]]
 * [[Request Roll|MATT-Request Roll]]
+
+### Perceptive
+
+* [[Filter Objects Spotted By|MATT-Filter Objects Spotted By]]
+* [[Filter Tokens Having Spotted|MATT-Filter Tokens Having Spotted
+* [[Spot Object|MATT-Spot Object]]
+
+### Rideable
+
+* [[Filter Ridden|MATT-Filter Ridden]]
+* [[Filter Riders|MATT-Filter Riders]]
+* [[Filter Riders of Mount|MATT-Filter Riders of Mount]]
+* [[Mount|MATT-Mount]]
+* [[Mount to This Tile|MATT-Mount to This Tile]]
+* [[Toggle Mount|MATT-Toggle Mount]]
+* [[Unmount|MATT-Unmount]]
+* [[Unmount Riders|MATT-Unmount Riders]]
 
 # Bug Reporting
 
