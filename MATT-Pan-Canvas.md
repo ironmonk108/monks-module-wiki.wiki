@@ -53,7 +53,7 @@ Pans the canvas to an entity with a Tag matching your [[Use Tagger|MATT-Use Tagg
 
 ## Animate
 
-If checked, the pan the canvas will be animated to that location. If unchecked, the canvas move is instantaneous.
+If checked, the pan canvas will be animated to that location. If unchecked, the canvas move is instantaneous.
 
 ### Duration
 
