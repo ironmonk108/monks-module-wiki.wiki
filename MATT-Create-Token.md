@@ -46,7 +46,7 @@ You can select a specific location on the game canvas, or select the following e
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/bdbea6d5d0329e8a7b00a322c1e0696ae2d83c92/MATT/Location_Details/Select_Location.png]]
 
-You can double-click this field to bring up the location details window. You can manually enter coordinates or entity IDs here.
+You can double-click this field to bring up the location details window. You can manually enter coordinates or entity IDs here. The coordinates fields accept [[Handlebar Expressions|MATT-Handlebar Expressions]].
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/bdbea6d5d0329e8a7b00a322c1e0696ae2d83c92/MATT/Location_Details/Location_Details_Move.png]]
 
@@ -100,4 +100,4 @@ Prevents tokens from stacking atop each other. This can place tokens through wal
 
 # Page Last Updated
 
-MATT 10.16
+MATT 11.12
