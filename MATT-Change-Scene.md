@@ -12,6 +12,8 @@ Changes the scene to the currently activated scene.
 
 ### Current Scene Collection
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
 Use Current Scene Collection with this action following a [[Roll Table|MaTT-Roll Table]] action to use the result if its a scene.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/3c73acbb85d20dbb3dc38e6f7ca8aa2e0aa6258e/MATT/Actions/Change_Scene/Change_Scenes_from_Roll_Table.png]]
@@ -40,4 +42,4 @@ If the scene is not being activated, you can select which users will be pulled t
 * If the module setting `Drop Scene on Canvas` is enabled, you can drag a scene from the directory onto the canvas to create a tile that changes to that scene when clicked; it will be created with its image being the scene preview.
 
 # Page Last Updated
-MATT 11.07
+MATT 11.12
