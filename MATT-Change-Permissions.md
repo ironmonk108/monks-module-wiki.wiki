@@ -20,7 +20,7 @@ The following entity types are able to be targeted.
 
 ### Current Action Collection
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to change the permission level for the Current Action Collection.
 
@@ -51,4 +51,4 @@ Use this to change permissions for all entities of a valid type with a Tag match
 * While Roll Tables, Decks, and Macros all have permissions levels, this action is currently not able to target them.
 
 # Page Last Updated
-MATT 10.11
+MATT 11.12
