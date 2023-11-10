@@ -32,7 +32,7 @@ Use this to add or remove conditions on all player tokens on the scene.
 
 ### Current Tokens
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to add or remove conditions on the current token collection.
 
@@ -74,4 +74,4 @@ Use `+` or `-` to increase or decrease the level of the effect. [[Space is Impor
 * If this action is targeting an effect that gets deleted or replaced in your system, it will display as ``Unknown Effect`` in the action list & action configuration window.
 
 # Page Last Updated
-MATT 10.10
+MATT 11.12
