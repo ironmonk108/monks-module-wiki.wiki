@@ -4,11 +4,21 @@ This action is used to move to another scene.
 
 ## Scene
 
-The dropdown list will populated with a list of scenes in your current Foundry world, along with Active Scene, Triggering Token Scene, and Current Scene Collection.
+### Select Scene
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/49d77f237239ba70a95c4126c3c8050acf21c0d8/MATT/MATT_Targeting/Select_Entity.png]]
+
+Use this to directly select a scene.
+
+### Triggering Token
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/49d77f237239ba70a95c4126c3c8050acf21c0d8/MATT/MATT_Targeting/Triggering_Token.png]]
+
+Use this to change the scene to the one the triggering token is on.
 
 ### Active Scene
 
-Changes the scene to the currently activated scene.
+use this to change the scene to the currently activated scene.
 
 ### Current Scene Collection
 
