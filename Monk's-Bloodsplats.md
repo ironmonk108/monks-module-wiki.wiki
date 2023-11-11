@@ -8,6 +8,8 @@ Install the module via Foundry's Add-on Modules screen.
 
 ## Usage & Features
 
+### Bloodsplats
+
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d0657f1a4f198567523c709d771aaedbf6972c4d/Monks_Bloodsplats/Bloodsplats_Example.gif]]
 
 When an NPC is killed (marked dead or defeated, not just at 0 HP), replaces the skull with a bloodsplat and an optional token fading. Player tokens still show the skull as normal.
@@ -19,6 +21,12 @@ The GM will always be able to see the token through the bloodsplat, and by defau
 Bloodsplat color can adjusted globally in the module settings, and individually on the token configuration window. Use ``transparent`` to hide the bloodsplat on a specific token.
 
 Bloodsplats will be disabled on a specific token if that token's sheet is currently configured to be an [[Item Pile|https://foundryvtt.com/packages/item-piles]] or a [[Merchant Sheet|https://foundryvtt.com/packages/merchantsheetnpc]].
+
+### Disable Bloodsplat Tokens
+
+Adds an option disable any tokens with bloodsplats on them, preventing targeting, accidental movement, or opening of actor sheets. This can be overridden temporarily by disabling the button the on the left HUD.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/21662583f9c10aa69e2462f83ef2fb13fdcc0751/Monks_Bloodsplats/Disable_Bloodsplat_Tokens.png]]
 
 # Bug Reporting
 
