@@ -14,9 +14,18 @@ Use the file browser to select a sound file from within your Foundry directory.
 Who hears the sound.
 
 * Everyone
-* GM
+* Players Only
+* GM Only
 * Triggering Player
-* Token Owner
+* Triggering Token Owner
+* Current Tokens Owner
+* Current Users
+
+### [[Select Entity|MATT-Targeting#select-entity]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+Use this to directly target a user in the player list to have them hear the sound.
 
 ## Volume
 
@@ -53,4 +62,4 @@ Check this to keep sounds from building up and overlapping if that sound file is
 * If a single instance of this action is run multiple times due to a loop or quickly being triggered again, it will cancel the previously playing sound from this action.
 
 # Page Last Updated
-MATT 11.06
+MATT 11.12
