@@ -75,6 +75,7 @@ Only including commonly asked for filters here.
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[Combat State Filter\|ST-Combat-State-Filter]] | | | | | ✔️ | 
 | [[Elevation Filter\|ST-Elevation Filter]] | | | | | ✔️ | 
 | [[Item Filter\|ST-Item Filter]] | | | | | ✔️ | 
 | [[Language Filter, D&D 5E\|ST-Language-Filter-DnD-5E]] | D&D 5E | | | | ✔️ | 
