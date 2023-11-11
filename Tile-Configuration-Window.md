@@ -96,6 +96,10 @@ It respects the user level of a tile; So if it's a tile that can only be trigger
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9ab8a4c29a49af3f4c7e8bbc7caed90a480f3dd3/MATT/Tile_Configuration_Window/Hoverover_Pointer.png]]
 
+### Token Must Have Sight to Trigger
+
+Requires the player to control a token that has direct vision of the tile in order to trigger it. Does nothing for the GM.
+
 ### Once Per Token
 
 Check this to have a tile only trigger once per token. Requires Tile History to be turned on. For more advanced functions, use [[Filter by Token Trigger Count|MATT-Filter by Token Trigger Count]].
@@ -152,4 +156,4 @@ Clicking this will bring up the file browser; you can select any image found wit
 All the images added to the tile will be shown here.
 
 # Page Last Updated
-MATT 11.10
+MATT 11.12
