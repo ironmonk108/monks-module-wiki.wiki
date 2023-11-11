@@ -58,6 +58,10 @@ If the scene is not being activated, you can select which users will be pulled t
 
 Use this to directly target a user in the player list to have them change scenes.
 
+## Fade
+
+How much to fade the sound out.
+
 ## Notes
 
 * Activating a scene requires a Gamemaster level user logged in.
