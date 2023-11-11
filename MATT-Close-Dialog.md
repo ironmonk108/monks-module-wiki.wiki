@@ -12,18 +12,29 @@ Enter an ID that matches one from the [[Show Dialog|MATT-Show Dialog]] you wish 
 
 Who has the window closed when this action runs.
 
-* Token Owner
 * Everyone
+* Players Only
+* GM Only
+* Triggering Player
+* Triggering Token Owner
+* Current Tokens Owner
+* Current Users
+
+### [[Select Entity|MATT-Targeting#select-entity]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+Use this to directly target a user in the player list to have their dialog closed.
 
 ## Trigger
+
+Whether to trigger the closed confirmation dialog's yes/no landings. 
 
 * None
 * Yes
 * No
 
-
 ## Notes
-
 
 # Sample Tiles That Use This Action
 
@@ -31,4 +42,4 @@ Who has the window closed when this action runs.
 
 # Page Last Updated
 
-MATT 11.06
+MATT 11.12
