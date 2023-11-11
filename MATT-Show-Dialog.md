@@ -144,8 +144,19 @@ Click `Add Button` to create a new button for the dialog. `Name` is the text dis
 
 Who gets to see the dialog when the action is run.
 
+* Everyone
+* Players Only
 * GM Only
 * Triggering Player
+* Triggering Token Owner
+* Current Tokens Owner
+* Current Users
+
+### [[Select Entity|MATT-Targeting#select-entity]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+Use this to directly target a user in the player list to have them see the dialog.
 
 ## On Yes Go To (Confirm Dialog Type Only)
 
@@ -171,4 +182,4 @@ Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here
 
 # Page Last Updated
 
-MATT 11.06
+MATT 11.12
