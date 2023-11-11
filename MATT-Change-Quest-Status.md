@@ -12,7 +12,7 @@ The following entity types are able to be targeted.
 
 ### Current Journal Collection
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 By adding this action following a [[Roll Table|MATT-Roll Table]] action, if the table's results are quest journals, they will updated.
 
@@ -31,5 +31,5 @@ By adding this action following a [[Roll Table|MATT-Roll Table]] action, if the 
 * You can target non-Quest journals with this, but it won't do anything.
 
 # Page Last Updated
-* MATT 10.10
+* MATT 11.12
 * MEJ 10.9
