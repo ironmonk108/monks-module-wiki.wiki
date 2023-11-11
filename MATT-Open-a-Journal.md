@@ -48,6 +48,12 @@ Who has the journal opened.
 * Current Tokens Owner
 * Current Users
 
+### [[Select Entity|MATT-Targeting#select-entity]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+Use this to directly target a user in the player list to have them open the journal.
+
 ## As Image
 
 If the journal is just an image, it attempts to show it as just an image window instead of a journal.
