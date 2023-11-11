@@ -12,7 +12,7 @@ The following entity types are able to be targeted.
 
 ### Current Journal
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 To do this, add this action following a [[Roll Table|MATT-Roll-Table]] action. If the table's result is a journal, that will be the note created.
 
@@ -45,4 +45,4 @@ Icon to be used for the created note.
 
 # Page Last Updated
 
-MATT 10.11
+MATT 11.12
