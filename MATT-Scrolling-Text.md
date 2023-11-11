@@ -53,7 +53,7 @@ Use this to display scrolling text over all player tokens on the scene.
 
 ### Current Tokens
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to display scrolling text over the `current token collection.`
 
@@ -77,8 +77,18 @@ Use this to display scrolling text over all entities of a valid type with a Tag 
 Who will see the scrolling text.
 
 * Everyone
+* Players Only
 * GM Only
-* Token Owner
+* Triggering Player
+* Triggering Token Owner
+* Current Tokens Owner
+* Current Users
+
+### [[Select Entity|MATT-Targeting#select-entity]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+Use this to directly target a user in the player list to have them see the scrolling text.
 
 ## Duration
 
@@ -98,4 +108,4 @@ Direction the text will scroll to.
 * This action requires the core Foundry setting "Scrolling Status Text" to be enabled.
 
 # Page Last Updated
-MATT 11.11
+MATT 11.12
