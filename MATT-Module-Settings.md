@@ -21,7 +21,7 @@ Checking this box uses foundry core system to execute a macro. With this box unc
 
 This setting allows for players to trigger active tiles when the GM isn't present. Most useful for landing pages and journals. Some Modules will keep changelogs on your behalf if a player logs in and changes something.
 
-Some actions still require a Gamemaster user to be logged in, even with this setting active; this is a Foundry limitation unfortunately; see [[here|Monk's-Active-Tile-Triggers#matt-is-not-a-replacement-for-a-gm]]
+Some actions still require a Gamemaster user to be logged in, even with this setting active; this is a Foundry limitation unfortunately; see [[here|Monk's-Active-Tile-Triggers#matt-is-not-a-replacement-for-a-gm]].
 
 ## Drop Items on Canvas
 
