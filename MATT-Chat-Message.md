@@ -74,7 +74,7 @@ Displays a chat bubble of the entered text (not ``Flavor Text``) next to the sel
 
 ## For
 
-This sets the privacy level of the chat message.
+This sets the privacy level of the chat message and who can see it.
 
 * Everyone
 * Players Only
