@@ -32,7 +32,7 @@ Use this to remove an item from all player tokens on the scene.
 
 ### Current Tokens
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to remove an item from the current token collection.
 
@@ -56,4 +56,4 @@ How many of the item to be removed. This will remove separate instances of that 
 
 # Page Last Updated
 
-MATT 10.10
+MATT 11.12
