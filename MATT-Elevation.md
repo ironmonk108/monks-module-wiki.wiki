@@ -32,7 +32,7 @@ Use this to select all player tokens on the scene as the action's target.
 
 ### Current Tokens
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to change the elevation of the current tokens collection.
 
@@ -60,4 +60,4 @@ Toggles the attributes between the values; if the attribute is neither value whe
 ## Notes
 
 # Page Last Updated
-MATT 10.21
+MATT 11.12
