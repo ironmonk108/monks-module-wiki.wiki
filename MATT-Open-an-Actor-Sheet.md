@@ -27,7 +27,7 @@ Open's each player's assigned character sheet for that player. Does nothing for 
 
 ### Current Actor Collection
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 By adding this action following a [[Roll Table|MATT-Roll Table]] action, if the table's results are actors, they will be opened.
 
@@ -41,10 +41,15 @@ Opens the actor sheets of all tokens with a Tag matching your [[Use Tagger|MATT-
 
 ## Show To
 
+Who has the actor sheet opened for them.
+
 * Everyone
+* Players Only
 * GM Only
-* Only Players
 * Triggering Player
+* Triggering Token Owner
+* Current Tokens Owner
+* Current Users
 
 ## Notes
 * The sheets being opened are subject to Foundry's permission levels.
@@ -55,4 +60,4 @@ Opens the actor sheets of all tokens with a Tag matching your [[Use Tagger|MATT-
 
 # Page Last Updated
 
-MATT 10.11
+MATT 11.12
