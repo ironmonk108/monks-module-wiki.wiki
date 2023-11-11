@@ -36,6 +36,18 @@ If the journal is one with multiple pages, the dropdown will be populated with t
 
 You can enter the name of a heading here to have the journal open there. This field will not display if targeting a single page journal provided by [[Monk's Enhanced Journal]].
 
+## Show To
+
+Who has the journal opened.
+
+* Everyone
+* Players Only
+* GM Only
+* Triggering Player
+* Triggering Token Owner
+* Current Tokens Owner
+* Current Users
+
 ## As Image
 
 If the journal is just an image, it attempts to show it as just an image window instead of a journal.
