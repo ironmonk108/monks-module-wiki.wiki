@@ -60,7 +60,7 @@ Use this to directly target a user in the player list to have them change scenes
 
 ## Fade
 
-How much to fade the sound out.
+How long it takes to fade the sound out.
 
 ## Notes
 
