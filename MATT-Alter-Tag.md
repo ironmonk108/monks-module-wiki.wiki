@@ -43,7 +43,7 @@ Use this to alter a Tag on all player tokens on the scene.
 
 ### Current Action Collection
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to alter a Tag on the the `current action collection`.
 
@@ -89,4 +89,4 @@ This field accepts [[handlebar expressions|MATT-Handlebar Expressions]].
 * This action was ``Add Tag`` prior to MATT 10.11.
 
 # Page Last Updated
-MATT 11.07
+MATT 11.12
