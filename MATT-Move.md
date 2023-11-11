@@ -39,9 +39,9 @@ Use this to move all tokens within the triggering tile.
 
 Use this to move all player tokens on the scene.
 
-### Current Tokens
+### Current Action Collection
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to move the current action collection.
 
@@ -84,7 +84,7 @@ You can double-click this field to bring up the location details window. You can
 
 ### Current Location
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/2b172d48052e43b6a1516cc0f78e5d40991558a6/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Using this action following a [[Roll Table|MATT-Roll Table]] action, if the table's result is text entries properly formatted to coordinates, the entity will move to those coordinates. ``{"x": 100, "y": 100}`` will move the entity to 100, 100 for example.
 
@@ -139,4 +139,4 @@ Turn this on to have a moved token trigger further tiles along the path.
 
 # Page Last Updated
 
-MATT 11.06
+MATT 11.12
