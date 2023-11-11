@@ -46,6 +46,10 @@ Who stops hearing the sound.
 
 Use this to directly target a user in the player list to have them stop hearing the sound.
 
+## Fade
+
+How long it takes for the sound to fade out.
+
 ## Notes
 
 # Page Last Updated
