@@ -35,6 +35,10 @@ Size of the tile created when dropping an item on the canvas; the size is relati
 
 Allows for scenes to be dragged onto the canvas; this will create an interactive tile that [[changes the scene|MATT-Change Scene]] to that scene.
 
+## Drop Macro on Canvas
+
+Allows for scenes to be dragged onto the canvas; this will create an interactive tile that [[Runs That Macro|MATT-Run Macro]].
+
 ## Door Triggers 
 
 Allows for state changes of [[doors|MATT-Triggering a Tile via Door]] to trigger a tile.
