@@ -22,7 +22,7 @@ This will cause an [[infinite loop|MATT-Infinite Loops]]. Use with caution.
 
 ### Current Tiles
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/f3e7b90a5f763905df86b898d9d2da1873c65781/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to trigger the `current tile collection`.
 
@@ -64,7 +64,7 @@ Use this to add all player tokens on the scene to the triggered tile's data.
 
 ### Current Tokens
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to add the `current token  collection` to the triggered tile's data.
 
@@ -101,4 +101,4 @@ Allows the triggered tile to be triggered even when its disabled.
 
 # Page Last Updated
 
-MATT 10.20
+MATT 11.12
