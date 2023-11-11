@@ -57,6 +57,14 @@ Check this to restrict the sound to only play for users currently viewing the sc
 
 Check this to keep sounds from building up and overlapping if that sound file is already being played.
 
+## Delay Actions Until Finished
+
+Prevents following actions from playing until the sound has finished. This only pauses for the first instance if `Loop` is enabled.
+
+## Show on Playlist
+
+Adds the sound playing to Foundry's playlist tab.
+
 ## Notes
 
 * If a single instance of this action is run multiple times due to a loop or quickly being triggered again, it will cancel the previously playing sound from this action.
