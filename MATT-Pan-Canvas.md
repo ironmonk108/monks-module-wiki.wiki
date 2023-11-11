@@ -61,13 +61,24 @@ How long it takes the animation to reach the destination.
 
 ## For
 
+Who has their canvas panned.
+
 * Everyone
-* GM Only
 * Players Only
+* GM Only
 * Triggering Player
+* Triggering Token Owner
+* Current Tokens Owner
+* Current Users
+
+### [[Select Entity|MATT-Targeting#select-entity]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+Use this to directly target a user in the player list to have them have their canvas panned.
 
 ## Notes
 
 # Page Last Updated
 
-MATT 11.07
+MATT 11.12
