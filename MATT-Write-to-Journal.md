@@ -16,7 +16,7 @@ Use this to directly target an entity; the following entity types are able to be
 
 ### Current Action Collection
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Writes to the current journal collection.
 
@@ -76,4 +76,4 @@ The text field here accepts custom HTML formatting that will be used when writin
 * [[Encounter Logger\|ST-Encounter Logger]]
 
 # Page Last Updated
-MATT 10.20
+MATT 11.12
