@@ -33,7 +33,7 @@ Use this to add or remove an effect on all player tokens on the scene.
 
 ### Current Token Collection
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to add or remove an effect on the `current token collection`.
 
@@ -70,4 +70,4 @@ The dropdown will be populated with all convenient effects currently in you worl
 * If this action is targeting an effect that gets deleted or replaced in your system, it will display as ``Unknown Effect`` in the action list & action configuration window.
 
 # Page Last Updated
-MATT 10.11
+MATT 11.12
