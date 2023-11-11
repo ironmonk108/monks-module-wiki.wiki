@@ -4,6 +4,14 @@
 
 Select a type of trigger to be used as a default on newly created tiles. See [[Trigger Methods|MATT-Trigger Methods]] for descriptions.
 
+## Default Restricted
+
+Default [[Restricted To|Tile-Configuration-Window#restricted-tokens]] for newly created tiles.
+
+## Default Controlled
+
+Default [[Controlled By|Tile-Configuration-Window#controlled-by]] for newly created tiles.
+
 ## Use Core Macro Execute
 Checking this box uses foundry core system to execute a macro. With this box unchecked the Macros are Handled by Active tiles primarily.
 
@@ -51,4 +59,4 @@ Colors [[landings|MATT-Landing]] and actions within them to help display the act
 
 # Page Last Updated
 
-MATT 11.06
+MATT 11.12
