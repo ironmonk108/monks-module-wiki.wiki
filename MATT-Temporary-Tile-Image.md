@@ -18,7 +18,7 @@ Use this to switch the image on the tile itself.
 
 ### Current Action Collection
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to switch the image on the `current tile collection`.
 
@@ -50,7 +50,7 @@ Which users see the temporary image.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-Use this to directly target a user in the player list to have the image switched.
+Use this to directly target a user in the player list to see the temporary image.
 
 ## Notes
 
