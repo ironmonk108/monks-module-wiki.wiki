@@ -41,7 +41,7 @@ When used, this will pan each player's canvas to a token belonging to their assi
 
 ### Current Location
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Using this action following a [[Roll Table|MATT-Roll Table]] action, if the table's result is text entries properly formatted to coordinates, the canvas will ping at those coordinates. ``{"x": 100, "y": 100}`` will ping the canvas at 100, 100 for example.
 
@@ -62,6 +62,24 @@ Pings the canvas on any valid entity with a Tag matching your [[Use Tagger|MATT-
 * Alert
 * Chevron
 * Arrow
+
+## For
+
+Who sees the ping.
+
+* Everyone
+* Players Only
+* GM Only
+* Triggering Player
+* Triggering Token Owner
+* Current Tokens Owner
+* Current Users
+
+### [[Select Entity|MATT-Targeting#select-entity]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+Use this to directly target a user in the player list to have them see the ping.
 
 ## Notes
 
