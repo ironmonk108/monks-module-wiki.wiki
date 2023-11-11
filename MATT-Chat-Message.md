@@ -48,7 +48,7 @@ Select this to use the triggering token as the speaker.
 
 ### Current Tokens
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Select this to use the current token collection as the speaker.
 
@@ -77,9 +77,19 @@ Displays a chat bubble of the entered text (not ``Flavor Text``) next to the sel
 This sets the privacy level of the chat message.
 
 * Everyone
+* Players Only
 * GM Only
-* Token Owner
-* `Current User Collection`
+* Triggering Player
+* Triggering Token Owner
+* Current Tokens Owner
+* Current Users
+
+### [[Select Entity|MATT-Targeting#select-entity]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+Use this to directly target a user in the player list to have them receive the chat message.
+
 
 ## Language
 
@@ -95,4 +105,4 @@ Having [[Polyglot|https://foundryvtt.com/packages/polyglot]] installed and activ
 * [[Random NPC Dialog\|ST-Random NPC Dialog]]
 
 # Page Last Updated
-MATT 11.06
+MATT 11.12
