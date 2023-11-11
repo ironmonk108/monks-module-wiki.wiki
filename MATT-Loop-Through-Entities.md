@@ -33,7 +33,7 @@ Use this to loop all players through the action thread.
 
 ### Current Action Collection
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to loop the current action collection through the action thread.
 
@@ -80,4 +80,4 @@ An optional [[Landing|MATT-Landing]]; this thread will run after the loop thread
 * [[Split the Party Trap\|ST-Split the Party Trap]]
 
 # Page Last Updated
-MATT 11.07
+MATT 11.12
