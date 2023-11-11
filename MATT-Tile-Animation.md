@@ -34,6 +34,7 @@ Use this to control the animation on all tiles with a Tag matching [[Use Tagger|
 
 ## Offset
 
+Offsets the animation start by this amount of time.
 
 ## For
 
