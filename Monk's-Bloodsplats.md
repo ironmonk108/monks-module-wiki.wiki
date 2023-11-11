@@ -28,6 +28,10 @@ Adds an option disable any tokens with bloodsplats on them, preventing targeting
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/21662583f9c10aa69e2462f83ef2fb13fdcc0751/Monks_Bloodsplats/Disable_Bloodsplat_Tokens.png]]
 
+### Remove Defeated Effects
+
+Adds an option to remove any Sequencer or Token Magic FX from defeated tokens to help with Foundry performance.
+
 # Bug Reporting
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
