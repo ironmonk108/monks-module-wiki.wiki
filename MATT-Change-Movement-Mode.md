@@ -37,7 +37,7 @@ Use this to change the movement mode of all player tokens on the scene.
 
 ### Current Tokens
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to change the movement mode of the `current token collection`.
 
@@ -54,5 +54,5 @@ Select your movement mode here.
 * Requires [[Monk's Tokenbar]] to be installed and active.
 
 # Page Last Updated
-* MATT 10.20
+* MATT 11.12
 * Tokenbar 10.11
