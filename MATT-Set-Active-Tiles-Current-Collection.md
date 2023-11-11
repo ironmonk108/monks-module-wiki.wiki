@@ -50,7 +50,12 @@ Use this to add all Tagged entities matching your [[Use Tagger|MATT-Use Tagger]]
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 * [[Walls|Core-Walls]] <sup>Tagger</sup>
 
+## Alter Action
 
+* Add
+* Remove
+* Replace
+* Clear
 
 ## Owners / Active Users Checkbox
 
@@ -66,4 +71,4 @@ Only available when targeting Players [[https://github.com/ironmonk88/monks-modu
 
 # Page Last Updated
 
-* MATT 11.06
+* MATT 11.12
