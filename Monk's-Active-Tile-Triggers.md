@@ -104,6 +104,7 @@ The action list is extremely long and can be scrolled through.
 * [[Open URL|MATT-Open URL]]
 * [[Pan Canvas|MATT-Pan Canvas]]
 * [[Pause Game|MATT-Pause Game]]
+* [[Ping|MATT-Ping]]
 * [[Play Sound File|MATT-Play Sound File]]
 * [[Playlist|MATT-Playlist]]
 * [[Preload Scene|MATT-Preload Scene]]
