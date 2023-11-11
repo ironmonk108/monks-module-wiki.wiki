@@ -61,6 +61,7 @@ The dropdown will be populated with all effects currently in your current world.
 * Add
 * Remove
 * Toggle
+* Clear
 
 ### Alter Effect 
 
