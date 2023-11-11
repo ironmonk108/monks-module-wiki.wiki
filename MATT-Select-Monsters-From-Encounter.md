@@ -14,7 +14,7 @@ The following entity types are able to be targeted.
 
 ### Current Journals
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e1076cce3f737f43320f7ce741bd4a1af2e56b48/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Using this action following a [[Roll Table|MATT-Roll Table]] action, if the table's result is an Encounter, it will be selected.
 
@@ -26,4 +26,4 @@ You can target non-Encounter journals with this, but it won't do anything.
 
 # Page Last Updated
 
-MATT 10.11
+MATT 11.12
