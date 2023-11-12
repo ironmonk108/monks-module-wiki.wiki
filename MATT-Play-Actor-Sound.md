@@ -2,7 +2,7 @@
 
 Plays the sound added to the originating actor of the selected tokens. This is accessed via this button added by [[Monk's Sound Enhancements]].
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/ecf3ef504bcba4887e5c41782c916e498119d318/Monks_Sound_Enhancement/Actor_Sound/Actor_Sound.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/3144d84c72742c3c65a52f4055dac8e3073c74e7/Monks_Sound_Enhancement/Actor_Sound/Actor_Sound.png]]
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
