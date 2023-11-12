@@ -8,7 +8,7 @@ A tab to record when players offer bribes, sacrifices, or gifts to NPCs.
 
 A player clicks this button to bring up the Make Offer window.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/5ef6edef8206aba44cb951cb3de4024ae76fcc79/Monks_Enhanced_Journal/Offerings_Tab/Make_an_Offering_Window.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/f2d70ea2c02d57fec08fa07ce6cfd53c128f8ae5/Monks_Enhanced_Journal/Offerings_Tab/Make_an_Offering_Window.png]]
 
 From here they can drag an item from their actor sheet to add it to the offering; if they just want to offer coin, they'll need to drag the actor onto the sheet. Private offer can be checked to have the offering hidden from other players.
 
