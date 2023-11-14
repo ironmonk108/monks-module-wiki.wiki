@@ -34,7 +34,8 @@ Example of an [[Add Item|MATT-Add Item]] that adds the rolled currency.
 
 ## Notes
 
-* By following this action, many other actions can use ``Current Action Collection`` as their target to use the result of the roll table. 
+* By following this action, many other actions can use ``Current Action Collection`` as their target to use the result of the roll table.
+* Rolltable's `Draw With Replacement` setting does not work when the table is rolled from inside a compendium. If you want to avoid duplicates, use a table inside your world.
 
 # Sample Tiles That Use This Action
 
