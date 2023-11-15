@@ -96,6 +96,7 @@ The action list is extremely long and can be scrolled through.
 * [[Delay Actions|MATT-Delay Actions]]
 * [[Delete Entities|MATT-Delete Entities]]
 * [[Elevation|MATT-Elevation]]
+* [[Game Time|MATT-Game Time]]
 * [[Global Volume|MATT-Global Volume]]
 * [[Hurt/Heal|MATT-Hurt/Heal]]
 * [[Move|MATT-Move]]
@@ -123,6 +124,7 @@ The action list is extremely long and can be scrolled through.
 * [[Show Dialog|MATT-Show Dialog]]
 * [[Show Image|MATT-Show Image]]
 * [[Show/Hide|MATT-Show/Hide]] <sup>GM</sup>
+* [[Shuffle Collection|MATT-Shuffle Collection]]
 * [[Stop Sounds|MATT-Stop Sounds]]
 * [[Stop Token Movement|MATT-Stop Token Movement]]
 * [[Switch Tile Image|MATT-Switch Tile Image]] <sup>GM</sup>
