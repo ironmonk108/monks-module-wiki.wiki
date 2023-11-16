@@ -126,6 +126,10 @@ This field only appears if a tile is directly targeted or a Tag is being used. I
 
 How long the movement animation takes to finish; leave it blank or set to 0 to use your world's default movement speed.
 
+## Speed
+
+Overridden if you have a `duration` set; the movement will be this many grid units per second.
+
 ## Trigger Tiles While Moving
 
 Turn this on to have a moved token trigger further tiles along the path.
@@ -139,4 +143,4 @@ Turn this on to have a moved token trigger further tiles along the path.
 
 # Page Last Updated
 
-MATT 11.12
+MATT 11.15
