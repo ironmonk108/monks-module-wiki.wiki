@@ -96,11 +96,11 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 This location can be used in conjunction with [[Stop Token Movement|MATT-Stop Token Movement]] to have the triggering token continue to where they were moving prior to triggering the tile and having their movement stopped. This does have a slight delay that observant players may notice.
 
-### [[Use Tagger|MATT-Use Tagger]]
+### Use Tagger
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Moves the target entity to another entity with the designated Tag. If there are multiple entities with identical Tags present, one is randomly selected. 
+Moves the target entity to another entity with a tag matching your [[Use Tagger|MATT-Use Tagger]] settings. If there are multiple entities with identical Tags present, one is randomly selected. 
 This option only works with ``Active Scene``; attempting to move to an off-scene tag will result in failure and errors.
 
 The following Taggable entity types may be used as a destination, attempting to use a different type as the destination will result in failure and errors.
