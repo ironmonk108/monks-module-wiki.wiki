@@ -93,6 +93,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 # Sample Tiles That Use This Action
 
 * [[Boss Music\|ST-Boss Music]]
+* [[Combat State Filter|ST-Combat-State-Filter]]
 * [[Death Save Script\|ST-Death Save Script]]
 * [[Door w/ Open, Closed, and Secret Images\|ST-Door with Open, Closed, and Secret Images]]
 * [[Elevation Filter\|ST-Elevation Filter]] 
@@ -107,4 +108,4 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 
 # Page Last Updated
 
-MATT 11.12
+MATT 11.15
