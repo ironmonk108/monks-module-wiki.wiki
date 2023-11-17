@@ -81,6 +81,7 @@ Use this to alter all entities that have a Tag matching your [[Use Tagger|MATT-U
 Put the **exact** name of the attribute to be used here. Capitalization matters. You can find instructions for getting the attributes of *most* entity types [[here|Core-Foundry#entity-types]] on their respective pages.
 * On supported systems, for basic operations, you don't need to include the full datapath; the attribute name is enough. 
   * For example, you don't need to use `tile.data.document.rotation` to rotate a tile; just use `rotation`.
+  * Pathfinder 2E: You need to include `system.` at the start; `system.attributes.hp.value` for example.
 * The auto-fill may not always be up-to-date or include all possible attributes. You can just manually type other attributes in.
 * The links to the various entity types at the top of the page include instructions on finding attributes in the console.
 
@@ -128,4 +129,4 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 
 # Page Last Updated
 
-MATT 11.12
+MATT 11.15
