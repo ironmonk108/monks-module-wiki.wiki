@@ -6,7 +6,7 @@ Shows a dialog for the triggering user while their mouse cursor is within the ti
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/327ffbbfb86690c4e7f602681d070bb366a836eb/MATT/Sample_Tiles/Tooltip_Dialog/Tooltip_Dialog.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/fba549885ac82f14d83870fb01ce46cc1485ea6e/MATT/Sample_Tiles/Tooltip_Dialog/Tooltip_Dialog.png]]
 
 ### Setup Tab
 
@@ -83,7 +83,6 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
             "dialogtype": "alert",
             "id": "Dialog",
             "title": "",
-            "for": "token",
             "closeNo": true,
             "content": "Text",
             "file": "",
@@ -92,9 +91,11 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
             "height": "",
             "yes": "",
             "no": "",
-            "buttons": []
+            "buttons": [],
+            "showto": "trigger"
           },
-          "id": "4VLjDvwRNIquIbre"
+          "id": "4VLjDvwRNIquIbre",
+          "buttons": []
         },
         {
           "action": "anchor",
@@ -108,19 +109,45 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "action": "closedialog",
           "data": {
             "id": "Dialog",
-            "for": "token",
+            "for": "trigger",
             "trigger": "none"
           },
           "id": "SFA6AvalQL5NWxYN"
         }
       ],
-      "files": []
+      "files": [],
+      "vision": false,
+      "cooldown": null
+    },
+    "perceptive": {
+      "TilePerceptiveNameFlag": "Tile",
+      "canbeSpottedFlag": false,
+      "PPDCFlag": -1,
+      "APDCFlag": null,
+      "SpottingRangeFlag": -1,
+      "MATTTriggerConditionsFlag": {
+        "NewlySpotted": "never"
+      }
+    },
+    "Rideable": {
+      "issetRideableFlag": false,
+      "TileRideableNameFlag": "Tile",
+      "MaxRiderFlag": null,
+      "CustomRidingheightFlag": null,
+      "UseRidingHeightFlag": true,
+      "RiderPositioningFlag": "RowPlacement",
+      "TokenFormFlag": "TokenFormRectangle",
+      "InsideMovementFlag": false,
+      "SpawnRidersFlag": "",
+      "MountingEffectsFlag": "",
+      "WorldMEffectOverrideFlag": false,
+      "CanbePilotedFlag": false
     },
     "exportSource": {
       "world": "module-assembly",
       "system": "pf2e",
-      "coreVersion": "11.308",
-      "systemVersion": "5.4.2"
+      "coreVersion": "11.315",
+      "systemVersion": "5.9.1"
     }
   },
   "overhead": false,
@@ -137,7 +164,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   },
   "hidden": false,
   "locked": false,
-  "id": "vsVKrnJn8xCFHFja",
+  "id": "TQfoyIdVZ0ZRIIRL",
   "name": "Tooltip_Dialog",
   "visible": true,
   "img": null,
@@ -150,4 +177,4 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 11.06
+MATT 11.16
