@@ -10,9 +10,13 @@ Clicking the link will trigger the tile.
 
 ## Currently Viewed Scene
 
-To trigger a tile on your currently viewed scene, use `@Tile[Tile.tileIDhere]{Tile Trigger}` and replace `tileIDhere with the ID of the tile to be triggered.
+To trigger a tile on your currently viewed scene, use `@Tile[Tile.tileIDhere]{Tile Trigger}` and replace `tileIDhere` with the ID of the tile to be triggered.
 
 To get the tile ID, click the little book icon in the upper left of the tile configuration window).
+
+## Specific Landing
+
+To trigger a tile at a specific [[Landing|MATT-Landing]], use `@Tile[Tile.tileIDhere]{Tile Trigger} landing:landingnamehere` and replace `landingnamehere` with the exact name of the landing the action thread should start at.
 
 ## Specific Scene
 
@@ -28,4 +32,4 @@ To get the scene ID, click the little book icon in the upper left of the scene c
 
 # Page Last Updated
 
-MATT 10.16
+MATT 11.17
