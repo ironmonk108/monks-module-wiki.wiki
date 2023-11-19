@@ -24,9 +24,9 @@ If you're trying to trigger a tile on a scene other than the currently viewed on
 
 ## Check if Active
 
-Add ` active:true` inside the brackets to have it only trigger the tile if the tile is active.
+Add `active:true` inside the brackets to have it only trigger the tile if the tile is active.
 
-Example: `@Tile[Scene.F3Ga2w0WNGBxfhij.Tile.Rj6HLBoqiXYSFYHi actve:true]{Display Text}`
+Example: `@Tile[Scene.F3Ga2w0WNGBxfhij.Tile.Rj6HLBoqiXYSFYHi active:true]{Display Text}`
 
 To get the scene ID, click the little book icon in the upper left of the scene configuration window).
 
