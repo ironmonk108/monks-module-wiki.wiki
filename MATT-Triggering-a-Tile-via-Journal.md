@@ -16,7 +16,7 @@ To get the tile ID, click the little book icon in the upper left of the tile con
 
 ## Specific Landing
 
-To trigger a tile at a specific [[Landing|MATT-Landing]], use `@Tile[Tile.tileIDhere]{Tile Trigger} landing:landingnamehere` and replace `landingnamehere` with the exact name of the landing the action thread should start at.
+To trigger a tile at a specific [[Landing|MATT-Landing]], use `@Tile[Tile.tileIDhere landing:landingnamehere]{Tile Trigger} ` and replace `landingnamehere` with the exact name of the landing the action thread should start at.
 
 ## Specific Scene
 
