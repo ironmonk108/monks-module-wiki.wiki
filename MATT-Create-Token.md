@@ -11,6 +11,12 @@ The following entity types are able to be targeted.
 * [[Actors|Core-Actors]] in the directory or within a compendium.
 * [[Journals|Core-Journals]] (only MEJ [[Encounters|MEJ-Encounter]]) in the directory or within a compendium.
 
+### Triggering Token
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
+
+Use this to create another token of the triggering token's actor.
+
 ### Player Tokens
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
@@ -100,4 +106,4 @@ Prevents tokens from stacking atop each other. This can place tokens through wal
 
 # Page Last Updated
 
-MATT 11.12
+MATT 11.17
