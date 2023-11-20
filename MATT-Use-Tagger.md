@@ -46,7 +46,7 @@ It will attempt to search all scenes for entities that match your input.
 
 ## Notes
 
-* Using Tags will allow action targets to still work after copying a scene or moving it between worlds. Any actions that don't accept Tags, unfortunately, will need to be manually fixed unless you use [[Scene Packer|https://foundryvtt.com/packages/scene-packer]].
+* Using Tags will allow action targets to still work after copying a scene or moving it between worlds. Any actions that don't accept Tags, unfortunately, will need to be manually fixed unless you use [[Scene Packer|https://foundryvtt.com/packages/scene-packer]] or a core Adventure pack.
 * If you're frequently using this cross-scene, it would be wise to keep a list of your frequently used Tags.
 
 # Page Last Updated
