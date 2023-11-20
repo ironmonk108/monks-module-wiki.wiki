@@ -76,13 +76,13 @@ When used on a tile with their corresponding [[triggers|MATT-Trigger Methods]], 
 #### Direction Based Landings
 
 The direction the token moving within the tile from will be tracked & will automatically start at the appropriate auto-landing. These can also be used with click triggers to have different actions depending on where they click inside the tile.
-You should always order these in the same order as below; diagonals will not work otherwise.
+It will use whichever autolanding it finds first in the list.
 
 * ``_up-left``
 * ``_up-right``
-* ``_up``
 * ``_down-left``
 * ``_down-right``
+* ``_up``
 * ``_down``
 * ``_left``
 * ``_right``
