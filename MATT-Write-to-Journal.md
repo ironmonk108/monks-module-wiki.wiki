@@ -40,9 +40,9 @@ Name of the page to be created. This accepts the same handlebar expressions the 
 
 The text to be added to the journal
 
-### [[Handlebar Expressions|MATT-Handlebar Expressions]]
+### Handlebar Expressions
 
-The text field here accepts handlebar expressions, which can be used to customize the message based on existing data.
+The text field here accepts [[Handlebar Expressions|MATT-Handlebar Expressions]], which can be used to customize the message based on existing data.
 
 * ``{{actor.name}}`` Sends the name of the actor of the current actor to the journal.
 * ``{{scene.name}}`` Sends the name of the scene to the journal.
