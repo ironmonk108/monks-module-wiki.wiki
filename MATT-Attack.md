@@ -16,7 +16,7 @@ Use this to directly attack a token.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
 
-Use this to select the triggering token as the action's target.
+Use this to attack the triggering token.
 
 ### Tokens Within Triggering Tile
 
