@@ -14,7 +14,7 @@ Use this to directly select a token to mount onto this tile.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
 
-Use this to mount the triggering token onto this tile.
+Use this to have the triggering token mount onto this tile.
 
 ### Tokens Within Triggering Tile
 
@@ -32,7 +32,7 @@ Use this to have all player tokens on the scene mount this tile.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to attack the current token collection.
+Use this to have the current token collection mount onto this tile.
 
 ### Use Tagger
 
