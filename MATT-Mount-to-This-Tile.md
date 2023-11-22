@@ -2,7 +2,7 @@
 
 # Mount to This Tile
 
-Mounts the targeted tokens to this tile.
+Mounts the targeted tokens onto this tile.
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
@@ -22,7 +22,7 @@ Use this to have the triggering token mount onto this tile.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Tokens_Within_Tile.png]]
 
-Use this to have all tokens within the tile mount this tile.
+Use this to have all tokens within the tile mount onto this tile.
 
 ### Player Tokens
 
@@ -40,7 +40,7 @@ Use this to have the current token collection mount onto this tile.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to mount all tokens with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings onto this tile.
+Use this to have all tokens with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings mount onto this tile.
 
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
