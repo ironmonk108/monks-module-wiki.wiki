@@ -173,6 +173,7 @@ These all require their respective module to be installed and active in order to
 
 * [[Filter by Lock State|MATT-Filter by Lock State]]
 * [[Lock|MATT-Lock]]
+* [[Loot Inventory|MATT-Loot Inventory]]
 * [[Toggle Lock|MATT-Toggle Lock]]
 * [[Unlock|MATT-Unlock]]
 
