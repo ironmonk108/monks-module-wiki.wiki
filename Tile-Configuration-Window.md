@@ -116,6 +116,10 @@ Prevents the tile from being triggered again until the entered time has elapsed.
 
 Use this slider to select the percentage chance for the tile to be triggered.
 
+### On Newly Spotted
+
+Requires [[Perceptive|https://github.com/Saibot393/perceptive]]. Controls when to trigger the tile if it is spotted by the different search methods used by Perceptive.
+
 ## Actions Tab
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b0907d446d90b09d632ddad047ca7d6f56012c04/MATT/Tile_Configuration_Window/Actions_Tab.png]]
@@ -156,4 +160,5 @@ Clicking this will bring up the file browser; you can select any image found wit
 All the images added to the tile will be shown here.
 
 # Page Last Updated
-MATT 11.12
+* MATT 11.12
+* Perceptive 2.9.4
