@@ -1,4 +1,4 @@
-# Filter by Lock State
+# Toggle Lock
 
 Toggles an entity's locked state using [[Lock & Key|https://github.com/Saibot393/LocknKey]].
 
