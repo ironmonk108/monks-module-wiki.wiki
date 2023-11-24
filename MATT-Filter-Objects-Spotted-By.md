@@ -51,12 +51,6 @@ Use this to directly filter a tile or token.
 * [[Tiles|Core-Tiles]]
 * [[Tokens|Core-Tokens]]
 
-### This Tile
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/This_Tile.png]]
-
-Use this to filter this tile.
-
 ### Triggering Token
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
