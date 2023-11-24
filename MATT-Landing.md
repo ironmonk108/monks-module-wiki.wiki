@@ -112,6 +112,14 @@ These are used with Door triggers for different actions based on how the door wa
 
 * ``_failedlanding`` If you have a call to a landing and that landing doesn't exist, then it will jump to ``_failedlanding``. See [[Password Input (Basic)|ST-Password-Input-(Basic)]] for an example of this in use.
 
+#### Perceptive Auto Landings
+
+Requires [[Perceptive|https://github.com/Saibot393/perceptive]]. The following landings can be optionally used to differentiate between the different Perceptive trigger conditions:
+
+* ``PassiveSpot``
+* ``ActiveSpot``
+
+
 ## Stop When Reached in Code
 
 Checking the box will set a stop once the landing is reached via normal action sequencing; any actions following it will not be activated. This will display a black square in the action list after the landing name. This is functionally the same as adding a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] targeting the tile right above the landing.
