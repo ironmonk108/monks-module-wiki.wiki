@@ -126,7 +126,7 @@ The yes/no buttons can be removed from the `Confirm` type dialog by excluding th
 
 ## Options (Custom Dialog Type Only)
 
-Addition HTML options for the dialog window.
+Additional HTML options for the dialog window.
 
 ## Width (Custom Dialog Type Only)
 
