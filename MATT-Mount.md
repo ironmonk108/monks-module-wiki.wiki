@@ -86,9 +86,9 @@ Use this to have the target rider mount onto the `current token collection`.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to have the target rider mount onto a token with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
+Use this to have the target rider mount onto an entity with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
 
-* [[Riles|Core-Tiles]] <sup>Tagger</sup>
+* [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
 ## Notes
