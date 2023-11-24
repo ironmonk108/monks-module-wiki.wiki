@@ -46,7 +46,7 @@ Use this to filter all tokens with a Tag matching your [[Use Tagger|MATT-Use Tag
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-Use this to directly filter a tile or token.
+Use this to directly filter an entity.
 
 * [[Tiles|Core-Tiles]]
 * [[Tokens|Core-Tokens]]
@@ -80,7 +80,7 @@ Use this to filter the `current token collection`.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to filter all tiles or tokens with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
+Use this to filter all entities with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
 
 * [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
