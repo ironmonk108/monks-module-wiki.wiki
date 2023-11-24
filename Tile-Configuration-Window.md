@@ -120,6 +120,11 @@ Use this slider to select the percentage chance for the tile to be triggered.
 
 Requires [[Perceptive|https://github.com/Saibot393/perceptive]]. Controls when to trigger the tile if it is spotted by the different search methods used by Perceptive.
 
+* `Never` triggers the tile.
+* `Always` triggers the tile.
+* `Active` searches trigger the tile.
+* `Passive` searches trigger the tile.
+
 ## Actions Tab
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b0907d446d90b09d632ddad047ca7d6f56012c04/MATT/Tile_Configuration_Window/Actions_Tab.png]]
