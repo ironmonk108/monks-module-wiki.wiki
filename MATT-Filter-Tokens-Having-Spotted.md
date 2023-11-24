@@ -50,6 +50,7 @@ Use this to directly filter a tile or token.
 
 * [[Tiles|Core-Tiles]]
 * [[Tokens|Core-Tokens]]
+* [[Walls|Core-Walls]]
 
 ### Triggering Token
 
@@ -83,6 +84,7 @@ Use this to filter all tiles or tokens with a Tag matching your [[Use Tagger|MAT
 
 * [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Walls|Core-Walls]] <sup>Tagger</sup>
 
 ## Filter If
 
