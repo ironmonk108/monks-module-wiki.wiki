@@ -1,6 +1,6 @@
 # Filter Tokens Having Spotted
 
-Filters tokens by whether they have spotted a specific token.
+Filters tokens by whether they have spotted a specific tile, token, or wall.
 
 ## Spotter / [[Select Entity|MATT-Targeting#select-entity]]
 
