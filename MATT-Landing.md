@@ -112,6 +112,16 @@ These are used with Door triggers for different actions based on how the door wa
 
 * ``_failedlanding`` If you have a call to a landing and that landing doesn't exist, then it will jump to ``_failedlanding``. See [[Password Input (Basic)|ST-Password-Input-(Basic)]] for an example of this in use.
 
+#### Lock & Key Auto Landings
+
+Requires [[Lock & Key|https://github.com/Saibot393/LocknKey]]. The following landings can be optionally used to differentiate between the different Lock & Key triggers: 
+
+* `LockuseKey`
+* `LockusePasskey`
+* `LockusePick`
+* `LockuseBreak`
+* `LockuseFree`
+
 #### Perceptive Auto Landings
 
 Requires [[Perceptive|https://github.com/Saibot393/perceptive]]. The following landings can be optionally used to differentiate between the different Perceptive trigger conditions:
