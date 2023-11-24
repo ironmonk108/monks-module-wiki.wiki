@@ -4,7 +4,7 @@
 
 Unmounts all tokens from your target entity.
 
-## Rider / [[Select Entity|MATT-Targeting#select-entity]] #1
+## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
