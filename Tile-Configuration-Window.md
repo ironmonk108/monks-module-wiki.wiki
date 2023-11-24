@@ -118,7 +118,7 @@ Use this slider to select the percentage chance for the tile to be triggered.
 
 ### On Newly Spotted
 
-Requires [[Perceptive|https://github.com/Saibot393/perceptive]]. Controls when to trigger the tile if it is spotted by the different search methods used by Perceptive.
+Requires [[Perceptive|https://github.com/Saibot393/perceptive]]. Controls when to trigger the tile if it is spotted by the different search methods used by Perceptive. [[Auto-landings|MATT-Landing#perceptive-auto-landings]] can be used to have different action threads for each type of search.
 
 * `Never` triggers the tile.
 * `Always` triggers the tile.
