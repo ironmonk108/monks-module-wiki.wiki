@@ -42,6 +42,24 @@ Use this to loot all tokens with a Tag matching your [[Use Tagger|MATT-Use Tagge
 
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
+## Offer To
+
+Which users receive the loot prompt:
+
+* Everyone
+* Players Only
+* GM Only
+* Triggering Player
+* Triggering Token Owner
+* Current Tokens Owner
+* Current Users
+
+### [[Select Entity|MATT-Targeting#select-entity]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+Use this to directly target a user in the player list to receive the loot prompt.
+
 ## Notes
 
 * Requires [[Lock & Key|https://github.com/Saibot393/LocknKey]] to be installed and active. 
