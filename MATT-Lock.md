@@ -1,4 +1,4 @@
-# Filter by Lock State
+# Lock
 
 Locks an entity using [[Lock & Key|https://github.com/Saibot393/LocknKey]].
 
