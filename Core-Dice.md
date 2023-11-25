@@ -1,2 +1,2 @@
-[[https://foundryvtt.com/article/dice/]]
-[[https://foundryvtt.com/article/dice-advanced/]]
+* [[https://foundryvtt.com/article/dice/]]
+* [[https://foundryvtt.com/article/dice-advanced/]]
