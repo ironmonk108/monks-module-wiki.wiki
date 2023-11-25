@@ -98,7 +98,6 @@ Having [[Polyglot|https://foundryvtt.com/packages/polyglot]] installed and activ
 ## Notes
 
 * This action continues to store its text information when swapped into another action, even if that action does not contain a text field. It's recommended just deleting this action instead if you need to replace it with something else to help keep data sizes down.
-* PF2E's rules elements don't currently work in this action.
 
 # Sample Tiles That Use This Action
 
