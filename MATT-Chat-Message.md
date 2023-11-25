@@ -104,4 +104,4 @@ Having [[Polyglot|https://foundryvtt.com/packages/polyglot]] installed and activ
 * [[Random NPC Dialog\|ST-Random NPC Dialog]]
 
 # Page Last Updated
-MATT 11.12
+MATT 11.17
