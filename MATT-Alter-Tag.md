@@ -90,7 +90,7 @@ This field accepts [[handlebar expressions|MATT-Handlebar Expressions]].
 
 # Sample Tiles That Use This Action
 
-* * [[Ooze Splitter\|ST-Ooze-Splitter]]
+* [[Ooze Splitter\|ST-Ooze-Splitter]]
 
 # Page Last Updated
 MATT 11.17
