@@ -101,6 +101,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 * [[Language Filter, D&D 5E\|ST-Language-Filter-DnD-5E]]
 * [[Language Filter, PF 2E\|ST-Language-Filter-PF-2E]]
 * [[Name Filter\|ST-Name Filter]]
+* [[Ooze Splitter\|ST-Ooze-Splitter]]
 * [[Passive Skill Filter\|ST-Passive Skill Filter]]
 * [[Random Gravestone Generator\|ST-Random Gravestone Generator]]
 * [[Rotation Puzzle, Basic\|ST-Rotation Puzzle Basic]]
@@ -108,4 +109,4 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 
 # Page Last Updated
 
-MATT 11.15
+MATT 11.17
