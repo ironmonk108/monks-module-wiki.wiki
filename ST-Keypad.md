@@ -15,19 +15,13 @@ In order to use the `_failedlanding` thread, you need to modify the HTML file sl
 
 * [[Landing|MATT-Landing]]
 * [[Show Dialog|MATT-Show Dialog]]
-  * The HTML file is included in MATT's module files, and should already be selected if you import the template.
+  * The HTML file is included in MATT's module files, and should already be selected if you import the template. See below.
 
 ## [[Tile Template|MATT-Tile Templates]]
 
-<div>
 
-<details><summary>Click here to view Tile Template JSON Data</summary>
+The tile template is included inside MATT's module files at `\modules\monks-active-tiles\dialogs\keypad`.
 
-The tile template is included inside MATT's module files.
-
-</p>
-</details>
-</div>
 
 # Page Last Updated
 MATT 11.17
