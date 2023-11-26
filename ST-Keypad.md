@@ -17,6 +17,8 @@ In order to use the `_failedlanding` thread, you need to modify the HTML file sl
 * [[Show Dialog|MATT-Show Dialog]]
   * The HTML file is included in MATT's module files, and should already be selected if you import the template. See below.
 
+The [[Chat Message|MATT-Chat Message]] are for informative purposes only.
+
 ## [[Tile Template|MATT-Tile Templates]]
 
 
