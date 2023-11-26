@@ -160,6 +160,7 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[Hidden Path\|ST-Hidden Path]]
 * [[Lighthouse\|ST-Lighthouse]]
 * [[Motion Activated Door\|ST‐Motion Activated Door]]
+* [[Ooze Splitter\|ST-Ooze-Splitter]]
 * [[Password Input (Basic)|ST-Password-Input-(Basic)]]
 * [[Phase Selector\|ST-Phase Selector]]
 * [[Pressure Plate, Basic On/Off\|ST‐Pressure-Plate-Basic-On-Off]]
