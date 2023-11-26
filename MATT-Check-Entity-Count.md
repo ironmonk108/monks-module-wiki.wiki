@@ -113,6 +113,7 @@ Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the des
 * [[Language Filter, PF 2E\|ST-Language-Filter-PF-2E]]
 * [[Motion Activated Door\|ST‐Motion Activated Door]]
 * [[Name Filter\|ST-Name Filter]]
+* [[Ooze Splitter\|ST-Ooze-Splitter]]
 * [[Passive Skill Filter\|ST-Passive Skill Filter]]
 * [[Random Gravestone Generator\|ST-Random Gravestone Generator]]
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
@@ -124,4 +125,4 @@ Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the des
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-MATT 11.15
+MATT 11.17
