@@ -120,10 +120,11 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 
 # Sample Tiles That Use This Action
 
-* [[Countdown|ST-Countdown]]
+* [[Countdown\|ST-Countdown]]
 * [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]]
 * [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]]
 * [[Elevation Toggle\|ST-Elevation Toggle]]
+* [[Ooze Splitter\|ST-Ooze-Splitter]]
 * [[Tooltip (Drawing)\|ST-Tooltip Drawing]]
 
 
