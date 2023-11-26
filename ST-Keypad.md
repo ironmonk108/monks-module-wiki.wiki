@@ -1,0 +1,33 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/56079c0325220025974305eafb43e5ff87aa569b/MATT/Sample_Tiles/Keypad/Keypad_Example.gif]]
+
+# Keypad
+
+A button that prompts the user to to input a pass-code when triggered.
+
+## Setup Required
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/56079c0325220025974305eafb43e5ff87aa569b/MATT/Sample_Tiles/Keypad/Keypad.png]]
+
+
+In order to use the `_failedlanding` thread, you need to modify the HTML file slightly; it contains instructions on how to do so. Copy it and place the modified version outside of the MATT module files, as any future updates will overwrite it otherwise.
+
+### Actions
+
+* [[Landing|MATT-Landing]]
+* [[Show Dialog|MATT-Show Dialog]]
+  * The HTML file is included in MATT's module files, and should already be selected if you import the template.
+
+## [[Tile Template|MATT-Tile Templates]]
+
+<div>
+
+<details><summary>Click here to view Tile Template JSON Data</summary>
+
+The tile template is included inside MATT's module files.
+
+</p>
+</details>
+</div>
+
+# Page Last Updated
+MATT 11.17
