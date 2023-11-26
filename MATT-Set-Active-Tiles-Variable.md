@@ -61,8 +61,9 @@ This field accepts handlebar expressions. If you set it to be an attribute from 
 # Sample Tiles That Use This Action
 
 * [[Boss Music\|ST-Boss Music]]
+* [[Ooze Splitter\|ST-Ooze-Splitter]]
 * [[Random Gravestone Generator\|ST-Random Gravestone Generator]]
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
 
 # Page Last Updated
-MATT 11.12
+MATT 11.17
