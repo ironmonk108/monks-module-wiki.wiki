@@ -2,12 +2,11 @@
 
 # Keypad
 
-A button that prompts the user to to input a pass-code when triggered.
+A button that prompts the user to to input a pass-code when triggered; then runs the appropriate action thread once the proper code is entered and the dialog is closed.
 
 ## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/56079c0325220025974305eafb43e5ff87aa569b/MATT/Sample_Tiles/Keypad/Keypad.png]]
-
 
 In order to use the `_failedlanding` thread, you need to modify the HTML file slightly; it contains instructions on how to do so. Copy it and place the modified version outside of the MATT module files, as any future updates will overwrite it otherwise.
 
