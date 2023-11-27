@@ -14,6 +14,8 @@ In order to use the `_failedlanding` thread, you need to modify the HTML file sl
 ### Actions
 
 * [[Landing|MATT-Landing]]
+  * Name: `_failedlanding` Use this for any actions meant to run if they get the password wrong, otherwise you can leave it out. 
+  * The `12345` landing needs to be renamed to whatever your desired password is. This landing must match the password inside the HTML file as well
 * [[Show Dialog|MATT-Show Dialog]]
   * The HTML file is included in MATT's module files, and should already be selected if you import the template. See below.
 
