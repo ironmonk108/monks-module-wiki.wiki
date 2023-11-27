@@ -8,7 +8,7 @@ If you have module questions or concerns, please feel free to contact me on Disc
 
 This wiki is being maintained by crow_guard. If you have questions, want to see something added to the wiki, find a broken link or out-dated information, just message me and I'll fix it. 
 
-Or come over to Ironmonk's Discord channel. https://discord.gg/cAppJTZB6y
+Or come over to Ironmonk's Discord channel. https://discord.gg/qF7E9MVwU6
 
 ## Monk's Modules
 
