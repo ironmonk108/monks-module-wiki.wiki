@@ -20,7 +20,7 @@ If `Hidden` is checked, the tokens created will be hidden from players.
 
 Enter the name of a [[Tagger|https://foundryvtt.com/packages/tagger]] Tag; this can be used with [[Monk's Active Tile Triggers'|Monk's Active Tile Triggers]] [[Create Token|MATT-Create Token]] action to create the encounter at a tile with that Tag.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/f268ed436ebcc7c8a7fdeda99f2d2044bec25378/MATT/Actions/Create_Token/Create_Token_from_Encounter_Location_Example.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7cc77febd0f8069808fca69492ee04302880fef6/MATT/Actions/Create_Token/Create_Token_from_Encounter_Location_Example.gif]]
 
 ## Loot
 
