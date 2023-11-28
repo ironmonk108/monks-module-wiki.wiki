@@ -4,6 +4,8 @@
 
 A journal for selling items to players, or for them to be able to sell their stock of ill-gotten loot. Purchased or sold items will automatically be added or removed from their [[assigned actor|Core-Assigning a User an Owned Actor|]], as well as having currency added or subtracted.
 
+A player needs to have `Observer` level permissions to the shop to be able to access the shop journal. Buying/selling requires an [[assigned actor|Core-Assigning a User an Owned Actor|]], and a Gamemaster level user needs to be logged in in for for players to do so.
+
 ## Generate Name
 
 Generates a random name from the roll tables includes with MEJ.
@@ -37,7 +39,7 @@ Check this to have the use shop only be availale based on the `Hours` range base
 
 ### Player Purchasing
 
-Use this dropdown to control whether players are able to buy items from the shop. A player needs to have `Observer` level permissions to the shop, an [[assigned actor|Core-Assigning a User an Owned Actor|]], and a Gamemaster level user needs to be logged in in for for players to do so.
+Use this dropdown to control whether players are able to buy items from the shop. 
 
 * Closed
   * `Hidden`
@@ -49,7 +51,7 @@ Use this dropdown to control whether players are able to buy items from the shop
 
 ### Buy Back
 
-Use this dropdown to control whether players are able to sell items to the shop. A player needs to have `Observer` level permissions to the shop, an [[assigned actor|Core-Assigning a User an Owned Actor|]], and a Gamemaster level user needs to be logged in for for players to do so.
+Use this dropdown to control whether players are able to sell items to the shop. 
 
 * `Won't purchase from players`
 * `Anyone`: Players can freely purchase sell to the shop.
