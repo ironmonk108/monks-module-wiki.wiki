@@ -5,6 +5,7 @@
 * Any [[Tile Templates|MATT-Tile Templates]] used will need any direct targets fixed, such as Rolltable targets.
 * All tile examples are made with [[Use Tagger|MATT-Use Tagger]] for any applicable targets, if Use Tagger was available at the time they were made. Most of these can instead directly target things...but why would you want to.
   * The exception to this is [[Check Entity Count|MATT-Check Entity Count]]; any examples of this action in tiles will **not** work the same directly targeting an entity. 
+* Each sample tile has a `Page Last Updated` at the bottom. Please don't try to import these tile templates if you are on a version older than that; they will not work.
 
 # Column Information
 
