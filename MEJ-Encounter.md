@@ -10,7 +10,7 @@ See [[Description|MEJ-Description]].
 
 ## Monsters Tab
 
-Drag an actor from the directory or a compendium to add them to the list of monsters in this encounter. You can also click the `Populate from Rolltable` button to configure importing monsters directly from a roll table.
+Drag an actor from the directory or a compendium (dragging from a compendium will create the actor in-world) to add them to the list of monsters in this encounter. You can also click the `Populate from Rolltable` button to configure importing monsters directly from a roll table.
 
 The three buttons on the top left can be used to create the encounter on the canvas and optionally begin combat, or select all tokens on the canvas matching the encounter. The two that create tokens will change your cursor to a crosshairs, which can then be used to pick a point on the canvas; clicking will create all the tokens at one spot, while clicking and dragging will expand into a measuring tool that will randomly spawn the tokens within the area.
 
@@ -49,4 +49,4 @@ See [[Relationships|MEJ-Relationships Shops and Townsfolk]].
 See [[Notes|MEJ-Notes]].
 
 # Page Last Updated
-MEJ 10.15
+MEJ 11.07
