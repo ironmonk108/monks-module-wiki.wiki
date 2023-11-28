@@ -16,6 +16,8 @@ The three buttons on the top left can be used to create the encounter on the can
 
 If `Hidden` is checked, the tokens created will be hidden from players.
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/f8f5bbe73f5527b7593fd08cf977c9ac3c3ca8c8/Monks_Enhanced_Journal/Encounter/Create_Monsters_Example.gif]]
+
 ### Location Field
 
 Enter the name of a [[Tagger|https://foundryvtt.com/packages/tagger]] Tag; this can be used with [[Monk's Active Tile Triggers'|Monk's Active Tile Triggers]] [[Create Token|MATT-Create Token]] action to create the encounter at a tile with that Tag.
