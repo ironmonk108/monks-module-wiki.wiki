@@ -31,7 +31,7 @@ Use this to switch the image on all tiles with a Tag matching your [[Use Tagger|
 * `first`
 * `last`
 * `random`
-* Also accepts [[Handlebar Expression|MATT-Handlebar Expressions]] values.
+* Also accepts [[Handlebar Expression|MATT-Handlebar Expressions]] values to swap to an image whose number matches that value.
 
 ## Transition
 
