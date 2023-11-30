@@ -7,7 +7,7 @@ Depending on how you use this, it can be used to do slightly different things.
 * Counts the number of tokens within the tile.
 * Counts the number of entities with a specific [[Use Tagger|MATT-Use Tagger]] Tag.
 
-When running a basic filter on the triggering token, just leave this at `Current Tokens` with a value of `> 0`.
+When running a basic filter on the triggering token, just leave this at `Current Tokens` with a value of `> 0`; or `Current Tile` if you're filtering the tile instead.
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
