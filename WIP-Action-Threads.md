@@ -26,7 +26,7 @@ If we want to branch the action thread from here, we need to change the distance
 
 Because the filter is set to `Always Continue`, we now need the [[Check Entity Count|MATT-Check Entity Count]] to tell it what to do if the desired filter wasn't met. The `Go To` field of the Check Entity Count is how to do that; you enter the *exact* name of a [[Landing|MATT-Landing]] that will be the start of a new action thread if the filter wasn't met.
 
-The [[Check Entity Count|MATT-Check Entity Count]]'s value here should generally be `> 0`. It *should not* be the same as the value you entered in the preceding filters (it can be if both happen to be the same values).
+The [[Check Entity Count|MATT-Check Entity Count]]'s value here should generally be `> 0`. It ***should not*** be the same as the value you entered in the preceding filters (it can be if both happen to be the same values).
 
 While the chat message here will work regardless, this is the start of an entirely new action thread, and the target you select for the initial action in this branch will vary.
 
