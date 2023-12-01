@@ -8,7 +8,7 @@ Actions can be organized into different action threads using [[Landings|MATT-Lan
 
 Using the [[Light Switch|ST-Light Switch]] sample tile, we have an example of a single, basic action thread. It runs it's actions whenever it's triggered, regardless of any logic or filters.
 
-We can add a [[distance filter|MATT-Filter by Distance]] to the start of it to make it only continue if a token is close enough.
+We can add a [[distance filter|MATT-Filter Tokens by Distance]] to the start of it to make it only continue if a token is close enough.
 
 ### Basic Action Thread with Filter
 
