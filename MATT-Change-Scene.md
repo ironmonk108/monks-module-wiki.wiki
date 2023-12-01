@@ -1,6 +1,6 @@
 # Change Scene
 
-This action is used to move to another scene.
+This action is used to move users between scenes.
 
 ## Scene
 
