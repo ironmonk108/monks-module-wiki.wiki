@@ -114,7 +114,7 @@ Various `enter` & `exit` triggers or combination of.
 
 ### Traps
 
-Some specialized traps & trickery.
+Some specialized traps & trickery. These don't include any request rolls; use the above examples to combine them as needed.
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
