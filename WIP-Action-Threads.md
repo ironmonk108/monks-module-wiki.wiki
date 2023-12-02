@@ -65,4 +65,4 @@ The initial action here should be Trigger Token/Player Tokens/Tokens With Tile/T
 
 The redirect splits up the group of tokens based on their result and separates them into two different `current token collections`, and then sends each collection to their respective landing.
 
-Any actions inside the `Pass` or `Fail` threads should be `Current Token Collection` in order to target the tokens in that thread's current collection.
+Any actions inside the `Pass` or `Fail` threads should probably be `Current Token Collection` in order to target the tokens in that thread's current collection. Unless you have a trap that punishes everyone if one person fails; then feel free to use Tokens Within Tile.
