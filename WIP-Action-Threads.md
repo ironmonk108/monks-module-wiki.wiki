@@ -32,7 +32,7 @@ While the chat message here will work regardless, this is the start of an entire
 
 #### Adding Extra Filters
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/6af4f19d68d2c6482a3541476755effd2e6b31bf/MATT/Action_Threads/Action_Thread_Series_of_Filters.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/494d388d6633a2922ae6469bd23d9d1ecc00c09f/MATT/Action_Threads/Action_Thread_Series_of_Filters.png]]
 
 By adding in extra [[attribute filters|MATT-Filter by Attributes]], we can have different action threads for when the triggering token is at different elevations. 
 
