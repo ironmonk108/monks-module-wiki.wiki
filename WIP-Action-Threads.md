@@ -44,7 +44,7 @@ The initial action in a new thread that was reached because the token was reject
 
 ### Auto-Landings
 
-By utilizing [[auto-landings|MATT-MATT-Landing#automatic-landings]] we can have different trigger methods, users, or various other criteria start their action threads at different points in the action list.
+By utilizing [[auto-landings|MATT-Landing#automatic-landings]] we can have different trigger methods, users, or various other criteria start their action threads at different points in the action list.
 
 Now, let's add other trigger methods to this tile so it has the following: `enter`, `double-click`, and `exit`.
 
