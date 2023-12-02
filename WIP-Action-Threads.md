@@ -48,7 +48,7 @@ By utilizing [[auto-landings|MATT-Landing#automatic-landings]] we can have diffe
 
 Now, let's add other trigger methods to this tile so it has the following: `enter`, `double-click`, and `exit`.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/3b45668a84e8a3f761f778e7ead0fd57ba2ea73b/MATT/Action_Threads/Action_Thread_Auto_Landings.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/4b412800c7c799a03460fbe2379569694ce66c7a/MATT/Action_Threads/Action_Thread_Auto_Landings.png]]
 
 * Most users triggering this tile via `Double-click` will start at the top since there is no auto-landing here for this trigger method.
 * `Enter` will start farther down at the `_enter` auto-landing, skipping the distance & elevation filters.
