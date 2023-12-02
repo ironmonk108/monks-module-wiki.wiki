@@ -16,7 +16,7 @@ We can add a [[distance filter|MATT-Filter Tokens by Distance]] to the start of 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/cfc32006fc2e0172eca863034c8a32f4cedc5200/MATT/Action_Threads/Basic_Action_Thread_w_Filter.png]]
 
-By adding the distance filter there, we are telling the tile to only continue if at least one of the `current token collection` is within the specified distance from the tile. In this instance, the `current token collection` is also going to be the triggering token.
+By adding the distance filter there, we are telling the tile to only continue if at least one of the `current token collection` is within the specified distance from the tile.
 
 If we want to branch the action thread from here, we need to change the distance filter's `Continue If` dropdown to `Always Continue` and follow the filter up with a [[Check Entity Count|MATT-Check Entity Count]] (filter by distance has the check partially built in just due to how commonly it's used).
 
