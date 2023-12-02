@@ -150,6 +150,7 @@ The two tiles shown below are functionally the same; the Chat Message will never
 
 * [[Alternating Triggers\|ST-Alternating Triggers]]
 * [[Boss Music\|ST-Boss Music]]
+* [[Don't Break the Ice\|ST-Don't-Break-the-Ice]]
 * [[Door w/ Open and Closed Images\|ST-Door with Open and Closed Images]]
 * [[Door w/ Open, Closed, and Secret Images\|ST-Door with Open, Closed, and Secret Images]]
 * [[Chess Piece Capture\|ST-Chess Piece Capture]]
