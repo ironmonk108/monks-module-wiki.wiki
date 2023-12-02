@@ -2,9 +2,13 @@
 
 Actions can be organized into different action threads using [[Landings|MATT-Landing]] and the various logic functions.
 
+Examples below get overly complicated and
+
 ## Basic Action Thread
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/cfc32006fc2e0172eca863034c8a32f4cedc5200/MATT/Action_Threads/Basic_Action_Thread.png]]
+
+For now, this tile has a single trigger event; on `double-click`.
 
 Here we have a single, basic thread that increases the elevation of the Triggering Token. It runs it's actions whenever it's triggered, regardless of any logic or filters. 
 
@@ -39,3 +43,14 @@ By adding in extra [[attribute filters|MATT-Filter by Attributes]], we can have 
 The initial action in a new thread that was reached because the token was rejected by a filter needs to be Triggering Token/Tokens Within Tile/whatever you used to originally add the entity into the action list to begin with.
 
 ### Auto-Landings
+
+By utilizing [[auto-landings|MATT-MATT-Landing#automatic-landings]] we can have different trigger methods, users, or various other criteria start their action threads at different points in the action list.
+
+Now, let's add other trigger methods to this tile so it has the following: `enter`, `double-click`, and `exit`.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/15a0a24dd24558c219bccce8581b1cdc7877eb7b/MATT/Action_Threads/Action_Thread_Auto_Landings.png]]
+
+* Most users triggering this tile via `Double-click` will start at the top since there is no auto-landing here for this trigger method.
+* `Enter` will start farther down at the `_enter` auto-landing, skipping the distance & elevation filters.
+* `Exit` now has it's own completely separate action thread.
+* Any users named `Steve` who triggers the tile via a method that is not `_enter` or `_exit` will start at the `_Steve` landing and get hurt, because Steve didn't bring the GM pizza.
