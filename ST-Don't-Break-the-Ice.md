@@ -10,7 +10,7 @@ Has an increasing chance to "break" each time it's triggered.
 
 * [[Landing|MATT-Landing]]
 * [[Random Number|MATT-Random Number]]
-* [[Set Active Tiles Variable|MATT-Set Active Tiles Variable
+* [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]]
 
 The [[Chat Message|MATT-Chat Message]] are for informative purposes only.
 
