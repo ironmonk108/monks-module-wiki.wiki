@@ -56,3 +56,13 @@ Now, let's add other trigger methods to this tile so it has the following: `ente
 * Any users named `Steve` who triggers the tile via a method that is not `_enter` or `_exit` (so just `double-click`) will start at the `_Steve` landing and get hurt, because we don't like Steve.
 
 The initial colorless action thread and the green action threads overlap, as do the blue & red action threads; this is because `Stop When Reached` is not checked on the `_enter` or `_Steve` landings. Depending on your setup, this may be detrimental and cause issues; in this instance, the targeting works regardless of which thread the actions are part of, but some instances may not work, especially if you're using group targets such as `Tokens Within Tile`.
+
+## Redirect Request Results
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/1032f415050c16e2564654c4e90609acb5fa05fc/MATT/Action_Threads/Action_Thread_Basic_Request.png]]
+
+The initial action here should be Trigger Token/Player Tokens/Tokens With Tile/Tagger.
+
+The redirect splits up the group of tokens based on their result and separates them into two different `current token collections`, and then sends each collection to their respective landing.
+
+Any actions inside the `Pass` or `Fail` threads should be `Current Token Collection` in order to target the tokens in that thread's current collection.
