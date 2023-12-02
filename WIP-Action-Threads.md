@@ -53,4 +53,4 @@ Now, let's add other trigger methods to this tile so it has the following: `ente
 * Most users triggering this tile via `Double-click` will start at the top since there is no auto-landing here for this trigger method.
 * `Enter` will start farther down at the `_enter` auto-landing, skipping the distance & elevation filters.
 * `Exit` now has it's own completely separate action thread.
-* Any users named `Steve` who triggers the tile via a method that is not `_enter` or `_exit` will start at the `_Steve` landing and get hurt, because Steve didn't bring the GM pizza.
+* Any users named `Steve` who triggers the tile via a method that is not `_enter` or `_exit` will start at the `_Steve` landing and get hurt, because we don't like Steve.
