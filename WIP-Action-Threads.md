@@ -34,6 +34,8 @@ While the chat message here will work regardless, this is the start of an entire
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/6af4f19d68d2c6482a3541476755effd2e6b31bf/MATT/Action_Threads/Action_Thread_Series_of_Filters.png]]
 
-By adding in extra [[attribute filters|MATT-Filter by Attribute]], we can have different action threads for when the triggering token is at different elevations. 
+By adding in extra [[attribute filters|MATT-Filter by Attributes]], we can have different action threads for when the triggering token is at different elevations. 
 
 The initial action in a new thread that was reached because the token was rejected by a filter needs to be Triggering Token/Tokens Within Tile/whatever you used to originally add the entity into the action list to begin with.
+
+### Auto-Landings
