@@ -2,17 +2,15 @@
 
 Has an increasing chance to "break" each time it's triggered.
 
-
-
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/6235094f009a7a6c5924412325fede37c9702a9b/MATT/Sample_Tiles/Schrodingers_Mimic/Schrodingers_Mimic.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/5244dc2d44ce13fff8bf9bf92f9be7d3d5f4ab4c/MATT/Sample_Tiles/Dont_Break_the_Ice/Dont_Break_the_Ice.png]]
 
 ### Actions
 
 * [[Landing|MATT-Landing]]
 * [[Random Number|MATT-Random Number]]
-* [[Show/Hide|MATT-Show/Hide]]
+* [[Set Active Tiles Variable|MATT-Set Active Tiles Variable
 
 The [[Chat Message|MATT-Chat Message]] are for informative purposes only.
 
