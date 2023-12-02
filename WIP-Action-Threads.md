@@ -48,9 +48,11 @@ By utilizing [[auto-landings|MATT-Landing#automatic-landings]] we can have diffe
 
 Now, let's add other trigger methods to this tile so it has the following: `enter`, `double-click`, and `exit`.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/15a0a24dd24558c219bccce8581b1cdc7877eb7b/MATT/Action_Threads/Action_Thread_Auto_Landings.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/3b45668a84e8a3f761f778e7ead0fd57ba2ea73b/MATT/Action_Threads/Action_Thread_Auto_Landings.png]]
 
 * Most users triggering this tile via `Double-click` will start at the top since there is no auto-landing here for this trigger method.
 * `Enter` will start farther down at the `_enter` auto-landing, skipping the distance & elevation filters.
 * `Exit` now has it's own completely separate action thread.
 * Any users named `Steve` who triggers the tile via a method that is not `_enter` or `_exit` will start at the `_Steve` landing and get hurt, because we don't like Steve.
+
+The blue & red action threads now overlap, as `Stop When Reached` is not checked on Steve's landing. Depending on your setup, this may be detrimental and cause issues; in this instance, the targeting works regardless of which thread the Hurt action is part of, but some instances may not work.
