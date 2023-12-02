@@ -103,7 +103,7 @@ Various `enter` & `exit` triggers or combination of.
 
 ## Request Roll Variations
 
-90% of basic traps can be made using whichever version of request roll below best fits your system & trap flow.
+90% of basic traps can be made using whichever version of request roll below best fits your system & trap flow. Use either [[Attack|MATT-Attack]] or [[Hurt/Heal|MATT-Hurt Heal]] if needed to deal damage.
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
