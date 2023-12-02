@@ -22,7 +22,7 @@ If we want to branch the action thread from here, we need to change the distance
 
 ### Basic Action Thread with Branch
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/61f6b2230a4b15057d1b48112d1d2e000c258d19/MATT/Action_Threads/Basic_Action_Thread_w_Branch.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/1f6d7edc25d9219f8abafd6ab5414687d061dd26/MATT/Action_Threads/Basic_Action_Thread_w_Branch.png]]
 
 Because the filter is set to `Always Continue`, we now need the [[Check Entity Count|MATT-Check Entity Count]] to tell it what to do if the desired filter wasn't met. The `Go To` field of the Check Entity Count is how to do that; you enter the *exact* name of a [[Landing|MATT-Landing]] that will be the start of a new action thread if the filter wasn't met.
 
@@ -30,9 +30,9 @@ The [[Check Entity Count|MATT-Check Entity Count]]'s value here should generally
 
 While the chat message here will work regardless, this is the start of an entirely new action thread, and the target you select for the initial action in this branch will vary.
 
-#### Adding Extra Filters
+#### Additional Filters & Branches
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/494d388d6633a2922ae6469bd23d9d1ecc00c09f/MATT/Action_Threads/Action_Thread_Series_of_Filters.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/1f6d7edc25d9219f8abafd6ab5414687d061dd26/MATT/Action_Threads/Action_Thread_Series_of_Filters.png]]
 
 By adding in extra [[attribute filters|MATT-Filter by Attributes]], we can have different action threads for when the triggering token is at different elevations. 
 
