@@ -118,7 +118,7 @@ Some specialized traps & trickery.
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[Don't Break the Ice\|ST-Dont Break the Ice]] | | | | | ✔️ | 
+| [[Don't Break the Ice\|ST-Don't Break the Ice]] | | | | | ✔️ | 
 | [[Schrödinger's Mimic\|ST-Schrodingers Mimic]] | | | | | ✔️ | 
 | [[Split the Party Trap\|ST-Split the Party Trap]] | PF2E | | | | ✔️ |
 
