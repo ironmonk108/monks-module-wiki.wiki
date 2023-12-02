@@ -42,7 +42,6 @@
 | [[Randomized Actions\|ST-Randomized Actions]] | | | | | ✔️ | 
 | [[Reference Player Count\|ST-Reference Player Count]] | | | | | ⛔ | 
 | [[Reset Scene\|ST-Reset Scene]] | | | | | ✔️ | 
-| [[Schrödinger's Mimic\|ST-Schrodingers Mimic]] | | | | | ✔️ | 
 | [[Slot Machine (Basic)\|ST-Slot Machine Basic]] | | | | | ✔️ | 
 | [[Stop Right There\|ST-Stop Right There]] | | | | | ✔️ | 
 | [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]] | | | [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] | | ⛔ |
@@ -104,6 +103,8 @@ Various `enter` & `exit` triggers or combination of.
 
 ## Request Roll Variations
 
+90% of basic traps can be made using whichever version of request roll below best fits your system & trap flow.
+
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[Request Roll, Basic Success & Failures\|ST-Request Roll Basic Success and Failures]] | PF2E | | | | ✔️ |
@@ -111,10 +112,14 @@ Various `enter` & `exit` triggers or combination of.
 | [[Request Roll, Degrees of Success\|ST-Request Roll Degrees of Success]] | PF2E | | | | ✔️ |
 | [[Request Roll, Tiered Results\|ST-Request-Roll-Tiered-Results]] | PF2E | | | | ✔️ |
 
-## Traps
+### Traps
+
+Some specialized traps & trickery.
 
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[Don't Break the Ice\|ST-Dont Break the Ice]] | | | | | ✔️ | 
+| [[Schrödinger's Mimic\|ST-Schrodingers Mimic]] | | | | | ✔️ | 
 | [[Split the Party Trap\|ST-Split the Party Trap]] | PF2E | | | | ✔️ |
 
 ## Deprecated Tiles
