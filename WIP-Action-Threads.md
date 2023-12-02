@@ -18,7 +18,7 @@ We can add a [[distance filter|MATT-Filter Tokens by Distance]] to the start of 
 
 By adding the distance filter there, we are telling the tile to only continue if at least one of the `current token collection` is within the specified distance from the tile.
 
-If we want to branch the action thread from here, we need to change the distance filter's `Continue If` dropdown to `Always Continue` and follow the filter up with a [[Check Entity Count|MATT-Check Entity Count]] (filter by distance has the check partially built in just due to how commonly it's used).
+If we want to branch the action thread from here, we need to change the distance filter's `Continue If` dropdown to `Always Continue` and follow the filter up with a [[Check Entity Count|MATT-Check Entity Count]]. Filter by distance has the check partially built in just due to how commonly it's used; most other filters always need to be followed up with the [[Check Entity Count|MATT-Check Entity Count]].
 
 ### Basic Action Thread with Branch
 
