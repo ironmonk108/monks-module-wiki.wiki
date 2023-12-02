@@ -24,7 +24,7 @@ If we want to branch the action thread from here, we need to change the distance
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/1f6d7edc25d9219f8abafd6ab5414687d061dd26/MATT/Action_Threads/Basic_Action_Thread_w_Branch.png]]
 
-Because the filter is set to `Always Continue`, we now need the [[Check Entity Count|MATT-Check Entity Count]] to tell it what to do if the desired filter wasn't met. The `Go To` field of the Check Entity Count is how to do that; you enter the *exact* name of a [[Landing|MATT-Landing]] that will be the start of a new action thread if the filter wasn't met.
+Because the filter is set to `Always Continue`, we now need the [[Check Entity Count|MATT-Check Entity Count]] to tell it what to do if the desired filter wasn't met. The `Go To` field of the Check Entity Count is how to do that; you enter the *exact* name of a [[Landing|MATT-Landing]] that will be the start of a new action thread if the filter wasn't met. Because `Stop When Reached` is checked on the Landing, the original action thread does not continue into this new one.
 
 The [[Check Entity Count|MATT-Check Entity Count]]'s value here should generally be `> 0` to make it continue if a `current token` is found. It ***should not*** be the same as the value you entered in the preceding filters (it can be if both happen to be the same values).
 
