@@ -40,7 +40,7 @@ While the chat message here will work regardless, this is the start of an entire
 
 By adding in extra [[attribute filters|MATT-Filter by Attributes]], we can have different action threads for when the triggering token is at different elevations. 
 
-The initial action in a new thread that was reached because the token was rejected by a filter needs to be Triggering Token/Tokens Within Tile/whatever you used to originally add the entity into the action list to begin with.
+The initial action in a new thread that was reached because the token was rejected by a filter needs to be Triggering Token/Tokens Within Tile/whatever you used to originally add the entity into the action list to begin with. `Current Token` will not work here, as the filters previously rejected the tokens from being added to the `current token collection`.
 
 ### Auto-Landings
 
