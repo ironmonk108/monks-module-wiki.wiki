@@ -8,7 +8,7 @@ Actions can be organized into different action threads using [[Landings|MATT-Lan
 
 Here we have a single, basic thread that increases the elevation of the Triggering Token. It runs it's actions whenever it's triggered, regardless of any logic or filters. 
 
-`Current Token Collection` will also work for the initial action here, as it includes the triggering token at this stage.
+`Current Token Collection` will work for this initial action, but it is a good habit to get into just using Triggering Token if you intend that.
 
 We can add a [[distance filter|MATT-Filter Tokens by Distance]] to the start of it to make it only continue if a token is close enough.
 
@@ -34,4 +34,6 @@ While the chat message here will work regardless, this is the start of an entire
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/6af4f19d68d2c6482a3541476755effd2e6b31bf/MATT/Action_Threads/Action_Thread_Series_of_Filters.png]]
 
-By adding in extra [[attribute filters|MATT-Filter by Attribute]], we can have different action threads for when the triggering token is at different elevations.
+By adding in extra [[attribute filters|MATT-Filter by Attribute]], we can have different action threads for when the triggering token is at different elevations. 
+
+The initial action in a new thread that was reached because the token was rejected by a filter needs to be Triggering Token/Tokens Within Tile/whatever you used to originally add the entity into the action list to begin with.
