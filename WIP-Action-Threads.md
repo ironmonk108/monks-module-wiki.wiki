@@ -55,4 +55,4 @@ Now, let's add other trigger methods to this tile so it has the following: `ente
 * `Exit` now has it's own completely separate action thread.
 * Any users named `Steve` who triggers the tile via a method that is not `_enter` or `_exit` will start at the `_Steve` landing and get hurt, because we don't like Steve.
 
-The blue & red action threads now overlap, as `Stop When Reached` is not checked on Steve's landing. Depending on your setup, this may be detrimental and cause issues; in this instance, the targeting works regardless of which thread the Hurt action is part of, but some instances may not work.
+The initial colorless action thread and the green action threads overlap, as do the blue & red action threads; this is because `Stop When Reached` is not checked on the auto-landings. Depending on your setup, this may be detrimental and cause issues; in this instance, the targeting works regardless of which thread the Hurt action is part of, but some instances may not work.
