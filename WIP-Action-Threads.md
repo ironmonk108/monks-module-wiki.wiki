@@ -8,7 +8,7 @@ Actions can be organized into different action threads using [[Landings|MATT-Lan
 
 Here we have a single, basic thread that increases the elevation of the Triggering Token. It runs it's actions whenever it's triggered, regardless of any logic or filters. 
 
-`Current Token Collection` will work for this initial action, but it is a good habit to get into just using Triggering Token if you intend that.
+`Current Token Collection` will work for this initial action, but it is a good habit to get into just using Triggering Token if you intend that the Triggering Token is the target.
 
 We can add a [[distance filter|MATT-Filter Tokens by Distance]] to the start of it to make it only continue if a token is close enough.
 
