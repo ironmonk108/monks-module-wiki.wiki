@@ -31,3 +31,7 @@ The [[Check Entity Count|MATT-Check Entity Count]]'s value here should generally
 While the chat message here will work regardless, this is the start of an entirely new action thread, and the target you select for the initial action in this branch will vary.
 
 #### Adding Extra Filters
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/6af4f19d68d2c6482a3541476755effd2e6b31bf/MATT/Action_Threads/Action_Thread_Series_of_Filters.png]]
+
+By adding in extra [[attribute filters|MATT-Filter by Attribute]], we can have different action threads for when the triggering token is at different elevations.
