@@ -96,7 +96,7 @@ I personally recommend against having this trigger on any tile that runs an [[in
 
 ## Manually Activate
 
-This can be triggered in several ways. Technically it just means the tile won't be triggered by any other methods; it doesn't need to have this trigger on it to be triggered by one of the following:
+This can be triggered in several ways. Technically it's just a trigger method with no hook event; it can still have other trigger methods as well. It's recommended to use this if you just need it to be triggered by one of the following:
 
 * By right-clicking the tile and clicking the button that looks like a power button.
 * Via another tile's [[Trigger Tile|MATT-Trigger Tile]] action.
