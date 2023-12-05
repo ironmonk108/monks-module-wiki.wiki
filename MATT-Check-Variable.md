@@ -45,7 +45,7 @@ Use this to check the variable on all tiles with a Tag matching your [[Use Tagge
 
 Put the **exact** name of the [[Variable|MATT-Variable]] to be used here. Capitalization matters.
 
-This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] if your variable name was created using one.
+This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] if your variable name was created using handlebars.
 
 ## Value
 
