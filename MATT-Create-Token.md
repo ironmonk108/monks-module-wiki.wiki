@@ -98,7 +98,7 @@ If checked, tokens will be created hidden from players.
 
 ## Avoid Other Tokens at Destination
 
-Prevents tokens from stacking atop each other. This can place tokens through walls if there is no other available space.
+Prevents created tokens from stacking atop existing tokens. This can place tokens through walls if there is no other available space.
 
 # Sample Tiles That Use This Action
 
