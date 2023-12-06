@@ -48,4 +48,4 @@ Amiri is not tinted, while Merisiel is; this is because there is no `Current Tok
 
 When using [[Loop Through Entities|MATT-Loop Through Entities]], each entity in the collection will be sent through the specified action thread one at a time. So each one will be the only `Current Collection` in that thread when the actions are run, allowing different sets of code to run on each of them. In the above example, Amiri goes through the Loop thread and is tinted red, while Merisiel goes through the same thread and is tinted blue.
 
-This is also an example of the `Current Text Collection` being used as the result of the [[Rolltable|MATT-Rolltable]] action being run each time.
+This is also an example of the `Current Text Collection` being used as the result of the [[Roll Table|MATT-Roll Table]] action being run each time.
