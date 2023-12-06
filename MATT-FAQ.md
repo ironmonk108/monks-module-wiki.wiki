@@ -50,4 +50,9 @@ Double check that the Teleport action's [[Use Tagger|MATT-Use Tagger]] settings 
 
 ## How do I make area-of-effect traps that hits targets outside of the tile bounding box?
 
-Use two tiles; a big one with just `Manually Triggered` and a smaller one that just triggers the bigger tile.
+Use two tiles; a big one with just `Manually Triggered` that hits targets inside it, and a smaller one that just triggers the bigger tile.
+
+## Terminology
+
+* `Entity`: A type of Foundry document that MATT is able to target.
+* `Prefab`: A collection entities saved using the Token Attacher module. See [[https://www.youtube.com/watch?v=b3wh5n_kMrI]].
