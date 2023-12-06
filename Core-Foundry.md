@@ -16,6 +16,7 @@
 * [[Notes|Core-Notes]]
 * [[Playlists|Core-Playlists]]
 * [[Sounds|Core-Sounds]]
+* [[Roll Table|Core-Roll Table]]
 * [[Templates|Core-Templates]]
 * [[Tiles|Core-Tiles]]
 * [[Tokens|Core-Tokens]]
