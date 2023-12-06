@@ -39,3 +39,9 @@ Here, Amiri & Merisiel are both at elevation 11; and the tile filters are set up
 In this example, if our tokens are not within the elevation range, the action thread is instead redirected to the Wrong Elevation [[Landing|MATT-Landing]].
 
 Amiri is not tinted, while Merisiel is; this is because there is no `Current Token` yet in that action thread, so the initial action in this thread instead needs be `Triggering Token`.
+
+## Loop Through Entities
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/8a52e414f55aefe76d2632baef0c09a4611a4dc3/MATT/Current_Action_Collection_Guide/Loop_Through_Entities_Example_01.gif]]
+
+When using [[Loop Through Entities|MATT-Loop Through Entities]], each entity in the collection will be sent through the specified action thread one at a time. So each one will be the only `Current Collection` in that thread when the actions are run, allowing different sets of code to run on each of them. In the above example, Amiri goes through the Loop thread and is tinted red, while Merisiel goes through the same thread and is tinted blue.
