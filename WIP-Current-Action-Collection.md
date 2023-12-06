@@ -16,11 +16,8 @@ The various collection types include
 * [[Journals|Core-Journals]]
 * [[Lights|Core-Lights]]
 * [[Macros|Core-Macros]]
-* [[Notes|Core-Notes]]
 * [[Playlists|Core-Playlists]]
 * [[Sounds|Core-Sounds]]
-* [[Templates|Core-Templates]]
-* Text (the result of a roll table's text entry)
 * [[Tiles|Core-Tiles]]
 * [[Tokens|Core-Tokens]]
 * [[Users|Core-Users]]
@@ -65,8 +62,6 @@ Amiri is not tinted, while Merisiel is; this is because there is no `Current Tok
 [[https://github.com/ironmonk88/monks-module-wiki/blob/8a52e414f55aefe76d2632baef0c09a4611a4dc3/MATT/Current_Action_Collection_Guide/Loop_Through_Entities_Example_01.gif]]
 
 When using [[Loop Through Entities|MATT-Loop Through Entities]], each entity in the collection will be sent through the specified action thread one at a time. So each one will be the only `Current Collection` in that thread when the actions are run, allowing different sets of code to run on each of them. In the above example, Amiri goes through the Loop thread and is tinted red, while Merisiel goes through the same thread and is tinted blue.
-
-This is also an example of the `Current Text Collection` being used as the result of the [[Roll Table|MATT-Roll Table]] action being run each time.
 
 ## Position in List
 
