@@ -30,7 +30,7 @@ Merisiel currently does not meet the elevation filter, and because the [[Check E
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/f1cc1e86ec2004ce6c03abcdcad40c98857bd120/MATT/Current_Action_Collection_Guide/Current_vs_Triggering_Example_03.gif]]
 
-Here, Amiri & Merisiel are both at elevation 11; and the tile filters are set up to only continue if a token is between 5 and 10 elevation. Notice that Amiri still being tinted; this is because the second filter is actually restarting the filter sequence by looking at the `triggering token` again, not at a `current token` that made it through the first filter in this sequence. Merisiel's tile is `Current Token`, and thus she doesn't continue to get tinted.
+Here, Amiri & Merisiel are both at elevation 11; and the tile filters are set up to only continue if a token is between 5 and 10 elevation. Notice that Amiri still being tinted; this is because the second filter is actually restarting the filter sequence by looking at the `triggering token` again, not at a `current token` that made it through the first filter in this sequence. Merisiel's second filter is `Current Token`, and thus she doesn't continue to get tinted.
 
 ## Filter & Check Entity Count 03
 
