@@ -38,4 +38,4 @@ Here, Amiri & Merisiel are both at elevation 11; and the tile filters are set up
 
 In this example, if our tokens are not within the elevation range, the action thread is instead redirected to the Wrong Elevation [[Landing|MATT-Landing]].
 
-Amiri is not tinted, while Merisiel is; this is because there is no `Current Token Collection` yet in that action thread, so the initial action in this thread instead needs be `Triggering Token`.
+Amiri is not tinted, while Merisiel is; this is because there is no `Current Token` yet in that action thread, so the initial action in this thread instead needs be `Triggering Token`.
