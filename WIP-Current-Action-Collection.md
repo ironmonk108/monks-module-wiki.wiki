@@ -67,3 +67,9 @@ Amiri is not tinted, while Merisiel is; this is because there is no `Current Tok
 When using [[Loop Through Entities|MATT-Loop Through Entities]], each entity in the collection will be sent through the specified action thread one at a time. So each one will be the only `Current Collection` in that thread when the actions are run, allowing different sets of code to run on each of them. In the above example, Amiri goes through the Loop thread and is tinted red, while Merisiel goes through the same thread and is tinted blue.
 
 This is also an example of the `Current Text Collection` being used as the result of the [[Roll Table|MATT-Roll Table]] action being run each time.
+
+## Set Current Collection
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/4b49a4d110669eec0457c1bcbbdae700d4c20c46/MATT/Current_Action_Collection_Guide/Set_Current_Collection_Example_01.gif]]
+
+In this example, Amiri, Merisiel, and Quinn are all inside the tile and get tinted green; by following this up with [[Set Active Tiles Current Collection|MATT-Set Active Tiles Current Collection]], we can add Ezren into the `Current Token Collection` and remove Merisiel from it. 
