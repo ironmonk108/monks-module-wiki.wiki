@@ -24,7 +24,7 @@ This above setup works, but please do not do this.
 
 In this example, Amiri is tinted green despite not meeting the filter; this is because the [[Check Entity Count|MATT-Check Entity Count]] is set to `Triggering Token`, not `Current Token`. This means the check is only looking to make sure the triggering token exists, and Amiri's token does exist, so the action thread continues to the tint.
 
-Merisiel currently does not meet the elevation filter, and because the [[Check Entity Count|MATT-Check Entity Count]] is looking for one more `Current Tokens` that meet the preceding filter, the action thread stops.
+Merisiel currently does not meet the elevation filter, and because the [[Check Entity Count|MATT-Check Entity Count]] is looking for one or more `Current Tokens` that meet the preceding filter, the action thread stops.
 
 ### Wrong Filters
 
