@@ -6,6 +6,8 @@ This page is not intended to cover every situation; it's just intended to includ
 
 While `Current Tokens` will be being used from now on in examples, this same logic applies to other filterable entity types as well.
 
+Each type of entity has it's own `Current Collection`, and they remain there until their collection is overwritten again, their action thread ends, or filters or a [[Set Active Tiles Current Collection|MATT-Set Active Tiles Current Collection is used to remove them.
+
 ## Triggering Token vs Current Token
 
 ### When Either Works
