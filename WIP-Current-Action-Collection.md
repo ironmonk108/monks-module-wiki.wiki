@@ -16,7 +16,7 @@ In this example, either target will work. The `Current Token Collection` include
 
 This above setup works, but please do not do this. 
 
-### Filter & Check Entity Count 01
+### Wrong Check Entity Count
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/aee7c6006dfe0b6f29c2fe6defd58e9a95947687/MATT/Current_Action_Collection_Guide/Current_vs_Triggering_Example_02.gif]]
 
@@ -24,13 +24,13 @@ In this example, Amiri is tinted green despite not meeting the filter; this is b
 
 Merisiel currently does not meet the elevation filter, and because the [[Check Entity Count|MATT-Check Entity Count]] is looking for one more `Current Tokens` that meet the preceding filter, the action thread stops.
 
-### Filter & Check Entity Count 02
+### Wrong Filters
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/f1cc1e86ec2004ce6c03abcdcad40c98857bd120/MATT/Current_Action_Collection_Guide/Current_vs_Triggering_Example_03.gif]]
 
 Here, Amiri & Merisiel are both at elevation 11; and the tile filters are set up to only continue if a token is between 5 and 10 elevation. Notice that Amiri still being tinted; this is because the second filter is actually restarting the filter sequence by looking at the `triggering token` again, not at a `current token` that made it through the first filter in this sequence. Merisiel's second filter is `Current Token`, and thus she doesn't continue to get tinted.
 
-### Filter & Check Entity Count 03
+### Rejected by Current Action Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9df9e05cbc4bd5256b8ed132e0bfb5d01b8ad776/MATT/Current_Action_Collection_Guide/Current_vs_Triggering_Example_04.gif]]
 
