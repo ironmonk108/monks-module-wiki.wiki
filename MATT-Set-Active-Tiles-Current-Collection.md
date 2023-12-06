@@ -1,6 +1,6 @@
 # Set Active Tiles Current Collection
 
-Adds entities to the `Current Action Collection`.
+Adds or removes entities from the `Current Action Collection`.
 
 ## Select Entity
 
