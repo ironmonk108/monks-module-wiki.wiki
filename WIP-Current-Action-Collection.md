@@ -6,7 +6,25 @@ This page is not intended to cover every situation; it's just intended to includ
 
 While `Current Tokens` will be being used from now on in examples, this same logic applies to other filterable entity types as well.
 
-Each type of entity has it's own `Current Collection`, and they remain there until their collection is overwritten again, their action thread ends, the tile finishes running, or filters or a [[Set Active Tiles Current Collection|MATT-Set Active Tiles Current Collection]] is used to remove them.
+Each type of entity has it's own `Current Collection`, and they remain there until their collection is overwritten again, their action thread ends, the tile finishes running, or filters or a [[Set Active Tiles Current Collection|MATT-Set Active Tiles Current Collection]] is used to remove them. 
+
+The various collection types include
+
+* [[Actors|Core-Actors]]
+* [[Drawings|Core-Drawings]]
+* [[Items|Core-Items]]
+* [[Journals|Core-Journals]]
+* [[Lights|Core-Lights]]
+* [[Macros|Core-Macros]]
+* [[Notes|Core-Notes]]
+* [[Playlists|Core-Playlists]]
+* [[Sounds|Core-Sounds]]
+* [[Templates|Core-Templates]]
+* Text (the result of a roll table's text entry)
+* [[Tiles|Core-Tiles]]
+* [[Tokens|Core-Tokens]]
+* [[Users|Core-Users]]
+* [[Walls|Core-Walls]]
 
 ## Triggering Token vs Current Token
 
