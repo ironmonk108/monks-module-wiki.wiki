@@ -4,6 +4,8 @@ Arguably the hardest thing in MATT to define.
 
 This page is not intended to cover every situation; it's just intended to include some common examples.
 
+While `Current Tokens` will be being used from now on in examples, this same logic applies to other filterable entity types as well.
+
 ## Triggering Token vs Current Token
 
 ### When Either Works
