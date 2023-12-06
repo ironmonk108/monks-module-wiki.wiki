@@ -22,6 +22,8 @@ Arguments (variables) for the macro.
 
 Separate arguments by spaces; if using an argument with multiple words, put it in quotation marks, ``"Like so"``.
 
+See [[MATT Macro Arguments|https://github.com/ironmonk88/monks-module-wiki/wiki/MATT-Macro-Arguments]] for a list of args that are passed by MATT.
+
 ## Run As
 
 * Blank
