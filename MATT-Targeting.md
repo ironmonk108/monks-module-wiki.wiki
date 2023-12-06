@@ -26,6 +26,8 @@ Used by actions that can affect tiles or some actions with destinations; it just
 
 Used by actions that can target tokens; the target will be set to the token that triggered the tile. Generally, you'll only want this for the first action or following some redirects. 
 
+If you have multiple tokens selected when triggering a tile, then all of them will be part of the `Triggering Token Collection`.
+
 ## Tokens Within Triggering Tile
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/49d77f237239ba70a95c4126c3c8050acf21c0d8/MATT/MATT_Targeting/Tokens_Within_Tile.png]]
