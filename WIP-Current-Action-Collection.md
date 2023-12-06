@@ -2,7 +2,7 @@
 
 Arguably the hardest thing in MATT to define.
 
-This page is not intended to cover every situation; it's just intended to include some common examples.
+This page is not intended to cover every situation; it's just intended to include some common examples of a few logic & filter actions.
 
 While `Current Tokens` will be being used from now on in examples, this same logic applies to other filterable entity types as well.
 
@@ -67,6 +67,14 @@ Amiri is not tinted, while Merisiel is; this is because there is no `Current Tok
 When using [[Loop Through Entities|MATT-Loop Through Entities]], each entity in the collection will be sent through the specified action thread one at a time. So each one will be the only `Current Collection` in that thread when the actions are run, allowing different sets of code to run on each of them. In the above example, Amiri goes through the Loop thread and is tinted red, while Merisiel goes through the same thread and is tinted blue.
 
 This is also an example of the `Current Text Collection` being used as the result of the [[Roll Table|MATT-Roll Table]] action being run each time.
+
+## Position in List
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/fd947edb7b4f464a1ba81e6558104537d558db27/MATT/Current_Action_Collection_Guide/Position_in_List_Example_01.gif]]
+
+By using [[Position in the List|MATT-Position in the List]], we can narrow down a collection of multiple entities to a single one; here Merisiel is randomly selected to be be the `Current Token Collection` and continues on to be tinted red.
+
+## Request Roll
 
 ## Set Current Collection
 
