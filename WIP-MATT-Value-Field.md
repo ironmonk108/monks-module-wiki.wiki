@@ -16,4 +16,4 @@ All value fields accept [[Handlebar Expressions|MATT-Handlebar Expressions]].
 Accepts math functions.
 
 * `Clamp`
-  * `= Math.clamped(({{tile.rotation}} + 10), 100, 200)`
+  * `= Math.clamped(({{entity.rotation}} + 10), 100, 200)`
