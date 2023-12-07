@@ -150,6 +150,12 @@ Adds configurable hotkeys to quickly swap between tools.
 
 On the token HUD's show/hide button, this replaces core Foundry's cloaked figure icon with the same icon used for D&D 5th Edition's ``Invisible`` condition.
 
+### User Palette
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/385dd76d2cada18f1e4164da31b7808d8dc62629/Monks_Little_Details/User_Palette/User_Palette_Example.gif]]
+
+Adds this button to the userconfiguration window; when it runs, it will pick the top 5 most dominant colors of that user's profile image and let you set the user's color to one of those.
+
 ### View Compendium Scene
 
 Clicking the name of a scene in a compendium will open a preview window of that scene's artwork.
