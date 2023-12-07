@@ -99,6 +99,12 @@ Adds coloring to denote module dependency and availability; and allows clicking 
 
 Moves the game paused icon to the center of the screen in an attempt to increase visibility and decrease the rate of the question "Why can't I move?".
 
+### Quick Copy Filepath
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/ee09a767bfee2336c9e1ce583e04462329d31633/Monks_Little_Details/Quick_Copy_Filepath/Quick_Copy_Filepath.png]]
+
+Adds a button in the header of various document types to quickly copy their image filepath; so you don't need to import things or unlock a compendium in order to get an image you want to use elsewhere.
+
 ### Quick Transform
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/c7900a3a9ab03adcc33daa1921463cf234943fd1/Monks_Little_Details/Quick_Transform/Quick_Transform.gif]]
