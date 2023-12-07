@@ -10,3 +10,10 @@ Value fields accept Foundry's rolling syntax and advanced dice modifiers.
 ### Handlebar Expressions
 
 All value fields accept [[Handlebar Expressions|MATT-Handlebar Expressions]].
+
+### Math
+
+Accepts math functions.
+
+* `Clamp`
+  * `= Math.clamped(({{tile.rotation}} + 10), 100, 200)`
