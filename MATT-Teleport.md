@@ -116,7 +116,7 @@ Attempts to merge conditions if the same token exists on the destination scene.
 
 ## Avoid Other Tokens at Destination
 
-Prevents tokens from stacking atop each other. This can place tokens through walls if there is no other available space.
+Only works when your destination is a tile; it attempts to prevents token from stacking atop each other. This can place tokens through walls if there is no other available space.
 
 ## Wash Color
 
