@@ -30,7 +30,7 @@ The bookmarks bar can be toggled in the module settings.
 
 ## Custom Currency
 
-> I've got no real idea how this works, sorry. -Crow
+Modifies the currencies shown in the [[Shop|MEJ-Shop]] journals; this does not modify character sheets or system currencies, you will need to use other modules or worldscripts to do that.
 
 ## Dynamic Fonts
 
