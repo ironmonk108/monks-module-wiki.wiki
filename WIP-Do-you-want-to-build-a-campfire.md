@@ -77,3 +77,7 @@ Now let's add different dialogs with options depending on the current state of t
 ### Add an Item Filter
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/cdf2be24cbb3c3be8db69fa6c7dae5adf83e6f33/MATT/Build_a_Campfire/Campfire_06.gif]]
+
+1. Add a [[Filter by Items in Inventory|MATT-Filter by Items in Inventory]] underneath the "Light" landing; this should again be `Triggering Token`.
+2. Follow it up with another [[Check Entity Count|MATT-Check Entity Count]]; this should once again be `Current Tokens`.
+   - The `Go To` field now goes to another landing to create another action thread; put another Send Notification here to warn the user they lack the item needed to start the fire.
