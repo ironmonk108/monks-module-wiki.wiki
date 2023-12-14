@@ -106,6 +106,6 @@ If we want the Gamemaster to be able to bypass the item filter we just added, [[
 
 We're going to add some [[Set Active Tile Variable|MATT-Set Active Tile Variable]] in the "Light" & "Extinguish" action threads to prepare for the next step.
 
-1. Add your [[Set Active Tile Variable|MATT-Set Active Tile Variable]]  for each action thread. 
+1. Add your [[Set Active Tile Variable|MATT-Set Active Tiles Variable]]  for each action thread. 
    - "Light" should set it to `= 1`.
    - "Extinguish` should set it to `= 0`.
