@@ -52,6 +52,8 @@ For the final beginner step, we're going to add an [[Auto-Landing|MATT-Landing#a
 
 ## Advanced
 
+Adding various filters and jumps to complicate things. The action list view will be imitated using multiple tile windows due to the size limit of the window.
+
 ### Adding Different Dialog Options
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d85dbbfb557cae0f479d8e8016cee3a3680e1fb5/MATT/Build_a_Campfire/Campfire_05.gif]]
@@ -71,3 +73,7 @@ Now let's add different dialogs with options depending on the current state of t
    - Change the Switch Tile Image from `next` to `2` to match the images tab.
    - Change the Activate/Deactivate from `Toggle` to `Activate`,
 6. Repeat steps 2 through 5, adjusting names & settings to instead extinguish the campfire.
+
+### Add an Item Filter
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/cdf2be24cbb3c3be8db69fa6c7dae5adf83e6f33/MATT/Build_a_Campfire/Campfire_06.gif]]
