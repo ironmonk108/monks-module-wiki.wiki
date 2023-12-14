@@ -18,9 +18,9 @@ These first few steps are basic options you can use to configure your tile.
 
 Now the tile image should be synced up with the light and your campfire has a basic on/off button.
 
-### Distance Filter
+### Add a Distance Filter
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/c73958dfcd0e9244607c43cc94f19592d336b8d2/MATT/Build_a_Campfire/Campfire_02.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/51636898901c5521093e7f7c1b988a2475d2a22e/MATT/Build_a_Campfire/Campfire_02.gif]]
 
 What if you don't want your players controlling the campfire from all the way across the map? Then add a [[Filter Tokens by Distance|MATT-Filter Tokens by Distance]].
 
