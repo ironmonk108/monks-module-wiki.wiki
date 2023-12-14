@@ -96,4 +96,4 @@ If we want the Gamemaster to be able to bypass the item filter we just added, [[
    - `GM Redirect` needs to go to a landing that will be placed after the Filter by Item & it's Check Entity Count.
    - `Player Redirect` needs to go to a landing that will be placed before the Filter & Check.
 2. Add the landings in their respective locations.
-   -  `Stop When Reached in Code` cannot be checked on on the `GM Redirect` landing; the `Player Redirect` landing does not matter either way.
+   -  `Stop When Reached in Code` cannot be checked on on the `GM Redirect` landing; the `Player Redirect` landing does not matter either way if your setup matches what is shown here.
