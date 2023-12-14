@@ -80,4 +80,7 @@ Now let's add different dialogs with options depending on the current state of t
 
 1. Add a [[Filter by Items in Inventory|MATT-Filter by Items in Inventory]] underneath the "Light" landing; this should again be `Triggering Token`.
 2. Follow it up with another [[Check Entity Count|MATT-Check Entity Count]]; this should once again be `Current Tokens`.
-   - The `Go To` field now goes to another landing to create another action thread; put another Send Notification here to warn the user they lack the item needed to start the fire.
+   - The `Go To` field needs to include the name of the landing being created in step 3.
+3. Add another Landing at the end, then put another Send Notification here to warn the user they lack the item needed to start the fire.
+   - Make sure the name matches the Check Entity Count from step 2.
+   - `Stop When Reached in Code` should be checked, otherwise the "Not Close Enough" action thread will continue into this one.
