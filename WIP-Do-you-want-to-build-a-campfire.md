@@ -48,3 +48,25 @@ For the final beginner step, we're going to add an [[Auto-Landing|MATT-Landing#a
 1. Add another [[Landing|MATT-Landing]] below the [[Check Entity Count|MATT-Check Entity Count]].
    - Name it `_gm`; this auto-landing will cause any Gamemaster level users to automatically start in the action list at this point and skip the distance filter.
    - Leave `Stop When Reached in Code` unchecked this time; this will allow the action thread to continue from above.
+
+## Advanced
+
+### Adding Different Dialog Options
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e47e6937192097d6076f5ae5f0ec0ee73dd2d87b/MATT/Build_a_Campfire/Campfire_05.gif]]
+
+Now let's add different dialogs with options depending on the current state of the campfire.
+
+1. Add a [[Jump to Landing|MATT-Jump to landing below the `_gm` auto-landing. This needs to be named `{{tile.flags.monks-active-tiles.fileindex}}` to make use of [[Handlebar Expressions|MATT-Handlebar Expressions]]. When this jump is reached in the code, the handlebar expression will be replaced with this tile's file index value, which will be either 0 (for the first, unlit image) or 1 (for the second, lit image).
+   - While the images start being numbered at `1` for the purposes of [[Switch Tile Image|MATT-Switch Tile Image]], due to how arrays work in code, the first image is actually number `0` here, and the second image is `1`.
+2. Add another [[Landing|MATT-Landing]] and name it `0`. This will be the landing that is jumped to when the campfire is unlit.
+   - It does not matter whether `Stop When Reached in Code` is checked in this instance, as it will never be reached by following the code normally as the jump just above it redirects the code.
+3. Place a [[Show Dialog|MATT-Show Dialog]] in this action thread.
+   - Use the `Custom` type in the Dialog Type dropdown.
+   - Use `Add Buttons` to add two buttons; the "Light the fire" one should include a [[Landing|MATT-Landing]] name that matches the landing we'll be adding later. The "Do nothing" button can leave the landing name blank, as it doesn't need to go anywhere.
+4. Add another [[Landing|MATT-Landing]] and name it `0`. This will be the landing that is jumped to when the "Light the fire" button is pressed in the previous dialog.
+   - `Stop When Reached in Code` does matter here; otherwise if the dialog is closed without making a choice the action thread will continue down from the dialog and light the campfire.
+5. Move your [[Activate/Deactivate|MATT-Activate Deactivate]] and [[Switch Tile Image|MATT-Switch Tile Image]] to this "Light" landing.
+   - Change the Switch Tile Image from `next` to `2` to match the images tab.
+   - Change the Activate/Deactivate from `Toggle` to `Activate`,
+6. Repeat steps 2 through 5, adjusting names & settings to instead extinguish the campfire.
