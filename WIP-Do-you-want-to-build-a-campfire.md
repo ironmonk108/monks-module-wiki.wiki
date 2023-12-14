@@ -12,6 +12,7 @@ These first few steps are basic options you can use to configure your tile.
 
 1. On the Setup tab, remove any existing trigger and add the `Double-Click` trigger.
 2. Add your images to the `Images` tab. In my example here, the first image is the unlit one, while the second image is the lit one.
+   - If you use this same image order, take the time to swap to the lights layer and turn the light off.
 3. Add a [[Switch Tile Image|MATT-Switch Tile Image]], targeting the tile itself. For now, leave the `Change to` field on `next`.
 4. Add an [[Activate/Deactivate|MATT-Activate Deactivate]] action; this example [[Uses Tagger|MATT-Use Tagger]] to target a light that has the matching tag `Light` on it. Change the `State` dropdown to `Toggle` for now.
 
