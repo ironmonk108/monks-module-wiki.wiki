@@ -56,7 +56,7 @@ Adding various filters and jumps to complicate things. The action list view will
 
 ### Adding Different Dialog Options
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/d85dbbfb557cae0f479d8e8016cee3a3680e1fb5/MATT/Build_a_Campfire/Campfire_05.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/25d9c4dc2a63e54e7a9a4e563c7ab52985b73e62/MATT/Build_a_Campfire/Campfire_05.gif]]
 
 Now let's add different dialogs with options depending on the current state of the campfire.
 
