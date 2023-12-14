@@ -28,9 +28,9 @@ What if you don't want your players controlling the campfire from all the way ac
 Now we're going to branch the action flow; if there isn't a triggering token close enough to the tile, it will instead send that player a notification.
 
 1. Change your [[Filter Tokens by Distance|MATT-Filter Tokens by Distance]]'s `Continue If` to `Always Continue`.
-2. Add a [[Check Entity Count|MATT-Check Entity Count into the action list after the distance filter; it needs to be `Current Tokens` here, to tell the action flow to see if a `Current Token` exists that made it through the previous filter.
- <p> 2.1 The count field should stay at `> 0`.
- <p> 2.2 The `Go To` field should be the name of a [[Landing|MATT-Landing]] that the action list will go to if the count isn't found. Capitalization and symbols matter.
+2. Add a [[Check Entity Count|MATT-Check Entity Count]] into the action list after the distance filter; it needs to be `Current Tokens` here, to tell the action flow to see if a `Current Token` exists that made it through the previous filter.
+   - The count field should stay at `> 0`.
+   - The `Go To` field should be the name of a [[Landing|MATT-Landing]] that the action list will go to if the count isn't found. Capitalization and symbols matter.
 3. Add a [[Landing|MATT-Landing]] at the end of the action thread.
- <p> 3.1 Check the `Stop When Reached in Code` box on the landing; this makes the landing create an entirely new action thread, instead of being an extension of the original one.
+   - Check the `Stop When Reached in Code` box on the landing; this makes the landing create an entirely new action thread, instead of being an extension of the original one.
 4. Add a [[Send Notification|MATT-Send Notification]] in the new action thread created by this landing.
