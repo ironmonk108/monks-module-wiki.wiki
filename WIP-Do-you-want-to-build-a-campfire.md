@@ -19,7 +19,7 @@ Now the tile image should be synced up with the light and your campfire has a ba
 
 What if you don't want your players controlling the campfire from all the way across the map? Then add a [[Filter Tokens by Distance|MATT-Filter Tokens by Distance]].
 
-1. Add the [[Filter Tokens by Distance|MATT-Filter Tokens by Distance]]; while you can use `Current Token` at this stage, it should be targeting the `Triggering Token` to future proof this action, and just to make it a habit. Leave the other settings on their defaults for now.
+1. Add the [[Filter Tokens by Distance|MATT-Filter Tokens by Distance]]; while you can use `Current Token` at this stage, it should be targeting the `Triggering Token` to future proof this action, and just to make it a habit. Leave the other settings of this filter on the defaults for now.
 
 ## Add a "Not Close Enough" Branch
 
