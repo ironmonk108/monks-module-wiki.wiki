@@ -104,7 +104,7 @@ If we want the Gamemaster to be able to bypass the item filter we just added, [[
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/fb5ab7e8c2c230df54cddf2750841a83a26ec95c/MATT/Build_a_Campfire/Campfire_08.png]]
 
-We're going to add some [[Set Active Tile Variable|MATT-Set Active Tile Variable]] in the "Light" & "Extinguish" action threads to prepare for the next step.
+We're going to add some [[Set Active Tile Variable|MATT-Set Active Tiles Variable]] in the "Light" & "Extinguish" action threads to prepare for the next step.
 
 1. Add your [[Set Active Tile Variable|MATT-Set Active Tiles Variable]]  for each action thread. 
    - "Light" should set it to `= 1`.
