@@ -28,7 +28,7 @@ What if you don't want your players controlling the campfire from all the way ac
 
 ### Add a "Not Close Enough" Branch
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/c73958dfcd0e9244607c43cc94f19592d336b8d2/MATT/Build_a_Campfire/Campfire_03.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9b6fd8b1750c0b2c39b38463a6b7f7b366f65d92/MATT/Build_a_Campfire/Campfire_03.gif]]
 
 Now we're going to branch the action flow; if there isn't a triggering token close enough to the tile, it will instead send that player a notification.
 
@@ -42,7 +42,7 @@ Now we're going to branch the action flow; if there isn't a triggering token clo
 
 ### Add a GM Auto-Landing
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/c73958dfcd0e9244607c43cc94f19592d336b8d2/MATT/Build_a_Campfire/Campfire_04.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9b6fd8b1750c0b2c39b38463a6b7f7b366f65d92/MATT/Build_a_Campfire/Campfire_04.gif]]
 
 For the final beginner step, we're going to add an [[Auto-Landing|MATT-Landing#automatic-landings]] that allows the Gamemaster to skip the distance filter so that they can toggle the fire even without controlling a token nearby.
 
