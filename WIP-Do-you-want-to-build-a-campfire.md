@@ -108,4 +108,4 @@ We're going to add some [[Set Active Tile Variable|MATT-Set Active Tiles Variabl
 
 1. Add your [[Set Active Tile Variable|MATT-Set Active Tiles Variable]]  for each action thread. 
    - "Light" should set it to `= 1`.
-   - "Extinguish` should set it to `= 0`.
+   - "Extinguish" should set it to `= 0`.
