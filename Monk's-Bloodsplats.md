@@ -22,6 +22,12 @@ Bloodsplat color can adjusted globally in the module settings, and individually 
 
 Bloodsplats will be disabled on a specific token if that token's sheet is currently configured to be an [[Item Pile|https://foundryvtt.com/packages/item-piles]] or a [[Merchant Sheet|https://foundryvtt.com/packages/merchantsheetnpc]].
 
+#### Type Specific Bloodsplats
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/5fe16f724d2a39c8bd175b3cbbb2ab7ce20bc56b/Monks_Bloodsplats/Bloodsplats_Types.png]]
+
+D&D 5th Edition & PF 2nd Edition only. You can configure different images & colors for different types of creatures. If a creature has more than one type, one of them will be randomly selected.
+
 ### Disable Bloodsplat Tokens
 
 Adds an option to disable any tokens with bloodsplats on them, preventing targeting, accidental movement, or opening of actor sheets. This can be overridden temporarily by disabling the button the on the left HUD.
