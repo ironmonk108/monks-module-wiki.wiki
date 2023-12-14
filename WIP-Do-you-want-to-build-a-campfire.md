@@ -57,7 +57,7 @@ For the final beginner step, we're going to add an [[Auto-Landing|MATT-Landing#a
 
 Now let's add different dialogs with options depending on the current state of the campfire.
 
-1. Add a [[Jump to Landing|MATT-Jump to landing below the `_gm` auto-landing. This needs to be named `{{tile.flags.monks-active-tiles.fileindex}}` to make use of [[Handlebar Expressions|MATT-Handlebar Expressions]]. When this jump is reached in the code, the handlebar expression will be replaced with this tile's file index value, which will be either 0 (for the first, unlit image) or 1 (for the second, lit image).
+1. Add a [[Jump to Landing|MATT-Jump to Landing]] below the `_gm` auto-landing. This needs to be named `{{tile.flags.monks-active-tiles.fileindex}}` to make use of [[Handlebar Expressions|MATT-Handlebar Expressions]]. When this jump is reached in the code, the handlebar expression will be replaced with this tile's file index value, which will be either 0 (for the first, unlit image) or 1 (for the second, lit image).
    - While the images start being numbered at `1` for the purposes of [[Switch Tile Image|MATT-Switch Tile Image]], due to how arrays work in code, the first image is actually number `0` here, and the second image is `1`.
 2. Add another [[Landing|MATT-Landing]] and name it `0`. This will be the landing that is jumped to when the campfire is unlit.
    - It does not matter whether `Stop When Reached in Code` is checked in this instance, as it will never be reached by following the code normally as the jump just above it redirects the code.
