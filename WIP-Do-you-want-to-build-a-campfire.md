@@ -8,9 +8,9 @@ These first few steps are basic options you can use to configure your tile.
 
 ### Base Campfire
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/c73958dfcd0e9244607c43cc94f19592d336b8d2/MATT/Build_a_Campfire/Campfire_01.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/d85dbbfb557cae0f479d8e8016cee3a3680e1fb5/MATT/Build_a_Campfire/Campfire_01.gif]]
 
-1. On the Setup tab, remove any exiting trigger and add the `Double-Click` trigger.
+1. On the Setup tab, remove any existing trigger and add the `Double-Click` trigger.
 2. Add your images to the `Images` tab. In my example here, the first image is the unlit one, while the second image is the lit one.
 3. Add a [[Switch Tile Image|MATT-Switch Tile Image]], targeting the tile itself. For now, you can leave the `Change to` field on `next`.
 4. Add an [[Activate/Deactivate|MATT-Activate Deactivate]] action; this example [[Uses Tagger|MATT-Use Tagger]] to target a light that has the matching tag `Light` on it. Change the `State` dropdown to `Toggle` for now.
@@ -53,7 +53,7 @@ For the final beginner step, we're going to add an [[Auto-Landing|MATT-Landing#a
 
 ### Adding Different Dialog Options
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e47e6937192097d6076f5ae5f0ec0ee73dd2d87b/MATT/Build_a_Campfire/Campfire_05.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/d85dbbfb557cae0f479d8e8016cee3a3680e1fb5/MATT/Build_a_Campfire/Campfire_05.gif]]
 
 Now let's add different dialogs with options depending on the current state of the campfire.
 
