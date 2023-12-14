@@ -88,7 +88,7 @@ Now let's add different dialogs with options depending on the current state of t
 
 ### Redirect Based on Player Type
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/d6cd2a128eab64b26e45003ccabee4a68fc83d9b/MATT/Build_a_Campfire/Campfire_07.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/d93f324b33ee8f432b9393f386d3c35173da0812/MATT/Build_a_Campfire/Campfire_07.gif]]
 
 If we want the Gamemaster to be able to bypass the item filter we just added, [[Redirect Based on Player Type|MATT-Redirect Based on Player Type]] will need to be used here.
 
