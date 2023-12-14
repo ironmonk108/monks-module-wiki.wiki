@@ -6,6 +6,11 @@ This page will walkthrough various levels of building a campfire, starting at ex
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/c73958dfcd0e9244607c43cc94f19592d336b8d2/MATT/Build_a_Campfire/Campfire_01.gif]]
 
-1. First, start by adding your images to the `Image` tab. In my example here, the first image is the unlit one, while the second image is the lit one.
-2. Add a [[Switch Tile Image|MATT-Switch Tile Image]], targeting the tile itself. For now, you can leave the `Change to` field on `next`.
-3. Add an [[Activate/Deactivate|MATT-Activate Deactivate]] action; this example [[Uses Tagger|MATT-Use Tagger]] to target a light that has the tag `Light` on it.
+1. On the Setup tab, remove the `Enter` trigger and add the `Double-Click` trigger.
+2. Add your images to the `Images` tab. In my example here, the first image is the unlit one, while the second image is the lit one.
+3. Add a [[Switch Tile Image|MATT-Switch Tile Image]], targeting the tile itself. For now, you can leave the `Change to` field on `next`.
+4. Add an [[Activate/Deactivate|MATT-Activate Deactivate]] action; this example [[Uses Tagger|MATT-Use Tagger]] to target a light that has the tag `Light` on it. Change the `State` dropdown to `Toggle` for now.
+
+Now the tile image should be synced up and your campfire has an on/off button.
+
+## 
