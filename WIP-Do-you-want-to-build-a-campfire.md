@@ -94,6 +94,6 @@ If we want the Gamemaster to be able to bypass the item filter we just added, [[
 
 1. Add a [[Redirect Based on Player Type|MATT-Redirect Based on Player Type]] under the "Light" landing.
    - `GM Redirect` needs to go to a landing that will be placed after the Filter by Item & it's Check Entity Count.
-   - `Player Redirect needs to go to a landing that will be placed before the Filter & Check.
+   - `Player Redirect` needs to go to a landing that will be placed before the Filter & Check.
 2. Add the landings in their respective locations.
    -  `Stop When Reached in Code` cannot be checked on either of these landings.
