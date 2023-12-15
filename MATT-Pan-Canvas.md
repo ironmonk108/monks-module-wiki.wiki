@@ -19,6 +19,13 @@ You can double-click this field to bring up the location details window. You can
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7be1be5cd4c66d1141b0068bfa9341b108355a6a/MATT/Location_Details/Location_Details_Pan_Canvas.png]]
 
+##### X & Y
+
+* Use ``+ 100`` etc to move the token relative to it's current position; [[Space is Important|MATT-Space is Important]].
+  * Both the `X` and `Y` fields need to filled out, even if its just ``+ 0``.
+  * You can use dice notation to pan a random amount.
+  * Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
+
 ### Use Current View
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/43591015e040d06d1ceb5af697423411600ed20d/MATT/MATT_Targeting/Use_Current_View.png]]
