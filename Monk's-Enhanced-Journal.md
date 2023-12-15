@@ -38,6 +38,10 @@ Modifies the currencies shown in the [[Shop|MEJ-Shop]] journals; this does not m
 
 To use fonts that scale with Foundry's core font sizes, you will need to format them as `dynamic fonts` in the menu.
 
+### Easy Journal Macros
+
+Just drag a journal from the directory to the macro hotbar to create a macro to open that journal.
+
 ## Find Note
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/2433ab66addb2517223d9eb74050bded01f6eade/Monks_Enhanced_Journal/Jump_to_Pin/Jump_to_Pin.gif]]
