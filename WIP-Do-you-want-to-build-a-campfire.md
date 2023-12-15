@@ -46,6 +46,8 @@ Now we're going to branch the action flow; if there isn't a triggering token clo
 
 For the final beginner step, we're going to add an [[Auto-Landing|MATT-Landing#automatic-landings]] that allows the Gamemaster to skip the distance filter so that they can toggle the fire even without controlling a token nearby.
 
+The GM will always start at this landing when triggering the tile in this setup, as it is the first valid auto-landing in this action sequencing for them.
+
 1. Add another [[Landing|MATT-Landing]] below the [[Check Entity Count|MATT-Check Entity Count]].
    - Name it `_gm`; this auto-landing will cause any Gamemaster level users to automatically start in the action list at this point and skip the distance filter.
    - Leave `Stop When Reached in Code` unchecked this time; this will allow the action thread to continue from above.
