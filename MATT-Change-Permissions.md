@@ -48,7 +48,7 @@ Use this to change permissions for all entities of a valid type with a Tag match
 ## Notes
 
 * This action only triggers when a Gamemaster-level user is logged in.
-* While Roll Tables, Decks, and Macros all have permissions levels, this action is currently not able to target them.
+* While Roll Tables, Decks, journal pages, and Macros all have permissions levels, this action is currently not able to target them.
 
 # Page Last Updated
 MATT 11.12
