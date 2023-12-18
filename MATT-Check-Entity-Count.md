@@ -90,7 +90,7 @@ The number of `Current Entities` this action needs to look for to decide whether
 * Use `< 1`, not `= 0`.
 * `{{value.text.[0]}}` can be used with this action following a [[Roll Table|MATT-Roll Table]] action, then continues depending on the result.
 * `{{value.totalPlayers}}` can be used with this action and a macro to continue depending on the player count, see [[Reference Player Count|ST-Reference Player Count]].
-* `{{variable.name}}` to reference a MATT [[Variable|MATT-Variable]]
+* `{{variable.name}}` to reference a MATT [[Variable|MATT-Variable]].
 
 ## If None Exist Go To
 
