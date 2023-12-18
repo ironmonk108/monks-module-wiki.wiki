@@ -2,7 +2,7 @@
 
 # Ooze Splitter
 
-A GM button that splits oozes in half, giving each of them half the HP and reducing their size category. This tile is mostly set up for read-as-written PF2, though you will need to delete the size change sections if you care about true RAW.
+A GM button that splits your selected ooze in half, giving each of them half the HP and reducing their size category. This tile is mostly set up for read-as-written PF2, though you will need to delete the size change sections if you care about true RAW.
 
 ## Setup Required
 
