@@ -131,3 +131,5 @@ Maybe your players have access to chemicals or a magic item that allows them to 
 3. Add an [[Alter|MATT-Alter]] action following the Show Dialog.
    - The attribute here needs to be `config.color` (As of time of this writing in V11).
    - The value field needs to be `= "{{value.hexcode}}"` to use the value provided by the dialog's input.
+
+### Add Fire Damage.
