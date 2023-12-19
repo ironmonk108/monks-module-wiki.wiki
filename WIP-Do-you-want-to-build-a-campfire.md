@@ -119,7 +119,7 @@ We're going to add some [[Set Active Tile Variable|MATT-Set Active Tiles Variabl
 
 Maybe your players have access to chemicals or a magic item that allows them to change the fire color; let's add that option to the dialog that shows while the fire is burning.
 
-1. Go to the Show Dialog action underneath the "1" landing, and add a third option to jump to a "Color" landing.
+1. Go to the Show Dialog action underneath the "1" landing, and add a third button to jump to a "Color" landing.
 2. Create a new landing, "Color" at the end of the action list.
 3. Underneath "Color", add another Show Dialog.
    - This one's content field needs to contain the following HTML:
