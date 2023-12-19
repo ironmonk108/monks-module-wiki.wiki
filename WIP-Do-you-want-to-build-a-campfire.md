@@ -87,6 +87,7 @@ Now let's add different dialogs with options depending on the current state of t
 3. Add another Landing at the end, then put another Send Notification here to warn the user they lack the item needed to start the fire.
    - Make sure the name matches the Check Entity Count from step 2.
    - `Stop When Reached in Code` should be checked, otherwise the "Not Close Enough" action thread will continue into this one.
+4. Optional. Add the same kind of filter setup to the `Extinguish` landing to make sure your players actually have water to put the fire out.
 
 ### Redirect Based on Player Type
 
