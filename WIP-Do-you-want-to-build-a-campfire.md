@@ -1,6 +1,6 @@
 # Do You Want to Build a Campfire?
 
-This page will walkthrough various levels of building a campfire, starting at extremely basic, and going well past what's actually needed.
+This page will walkthrough various levels of building a campfire, starting at extremely basic, and going well past what's actually needed for your average campfire.
 
 ## Beginner
 
