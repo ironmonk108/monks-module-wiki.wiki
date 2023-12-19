@@ -87,7 +87,7 @@ Now let's add different dialogs with options depending on the current state of t
 3. Add another Landing at the end, then put another Send Notification here to warn the user they lack the item needed to start the fire.
    - Make sure the name matches the Check Entity Count from step 2.
    - `Stop When Reached in Code` should be checked, otherwise the "Not Close Enough" action thread will continue into this one.
-4. Optional. Add the same kind of filter setup to the `Extinguish` landing to make sure your players actually have water to put the fire out.
+4. Optional. Add the same kind of filter setup to the "Extinguish" landing to make sure your players actually have water to put the fire out.
 
 ### Redirect Based on Player Type
 
@@ -119,8 +119,9 @@ We're going to add some [[Set Active Tile Variable|MATT-Set Active Tiles Variabl
 
 Maybe your players have access to chemicals or a magic item that allows them to change the fire color; let's add that option to the dialog that shows while the fire is burning.
 
-1. Go to the Show Dialog action underneath the `1` landing, and add a third option to jump to a `Color` landing.
-2. Underneath `Color`, add another Show Dialog.
+1. Go to the Show Dialog action underneath the "1" landing, and add a third option to jump to a "Color" landing.
+2. Create a new landing, "Color" at the end of the action list.
+3. Underneath "Color", add another Show Dialog.
    - This one's content field needs to contain the following HTML:
 ```
 <form>
@@ -129,7 +130,7 @@ Maybe your players have access to chemicals or a magic item that allows them to 
 <input type="color" name="hexcode" />
 </form>
 ```
-3. Add an [[Alter|MATT-Alter]] action following the Show Dialog.
+4. Add an [[Alter|MATT-Alter]] action following the Show Dialog.
    - The attribute here needs to be `config.color` (As of time of this writing in V11).
    - The value field needs to be `= "{{value.hexcode}}"` to use the value provided by the dialog's input.
 
