@@ -106,8 +106,28 @@ If we want the Gamemaster to be able to bypass the item filter we just added, [[
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/fb5ab7e8c2c230df54cddf2750841a83a26ec95c/MATT/Build_a_Campfire/Campfire_08.png]]
 
-We're going to add some [[Set Active Tile Variable|MATT-Set Active Tiles Variable]] in the "Light" & "Extinguish" action threads to prepare for the next step.
+We're going to add some [[Set Active Tile Variable|MATT-Set Active Tiles Variable]] in the "Light" & "Extinguish" action threads to prepare for a later step.
 
 1. Add your [[Set Active Tile Variable|MATT-Set Active Tiles Variable]]  for each action thread. 
    - "Light" should set it to `= 1`.
    - "Extinguish" should set it to `= 0`.
+
+### Add a Color Picker
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/922e70a440cb8b0a039e43d5b247ac64f4771a40/MATT/Build_a_Campfire/Campfire_09.gif]]
+
+Maybe your players have access to chemicals or a magic item that allows them to change the fire color; let's add that option to the dialog that shows while the fire is burning.
+
+1. Go to the Show Dialog action underneath the `1` landing, and add a third option to jump to a `Color` landing.
+2. Underneath `Color`, add another Show Dialog.
+   - This one's content field needs to contain the following HTML:
+```
+<form>
+<div>Please select the color for your fire.</div>
+    <div class="flexrow">
+<input type="color" name="hexcode" />
+</form>
+```
+3. Add an [[Alter|MATT-Alter]] action following the Show Dialog.
+   - The attribute here needs to be `config.color` (As of time of this writing in V11).
+   - The value field needs to be `= "{{value.hexcode}}"` to use the value provided by the dialog's input.
