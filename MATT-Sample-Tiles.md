@@ -32,10 +32,9 @@
 | [[Footrints\|ST-Footprints]] | | | | | ✔️ | 
 | [[Lighthouse\|ST-Lighthouse]] | | | | | ✔️ | 
 | [[Light Switch\|ST-Light Switch]] | | | | | ✔️ | 
-| [[Password Input\|ST-Password Input (Basic)]] | | | | | ✔️ | 
-| [[Phase Selector\|ST-Phase Selector]] | | | | | ✔️ | 
 | [[Ooze Splitter\|ST-Ooze Splitter]] | PF 2E | | | | ✔️ | 
 | [[Open Item Pile\|ST-Open Item Pile]] | | | [[Item Piles\|https://foundryvtt.com/packages/item-piles]] | | ⛔ |
+| [[Password Input\|ST-Password Input (Basic)]] | | | | | ✔️ | 
 | [[Phase Selector\|ST-Phase Selector]] | | | | | ✔️ | 
 | [[Random Gravestone Generator\|ST-Random Gravestone Generator]] | | | | | ✔️ | 
 | [[Random NPC Dialog\|ST-Random NPC Dialog]] | | | | | ✔️ | 
