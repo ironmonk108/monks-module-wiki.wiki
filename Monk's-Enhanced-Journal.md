@@ -72,6 +72,12 @@ Adds a toggle button on a note's HUD to show or hide it from the players; it doe
 
 This feature requires [[Monk's Tokenbar]] installed and active.
 
+## Inline Link Styling
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/b23b0cf7dffe625e76f01cdb3faaa30e03686df2/Monks_Enhanced_Journal/Inline_Style_Links/Inline_Style_Links.png]]
+
+Provides several options to re-style links.
+
 ## Monk's Active Tile Triggers Integration
 
 Having Enhanced Journal installed adds new functionality related to the new journal types to [[MATT|Monk's Active Tile Triggers]].
