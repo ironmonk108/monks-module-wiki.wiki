@@ -56,7 +56,7 @@ Changes the images displayed for filepickers & compendiums to contain the image 
 
 #### Scene Compendium Changes
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/599d62ab9fef74b43d1eebd2e36e1563ca9521d0/Monks_Little_Details/Core_CSS_Changes/Core_CSS_Changes__Scenes_Compendium.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/b45948c96f907a1982452b4bfc657f832b78af55/Monks_Little_Details/Core_CSS_Changes/Core_CSS_Changes__Scenes_Compendium.png]]
 
 Changes scene compendiums to match the scene directory styling; the wider image will more closely match the scene preview from the directory.
 
