@@ -11,7 +11,7 @@ A more advanced version of the `Min. Required to Trigger` field; it allows actio
 
 ### Handlebar Expressions
 
-This field accepts [[handlebar expressions]] in the value.
+This field accepts [[handlebar expressions|MATT-Handlebar Expressions]].
 
 ## Unique Token Triggers
 
