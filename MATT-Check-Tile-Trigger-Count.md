@@ -8,10 +8,7 @@ A more advanced version of the `Min. Required to Trigger` field; it allows actio
   * `≤ ≥` Do not work.
 * You **need** a space between your operators and the value.
 * Accepts the modulo operator: `% 2 == 0` which an be used to branch the action thread based on whether its an odd or even numbered trigger count. See [[Alternating Triggers|ST-Alternating Triggers]].
-
-### Handlebar Expressions
-
-This field accepts [[handlebar expressions|MATT-Handlebar Expressions]].
+* This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 
 ## Unique Token Triggers
 
