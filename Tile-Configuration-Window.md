@@ -98,7 +98,7 @@ It respects the user level of a tile; So if it's a tile that can only be trigger
 
 ### Token Must Have Sight to Trigger
 
-Requires the player to control a token that has direct vision of the tile in order to trigger it. Does nothing for the GM.
+Requires the player to control a token that has direct vision on the tile in order to trigger it. Does nothing for the GM.
 
 ### Once Per Token
 
