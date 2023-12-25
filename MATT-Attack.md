@@ -66,7 +66,7 @@ Different use options for the item; which option to use depends on your system a
 * Chat Card
   * Just displays the chat card for the attack.
 * Attack
-  * Runs the attack.
+  * Runs the item as an attack.
 * Use
   * Uses the item. Select this if using MIDI.
 
