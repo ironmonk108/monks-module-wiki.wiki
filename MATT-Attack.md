@@ -61,10 +61,12 @@ The dropdown list will be populated with a list of all valid items on the actor 
 
 ## Type of Action
 
+Different use options for the item; which option to use depends on your system and modules.
+
 * Chat Card
   * Just displays the chat card for the attack.
 * Attack
-  * Runs the attack using the attack settings of this action.
+  * Runs the attack.
 * Use
   * Uses the item. Select this if using MIDI.
 
@@ -86,6 +88,7 @@ Automatically rolls damage if the attack roll exceeds the target's armor class.
 
 ## Notes
 
+* This action does not automatically apply damage on it's own; that will be up to your system or modules.
 * This action probably will not work in [[Sandbox System Builder|https://foundryvtt.com/packages/sandbox]].
 * This action does not work in the Basic Fantasy RPG system.
 * This action may or may not work in [[Pathfinder 2E|https://foundryvtt.com/packages/pf2e]], depending on how many days its been since PF2e updated.
