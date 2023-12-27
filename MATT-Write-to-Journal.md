@@ -61,7 +61,10 @@ The text field here accepts custom HTML formatting that will be used when writin
 ## Write
 
 * Append
+* Append Line
 * Prepend
+* Prepend Line
+* Insert
 * Overwrite
 
 ## Notes 
@@ -76,4 +79,4 @@ The text field here accepts custom HTML formatting that will be used when writin
 * [[Encounter Logger\|ST-Encounter Logger]]
 
 # Page Last Updated
-MATT 11.12
+MATT 11.18
