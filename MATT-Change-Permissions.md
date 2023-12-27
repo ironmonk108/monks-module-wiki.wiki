@@ -11,6 +11,7 @@ The following entity types are able to be targeted.
 * [[Actors|Core-Actors]] in the directory or within a compendium
 * [[Items|Core-Items]] in the directory or within a compendium
 * [[Journals|Core-Journals]] in the directory.
+  * Journal pages within a journal.
 * [[Scenes|Core-Scenes]] in the directory.
   * Requires [[Monk's Scene Navigation]] installed.
   * ``None`` or ``Observer`` levels only.
@@ -48,7 +49,7 @@ Use this to change permissions for all entities of a valid type with a Tag match
 ## Notes
 
 * This action only triggers when a Gamemaster-level user is logged in.
-* While Roll Tables, Decks, journal pages, and Macros all have permissions levels, this action is currently not able to target them.
+* While Roll Tables, Decks, and Macros all have permissions levels, this action is currently not able to target them.
 
 # Page Last Updated
-MATT 11.12
+MATT 11.18
