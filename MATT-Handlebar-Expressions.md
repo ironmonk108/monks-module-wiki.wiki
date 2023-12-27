@@ -10,7 +10,7 @@ If your result includes special characters, use triple handlebars on each side: 
 * ``{{method}}`` How the tile was triggered.
 * ``{{scene.name}}`` The name of the scene the triggered tile is on.
 * ``{{token.name}}`` The name of the `current token`.
-* ``{{user.name}}`` The name of the triggering user.
+* ``{{user.name}}`` The name of the `current user`.
 * ``{{value.darkness}}`` The scene's darkness level.
 * ``{{value.items.[0].name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will use the item name.
 * ``{{value.round}}`` The combat round value when triggered by the Combat Round trigger.
