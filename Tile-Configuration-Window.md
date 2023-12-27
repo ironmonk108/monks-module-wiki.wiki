@@ -153,6 +153,10 @@ This tab is used with the [[Switch Tile Image|MATT-Switch Tile Image]] action.
 
 The currently shown image. This will replace the tile's default image filepath with the filepath of the matching image found here.
 
+### Folder
+
+Allows you to select a folder to add all images from that folder to the images tab.
+
 ### Add Image
 
 Clicking this will bring up the file browser; you can select any image found within your Foundry data.
@@ -165,5 +169,5 @@ Clicking this will bring up the file browser; you can select any image found wit
 All the images added to the tile will be shown here.
 
 # Page Last Updated
-* MATT 11.12
+* MATT 11.18
 * Perceptive 2.9.4
