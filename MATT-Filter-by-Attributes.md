@@ -83,6 +83,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 * You need a space between the operators and the value. `>= 20`
 * Filtering by a string requires a equals sign at the start, then use a set of quotation marks around the value to properly filter by it. Example: ``= "name"``. 
   * To filter an array and whether the value exists inside them; don't use an equals sign like you usually would for a string. Example: `"Tag"`
+* Accepts equality operators. `!=`
 * Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 
 ## Notes
@@ -109,4 +110,4 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 
 # Page Last Updated
 
-MATT 11.17
+MATT 11.18
