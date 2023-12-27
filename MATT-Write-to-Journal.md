@@ -68,6 +68,10 @@ The text field here accepts custom HTML formatting that will be used when writin
 * Insert
 * Overwrite
 
+## Language
+
+Having [[Polyglot|https://foundryvtt.com/packages/polyglot]] installed and active adds this dropdown; it will be populated by a list of languages in your world's settings. Leave it blank to have it not use Polyglot.
+
 ## Notes 
 
 
