@@ -6,9 +6,13 @@ Redirects the tile action based on player access level.
 
 Enter the name of a [[Landing|MATT-Landing]] here that GM level users will jump to.
 
+* Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] to redirect to a landing whose name matches.
+
 ## Player Redirect
 
 Enter the name of a [[Landing|MATT-Landing]] here that Player level users will jump to.
+
+* Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] to redirect to a landing whose name matches.
 
 ## Notes
 
@@ -16,4 +20,4 @@ Enter the name of a [[Landing|MATT-Landing]] here that Player level users will j
 
 ## Page Last Updated
 
-MATT 10.10
+MATT 11.18
