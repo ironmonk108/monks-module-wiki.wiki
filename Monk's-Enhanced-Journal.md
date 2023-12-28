@@ -10,6 +10,8 @@ This module adds a variety of journal related quality-of-life features as well a
 
 ## Additional Fonts
 
+This module comes with additional fonts for styling your journals.
+
 ## Background Music
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0fbc7c6231ec6ee878bd653716756ca83bc82a2e/Monks_Enhanced_Journal/Background_Music/Background_Music_Icon.png]]
