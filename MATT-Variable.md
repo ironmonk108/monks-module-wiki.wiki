@@ -7,7 +7,7 @@ The [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]] action allows y
 Here's a few examples of a variable being used; these are not the only actions that can make use of these, they're just intended as a demonstration. Most* actions with value or text fields can reference them.
 
 ### [[Alter|MATT-Alter]]
-The Alter action can adjust non-variable attributes relative to stored variables using the handlebar expression ``{{variable.variablename}}``, replacing `variablename` with the name entered. 
+The Alter action can adjust attributes relative to stored variables using the handlebar expression ``{{variable.variablename}}``, replacing `variablename` with the name entered. 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/ae526c1865c93c151ba17102f832b6a8d40affa6/MATT/Set_Variable_Examples/Set_Variable_Alter_Example.png]]
 
