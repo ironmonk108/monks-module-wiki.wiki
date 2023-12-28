@@ -8,6 +8,8 @@ Install the module via Foundry's Add-on Modules screen. Requires [[Library: Chat
 
 This module adds a variety of journal related quality-of-life features as well as several new and specialized journal types.
 
+## Additional Fonts
+
 ## Background Music
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0fbc7c6231ec6ee878bd653716756ca83bc82a2e/Monks_Enhanced_Journal/Background_Music/Background_Music_Icon.png]]
