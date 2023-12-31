@@ -45,7 +45,7 @@ The text to be added to the journal
 The text field here accepts [[Handlebar Expressions|MATT-Handlebar Expressions]], which can be used to customize the message based on existing data.
 
 * ``{{actor.name}}`` Sends the name of the actor of the current actor to the journal.
-* ``{{datetime}}`` Adds an in-game world timestamp to the journal. Requires [[Small Time|https://foundryvtt.com/packages/smalltime]].
+* ``{{datetime}}`` Adds an in-game world timestamp to the journal. Requires [[Simple Calendar|https://foundryvtt.com/packages/foundryvtt-simple-calendar]].
 * ``{{scene.name}}`` Sends the name of the scene to the journal.
 * ``{{timestamp}}`` Adds a real-time timestamp to the journal.
 * ``{{token.name}}`` Sends the name of the current token to the journal.
@@ -84,4 +84,4 @@ Having [[Polyglot|https://foundryvtt.com/packages/polyglot]] installed and activ
 * [[Encounter Logger\|ST-Encounter Logger]]
 
 # Page Last Updated
-MATT 11.18
+MATT 11.19
