@@ -68,10 +68,8 @@ How many times to repeat the transition effect. When using `next`, `previous`, o
 
 ## Known Issues
 
-* There's known issues with transitions since the start of V10. It's recommended not using them.
-  * They currently are stuck playing at Z-index 0; if you have tiles with a Z higher than this, the transition will be rendered below them.
-  * They can occasionally cause a ghost image of the tile to appear on the players' screens. They will need to change scenes or refresh to fix it.
-  * Various other issues that are not listed here.
+* There's known issues with transitions since the start of V10. 
+  * They can occasionally cause a ghost image of the tile to appear on the players' screens. This will go away when the image is switched again, and then just flickers into existence briefly on subsequent triggers.
 
 ## Notes
 
@@ -84,4 +82,4 @@ How many times to repeat the transition effect. When using `next`, `previous`, o
 * [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 
 # Page Last Updated
-MATT 11.06
+MATT 11.19
