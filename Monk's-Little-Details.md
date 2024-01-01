@@ -99,6 +99,12 @@ Adds coloring to denote module dependency and availability; and allows clicking 
 
 Moves the game paused icon to the center of the screen in an attempt to increase visibility and decrease the rate of the question "Why can't I move?".
 
+### Paused Game Highlight
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/6e83f0ab639f3ba43b78073228a16477245426a3/Monks_Little_Details/Pause_Highlight/Pause_Highlight.png]]
+
+Adds a highlight around the edge of Foundry while the game is paused to help indicate that the game is paused.
+
 ### Quick Copy Filepath
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/ee09a767bfee2336c9e1ce583e04462329d31633/Monks_Little_Details/Quick_Copy_Filepath/Quick_Copy_Filepath.png]]
