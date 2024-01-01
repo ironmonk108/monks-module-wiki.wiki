@@ -12,7 +12,7 @@ This module contains a great many features; all of them can toggled or modified 
 
 ### Add DnD Statuses
 
-This features adds more conditions commonly used in D&D 5th Edition to the status effects. This is available for most systems (besides PF2), but only 5e will have the statuses pre-populated.
+This feature adds more conditions commonly used in D&D 5th Edition to the status effects. This is available for most systems (besides PF2), but only 5e will have the statuses pre-populated.
 
 #### Custom Status Effects
 
