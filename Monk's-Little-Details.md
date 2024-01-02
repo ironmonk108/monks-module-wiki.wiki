@@ -99,11 +99,11 @@ Adds coloring to denote module dependency and availability; and allows clicking 
 
 Moves the game paused icon to the center of the screen in an attempt to increase visibility and decrease the rate of the question "Why can't I move?".
 
-### Paused Border
+### Pause Border
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e9d978028574f1f96149f749385706516bb4751c/Monks_Little_Details/Paused_Border/Paused_Border.png]]
 
-Adds a highlight around the edge of Foundry while the game is paused to help indicate that the game is paused.
+Adds a highlight around the edge of Foundry while the game is paused to help indicate that the game is paused. The color can be configured in the module settings.
 
 ### Quick Copy Filepath
 
