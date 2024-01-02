@@ -1,6 +1,6 @@
 # Switch Tile Image
 
-Preloads a tile's stored [[Tile Images|Tile-Configuration-Window#images-tab]].
+Preloads a tile's stored [[images|Tile-Configuration-Window#images-tab]].
 
 # [[Select Entity|MATT-Targeting#select-entity]]
 
