@@ -105,6 +105,7 @@ The action list is extremely long and can be scrolled through.
 * [[Play Sound File|MATT-Play Sound File]]
 * [[Playlist|MATT-Playlist]]
 * [[Preload Scene|MATT-Preload Scene]]
+* [[Preload Tile Images|MATT-Preload-Tile-Images]]
 * [[Remove Item|MATT-Remove Item]]
 * [[Reset Fog of War|MATT-Reset Fog of War]]
 * [[Reset Tile Trigger History|MATT-Reset Tile Trigger History]]
