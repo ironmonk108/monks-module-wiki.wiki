@@ -8,7 +8,7 @@ Changes the status of a [[Quest|MEJ-Quest]] type journal.
 
 The following entity types are able to be targeted.
 
-* [[Journals|Core-Journals]] in the directory or within a compendium.
+* [[Journals|Core-Journals]] in the directory or within a compendium (Only MEJ [[Quest|MEJ-Quest]] journals will work).
 
 ### Current Journal Collection
 
