@@ -10,7 +10,7 @@ This action acts as a combination of [[Create Token|MATT-Create Token]], [[Selec
 
 The following entity types are able to be targeted.
 
-* [[Journals|Core-Journals]] in the directory or within a compendium.
+* [[Journals|Core-Journals]] in the directory or within a compendium (Only MEJ [[Encounter|MEJ-Encounter]] journals will work).
 
 ### Current Journals Collection
 
@@ -59,8 +59,10 @@ If checked, adds the created tokens to the combat tracker.
 
 ## Notes
 
-You can target non-Encounter journals with this, but it won't do anything.
+* Requires [[Monk's Enhanced Journal|Monk's-Enhanced-Journal]] to be installed and active.
+* You can target non-Encounter journals with this, but it won't do anything.
 
 # Page Last Updated
 
-MATT 11.12
+* MATT 11.7
+* MEJ 11.08
