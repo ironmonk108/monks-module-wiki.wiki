@@ -10,7 +10,7 @@ Selects the tokens from the targeted [[Encounter|MEJ-Encounter]] for the Gamemas
 
 The following entity types are able to be targeted.
 
-* [[Journals|Core-Journals]] in the directory or within a compendium.
+* [[Journals|Core-Journals]] in the directory or within a compendium (Only MEJ [[Encounter|MEJ-Encounter]] journals will work).
 
 ### Current Journals
 
@@ -22,8 +22,9 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 ## Notes
 
-You can target non-Encounter journals with this, but it won't do anything.
+* Requires [[Monk's Enhanced Journal|Monk's-Enhanced-Journal]] to be installed and active. 
 
 # Page Last Updated
 
-MATT 11.12
+* MATT 11.7
+* MEJ 11.08
