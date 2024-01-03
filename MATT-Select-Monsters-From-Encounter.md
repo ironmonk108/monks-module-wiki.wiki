@@ -22,7 +22,8 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 ## Notes
 
-* Requires [[Monk's Enhanced Journal|Monk's-Enhanced-Journal]] to be installed and active. 
+* Requires [[Monk's Enhanced Journal|Monk's-Enhanced-Journal]] to be installed and active.
+* You can target non-Encounter journals with this, but it won't do anything.
 
 # Page Last Updated
 
