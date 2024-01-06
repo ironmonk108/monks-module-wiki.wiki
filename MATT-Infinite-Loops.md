@@ -18,6 +18,8 @@ Example of a tile that [[creates tokens|MATT-Create Token]] within itself, which
 
 Several sample tiles such as the [[Clock\|ST-Clock]] or [[Lighthouse\|ST-Lighthouse]] use infinite loops; you need to make sure there's enough actions & delay involved in the loop so it isn't trying to run everything all at once. There isn't a magic number, but usually a 0.2 second delay will be enough; this can vary depending on your PC/hosting method processing power.
 
+Having an infinite loop running while editing tiles will usually cause all your changes to be lost, if the scene document gets re-written before any changes you made were saved.
+
 ## Interrupting Infinite Loops
 
 * Deactivate the tile; either by right-clicking and doing it manually, or with another tile using the [[Activate/Deactivate|MATT Activate Deactivate]] action.
