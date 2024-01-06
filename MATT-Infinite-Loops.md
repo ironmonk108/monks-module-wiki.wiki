@@ -20,6 +20,8 @@ Several sample tiles such as the [[Clock\|ST-Clock]] or [[Lighthouse\|ST-Lightho
 
 Having an infinite loop running while editing tiles will usually cause all your changes to be lost, if the scene document gets re-written before any changes you made were saved.
 
+Having infinite loops running can and probably will impact your Foundry performance.
+
 ## Interrupting Infinite Loops
 
 * Deactivate the tile; either by right-clicking and doing it manually, or with another tile using the [[Activate/Deactivate|MATT Activate Deactivate]] action.
