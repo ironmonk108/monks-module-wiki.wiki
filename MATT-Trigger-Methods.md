@@ -16,7 +16,9 @@ This triggers when a token exits the tile.
 
 ## Movement
 
-This is triggered by any token entering, moving within, or exiting the tile.
+~~This is triggered by any token entering, moving within, or exiting the tile.~~
+
+Update 11.20: This is triggered by a token moving within the tile, but not entering or exiting.
 
 ## Stop Within Tile
 
@@ -117,4 +119,4 @@ This triggers whenever the scene's global lighting value changes.
 This triggers whenever the world's time clock changes. You will likely need a separate module to adjust this, unless you're on PF2E, which has the world clock integrated.
 
 ## Page Last Updated
-MATT 11.07
+MATT 11.20
