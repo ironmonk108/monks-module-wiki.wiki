@@ -50,9 +50,10 @@ In the above example, when the tile is triggered, both `test1` and `test2` will 
 
 The value of the variable to be stored. Values will be stored as an integer if able, and a string if not able. 
 
-* You can now use `+` or `-` in front of the value to increment or decrement the value; [[Space is Important|MATT-Space is Important]].
+* You can use `+` or `-` in front of the value to increment or decrement the value; [[Space is Important|MATT-Space is Important]].
 * Use `=` to set a value or string.
 * `_null` will delete that variable from the targeted tiles.
+* Accepts [[dice notation|Core-Dice]].
 
 ### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
