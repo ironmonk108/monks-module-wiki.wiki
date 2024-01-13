@@ -156,7 +156,7 @@ The action list is extremely long and can be scrolled through.
 * [[Redirect Based on Method|MATT Redirect Based on Method]]
 * [[Redirect Based on Player Type|MATT-Redirect Based on Player Type]]
 * [[Run All Batch Actions|MATT-Run All Batch Actions]]
-* [[Stop Additional Tiles Triggering|MATT-Stop Additional Tiles Triggering
+* [[Stop Additional Tiles Triggering|MATT-Stop Additional Tiles Triggering]]
 * [[Stop Remaining Actions|MATT-Stop Remaining Actions]]
 
 ## Additional Module Integrations
