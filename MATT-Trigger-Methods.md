@@ -16,9 +16,7 @@ This triggers when a token exits the tile.
 
 ## Movement
 
-~~This is triggered by any token entering, moving within, or exiting the tile.~~
-
-Update 11.20: This is triggered by a token moving within the tile, or exiting from a starting position inside the tile.
+This is triggered by a token starting their movement from within the tile.
 
 ## Stop Within Tile
 
