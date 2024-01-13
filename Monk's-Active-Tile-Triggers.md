@@ -9,7 +9,6 @@ Install the module via Foundry's Add-on Modules screen.
 # [[https://github.com/ironmonk88/monks-module-wiki/blob/a396e92614b2b89f9652c4be58e04f9a370063b8/Misc/Upcoming_Breaking_Changes.png]]
 
 * [[Hurt/Heal|MATT-Hurt/Heal]] will be updated at some point and no longer work if there is a space between the operator and the value. Please delete the space in any actions you may have with it.
-* 11.20 is changing the [[Stop Token Movement|MATT-Stop Token Movement]] action; it will now respect the action thread and placement of where it occurs in the action list.
 
 # MATT is Not a Replacement for a GM
 
@@ -157,6 +156,7 @@ The action list is extremely long and can be scrolled through.
 * [[Redirect Based on Method|MATT Redirect Based on Method]]
 * [[Redirect Based on Player Type|MATT-Redirect Based on Player Type]]
 * [[Run All Batch Actions|MATT-Run All Batch Actions]]
+* [[Stop Additional Tiles Triggering|MATT-Stop Additional Tiles Triggering
 * [[Stop Remaining Actions|MATT-Stop Remaining Actions]]
 
 ## Additional Module Integrations
