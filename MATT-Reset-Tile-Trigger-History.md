@@ -37,9 +37,9 @@ Allows you to select specific tokens to reset the history of.
 
 #### [[Select Token|MATT-Targeting#select-entity]]
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]]
 
-This section controls which tokens have their history reset.
+Use this to select a specific token to reset the history of.
 
 * [[Tokens|Core-Tokens]]
 
