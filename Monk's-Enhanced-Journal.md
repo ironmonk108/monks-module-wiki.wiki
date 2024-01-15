@@ -118,6 +118,10 @@ Changes the action of right-clicking on the journal directory tab; now it will o
 
 Adds a searchbar to the top of most journal types.
 
+## Show as Chat Bubble
+
+Adds a toggle to the note configuration window; when enabled, a player right-clicking a note that they have `Limited` permission to view will display the contents of the journal inside a chat bubble on the note.
+
 ## Show to Chat
 
 Adds the option on the `Show to Players` window to send journal images to the chat window.
