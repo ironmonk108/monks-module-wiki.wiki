@@ -2,7 +2,7 @@
 
 # Installation
 
-Install the module via Foundry's Add-on Modules screen. Requires [[Library: Chat Commands|https://foundryvtt.com/packages/_chatcommands]] installed.
+Install the module via Foundry's Add-on Modules screen. 
 
 # Features
 
