@@ -54,7 +54,7 @@ Below is an example of 1080 linked tokens, resulting in 1,166,400 condition togg
 
 ## Effect
 
-The dropdown will be populated with all effects currently in your current world.
+The dropdown will be populated with all effects currently available in your current world.
 
 ## Add Effect
 
@@ -71,7 +71,7 @@ Use `+` or `-` to increase or decrease the level of the effect. [[Space is Impor
 
 ## Notes
 
-* This action is not batchable.
+* This action is not [[batchable|MATT-Batching]].
 * If this action is targeting an effect that gets deleted or replaced in your system, it will display as ``Unknown Effect`` in the action list & action configuration window.
 
 # Page Last Updated
