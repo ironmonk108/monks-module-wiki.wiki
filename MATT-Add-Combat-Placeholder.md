@@ -56,6 +56,10 @@ Sets the initiative value of the placeholder combatant.
 
 Automatically sets the placeholder combatant to be deleted after this many rounds. Leave blank to not delete it.
 
+## Notes
+
+* Requires [[Monk's Combat Details]] to be installed and active.
+
 # Sample Tiles That Use This Action
 
 # Page Last Updated
