@@ -210,6 +210,10 @@ These all require their respective module to be installed and active in order to
 
 * [[Chat Timer|MATT-Chat Timer]]
 
+### [[Monk's Combat Details|https://foundryvtt.com/packages/monks-combat-details]] Additions
+
+* [[Add Placeholder Combatant|MATT-Add Placeholder Combatant]]
+
 ### [[Monk's Enhanced Journal|https://foundryvtt.com/packages/monks-enhanced-journal]] Additions
 
 * [[Change Quest Status|MATT-Change Quest Status]]
