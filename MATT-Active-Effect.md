@@ -48,7 +48,7 @@ Use this to add or remove conditions on all tokens with a Tag matching your [[Us
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d04a75ae8182cf3e0c862214ebdc8e49cc6e7b8f/MATT/Actions/Active_Effect/Active_Effect_Linked_Tokens.gif]]
 
-Below is an example of 1080 linked tokens, resulting in 1,166,400 condition toggles. It isn't slowed down for the GIF, that was just my frame rate.
+> Below is an example of 1080 linked tokens, resulting in 1,166,400 condition toggles. It isn't slowed down for the GIF, that was just my frame rate. -Crow
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d04a75ae8182cf3e0c862214ebdc8e49cc6e7b8f/MATT/Actions/Active_Effect/Active_Effect_Mishap.gif]]
 
