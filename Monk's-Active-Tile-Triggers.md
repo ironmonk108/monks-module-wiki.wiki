@@ -212,7 +212,7 @@ These all require their respective module to be installed and active in order to
 
 ### [[Monk's Combat Details|https://foundryvtt.com/packages/monks-combat-details]] Additions
 
-* [[Add Placeholder Combatant|MATT-Add Placeholder Combatant]]
+* [[Add Combat Placeholder|MATT-Add Combat Placeholder]]
 
 ### [[Monk's Enhanced Journal|https://foundryvtt.com/packages/monks-enhanced-journal]] Additions
 
