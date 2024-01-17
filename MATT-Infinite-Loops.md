@@ -1,5 +1,7 @@
 # Infinite Loops
 
+Infinite loops are the result of either a circle being built in your action flow, or a tile causing an event that causes the tile to trigger itself again, causing the event again, and so on.
+
 ## Do Not Do This!
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/74aef2bf1126fcda856c1cb6a7f514d149eae240/MATT/Infinite_Loops/Infinite_Loops_01.png]]
