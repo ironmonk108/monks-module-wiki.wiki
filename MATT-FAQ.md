@@ -52,6 +52,10 @@ Double check that the Teleport action's [[Use Tagger|MATT-Use Tagger]] settings 
 
 Use two tiles; a big one with just `Manually Triggered` that hits targets inside it, and a smaller one that just triggers the bigger tile.
 
+## Does MATT have a way to replicate the token cloning feature of Multilevel Tokens?
+
+No, this feature is not able to be done using MATT.
+
 ## Terminology
 
 * `Entity`: A type of Foundry document that MATT is able to target.
