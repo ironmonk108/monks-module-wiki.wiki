@@ -31,7 +31,9 @@ Use this to switch the image on all tiles with a Tag matching your [[Use Tagger|
 * `first`
 * `last`
 * `random`
-* Also accepts [[Handlebar Expression|MATT-Handlebar Expressions]] values to swap to an image whose number matches that value.
+* Accepts [[Handlebar Expression|MATT-Handlebar Expressions]] values to swap to an image whose number matches that value.
+* Accepts [[dice notation|Core-Dice]].
+* Accepts a range of numbers, `3-5`.
 
 ## Transition
 
@@ -82,4 +84,4 @@ How many times to repeat the transition effect. When using `next`, `previous`, o
 * [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 
 # Page Last Updated
-MATT 11.19
+MATT 11.21
