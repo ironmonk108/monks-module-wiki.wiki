@@ -10,6 +10,8 @@ When triggered, prompts the selected user with a dialog box; following their inp
 
 Displays dialog with yes/no boxes. This one can be customized to have additional buttons with custom HTML; once an option has been selected the yes button still needs to be pressed to confirm it.
 
+There is no way to remove the yes/no buttons from this dialog type.
+
 ### Alert
 
 Displays a message box with a check-mark that needs to be pressed before the tile will continue down the action list.
