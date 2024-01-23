@@ -16,8 +16,6 @@ The following entity types are able to be targeted.
   * Requires [[Monk's Scene Navigation]] installed.
   * ``None`` or ``Observer`` levels only.
 * [[Tokens|Core-Tokens]]
-  * Targeting an unlinked token on the canvas will only change ownership of that specific token; it will not extend to the originating actor within the directory.
-
 
 ### Current Action Collection
 
@@ -31,7 +29,6 @@ Use this to change the permission level for the Current Action Collection.
 
 Use this to change permissions for all entities of a valid type with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
-  * Targeting an unlinked token on the canvas will only change ownership of that specific token; it will not extend to the originating actor within the directory.
 
 ## Change For
 
@@ -52,4 +49,4 @@ Use this to change permissions for all entities of a valid type with a Tag match
 * While Roll Tables, Decks, and Macros all have permissions levels, this action is currently not able to target them.
 
 # Page Last Updated
-MATT 11.18
+MATT 11.21
