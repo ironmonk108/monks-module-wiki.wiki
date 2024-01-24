@@ -24,7 +24,7 @@ The following entity types are able to be targeted.
 Use this to change the permission level for the Current Action Collection.
 
 * [[Actors|Core-Actors]]
-* [[Journals|Core-Journals
+* [[Journals|Core-Journals]]
 * [[Notes|Core-Notes]]
 * [[Scenes|Core-Scenes]]
 * [[Tokens|Core-Tokens]]
