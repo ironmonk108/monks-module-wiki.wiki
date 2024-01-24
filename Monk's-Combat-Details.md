@@ -74,6 +74,8 @@ Adds the option to right-click a combatant in the combat tracker and create a pl
 
 Placeholders can also be set to automatically delete after X rounds.
 
+This also adds the [[Create Placeholder Combatant|MATT-Create Placeholder Combatant]] to [[MATT]].
+
 ## Prevent Combat Without Initiative
 
 Prompts for a confirmation if you attempt to start combat before all tokens have rolled initiative.
