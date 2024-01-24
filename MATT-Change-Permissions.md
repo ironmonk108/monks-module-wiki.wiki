@@ -15,7 +15,7 @@ The following entity types are able to be targeted.
 * [[Scenes|Core-Scenes]] in the directory.
   * Requires [[Monk's Scene Navigation]] installed.
   * ``None`` or ``Observer`` levels only.
-* [[Tokens|Core-Tokens]]
+* [[Tokens|Core-Tokens]] (and their originating actor)
 
 ### Current Action Collection
 
