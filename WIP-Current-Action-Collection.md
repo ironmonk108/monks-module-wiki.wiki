@@ -29,16 +29,16 @@ The various collection types include
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b11adb0d36be791b291357def65dda584a549d02/MATT/Current_Action_Collection_Guide/Filter_Sequence_Example_01_Correct.gif]]
 
-In the above example, you can see which tokens are the `CTC` at the various steps. Note that only
+In the above example, you can see which tokens are the `CTC` at the various steps. 
 
 1. Filter Player Tokens by Distance inside tile
    - All of the PCs besides Quinn are inside the tile; they are filtered down and become the `CTC`.
 2. Filter Current Tokens with `attributes.hp.value` "> 0"
-   - Amiri's HP is 0, and thus she doesn't meet the filter requirements and is left behind. The other three tokens continue on.
+   - Amiri's HP is 0, and thus she doesn't meet the filter requirements and is left behind. The other three tokens are the `CTC` and continue on.
 3. Filter Current Tokens with item <Healing Potion> "> 0"
-   - (Not pictured) Kyra has healing potions, and Merisiel has one she stole from Kyra. Ezren has no potions, and is rejected by the filter. Merisiel and Kyra continue on.
+   - (Not pictured) Kyra has healing potions, and Merisiel has one she stole from Kyra. Ezren has no potions, and is rejected by the filter. Merisiel and Kyra are the `CTC` and continue on.
 4. Filter Current tokens with condition "blinded"
-   - Kyra is currently blinded, and continues past this filter.
+   - Merisiel currently can see, but Kyra is blinded, and is the only `CTC` that continues past this filter.
 
 Now let's look at an incorrect version of the same setup.
 
