@@ -25,7 +25,7 @@ The various collection types include
 
 `Current Token Collection` will be abbreviated as `CTC` from now on.
 
-## Using Filters 
+## Filters and Current Action Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/aa91f3890af4a1c010ee51414979cbd513edfc66/MATT/Current_Action_Collection_Guide/Filters_Example_Sequence.gif]]
 
