@@ -23,6 +23,12 @@ The following entity types are able to be targeted.
 
 Use this to change the permission level for the Current Action Collection.
 
+* [[Actors|Core-Actors]]
+* [[Journals|Core-Journals
+* [[Notes|Core-Notes]]
+* [[Scenes|Core-Scenes]]
+* [[Tokens|Core-Tokens]]
+
 ### Use Tagger
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
