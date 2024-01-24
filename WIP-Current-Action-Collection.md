@@ -56,6 +56,8 @@ This applies to using multiple filters in sequence as well, shown below.
 
 Because every filter is adding Player Tokens back into the `CTC`, the first three filters are basically doing nothing here.
 
+### Correct Filters in Sequence
+
 [[https://github.com/ironmonk88/monks-module-wiki/blob/c2d1c1857af5cb2e3f8c43348bb21a8349cac68a/MATT/Current_Action_Collection_Guide/Filter_Sequence_Example_01_Correct_Filters.gif]]
 
 Each filter in the sequence should be looking at the `CTC` to narrow down the collection more. By the end of this, Kyra is the only one who meets all the filter requirements.
@@ -64,7 +66,7 @@ Each filter in the sequence should be looking at the `CTC` to narrow down the co
 
 ### When Either Works
 
-In this example, either target will work. The `Current Token Collection` includes the `Triggering Token`, so CTC works for the initial action; however, it is a good habit to just use `Triggering Token` if that is what you intend. 
+In this example, either target will work. The `Current Token Collection` includes the `Triggering Token`, so `CTC` works for the initial action; however, it is a good habit to just use `Triggering Token` if that is what you intend. 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7cec2ac261403f30ccead52f3b9b771faf41cbb9/MATT/Current_Action_Collection_Guide/Current_Token_Collection_Dont_Do_This.png]]
 
