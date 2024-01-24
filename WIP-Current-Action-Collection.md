@@ -68,7 +68,7 @@ Each filter in the sequence should be looking at the `CTC` to narrow down the co
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/4c4007108566954526f23d2bc6db8928c6a8cc2d/MATT/Current_Action_Collection_Guide/Triggering_Token_vs_Current_Token_01.png]]
 
-In this example, either target will work. The `Current Token Collection` includes the `Triggering Token`, so `CTC` works for the initial action; however, it is a good habit to just use `Triggering Token` if that is what you intend. 
+In this example, either target will work. The `CTC` includes the `Triggering Token`, so `CTC` works for the initial action; however, it is a good habit to just use `Triggering Token` if that is what you intend. 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7cec2ac261403f30ccead52f3b9b771faf41cbb9/MATT/Current_Action_Collection_Guide/Current_Token_Collection_Dont_Do_This.png]]
 
