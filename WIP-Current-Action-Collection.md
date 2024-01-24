@@ -27,9 +27,9 @@ The various collection types include
 
 ## Filters and Current Action Collection
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/aa91f3890af4a1c010ee51414979cbd513edfc66/MATT/Current_Action_Collection_Guide/Filters_Example_Sequence.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/b11adb0d36be791b291357def65dda584a549d02/MATT/Current_Action_Collection_Guide/Filter_Sequence_Example_01_Correct.gif]]
 
-In the above example, you can see which tokens are the `CTC` at the various steps.
+In the above example, you can see which tokens are the `CTC` at the various steps. Note that only
 
 1. Filter Player Tokens by Distance inside tile
    - All of the PCs besides Quinn are inside the tile; they are filtered down and become the `CTC`.
@@ -39,7 +39,15 @@ In the above example, you can see which tokens are the `CTC` at the various step
    - (Not pictured) Kyra has healing potions, and Merisiel has one she stole from Kyra. Ezren has no potions, and is rejected by the filter. Merisiel and Kyra continue on.
 4. Filter Current tokens with condition "blinded"
    - Kyra is currently blinded, and continues past this filter.
- 
+
+Now let's look at an incorrect version of the same setup.
+
+### Incorrect Action Targets
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/2ab9596b70a66cfb52495d929619b3da598a576e/MATT/Current_Action_Collection_Guide/Filter_Sequence_Example_01_Incorrect_Actions.gif]]
+
+Because the [[Move|MATT-Move]] actions are incorrectly targeting the Player Tokens every time, the filters here basically being ignored. The tokens get filtered out, but then the `CTC` is immediately overwritten with Player Tokens again.
+
 ## Triggering Token vs Current Token
 
 ### When Either Works
