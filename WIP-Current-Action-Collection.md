@@ -23,6 +23,8 @@ The various collection types include
 * [[Users|Core-Users]]
 * [[Walls|Core-Walls]]
 
+Not all of these types can be filtered; check the various filter action pages for valid targets for each filter.
+
 In general, you use whatever [[targeting|MATT-Targeting]] you need to add entities to the `Current Collection` with the first action in your action thread, and then use `Current Collection` as the target until you need to modify/overwrite the `Current Collection` again.
 
 `Current Token Collection` will be abbreviated as `CTC` from now on.
