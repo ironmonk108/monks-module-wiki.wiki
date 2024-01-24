@@ -74,7 +74,7 @@ Adds the option to right-click a combatant in the combat tracker and create a pl
 
 Placeholders can also be set to automatically delete after X rounds.
 
-This also adds the [[Add Combat Placeholder|MATT-Add Combat Placeholder]] to [[Monk's Active Tile Triggers]].
+This also adds the [[Add Combat Placeholder|MATT-Add Combat Placeholder]] action to [[Monk's Active Tile Triggers]].
 
 ## Prevent Combat Without Initiative
 
