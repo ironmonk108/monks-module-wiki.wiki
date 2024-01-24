@@ -46,7 +46,7 @@ Now let's look at an incorrect version of the same setup.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/2ab9596b70a66cfb52495d929619b3da598a576e/MATT/Current_Action_Collection_Guide/Filter_Sequence_Example_01_Incorrect_Actions.gif]]
 
-Because the [[Move|MATT-Move]] actions are incorrectly targeting the Player Tokens every time, the filters here basically being ignored. The tokens get filtered out, but then the `CTC` is immediately overwritten with Player Tokens again.
+Because the [[Move|MATT-Move]] actions are incorrectly targeting the Player Tokens every time, the filters here basically being ignored. The tokens get filtered out from the last action that added Player Tokens, but then the `CTC` is immediately overwritten with Player Tokens again.
 
 ## Triggering Token vs Current Token
 
