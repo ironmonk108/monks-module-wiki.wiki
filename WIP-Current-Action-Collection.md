@@ -23,6 +23,23 @@ The various collection types include
 * [[Users|Core-Users]]
 * [[Walls|Core-Walls]]
 
+`Current Token Collection` will be abbreviated as `CTC` from now on.
+
+## Using Filters 
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/aa91f3890af4a1c010ee51414979cbd513edfc66/MATT/Current_Action_Collection_Guide/Filters_Example_Sequence.gif]]
+
+In the above example, you can see which tokens are the `CTC` at the various steps.
+
+1. Filter Player Tokens by Distance inside tile
+   - All of the PCs besides Quinn are inside the tile; they are filtered down and become the `CTC`.
+2. Filter Current Tokens with `attributes.hp.value` "> 0"
+   - Amiri's HP is 0, and thus she doesn't meet the filter requirements and is left behind. The other three tokens continue on.
+3. Filter Current Tokens with item <Healing Potion> "> 0"
+   - (Not pictured) Kyra has healing potions, and Merisiel has one she stole from Kyra. Ezren has no potions, and is rejected by the filter. Merisiel and Kyra continue on.
+4. Filter Current tokens with condition "blinded"
+   - Kyra is currently blinded, and continues past this filter.
+ 
 ## Triggering Token vs Current Token
 
 ### When Either Works
@@ -34,7 +51,3 @@ In this example, either target will work. The `Current Token Collection` include
 This above setup works, but please do not do this.
 
 ### Wrong Check Entity Count
-
-## Using Filters 
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/aa91f3890af4a1c010ee51414979cbd513edfc66/MATT/Current_Action_Collection_Guide/Filters_Example_Sequence.gif]]
