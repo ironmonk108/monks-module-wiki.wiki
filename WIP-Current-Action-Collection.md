@@ -56,15 +56,15 @@ This applies to using multiple filters in sequence as well, shown below.
 
 ### Incorrect Filters in Sequence
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/4c4007108566954526f23d2bc6db8928c6a8cc2d/MATT/Current_Action_Collection_Guide/Filter_Sequence_Example_01_Incorrect_Filters.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/72bd96ff384f6a04a51015e5ffe51ed6056a27ac/MATT/Current_Action_Collection_Guide/Filter_Sequence_Example_01_Incorrect_Filters.gif]]
 
-Because every filter is adding Player Tokens back into the `CTC`, the first three filters are basically doing nothing here.
+Because each filter is adding Player Tokens back into the `CTC`, the first filter here is doing nothing here; 
 
 ### Correct Filters in Sequence
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/c2d1c1857af5cb2e3f8c43348bb21a8349cac68a/MATT/Current_Action_Collection_Guide/Filter_Sequence_Example_01_Correct_Filters.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/72bd96ff384f6a04a51015e5ffe51ed6056a27ac/MATT/Current_Action_Collection_Guide/Filter_Sequence_Example_01_Correct_Filters.gif]]
 
-Each filter in the sequence should be looking at the `CTC` to narrow down the collection more. By the end of this, Kyra is the only one who meets all the filter requirements.
+Each filter in the sequence should be looking at the `CTC` to narrow down the collection more. Here, Ezren is the only token who exists between the two elevation filters and is added to the `CTC`.
 
 ## Triggering Token vs Current Token
 
