@@ -59,6 +59,7 @@ Use this to rotate all entities of a valid type with a Tag matching your [[Use T
 * Use `+` and `-` to set or modify your rotation. [[Space is Important|MATT-Space is Important]].
 * Accepts [[Dice Notation|Core-Dice]] to rotate a random amount. `+ [[1d6]]`
 * Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] to rotate an amount equal to a stored [[variable|MATT-Variable]]. ``+ {{variable.valuename}}`` 
+* Accepts ternary operator to toggle between two values, `10` and `20` in the following example: `= ({{entity.rotation}} || 0) == 10 ? 20 : 10`
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/a396e92614b2b89f9652c4be58e04f9a370063b8/Misc/Important.png]]
 
@@ -67,4 +68,4 @@ Foundry handles rotation by normalizing the value that gets set in rotation befo
 ## Notes
 
 # Page Last Updated
-MATT 11.12
+MATT 11.21
