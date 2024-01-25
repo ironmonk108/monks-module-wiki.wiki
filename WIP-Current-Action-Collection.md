@@ -78,6 +78,14 @@ In this example, either target will work. The `CTC` includes the `Triggering Tok
 
 This above setup works, but please do not do this.
 
+## Set Active Tiles Current Collection
+
+WIP
+
+## Loop Through Entities
+
+WIP
+
 # Page Last Updated
 
 * MATT 11.21
