@@ -58,7 +58,7 @@ This applies to using multiple filters in sequence as well, shown below.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/72bd96ff384f6a04a51015e5ffe51ed6056a27ac/MATT/Current_Action_Collection_Guide/Filter_Sequence_Example_01_Incorrect_Filters.gif]]
 
-Because each filter is adding Player Tokens back into the `CTC`, the first filter here is doing nothing here; 
+Because each filter is adding Player Tokens back into the `CTC`, the first filter here is doing nothing here; Merisiel and Quinn are both part of the `CTC` being defined by the second filter adding all player tokens back into the `CTC` and then filtering them from there.
 
 ### Correct Filters in Sequence
 
