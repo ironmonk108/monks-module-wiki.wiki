@@ -56,7 +56,7 @@ This applies to using multiple filters in sequence as well, shown below.
 
 ### Incorrect Filters in Sequence
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/3675c87db99887b73da785bedb990f30a368ff73/MATT/Current_Action_Collection_Guide/Filter_Sequence_Example_01_Incorrect_Filters.gif]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/4c4007108566954526f23d2bc6db8928c6a8cc2d/MATT/Current_Action_Collection_Guide/Filter_Sequence_Example_01_Incorrect_Filters.gif]]
 
 Because every filter is adding Player Tokens back into the `CTC`, the first three filters are basically doing nothing here.
 
