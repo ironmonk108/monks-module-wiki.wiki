@@ -44,7 +44,8 @@ Use this to add or remove conditions on all tokens with a Tag matching your [[Us
 
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
-**Warning**. Toggling an effect using Tagger on a linked actor with multiple tokens on the scene will result in the effect toggling on each token a number of times equal to the number of tokens on the scene, and can **greatly** affect system performance.
+[[https://github.com/ironmonk88/monks-module-wiki/blob/72bd96ff384f6a04a51015e5ffe51ed6056a27ac/Misc/Warning.png]]
+Toggling an effect using Tagger on a linked actor with multiple tokens on the scene will result in the effect toggling on each token a number of times equal to the number of tokens on the scene, and can **greatly** affect system performance.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d04a75ae8182cf3e0c862214ebdc8e49cc6e7b8f/MATT/Actions/Active_Effect/Active_Effect_Linked_Tokens.gif]]
 
