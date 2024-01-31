@@ -8,7 +8,7 @@ Select the trigger method from the dropdown.
 
 ## Redirect
 
-Enter the name of a [[Landing|MATT-Landing]] here the action thread will jump to if the action thread isn't the one selected.
+Enter the name of a [[Landing|MATT-Landing]] here the action thread will jump to if the trigger method isn't the one selected.
 
 ## Notes
 
