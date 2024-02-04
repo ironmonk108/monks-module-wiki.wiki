@@ -159,6 +159,7 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]]
 * [[Footrints\|ST-Footprints]]
 * [[Hidden Path\|ST-Hidden Path]]
+* [[Image Selector\|ST-Image Selector]]
 * [[Lighthouse\|ST-Lighthouse]]
 * [[Motion Activated Door\|ST‐Motion Activated Door]]
 * [[Ooze Splitter\|ST-Ooze-Splitter]]
@@ -184,6 +185,6 @@ The two tiles shown below are functionally the same; the Chat Message will never
 
 # Page Last Updated
 
-* MATT 11.17
+* MATT 11.21
 * Lock & Key 2.0.7
 * Perceptive 2.9.4
