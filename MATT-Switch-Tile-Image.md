@@ -81,6 +81,7 @@ How many times to repeat the transition effect. When using `next`, `previous`, o
 
 # Sample Tiles That Use This Action
 
+* [[Image Selector\|ST-Image Selector]]
 * [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 
 # Page Last Updated
