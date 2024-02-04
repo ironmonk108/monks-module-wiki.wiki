@@ -30,6 +30,7 @@
 | [[Darkness Activated Tile\|ST-Darkness Activated Tile]] | | | | | ✔️ | 
 | [[Elevation Toggle\|ST-Elevation Toggle]] | | | | | ✔️ | 
 | [[Footrints\|ST-Footprints]] | | | | | ✔️ | 
+| [[Image Selector\|ST-Image Selector]] | | | | | ✔️ | 
 | [[Lighthouse\|ST-Lighthouse]] | | | | | ✔️ | 
 | [[Light Switch\|ST-Light Switch]] | | | | | ✔️ | 
 | [[Ooze Splitter\|ST-Ooze Splitter]] | PF 2E | | | | ✔️ | 
