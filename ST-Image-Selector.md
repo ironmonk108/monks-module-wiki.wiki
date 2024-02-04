@@ -6,7 +6,7 @@ A button that provides a Show Dialog UI enabling easy selection of the tile's sa
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/c4ed196eee85fa835050e68f05b9c495b6001ecd/MATT/Sample_Tiles/Image_Selector/Image_Selector.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/d192adfd9cf59ae307f42ca15015ec7533e3449f/MATT/Sample_Tiles/Image_Selector/Image_Selector.png]]
 
 ### Actions
 
