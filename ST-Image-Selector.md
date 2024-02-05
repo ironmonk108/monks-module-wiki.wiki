@@ -2,7 +2,7 @@
 
 # Image Selector
 
-A button that provides a Show Dialog UI enabling easy selection of the tile's saved images.
+A button that provides a Show Dialog UI that is auto-populated with the tile's saved images, allowing for easy selection.
 
 ## Setup Required
 
