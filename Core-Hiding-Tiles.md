@@ -6,7 +6,7 @@ This is technically a core tutorial, but I'm including it in MATT because, well,
 
 ## Toggle Visibility
 
-Right-click the tile, click the little cloaked guy. Players won't see it, but you still will. This is intended core Foundry behavior, as tiles are **not** something Monk invented, despite how many people seem to think so. Foundry's only intended use for them is to display images on the scene, which is why there they don't include a method to hide the bounding box if no image is set.
+Right-click the tile, click the little cloaked guy. Players won't see it, but the GM still will (though at 50% opacity). This is intended core Foundry behavior, as tiles are **not** something Monk invented, despite how many people seem to think so. Foundry's only intended use for them is to display images on the scene, which is why there they don't include a method to hide the bounding box if no image is set.
 
 ## Transparent Image
 
