@@ -4,7 +4,7 @@ Requests a roll from the triggering token, then redirects to the appropriate lan
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/dcb5d3b8584b4ace58684de154f8b9c2f04c42d5/MATT/Sample_Tiles/Request_Roll_Degrees_of_Success/Request_Roll_Degrees_of_Success.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/4e0a8092b47e711477a3846150c1e4d820b3efeb/MATT/Sample_Tiles/Request_Roll_Degrees_of_Success/Request_Roll_Degrees_of_Success.png]]
 
 ### Actions
 
@@ -136,29 +136,8 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
         {
           "action": "anchor",
           "data": {
-            "tag": "Success",
-            "stop": true
-          },
-          "id": "46AdZ6wvtgx94KZv"
-        },
-        {
-          "action": "chatmessage",
-          "data": {
-            "flavor": "",
-            "text": "Success Stuff",
-            "entity": "",
-            "incharacter": false,
-            "chatbubble": "false",
-            "language": "",
-            "showto": "everyone"
-          },
-          "id": "sbEfXTf26CuMjTJM"
-        },
-        {
-          "action": "anchor",
-          "data": {
             "tag": "Critical Success",
-            "stop": false
+            "stop": true
           },
           "id": "y5gs222qC48FlFLt"
         },
@@ -174,6 +153,27 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
             "showto": "everyone"
           },
           "id": "8GQlEvY80swQr1fW"
+        },
+        {
+          "action": "anchor",
+          "data": {
+            "tag": "Success",
+            "stop": false
+          },
+          "id": "46AdZ6wvtgx94KZv"
+        },
+        {
+          "action": "chatmessage",
+          "data": {
+            "flavor": "",
+            "text": "Success Stuff",
+            "entity": "",
+            "incharacter": false,
+            "chatbubble": "false",
+            "language": "",
+            "showto": "everyone"
+          },
+          "id": "sbEfXTf26CuMjTJM"
         }
       ],
       "files": [],
@@ -184,7 +184,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
       "world": "module-assembly",
       "system": "pf2e",
       "coreVersion": "11.315",
-      "systemVersion": "5.12.7"
+      "systemVersion": "5.13.3"
     }
   },
   "overhead": false,
@@ -201,9 +201,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   },
   "hidden": false,
   "locked": false,
-  "x": 1400,
-  "y": 1900,
-  "id": "vM3eXIQlJv8T8jnl",
+  "id": "yKf3IusJfZHXCUtG",
   "name": "Request_Roll_Degrees_of_Success",
   "visible": true,
   "img": null,
