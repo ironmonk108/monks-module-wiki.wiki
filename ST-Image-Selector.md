@@ -32,6 +32,7 @@ Copy & paste the code block into the Show Dialog's content field.
 	align-items: center;
 	position: absolute;
 	height: calc( 100% - 79px );
+	width: 100%;
 }
 
 .imgItem { 
@@ -144,7 +145,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
             "title": "Image Selector",
             "showto": "trigger",
             "closeNo": true,
-            "content": "<style>\n.imgSelector {\n\tdisplay: flex;\n\tflex-wrap: wrap; \n\toverflow-y: scroll;\n\toverflow-x: clip;\n\tjustify-content: center;\n\talign-items: center;\n\tposition: absolute;\n\theight: calc( 100% - 79px );\n}\n\n.imgItem { \n\tflex: 1;\n\tmin-width: 79px; \n\tmax-width: 79px;\n\tmax-height: 79px;\n\tmargin: 1px;\n} \n\n.imgBtn {\n\tborder: none;\n\tbackground: rgb(0,0,0,0);\n\tdisplay: flex;\n\tjustify-content: center;\n\talign-items: center;\n}\n\n.imgBtn.imgBtnActive {\n\tborder: 2px solid orange;\n}\n\n.btnImg {\n\tborder: none;\n\t\n}\n</style>\n<script>\n$( '.imgBtn' ).on( 'click', function() {\n\t$( '.imgBtn' ).removeClass( 'imgBtnActive' );\n\t$( this ).addClass( 'imgBtnActive' );\n});\n</script>\n<form>\n<div class=\"imgSelector\">\n\t<input type=\"hidden\" id=\"imgNum\" name=\"img\" />\n\t{{#each tile.flags.monks-active-tiles.files }}\n\t\t<div class=\"imgItem\"> \n\t\t\t<button class=\"imgBtn imgBtnInactive\" id=\"btn{{ @index }}\" onclick=\"$( '#imgNum' ).val( {{ @index}} + 1)\">\n\t\t\t\t<img class=\"btnImg\" src=\"{{ name }}\">\n\t\t\t</button>\n\t\t</div> \n\t{{/each}}\n</div>\n</form>",
+            "content": "<style>\n.imgSelector {\n\tdisplay: flex;\n\tflex-wrap: wrap; \n\toverflow-y: scroll;\n\toverflow-x: clip;\n\tjustify-content: center;\n\talign-items: center;\n\tposition: absolute;\n\theight: calc( 100% - 79px );\n\twidth: 100%;\n}\n\n.imgItem { \n\tflex: 1;\n\tmin-width: 79px; \n\tmax-width: 79px;\n\tmax-height: 79px;\n\tmargin: 1px;\n} \n\n.imgBtn {\n\tborder: none;\n\tbackground: rgb(0,0,0,0);\n\tdisplay: flex;\n\tjustify-content: center;\n\talign-items: center;\n}\n\n.imgBtn.imgBtnActive {\n\tborder: 2px solid orange;\n}\n\n.btnImg {\n\tborder: none;\n\t\n}\n</style>\n<script>\n$( '.imgBtn' ).on( 'click', function() {\n\t$( '.imgBtn' ).removeClass( 'imgBtnActive' );\n\t$( this ).addClass( 'imgBtnActive' );\n});\n</script>\n<form>\n<div class=\"imgSelector\">\n\t<input type=\"hidden\" id=\"imgNum\" name=\"img\" />\n\t{{#each tile.flags.monks-active-tiles.files }}\n\t\t<div class=\"imgItem\"> \n\t\t\t<button class=\"imgBtn imgBtnInactive\" id=\"btn{{ @index }}\" onclick=\"$( '#imgNum' ).val( {{ @index}} + 1)\">\n\t\t\t\t<img class=\"btnImg\" src=\"{{ name }}\">\n\t\t\t</button>\n\t\t</div> \n\t{{/each}}\n</div>\n</form>",
             "file": "",
             "options": "",
             "width": "425",
@@ -240,7 +241,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
               "id": "tile",
               "name": "This Tile"
             },
-            "select": "{{value.img}}",
+            "select": "{{ value.img }}",
             "transition": "none",
             "speed": 1,
             "loop": 1
@@ -785,7 +786,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
       "world": "module-assembly",
       "system": "pf2e",
       "coreVersion": "11.315",
-      "systemVersion": "5.13.1"
+      "systemVersion": "5.13.3"
     }
   },
   "hidden": false,
@@ -795,7 +796,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "autoplay": true,
     "volume": 0
   },
-  "id": "krP8CDFBcDC7Iqih",
+  "id": "S36xkTjK8GFJ0G18",
   "name": "Image_Selector",
   "visible": true,
   "img": "icons/weapons/swords/greatsword-blue.webp",
