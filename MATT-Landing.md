@@ -114,7 +114,7 @@ These are used with Door triggers for different actions based on how the door wa
 
 #### Lock & Key Auto Landings
 
-Requires [[Lock & Key|https://github.com/Saibot393/LocknKey]]. The following landings can be used to differentiate between the different Lock & Key triggers: 
+Requires [[Lock & Key|https://github.com/Saibot393/LocknKey]]. The following landings can be used to differentiate between the different Lock & Key triggers. None of these include the `_` in the front as Saibot did not initially include it.
 
 * `LockuseKey`
 * `LockusePasskey`
@@ -124,7 +124,7 @@ Requires [[Lock & Key|https://github.com/Saibot393/LocknKey]]. The following lan
 
 #### Perceptive Auto Landings
 
-Requires [[Perceptive|https://github.com/Saibot393/perceptive]]. The following landings can be used to differentiate between the different Perceptive trigger conditions:
+Requires [[Perceptive|https://github.com/Saibot393/perceptive]]. The following landings can be used to differentiate between the different Perceptive trigger conditions. None of these include the `_` in the front as Saibot did not initially include it.
 
 * ``PassiveSpot``
 * ``ActiveSpot``
