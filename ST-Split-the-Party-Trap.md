@@ -2,13 +2,11 @@
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0f635bbb6e47b0bfe0caa21102325b2997e9c037/MATT/Sample_Tiles/Split_the_Party_Trap/Split_the_Party_Trap_Example.gif]]
 
-Requests a roll from each token within the tile, and teleports any who fail to a unique location. Requires a roll table set up with `Draw With Replacement` unchecked.
+Requests a roll from each token within the tile, and teleports any who fail to a unique location. Requires a roll table set up with `Draw With Replacement` unchecked. Entries should be formatted like `{"x": 100, "y": 100}`.
 
 ## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/1a3d1f479e8593acf610676319ac66da2f99d8ec/MATT/Sample_Tiles/Split_the_Party_Trap/Split_the_Party_Trap.png]]
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/91e117c95648075f013fd21c6e132b9b0b400f1c/MATT/Actions/Teleport/Teleport_from_Roll_Table.png]]
 
 ### Actions
 
