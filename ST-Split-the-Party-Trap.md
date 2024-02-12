@@ -8,6 +8,8 @@ Requests a roll from each token within the tile, and teleports any who fail to a
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/1a3d1f479e8593acf610676319ac66da2f99d8ec/MATT/Sample_Tiles/Split_the_Party_Trap/Split_the_Party_Trap.png]]
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/91e117c95648075f013fd21c6e132b9b0b400f1c/MATT/Actions/Teleport/Teleport_from_Roll_Table.png]]
+
 ### Actions
 
 * [[Landing|MATT-Landing]]
