@@ -48,6 +48,7 @@ The number of times the token triggers the tile.
 
 * `< > =` Are all operators that can be used to fine tune your tile trigger. 
   * `≤ ≥` Do not work.
+  * Also accepts `>=` and `<=`.
 
 ## Notes
 
