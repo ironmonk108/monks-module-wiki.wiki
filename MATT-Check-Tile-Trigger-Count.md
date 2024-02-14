@@ -6,6 +6,7 @@ A more advanced version of the `Min. Required to Trigger` field; it allows actio
 
 * `< > =` Are all operators that can be used to fine tune your tile trigger.
   * `≤ ≥` Do not work.
+  * Also accepts `>=` and `<=`.
 * You **need** a space between your operators and the value.
 * Accepts the modulo operator: `% 2 == 0` which an be used to branch the action thread based on whether its an odd or even numbered trigger count. See [[Alternating Triggers|ST-Alternating Triggers]].
 * This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
