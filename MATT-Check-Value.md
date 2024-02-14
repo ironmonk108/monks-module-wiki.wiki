@@ -23,7 +23,7 @@ The direction the triggering token was moving.
 
 ## Value
 
-This is going to depend on the value you're using.
+This is going to depend on the value you're using; see above.
 
 ## Go To Landing on Fail
 
