@@ -180,7 +180,7 @@ These all require their respective module to be installed and active in order to
 * [[Open FQL Quest|MATT-Open FQL Quest]]
 * [[Open FQL Quest Log|MATT-Open FQL Quest Log]]
 
-### ~~[[Kandashi's Fluid Canvas|https://foundryvtt.com/packages/kandashis-fluid-canvas]]~~ This module has not been updated for Foundry V10.
+### ~~[[Kandashi's Fluid Canvas|https://foundryvtt.com/packages/kandashis-fluid-canvas]]~~ This module has not been updated past Foundry V9.
 
 * ~~[[Execute Effect|MATT-Execute Effect]]~~ <sup>This link isn't being added until the module is updated.</sup>
 
