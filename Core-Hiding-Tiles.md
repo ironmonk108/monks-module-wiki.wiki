@@ -14,7 +14,7 @@ MATT includes a 1x1 transparent PNG, located at `modules/monks-active-tiles/img/
 
 ## Lower the Opacity
 
-Give the tile any image, then go into the tile configuration window and move the tile opacity slider to 0.
+Give the tile any image, then go into the tile configuration window and move the tile opacity slider to 0. This requires the tile to have an image assigned to it; core Foundry will not hide it as the grey box is intended to remind the GM to give the tile an image as that is their intended purpose.
 
 ## Use Tile-Z
 
