@@ -95,6 +95,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 * For arrays, enter them as ``= #,#,#,#,`` no spaces.
 * For strings, place them inside quotation marks; `= "Name"`.
 * `true` & `false` will be converted to boolean.
+* Accepts clamp function; `= Math.clamped(({{entity.rotation}} + 10), 150, 200)`
 
 ### Conditional Toggling
 
@@ -130,4 +131,4 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 
 # Page Last Updated
 
-MATT 11.17
+MATT 11.21
