@@ -1,6 +1,6 @@
 # Stop Additional Tiles Triggering
 
-Stops any other tiles that may be triggered that have a lower priority than the tile running this action.
+Stops the triggering of any other tiles that have a lower priority than the tile running this action.
 
 Trigger priority is determined by these steps, in order:
 
