@@ -63,8 +63,8 @@ In the above example, any of the `Thieves' Tools` available will pass the check.
 
 Required number of that item. This counts the number of the specified item in inventory, **not** the quantity field, as each system handles quantity differently.
 
-* `< > =` Are all operators that can be used to fine tune your tile trigger. 
-  * `≤ ≥` Do not work.
+* `< > =` are all operators that can be used to tune your tile trigger.
+  * `≤ ≥` Do not work, use `>=` and `<=`.
 
 ## Item Quantity (D&D 5th Edition Only)
 
@@ -72,8 +72,8 @@ Required number of that item. This counts the number of the specified item in in
 
 Required quantity of that item in the quantity field.
 
-* `< > =` Are all operators that can be used to fine tune your tile trigger. 
-  * `≤ ≥` Do not work.
+* `< > =` are all operators that can be used to tune your tile trigger.
+  * `≤ ≥` Do not work, use `>=` and `<=`.
 
 ## Notes
 
