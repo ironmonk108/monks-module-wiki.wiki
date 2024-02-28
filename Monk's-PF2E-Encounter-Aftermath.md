@@ -15,7 +15,7 @@ Users can drag & drop `actions`, `feats`, `items`, `macros`, or `spells` to thei
 
 The Gamemaster can then click the `Advance Time` button to advance game time by an amount equal to the shortest amount selected; once an activity is ready to be completed, that player or the GM can use the `Run` button to perform that action.
 
-If a character is choosing to do nothing, right-click the party member to select "Do Nothing` to track that.
+If a character is choosing to do nothing, right-click the party member to select `Do Nothing` to track that.
 
 Statistics are also kept for the total time it's taken to complete all actions, how many actions remain, and how much time remains to be taken.
 
