@@ -100,6 +100,8 @@ It respects the user level of a tile; So if it's a tile that can only be trigger
 
 Requires the player to control a token that has direct vision on the tile in order to trigger it. Does nothing for the GM.
 
+This option may have issues if the edge of the tile exactly lines up with a wall; make sure to adjust accordingly.
+
 ### Once Per Token
 
 Check this to have a tile only trigger once per token. Requires Tile History to be turned on. For more advanced functions, use [[Filter by Token Trigger Count|MATT-Filter by Token Trigger Count]].
