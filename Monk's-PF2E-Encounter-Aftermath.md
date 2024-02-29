@@ -13,7 +13,7 @@ Adds a new tab to the Party actor sheet called `Activities`.
 
 Users can drag & drop `actions`, `feats`, `items`, `macros`, or `spells` to their activity slot and set how long that action will take to perform. 
 
-The Gamemaster can then click the `Advance Time` button to advance game time by an amount equal to the shortest amount selected; once an activity is ready to be completed, that player or the GM can use the `Run` button to perform that action.
+The Gamemaster can then click the `Advance Time` button to advance game time by an amount equal to the shortest amount selected for an activity; once an activity is ready to be completed, that player or the GM can use the `Run` button to perform that action. If the action to be run is a macro, it will be executed using the selected tokens and targets of the user that clicked `Run`.
 
 If a character is choosing to do nothing, right-click the party member to select `Do Nothing` to track that.
 
