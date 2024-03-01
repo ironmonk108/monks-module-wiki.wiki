@@ -46,18 +46,15 @@ By default this starts on `Current Tokens`. Click the button again to have the d
 * Current [[Macros|Core-Macros]] Collection
 * Current [[Scenes|Core-Scenes]] Collection
 * Current [[Tiles|Core-Tiles]] Collection
-  * Use this if you're [[filtering an attribute|MATT-Filter by Attributes]] on tiles.
 * Current [[Tokens|Core-Tokens]] Collection 
-  * 95% of the time, ``Current Tokens`` is what you'll want to leave this on.
 * Current [[Walls|Core-Walls]] Collection 
-  * This one can be used with [[door triggers|MATT-Triggering a Tile via Door]] for various effects.
 * Current [[Users|Core-Users]] Collection 
 
 ### [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to add all Tagged entities matching your [[Use Tagger|MATT-Use Tagger]] settings to the `Current Action Collection`.
+Use this to loop all Tagged entities matching your [[Use Tagger|MATT-Use Tagger]] settings through the action thread.
 
 * [[Drawings|Core-Drawings]] <sup>Tagger</sup>
 * [[Lights|Core-Lights]] <sup>Tagger</sup>
@@ -67,7 +64,6 @@ Use this to add all Tagged entities matching your [[Use Tagger|MATT-Use Tagger]]
 * [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 * [[Walls|Core-Walls]] <sup>Tagger</sup>
-
 
 ## Resume After Limit
 
