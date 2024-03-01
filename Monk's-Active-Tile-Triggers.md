@@ -25,11 +25,11 @@ Just like links everywhere else in Foundry, tile actions **will** break when clo
 # Miscellaneous MATT Notes
 
 * Actions with text fields, such as Chat Message & Notification continue to store their text data when swapped into another action. While not a big deal, this could still add up in your data. I recommend just deleting these actions if you decide you need to replace them with a different one.
-* You can duplicate actions in the list by right clicking on them.
+* You can duplicate actions in the list by right-clicking on them.
 * When setting up complex tiles involving landings & redirects, it is recommended to add "feedback" actions; IE, a chat message to show where the thread went. This makes it much easier to diagnose problems. You'll see these in some of the [[Sample Tiles|MATT-Sample Tiles]].
 * There is no limit on the number of actions per tile; though the more you add, the more data it adds to your tile and scene. Our currently known record is 600 separate actions on one tile.
 * You can drag & drop an action from one tile to another tile.
-*  You can insert actions above or below another action by right-clicking.
+* You can insert actions above or below another action by right-clicking.
 
 # Beginner Section
 
