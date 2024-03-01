@@ -4,7 +4,7 @@ Loops the `current action collection` through a set of actions one at a time; th
 
 ## Name
 
-The landing of the [[Landing|MATT-Landing]] to have the loop start at. Spaces, symbols, and capitalization all must match.
+The name of the [[Landing|MATT-Landing]] to have the loop start at. Spaces, symbols, and capitalization all must match.
 
 ### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
