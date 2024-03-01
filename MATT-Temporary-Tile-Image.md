@@ -34,6 +34,8 @@ Use this to switch the image on all tiles with a Tag matching your [[Use Tagger|
 
 Filepath to the temporary image.
 
+This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
+
 ## For
 
 Which users see the temporary image.
@@ -60,4 +62,4 @@ Use this to directly target a user in the player list to see the temporary image
 
 # Page Last Updated
 
-MATT 11.12
+MATT 11.21
