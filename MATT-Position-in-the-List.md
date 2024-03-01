@@ -61,8 +61,8 @@ Use this to filter entities with a Tag matching your [[Use Tagger|MATT-Use Tagge
 * first
 * last
 * random
-* min (<sup>Used with current rolls, see above -Crow)</sup>
-* max(<sup>Used with current rolls, see above -Crow)</sup>
+* min <sup>(Used with current rolls, see above -Crow)</sup>
+* max <sup>(Used with current rolls, see above -Crow)</sup>
 
 ## Reset Collection
 
