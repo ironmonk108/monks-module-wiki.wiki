@@ -17,23 +17,25 @@ Use this to directly target an entity; the following entity types are able to be
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
 
-Use this to select the triggering token as the action's target
+Use this to filter the triggering token as the action's target.
 
 ### Tokens Within Triggering Tile
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Tokens_Within_Tile.png]]
 
-Use this to select all tokens within the triggering tile as the action's target.
+Use this to filter all tokens with the triggering tile.
 
 ### Player Tokens
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
 
-Use this to select all player tokens on the scene as the action's target.
+Use this to filter all player tokens on the scene.
 
 ### Current Action Collection
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+Use this to filter the `current action collection`.
 
 * [[Actors|Core-Actors]] 
 * [[Drawings|Core-Drawings]]
@@ -50,7 +52,7 @@ Use this to select all player tokens on the scene as the action's target.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Use this to select an entity from among entities that exist with this Tag according to your [[Use Tagger|MATT-Use Tagger]] settings.
+Use this to filter entities with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
 
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
@@ -59,7 +61,7 @@ Use this to select an entity from among entities that exist with this Tag accord
 * first
 * last
 * random
-* min
+* min 
 * max
 
 ## Reset Collection
@@ -70,4 +72,4 @@ Clears the `current action collection` after the entity is selected from it.
 
 # Page Last Updated
 
-MATT 11.12
+MATT 11.21
