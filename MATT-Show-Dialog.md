@@ -142,6 +142,8 @@ Use this to set the height of the dialog window in pixels.
 
 Click `Add Button` to create a new button for the dialog. `Name` is the text displayed on the dialog, while `Landing` is the name of a [[Landing|MATT-Landing]] within the tile to jump to when the button is clicked.
 
+The `Name` fields here also accept HTML.
+
 ## For
 
 Who gets to see the dialog when the action is run.
