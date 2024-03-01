@@ -1,8 +1,9 @@
+[[https://github.com/ironmonk88/monks-module-wiki/blob/4d892fd2ec3cf91dc58dcda3419af18ce1d4d196/MATT/Filters/Position_in_List/Position_in_List_Example.gif]]
+
 # Position in the List
 
 This action is used to limit the current entities in an action thread.
-
-> If you have a bunch of tokens involved and only need something to happen to one of them, add this in. Or if you have a player controlling two tokens at once and they might trigger something with both of them selected like an Add Item that would give both tokens the item without this action. -Crow
+The example above randomly opens or closes one [[Tagged|MATT-Use Tagger]] door each time its triggered.
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
