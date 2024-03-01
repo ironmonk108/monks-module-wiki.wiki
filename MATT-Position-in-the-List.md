@@ -58,6 +58,8 @@ Use this to filter entities with a Tag matching your [[Use Tagger|MATT-Use Tagge
 
 ## Position
 
+How the entity is chosen from it's array.
+
 * first
 * last
 * random
