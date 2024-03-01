@@ -50,11 +50,11 @@ Used by actions that can target tokens; this will target all Player Character [[
 
 > “Current Tokens is essentially the current set of entities that Active Tiles is "looking" at. What Active Tiles looks at, can be changed by filters or by actions like requesting a roll. So the triggering tokens will always be the same, the ones that did the triggering. Current tokens can change depending on what's selected.” -Ironmonk88
 
-## [[Use Tagger|MATT-Use Tagger]]
+## Use Tagger
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/49d77f237239ba70a95c4126c3c8050acf21c0d8/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Available for many actions; this requires the [[Tagger|https://foundryvtt.com/packages/tagger]] module. It will attempt to perform its action on all valid entities on the scene with the matching Tag.
+Available for many actions; this requires the [[Tagger|https://foundryvtt.com/packages/tagger]] module. It will attempt to perform its action on all valid entities on the scene with the matching Tag. See [[Use Tagger|MATT-Use Tagger]] for more information.
 
 ## Currently Playing
 
