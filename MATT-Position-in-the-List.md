@@ -64,10 +64,6 @@ Use this to filter entities with a Tag matching your [[Use Tagger|MATT-Use Tagge
 * min <sup>(Used with current rolls, see above -Crow)</sup>
 * max <sup>(Used with current rolls, see above -Crow)</sup>
 
-## Reset Collection
-
-Clears the `current action collection` after the entity is selected from it.
-
 ## Notes
 
 # Page Last Updated
