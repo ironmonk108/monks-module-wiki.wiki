@@ -42,7 +42,7 @@ Use this to filter the `current action collection`.
 * [[Items|Core-Items]]
 * [[Journals|Core-Journals]]
 * [[Macros|Core-Macros]]
-* Rolls
+* Rolls <sup>(Probably being removed/redone, not documenting how to actually use this yet -Crow)</sup>
 * [[Scenes|Core-Scenes]]
 * [[Tiles|Core-Tiles]]
 * [[Tokens|Core-Tokens]]
@@ -61,8 +61,8 @@ Use this to filter entities with a Tag matching your [[Use Tagger|MATT-Use Tagge
 * first
 * last
 * random
-* min 
-* max
+* min (<sup>Used with current rolls, see above -Crow)</sup>
+* max(<sup>Used with current rolls, see above -Crow)</sup>
 
 ## Reset Collection
 
