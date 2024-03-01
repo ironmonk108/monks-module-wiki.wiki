@@ -31,28 +31,34 @@ Just like links everywhere else in Foundry, tile actions **will** break when clo
 * You can drag & drop an action from one tile to another tile.
 * [[https://github.com/ironmonk88/monks-module-wiki/blob/296376e206795278c73cb7c89a0d6203caaf7cc3/Misc/New.png]] You can now insert actions above or below another action by right-clicking.
 
-# Starting Area
-
-Currently in no particular order.
+# Beginner Section
 
 1. [[Frequently Asked Questions|MATT-FAQ]]
 2. [[Sample Tiles|MATT-Sample Tiles]] Check here for working examples of various functions.
-3. [[Tile Templates|MATT-Tile Templates]] Monk's Active Tile Triggers now adds a Tile Directory for storing your favorite tiles.
-4. [[Tile Configuration Window]]
-5. [[MATT Targeting]]
-6. [[Space is Important|MATT-Space is Important]]
-7. [[Token Sizes and Tiles|MATT-Token Sizes and Tiles]]
-8. [[Triggering a Tile via Door|MATT-Triggering a Tile via Door]]
-9. [[Triggering a Tile via Journal|MATT-Triggering a Tile via Journal]]
-10. [[Triggering a Tile via Macro|MATT-Triggering a Tile via Macro]]
-11. [[MATT Module Settings]]
-12. [[Trigger Methods|MATT-Trigger Methods]]
-13. [[Infinite Loops|MATT-Infinite Loops]]
-14. [[Batching|MATT-Batching]]
-15. [[Hiding Tiles|Core-Hiding Tiles]]
-16. [[MATT Macro Arguments|MATT-Macro Arguments]]
-17. [[Handlebar Expressions|MATT-Handlebar Expressions]]
-18. [[MATT Variables|MATT-Variable]]
+3. [[Tile Templates|MATT-Tile Templates]] Monk's Active Tile Triggers adds a Tile Directory for storing your favorite tiles.
+4. [[Tile Configuration Window]] covers the various configuration options.
+5. [[Trigger Methods|MATT-Trigger Methods]]
+6. [[MATT Targeting]]
+7. [[Space is Important|MATT-Space is Important]] goes over when to use or not use a space.
+8. [[Token Sizes and Tiles|MATT-Token Sizes and Tiles]]
+9. [[MATT Module Settings]]
+10. [[Hiding Tiles|Core-Hiding Tiles]]
+
+# Intermediate Section
+
+1. [[Action Flow & Action Threads|MATT-Action Flow & Action Threads]] <sup>WIP -Crow</sup>
+2. [[Filters & Current Action Collection|MATT-Filters & Current Action Collection|]] <sup>WIP -Crow</sup>
+3. [[Triggering a Tile via Door|MATT-Triggering a Tile via Door]]
+4. [[Triggering a Tile via Journal|MATT-Triggering a Tile via Journal]]
+5. [[Triggering a Tile via Macro|MATT-Triggering a Tile via Macro]]
+
+# Advanced Section
+
+1. [[Infinite Loops|MATT-Infinite Loops]]
+2. [[Batching|MATT-Batching]]
+3. [[MATT Macro Arguments|MATT-Macro Arguments]]
+4. [[Handlebar Expressions|MATT-Handlebar Expressions]]
+6. [[MATT Variables|MATT-Variable]]
 
 # [[Tagger|https://foundryvtt.com/packages/tagger]]
 
