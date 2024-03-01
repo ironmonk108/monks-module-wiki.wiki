@@ -29,7 +29,7 @@ Just like links everywhere else in Foundry, tile actions **will** break when clo
 * When setting up complex tiles involving landings & redirects, it is recommended to add "feedback" actions; IE, a chat message to show where the thread went. This makes it much easier to diagnose problems. You'll see these in some of the [[Sample Tiles|MATT-Sample Tiles]].
 * There is no limit on the number of actions per tile; though the more you add, the more data it adds to your tile and scene. Our currently known record is 600 separate actions on one tile.
 * You can drag & drop an action from one tile to another tile.
-* [[https://github.com/ironmonk88/monks-module-wiki/blob/296376e206795278c73cb7c89a0d6203caaf7cc3/Misc/New.png]] You can now insert actions above or below another action by right-clicking.
+*  You can insert actions above or below another action by right-clicking.
 
 # Beginner Section
 
