@@ -1,6 +1,6 @@
 # Loop Through Entities
 
-Loops the `current action collection` through a set of actions one at a time; this is useful if you need to have a different random outcome for each one.
+Loops the `current action collection` through a set of actions one at a time; this is useful if you need to have a different random outcome for each entity.
 
 ## Name
 
