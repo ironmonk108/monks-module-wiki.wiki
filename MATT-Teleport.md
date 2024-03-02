@@ -104,6 +104,12 @@ This field only appears if a tile is directly targeted or a Tag is being used. I
 
 If the destination is on the same scene, this will pan the canvas to the destination.
 
+## Trigger at Destination
+
+Triggers tiles at destination.
+
+> Not sure exactly how it works yet. I found an issue with it. -Crow
+
 ## Delete Source Token
 
 Deletes the original token when changing scenes. If this option is not used, the original token will instead be marked hidden. Upon teleporting back to this scene, it will use the original token & reveal it.
@@ -136,4 +142,4 @@ Overrides the default teleport wash color for this tile. Leave it blank to use t
 
 # Page Last Updated
 
-MATT 11.12
+MATT 11.22
