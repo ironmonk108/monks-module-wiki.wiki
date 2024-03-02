@@ -50,8 +50,11 @@ Use this to attack all tokens with a Tag matching your [[Use Tagger|MATT-Use Tag
 
 Use this to select the entity performing the attack.
 
+You can also drag & drop an actor to this field.
+
 * [[Actors|Core-Actors]] in the directory or within a compendium.
 * [[Tokens|Core-Tokens]]
+
 
 ## Attack
 
@@ -97,4 +100,4 @@ Automatically rolls damage if the attack roll exceeds the target's armor class.
 
 # Page Last Updated
 
-MATT 11.12
+MATT 11.22
