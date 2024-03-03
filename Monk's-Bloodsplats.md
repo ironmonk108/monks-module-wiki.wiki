@@ -37,7 +37,7 @@ Supported Systems
 
 ### Disable Bloodsplat Tokens
 
-Adds an option to disable any tokens with bloodsplats on them, preventing targeting, accidental movement, or opening of actor sheets. This can be overridden temporarily by disabling the button the on the left HUD.
+Adds an option to disable any tokens with bloodsplats on them, preventing targeting, accidental movement, or opening of actor sheets while in combat. This can be overridden temporarily by disabling the button the on the left HUD.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/21662583f9c10aa69e2462f83ef2fb13fdcc0751/Monks_Bloodsplats/Disable_Bloodsplat_Tokens.png]]
 
