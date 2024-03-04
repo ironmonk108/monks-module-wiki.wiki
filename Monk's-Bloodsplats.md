@@ -22,6 +22,10 @@ Bloodsplat color can adjusted globally in the module settings, and individually 
 
 Bloodsplats will be disabled on a specific token if that token's sheet is currently configured to be an [[Item Pile|https://foundryvtt.com/packages/item-piles]] or a [[Merchant Sheet|https://foundryvtt.com/packages/merchantsheetnpc]].
 
+#### Custom Bloodsplats
+
+Custom bloodsplats can be configured in the module settings. A folder of custom assets needs to be numbered, starting at `0`.
+
 #### Type Specific Bloodsplats
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/5fe16f724d2a39c8bd175b3cbbb2ab7ce20bc56b/Monks_Bloodsplats/Bloodsplats_Types.png]]
