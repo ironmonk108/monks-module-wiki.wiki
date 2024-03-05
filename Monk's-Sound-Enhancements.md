@@ -51,7 +51,8 @@ Adds a new sound effects slider to control the volume of various sounds.
 Adds the Sounds tab to the playlist configuration window. This is helpful when viewing a playlist that is in a compendium as you can now see what sounds are associated with the playlist before importing it.
 
 * The play button allows you to preview the sound without having to broadcast it to your players through the Playlist interface.
-* You can now drag & drop individual sound tracks between playlists, or from a playlist within a compendium to an active playlist.
+* You can drag & drop individual sound tracks between playlists, or from a playlist within a compendium to an active playlist.
+  * You can hold `shift` when dragging tracks between playlists to copy them instead of just moving them.
 * The checkboxes can be used to import the playlist from a compendium with only the checked tracks instead of having to import the entire playlist.
  * The checkboxes can also be used with the right-click context menu to bulk delete tracks.
 * If you are editing a sound file, dragging another sound file onto the sound config dialog will update all the information with the dropped sound information.
