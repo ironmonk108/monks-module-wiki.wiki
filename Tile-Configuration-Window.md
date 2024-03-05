@@ -102,6 +102,10 @@ Requires the player to control a token that has direct vision on the tile in ord
 
 This option may have issues if the edge of the tile exactly lines up with a wall; make sure to adjust accordingly.
 
+[[https://github.com/ironmonk88/monks-module-wiki/blob/4d892fd2ec3cf91dc58dcda3419af18ce1d4d196/Misc/Warning.png]]
+
+This setting is not compatible with Levels.
+
 ### Once Per Token
 
 Check this to have a tile only trigger once per token. Requires Tile History to be turned on. For more advanced functions, use [[Filter by Token Trigger Count|MATT-Filter by Token Trigger Count]].
