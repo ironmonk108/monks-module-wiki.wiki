@@ -37,6 +37,10 @@ By right-clicking a track to open it's configuration, you can check `Hide Name`;
 
 Hiding the playlist will hide all the sounds within that playlist.
 
+### Hotbar Macros
+
+Dragging a track to the macro hotbar will create a macro to play that track, instead of creating a macro to open that track's configuration window.
+
 ### Sound Effects Slider
 
 Adds a new sound effects slider to control the volume of various sounds.
