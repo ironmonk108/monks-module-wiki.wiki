@@ -98,6 +98,7 @@ Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the des
 ## Notes
 
 * This action used to display as `Continue if` in the action list; you may still see this in older screenshots or videos.
+* $\color{red}{\textsf{Warning}}$: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
 
 # Sample Tiles That Use This Action
 
