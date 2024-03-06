@@ -143,7 +143,5 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 
 # Notes
 
-> I recommend using [[https://foundryvtt.com/packages/df-active-lights]] over doing this personally. -Crow
-
 # Page Last Updated
 MATT 10.14
