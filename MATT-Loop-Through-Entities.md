@@ -68,6 +68,8 @@ This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 
 ## Notes
 
+* $\color{red}{\textsf{Warning}}$: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
+
 # Sample Tiles That Use This Action
 
 * [[Split the Party Trap\|ST-Split the Party Trap]]
