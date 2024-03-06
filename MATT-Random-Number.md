@@ -14,6 +14,8 @@ The name of the [[Landing|MATT-Landing]] to redirect the action thread to on fai
 
 ## Notes
 
+* $\color{red}{\textsf{Warning}}$: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
+
 # Sample Tiles That Use This Action
 
 * [[Don't Break the Ice\|ST-Don't-Break-the-Ice]]
