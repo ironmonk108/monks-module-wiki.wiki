@@ -21,6 +21,7 @@ Enter the name of a [[Landing|MATT-Landing]] within the same tile that's jumped 
 ## Notes
 
 * This action requires `Tile History` to be active.
+* $\color{red}{\textsf{Warning}}$: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
 
 # Sample Tiles That Use This Action
 
