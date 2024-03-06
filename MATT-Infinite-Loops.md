@@ -2,7 +2,7 @@
 
 Infinite loops are the result of either a circle being built in your action flow, or a tile causing an event that causes the tile to trigger itself again, causing the event again, and so on.
 
-## Do Not Do This!
+## $\color{red}{\textsf{Do Not Do This!}}$
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/74aef2bf1126fcda856c1cb6a7f514d149eae240/MATT/Infinite_Loops/Infinite_Loops_01.png]]
 
@@ -10,7 +10,7 @@ Above is a theoretical (by which I mean I'm not testing it) tile setup that will
 
 In order to fix this, you would have to set your Foundry to [[safe mode|https://foundryvtt.com/article/game-worlds/]] and delete the tile.
 
-## Also Don't Do This
+## $\color{red}{\textsf{Also Don't Do This}}$
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/74aef2bf1126fcda856c1cb6a7f514d149eae240/MATT/Infinite_Loops/Infinite_Loops_Zombie_Apocalypse_Example.gif]]
 
