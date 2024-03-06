@@ -63,6 +63,8 @@ Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped to if the
 
 ## Notes
 
+* $\color{red}{\textsf{Warning}}$: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
+
 # Sample Tiles That Use This Action
 
 # Page Last Updated
