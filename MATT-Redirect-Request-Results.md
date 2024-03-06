@@ -18,6 +18,7 @@ The name of the [[Landing|MATT-Landing]]; this thread will run after the pass or
 
 ## Notes
 * Requires [[Monk's Tokenbar]] to be installed and active.
+* $\color{red}{\textsf{Warning}}$: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
 
 # Sample Tiles That Use This Action
 
