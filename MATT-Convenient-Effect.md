@@ -45,7 +45,9 @@ Use this to add or remove an effect on all tokens with a Tag matching your [[Use
 
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/fc9b9615790358da5ea53c18599846368a73f3da/Misc/Warning.png]] Toggling an effect using Tagger on a linked actor with multiple tokens on the scene will result in the effect toggling on each token a number of times equal to the number of tokens on the scene, and can **greatly** affect system performance.
+$\color{red}{\textsf{Warning}}$
+
+ Toggling an effect using Tagger on a linked actor with multiple tokens on the scene will result in the effect toggling on each token a number of times equal to the number of tokens on the scene, and can **greatly** affect system performance.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/d04a75ae8182cf3e0c862214ebdc8e49cc6e7b8f/MATT/Actions/Active_Effect/Active_Effect_Linked_Tokens.gif]]
 
