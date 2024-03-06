@@ -2,7 +2,7 @@
 
 # Lighthouse
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/a199475c804ea0dea3f46f0877cda9dfd0f2616e/Misc/Warning.png]] This tile contains an [[infinite loop|MATT-Infinite Loops]].
+$\color{red}{\textsf{Warning}}$ This tile contains an [[infinite loop|MATT-Infinite Loops]].
 
 A rotating light for a lighthouse. 
 
