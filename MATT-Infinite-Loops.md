@@ -23,7 +23,7 @@ Example of a tile that [[creates tokens|MATT-Create Token]] within itself, which
 Other ways to cause infinite loops include doing something that will trigger the tile and cause the resulting action again (these are not all possible ways to create an infinite loop, just some examples).
 * An `On Token Create` trigger that [[Creates a Token|MATT-Create Token]] within the tile.
 * An `On Rotate` trigger that [[Rotates|MATT-Rotation]] a token within the tile.
-* An `on Elevation Change` trigger that change the [[Elevation|MATT-Elevation]] of a token within the tile.
+* An `On Elevation Change` trigger that change the [[Elevation|MATT-Elevation]] of a token within the tile.
 
 ## Using Infinite Loops
 
