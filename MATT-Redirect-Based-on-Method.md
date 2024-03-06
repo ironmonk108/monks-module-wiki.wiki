@@ -12,7 +12,7 @@ Enter the name of a [[Landing|MATT-Landing]] here the action thread will jump to
 
 ## Notes
 
-* **Warning**: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
+* $\color{red}{\textsf{Warning}}$: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
 
 ## Page Last Updated
 
