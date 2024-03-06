@@ -16,6 +16,15 @@ In order to fix this, you would have to set your Foundry to [[safe mode|https://
 
 Example of a tile that [[creates tokens|MATT-Create Token]] within itself, which triggers on ``Token Creation`` to create another token, resulting in ~~a zombie apocalypse~~ your Foundry data going crazy.
 
+## Causing Infinite Loops
+
+[[Landings|MATT-Landing]] and any of the various logic functions that redirect the action flow to landings can cause an infinite loop if the landing is placed before the jump.
+
+Other ways to cause infinite loops include doing something that will trigger the tile and cause the resulting action again (these are not all possible ways to create an infinite loop, just some examples).
+* An `On Token Create` trigger that [[Creates a Token|MATT-Create Token]] within the tile.
+* An `On Rotate` trigger that [[Rotates|MATT-Rotation]] a token within the tile.
+* An `on Elevation Change` trigger that change the [[Elevation|MATT-Elevation]] of a token within the tile.
+
 ## Using Infinite Loops
 
 Several sample tiles such as the [[Clock\|ST-Clock]] or [[Lighthouse\|ST-Lighthouse]] use infinite loops; you need to make sure there's enough actions & delay involved in the loop so it isn't trying to run everything all at once. There isn't a magic number, but usually a 0.2 second delay will be enough; this can vary depending on your PC/hosting method processing power.
@@ -31,4 +40,4 @@ Having infinite loops running can impact your Foundry performance.
 
 ## Page Last Updated
 
-MATT 10.11
+MATT 11.22
