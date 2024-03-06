@@ -21,7 +21,7 @@ Limits the jump to the landing to ``X`` loops, then continues down the action li
 
 ## Notes
 
-* **Warning**: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
+* $\color{red}{\textsf{Warning}}$: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
 
 # Sample Tiles That Use This Action
 
