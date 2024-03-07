@@ -35,7 +35,13 @@ Use this to teleport all player tokens on the scene.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to teleport the current token collection.
+Use this to teleport the `current token collection`.
+
+### Use Tagger
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
+
+Use this to teleport all tokens with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings. 
 
 ## Select Coordinates
 
