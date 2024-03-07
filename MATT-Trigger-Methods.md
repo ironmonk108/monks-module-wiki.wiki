@@ -1,6 +1,8 @@
 # Trigger Methods
 
-You can now select multiple trigger methods on one tile; to have different sets of actions run based on what method was used to trigger the tile, see [[auto-landings|MATT-Landing#automatic-landings]].
+You can select multiple trigger methods on one tile; to have different sets of actions run based on what method was used to trigger the tile, see [[auto-landings|MATT-Landing#automatic-landings]].
+
+None of the various `click` triggers can be triggered by clicking a tile beneath a token; clicking the token takes priority.
 
 ## Enter
 
