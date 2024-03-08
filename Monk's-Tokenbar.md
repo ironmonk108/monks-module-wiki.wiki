@@ -22,9 +22,10 @@ Right-clicking a token on the tokenbar can be used to do the following:
 
 * Sending a private message to the owner of the token.
 * Open the actor sheet or the token configuration windows.
-* Edit the attributes displayed for that token.
+* Edit the attributes displayed for that token (GM only)
 * Target the token.
-* Change movement for that specific token (see below).
+* Change movement for that specific token (see below. GM only).
+* Add a Hero Point (PF2 only, GM only).
 
 Tokens be dragged off of the tokenbar onto the scene as well.
 
