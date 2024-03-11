@@ -60,6 +60,10 @@ Adds a chat message to make tracking which round chat cards were created in easi
 
 If enabled, the GM's screen will pan to each combatant as their turn starts.
 
+### Show Combatant Sheet
+
+Opens the combatant's sheet when their turn starts.
+
 ## Jump to Combatant
 
 Adds the option to right-click a combatant in the combat tracker and jump to their turn without having to scroll through each combatant in-between.
