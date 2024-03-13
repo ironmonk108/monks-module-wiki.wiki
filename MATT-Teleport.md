@@ -141,7 +141,7 @@ Overrides the default teleport wash color for this tile. Leave it blank to use t
 * If the destination cannot be found, the token will instead continue to the original location.
 * Teleporting into a tile **does not** trigger `enter` triggers; teleporting out of a tile **does not** trigger `exit` triggers.
 * This action includes a [[Stop Token Movement|MATT-Stop Token Movement]] regardless of where in the action list it is, even if the action isn't actually ran due to various checks. Build in a [[Move|MATT-Move#original-destination]] to the original destination if the teleport isn't ran due to requirements not being met.
-* [[https://github.com/ironmonk88/monks-module-wiki/blob/1697a5b8aba4e2f4bba5f5c116be004507818cb2/Misc/Important.png]] There's a glitch with this action when its triggered by entering a tile from the bottom-right; the token is moved and it's location in the token document is saved, but it isn't visually updated on the canvas until another change modifies or accesses it's token document. As far as we can tell, this is an issue with Foundry's canvas and not MATT.
+* $\color{yellow}{\textsf{Important}}$ There's a glitch with this action when its triggered by entering a tile from the bottom-right; the token is moved and it's location in the token document is saved, but it isn't visually updated on the canvas until another change modifies or accesses it's token document. As far as we can tell, this is an issue with Foundry's canvas and not MATT.
 # Sample Tiles That Use This Action
 
 * [[Split the Party Trap\|ST-Split the Party Trap]]
