@@ -144,7 +144,7 @@ By clicking the save button in the bottom left, the Gamemaster can save predefin
 * `Public Roll` will show everyone who is involved and their rolls.
 * `Public Roll, Results Hidden` will show the player and everyone else involved but will only reveal their own roll/success.
 * `Private Roll, Results Hidden` will only show the player that they're involved, but they won't be able to see the result.
-* `Self Roll` won't show the players at all. The GM will have to roll the dice themselves.
+* `Self Roll` won't show the players at all. The GM will have to roll the dice themselves if auto-roll isn't used.
 
 # Bug Reporting
 
