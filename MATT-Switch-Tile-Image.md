@@ -40,9 +40,7 @@ Use this to switch the image on all tiles with a Tag matching your [[Use Tagger|
 An effect to be applied during the image swap. 
 
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/1a3d1f479e8593acf610676319ac66da2f99d8ec/Misc/Important.png]] 
-
-See `Known Issues` below.
+\color{yellow}{\textsf{Important}}$; See `Known Issues` below.
 
 * None
 * Blur (Blur's effect extends beyond its tile border)
@@ -68,7 +66,7 @@ How long it takes to complete one loop of the transition effect, in seconds.
 
 How many times to repeat the transition effect. When using `next`, `previous`, or `random`, it will switch images for each loop performed.
 
-## * $\color{yellow}{\textsf{Known Issues}}$
+## $\color{yellow}{\textsf{Known Issues}}$
 
 * There's known issues with transitions since the start of V10. 
   * They can occasionally cause a ghost image of the tile to appear on the players' screens. This will go away when the image is switched again, and then just flickers into existence briefly on subsequent triggers.
