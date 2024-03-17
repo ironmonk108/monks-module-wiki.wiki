@@ -72,6 +72,10 @@ Adds the option to right-click a combatant in the combat tracker and jump to the
 
 Hides enemies in the combat tracker until either combat has started, or until they've had their first turn.
 
+## Order Initiative
+
+Orders the initiative list so that a player's unrolled character is always at the top of the tracker for that user.
+
 ## Placeholder Combatants
 
 Adds the option to right-click a combatant in the combat tracker and create a placeholder combatant based on them, with its own name & initiative. Useful for hazards or lair actions.
