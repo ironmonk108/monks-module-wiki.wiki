@@ -29,5 +29,9 @@ This is going to depend on the value you're using; see above.
 
 Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the desired key wasn't pressed.
 
+## Notes
+
+* $\color{red}{\textsf{Warning}}$: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
+
 # Page Last Updated
 MATT 11.07
