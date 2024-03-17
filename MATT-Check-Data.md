@@ -14,6 +14,10 @@ See [[Filter by Attributes#value|MATT-Filter-by-Attributes#value]].
 
 Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped to if the desired attribute isn't found.
 
+## Notes
+
+* $\color{red}{\textsf{Warning}}$: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
+
 # Page Last Updated
 
 * MATT 11.07
