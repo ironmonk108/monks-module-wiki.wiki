@@ -6,6 +6,10 @@ Also known MATT; a module for doing things as simple as setting up simple trigge
 
 Install the module via Foundry's Add-on Modules screen.
 
+# $\color{red}{\textsf{MIDI}}$
+
+They currently do not work together. There is no ETA.
+
 # $\color{yellow}{\textsf{Upcoming Breaking Changes}}$
 
 * [[Hurt/Heal|MATT-Hurt/Heal]] will be updated at some point and no longer work if there is a space between the operator and the value. Please delete the space in any actions you may have with it.
