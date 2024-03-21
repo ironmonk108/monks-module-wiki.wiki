@@ -8,7 +8,7 @@ Install the module via Foundry's Add-on Modules screen.
 
 # $\color{red}{\textsf{MIDI}}$
 
-They currently do not work together. There is no ETA.
+They currently do not work together. There is no ETA. Please log any issues that occur with using them both [[https://github.com/ironmonk88/monks-active-tiles/issues/new/choose|here]].
 
 # $\color{yellow}{\textsf{Upcoming Breaking Changes}}$
 
