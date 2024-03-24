@@ -8,7 +8,7 @@ This triggers when a token enters the tile.
 
 $\color{yellow}{\textsf{Important}}$: This does NOT include the triggering token when used with "Tokens Within Tile" as your first action's target unless you add a small [[delay|MATT-Delay Actions]] before the first action. The token _is_ entering, the tile triggers, and it hasn't fully finished entering yet without the delay.
 
-$\color{yellow}{\textsf{Important}}$:This trigger doesn't work if the token's endpoint is adjacent to the edge of the scene canvas. The easiest fix is just leave scene padding on and don't put tiles near the edge of the scene.
+$\color{yellow}{\textsf{Important}}$: This trigger doesn't work if the token's endpoint is adjacent to the edge of the scene canvas. The easiest fix is just leave scene padding on and don't put tiles near the edge of the scene.
 
 ## Exit
 
