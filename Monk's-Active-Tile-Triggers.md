@@ -208,7 +208,11 @@ These all require their respective module to be installed and active in order to
 
 ### [[Confetti|https://foundryvtt.com/packages/confetti]] Additions
 
-* [[Shoot Confetti|MATT-Shoot Confetti]]
+* [[Shoot Confetti|MATT-Confetti's Shoot Confetti]]
+
+### [[Celebrate|https://foundryvtt.com/packages/celebrate]] Additions
+
+* [[Shoot Confetti|MATT-Celebrate's Shoot Confetti]]
 
 ### [[FX Master|https://foundryvtt.com/packages/fxmaster]] Additions
 
