@@ -32,19 +32,23 @@ This will trigger when a token within the tile changes elevation.
 
 This will trigger when a token within the tile is rotated.
 
-## Click
+## Clicks
+
+You can use single-click or double-click on a tile, but not together. Using both with [[auto-landings|MATT-Landing#automatic-landings]] will result in the double-click not triggering and just triggering the click twice.
+
+### Click
 
 The tile is triggered from a user clicking within the tile.
 
-## Right-Click
+### Right-Click
 
 The tile is triggered from a user right-clicking within the tile.
 
-## Double-Click
+### Double-Click
 
 The tile is triggered from a user double-clicking within the tile.
 
-## Double Right-Click
+### Double Right-Click
 
 The tile is triggered from a user double right-clicking within the tile.
 
@@ -119,4 +123,4 @@ This triggers whenever the scene's global lighting value changes.
 This triggers whenever the world's time clock changes. You will likely need a separate module to adjust this, unless you're on PF2E, which has the world clock integrated.
 
 ## Page Last Updated
-MATT 11.20
+MATT 11.23
