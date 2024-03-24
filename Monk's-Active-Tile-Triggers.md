@@ -206,9 +206,9 @@ These all require their respective module to be installed and active in order to
 * [[Convenient Effect|MATT-Convenient Effect]]
 * [[Filter by Convenient Effect|MATT-Filter by Convenient Effect]]
 
-### [[Confetti|https://foundryvtt.com/packages/confetti]] Additions
+### ~~[[Confetti|https://foundryvtt.com/packages/confetti]] Additions~~ Confetti is no longer being maintained; use Celebrate's action below instead.
 
-* [[Shoot Confetti|MATT-Confetti's Shoot Confetti]]
+* ~~[[Shoot Confetti|MATT-Confetti's Shoot Confetti]]~~ 
 
 ### [[Celebrate|https://foundryvtt.com/packages/celebrate]] Additions
 
