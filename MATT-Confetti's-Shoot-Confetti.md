@@ -2,7 +2,7 @@
 
 # Confetti
 
-$\color{red}{\textsf{Important}}$ Confetti is no longer being maintained, please replace this with the Celebrate's [[Shoot Confetti|MATT-Celebrate's Shoot Confetti]] action when you are able.
+$\color{red}{\textsf{Important}}$ Confetti is no longer being maintained, please replace this with Celebrate's [[Shoot Confetti|MATT-Celebrate's Shoot Confetti]] action when you are able.
 
 When triggered, shoots confetti across the canvas, accompanied by a popping sound.
 
