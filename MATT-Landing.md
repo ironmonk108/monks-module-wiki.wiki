@@ -21,6 +21,7 @@ The following actions optionally require landings to be set up.
 
 * [[Check Entity Count|MATT-Check Entity Count]]
 * [[Check Tile Trigger Count|MATT-Check Tile Trigger Count]]
+* [[Check Value|MATT-Check Value]]
 * [[Check Variable|MATT-Check Variable]]
 * [[Random Number|MATT-Random Number]]
 * [[Trigger Tile|MATT-Trigger Tile]]
@@ -185,6 +186,6 @@ The two tiles shown below are functionally the same; the Chat Message will never
 
 # Page Last Updated
 
-* MATT 11.21
+* MATT 11.23
 * Lock & Key 2.0.7
 * Perceptive 2.9.4
