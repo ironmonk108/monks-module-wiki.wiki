@@ -18,4 +18,5 @@ When triggered, shoots confetti across the canvas, accompanied by a popping soun
 * It is not recommended to do rapid, repeated use on busy scenes.
 
 ## Page Last Updated
-MATT 11.23
+* MATT 11.23
+* Confetti 1.0.5
