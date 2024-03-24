@@ -118,6 +118,8 @@ This one is specifically used with the ``Tiles Under Door`` targeting option of 
 
 This triggers whenever the scene's global lighting value changes.
 
+$\color{Yellow}{\textsf{Important}}$: This will trigger for each player logged in; use a user restriction or [[Redirect Based on User|MATT-Redirect Based on User]] to limit it.
+
 ## Time Change
 
 This triggers whenever the world's time clock changes. You will likely need a separate module to adjust this, unless you're on PF2E, which has the world clock integrated.
