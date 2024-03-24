@@ -92,9 +92,7 @@ This triggers a tile after combat is ended.
 
 Runs the tile actions when the scene is loaded by a player. If the scene is activated, it will trigger for each player loading in without any extra filtering.
 
-$\color{red}{\textsf{Warning}}$
-
-I personally recommend against having this trigger on any tile that runs an [[infinite loop|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash, you may be in trouble.
+$\color{red}{\textsf{Warning}}$: I personally recommend against having this trigger on any tile that runs an [[infinite loop|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash, you may be in trouble.
 
 ## Manually Activate
 
