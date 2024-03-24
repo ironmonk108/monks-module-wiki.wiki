@@ -56,10 +56,10 @@ When used on a tile with their corresponding [[triggers|MATT-Trigger Methods]], 
 * ``_stop`` (stop within tile)
 * ``_elevation#`` Optionally appending this with a number will make it so that the action thread starts here when a token is changed to that specific elevation.
 * ``_rotation``
-* ``_click``
-* ``_rightclick``
-* ``_dblclick``
-* ``_dblrightclick``
+* ``_click`` $\color{yellow}{\textsf{Important}}$: Mutually exclusive with `_dblclick`.
+* ``_rightclick`` $\color{yellow}{\textsf{Important}}$: Mutually exclusive with `_dblrightclick`.
+* ``_dblclick`` $\color{yellow}{\textsf{Important}}$: Mutually exclusive with `_click`.
+* ``_dblrightclick`` $\color{yellow}{\textsf{Important}}$: Mutually exclusive with `_rightclick`.
 * ``_create``
 * ``_hoverin``
 * ``_hoverout``
