@@ -12,7 +12,7 @@ When triggered, shoots confetti across the canvas, accompanied by a popping soun
 
 ## Notes
 
-* Requires [[Shoot Confetti|MATT-Celebrate's Shoot Confetti]] to be installed and active.
+* Requires [[Celebrate|https://foundryvtt.com/packages/celebrate]] to be installed and active.
 * It is not recommended to do rapid, repeated use on busy scenes.
 
 ## Page Last Updated
