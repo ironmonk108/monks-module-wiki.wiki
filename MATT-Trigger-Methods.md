@@ -2,8 +2,6 @@
 
 You can select multiple trigger methods on one tile; to have different sets of actions run based on what method was used to trigger the tile, see [[auto-landings|MATT-Landing#automatic-landings]].
 
-None of the various `click` triggers can be triggered by clicking a tile beneath a token; clicking the token takes priority.
-
 ## Enter
 
 This triggers when a token enters the tile.
@@ -35,6 +33,8 @@ This will trigger when a token within the tile is rotated.
 ## Clicks
 
 You can use single-click or double-click on a tile, but not together. Using both with [[auto-landings|MATT-Landing#automatic-landings]] will result in the double-click not triggering and just triggering the click twice.
+
+None of the various click triggers can be triggered by clicking a tile beneath a token; clicking the token takes priority.
 
 ### Click
 
