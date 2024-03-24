@@ -2,6 +2,8 @@
 
 # Confetti
 
+$\color{red}{\textsf{Important}}$ Confetti is no longer being maintained, please replace this with the Celebrate's [[Shoot Confetti|MATT-Celebrate's Shoot Confetti]] action when you are able.
+
 When triggered, shoots confetti across the canvas, accompanied by a popping sound.
 
 ## Confetti Strength
@@ -16,4 +18,4 @@ When triggered, shoots confetti across the canvas, accompanied by a popping soun
 * It is not recommended to do rapid, repeated use on busy scenes.
 
 ## Page Last Updated
-MATT 10.10
+MATT 11.23
