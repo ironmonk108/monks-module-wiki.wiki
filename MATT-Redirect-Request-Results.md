@@ -8,9 +8,13 @@ When used following a [[Request Roll|MATT-Request Roll]] action, this will redir
 
 The name of the [[Landing|MATT-Landing]] to redirect passed tokens to. Spaces, symbols, and capitalization must match.
 
+This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
+
 ## Failed Tokens Go To
 
 The name of the [[Landing|MATT-Landing]] to redirect failed tokens to. Spaces, symbols, and capitalization must match.
+
+This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 
 ## Continue to Landing
 
@@ -28,5 +32,5 @@ The name of the [[Landing|MATT-Landing]]; this thread will run after the pass or
 
 # Page Last Updated
 
-* MATT 10.21
-* Tokenbar 10.10
+* MATT 11.23
+* Tokenbar 11.17
