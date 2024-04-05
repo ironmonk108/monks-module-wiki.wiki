@@ -95,6 +95,7 @@ Routes the Add Item action through the player so they are technically the user a
 
 * If the module setting `Drop Items on Canvas` is enabled, you can drag items from the directory or a compendium onto the canvas to create a tile that will add the item when triggered; it will be created with the same image as the item.
 * This action doesn't work in Starfinder due to their code.
+* This action isn't supported in any of the various Build-a-Systems.
 
 # Page Last Updated
-MATT 11.21
+MATT 11.23
