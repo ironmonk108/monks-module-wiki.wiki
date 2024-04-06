@@ -46,10 +46,15 @@ Use this to filter all tokens with a Tag matching your [[Use Tagger|MATT-Use Tag
 
 The dropdown will be populated with all effects currently in you world's system.
 
+## Check If they
+
+* Has effect
+* Doesn't have effect
+
 ## Notes
 
 * A section of filters must be followed in the action list by a [[Check Entity Count|MATT-Check Entity Count]].
 
 # Page Last Updated
 
-MATT 11.12
+MATT 11.24
