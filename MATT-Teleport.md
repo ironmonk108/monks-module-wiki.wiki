@@ -101,6 +101,7 @@ This field only appears if a tile is directly targeted or a Tag is being used. I
 * Relative to Entry
   * If the token enters the teleporter tile in the upper left corner, it will teleport to the upper left corner of the destination tile.
   * This isn't perfect; depending on your tile size, grid size, and whether `Snap to Grid` is on, it may be off slightly.
+  * You can reverse the relative positioning by using a negative scale on the destination tile.
 
 ## Snap to Grid
 
@@ -148,4 +149,4 @@ Overrides the default teleport wash color for this tile. Leave it blank to use t
 
 # Page Last Updated
 
-MATT 11.22
+MATT 11.25
