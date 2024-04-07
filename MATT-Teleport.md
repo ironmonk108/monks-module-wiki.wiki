@@ -113,8 +113,6 @@ If the destination is on the same scene, this will pan the canvas to the destina
 
 ## Trigger at Destination
 
-Triggers tiles at destination.
-
 If checked, this triggers any tiles underneath the token upon arriving at it's destination.
 
 $\color{yellow}{\textsf{Warning}}$: This can cause an [[Infinite Loop|MATT-Infinite Loops]] if the destination tile also has a Teleport action with this option checked.
