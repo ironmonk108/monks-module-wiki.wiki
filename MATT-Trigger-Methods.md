@@ -1,5 +1,7 @@
 # Trigger Methods
 
+Any valid trigger methods will occur if they are valid; this can result in double triggers. This is mainly an issue when a tile has both `enter` and `stop within tile`, or `exit` and `movement` at the same time.
+
 You can select multiple trigger methods on one tile; to have different sets of actions run based on what method was used to trigger the tile, see [[auto-landings|MATT-Landing#automatic-landings]].
 
 ## Enter
