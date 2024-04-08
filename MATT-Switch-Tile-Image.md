@@ -84,4 +84,4 @@ How many times to repeat the transition effect. When using `next`, `previous`, o
 * [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 
 # Page Last Updated
-MATT 11.24
+MATT 11.25
