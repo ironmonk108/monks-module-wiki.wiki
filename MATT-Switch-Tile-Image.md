@@ -34,7 +34,7 @@ Use this to switch the image on all tiles with a Tag matching your [[Use Tagger|
 * Accepts [[Handlebar Expression|MATT-Handlebar Expressions]] values to swap to an image whose number matches that value.
 * Accepts [[dice notation|Core-Dice]].
 * Accepts a range of numbers, `3-5`.
-* accepts an array of numbers, `1, 2, 3, 7, 42`.
+* ~~Accepts an array of numbers, `1, 2, 3, 7, 42`.~~
 
 ## Transition
 
