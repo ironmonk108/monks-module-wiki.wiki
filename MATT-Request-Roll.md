@@ -47,10 +47,13 @@ Use this to request a roll from all tokens with a Tag matching your [[Use Tagger
 The drop-down will be populated with a list of rolls available in your system, along with basic dice rolls.
 
 * D&D 5th Edition: Tool rolls are **not** available through the MATT UI.
+* PF 2nd Edition: Lore rolls are **not** available through the MATT UI.
 
 ## DC
 
 The target number the roll needs to meet or beat to succeed. This is required if this action is preceding a [[Redirect Request Results|MATT-Redirect Request Results]] action. Only the GM can see the DC.
+
+This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 
 ## Flavor Text
 
@@ -108,5 +111,5 @@ Which tokens continue down the action thread.
 
 # Page Last Updated
 
-* MATT 11.12
-* Tokenbar 10.10
+* MATT 11.25
+* Tokenbar 11.17
