@@ -61,9 +61,13 @@ Use this to hurt or heal all tokens with a Tag matching your [[Use Tagger|MATT-U
 * Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
   * ``{{variable.valuename}}`` Hurt or heal an amount equal to a stored [[variable|MATT-Variable]].
 
-## [[Roll Modes|https://foundryvtt.com/article/dice/]]
+## Add Chat Message
 
-Who can see the roll. Only visible if dice notation has been used in the value. 
+Whether to create a chat message with the roll result. Only visible if dice notation has been used in the value. 
+
+### [[Roll Modes|https://foundryvtt.com/article/dice/]]
+
+Who can see the chat message and roll. Only visible if dice notation has been used in the value.
 
 This setting is overridden by the triggering user's personal roll mode selector.
 
