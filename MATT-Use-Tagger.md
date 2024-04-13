@@ -50,5 +50,6 @@ It will attempt to search all scenes for entities that match your input.
 * If you're frequently using this cross-scene, it would be wise to keep a list of your frequently used Tags.
 
 # Page Last Updated
-
-MATT 11.07
+* Foundry 11.315
+* MATT 11.26
+* Tagger 1.4.5
