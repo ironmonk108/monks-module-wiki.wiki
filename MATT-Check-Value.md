@@ -21,6 +21,10 @@ The direction the triggering token was moving.
 * `direction.x` `= "left"` or `= "right"`
 * `direction.y` `= "up"` or `= "down"`
 
+### Misc
+
+* `darkness` range of `0` to `1` in 0.01 increments.
+
 ## Value
 
 This is going to depend on the value you're using; see above.
@@ -34,4 +38,4 @@ Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the des
 * $\color{red}{\textsf{Warning}}$: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
 
 # Page Last Updated
-MATT 11.07
+MATT 11.26
