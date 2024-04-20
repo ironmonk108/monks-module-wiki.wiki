@@ -11,6 +11,8 @@ The example above randomly opens or closes one [[Tagged|MATT-Use Tagger]] door e
 
 Use this to directly target an entity; the following entity types are able to be targeted.
 
+> I can't think of any reason to ever use Select Entity with this. -Crow
+
 * [[Tokens|Core-Tokens]]
 
 ### Triggering Token
