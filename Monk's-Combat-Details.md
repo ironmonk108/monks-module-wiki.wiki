@@ -96,7 +96,7 @@ This prevents prepared spells from being changed while a token is in the combat 
 
 Rerolls initiative every round.
 
-This adds a setting both under Combat Details & the Combat Tracker configuration; either will enable it.
+This setting is found within the Core Combat Tracker configuration.
 
 ## Show Encounter Challenge Rating
 
