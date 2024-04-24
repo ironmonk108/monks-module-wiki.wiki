@@ -86,6 +86,7 @@ The number of `Current Entities` this action needs to look for to decide whether
 
 * `< > =` are all operators that can be used to tune your tile trigger.
   * `≤ ≥` Do not work, use `>=` and `<=`.
+  * `!=` works here.
 * You **need** a space between your operators and the value.
 * `{{value.text.[0]}}` can be used with this action following a [[Roll Table|MATT-Roll Table]] action, then continues depending on the result.
 * `{{value.totalPlayers}}` can be used with this action and a macro to continue depending on the player count, see [[Reference Player Count|ST-Reference Player Count]].
@@ -126,4 +127,4 @@ Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the des
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-MATT 11.17
+MATT 11.26
