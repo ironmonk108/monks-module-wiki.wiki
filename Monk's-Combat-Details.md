@@ -68,7 +68,7 @@ Opens the combatant's sheet when their turn starts.
 
 Adds the option to right-click a combatant in the combat tracker and jump to their turn without having to scroll through each combatant in-between.
 
-## Hide Enemies
+## Hide Enemies in Combat Tracker
 
 Hides enemies in the combat tracker until either combat has started, or until they've had their first turn.
 
