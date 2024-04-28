@@ -121,7 +121,10 @@ At the bottom of the chat card, Tokenbar averages the results of all the request
 
 Requires [[Monk's Enhanced Journal]]. 
 
-You can embed requests into enhanced journals using the following syntax `@Request[perception dc:15 silent fastForward rollmode:selfroll]{flavor text}`.
+You can embed requests into enhanced journals using the following syntax:
+* `@Request[perception dc:15 silent fastForward rollmode:selfroll]{flavor text}`.
+* `@Request[save:str dc:15 silent fastForward rollmode:selfroll]{flavor text}`
+* `@Request[check:int dc:15 silent fastForward rollmode:selfroll]{flavor text}`
 
 ### Multiple Choice Requests
 
