@@ -18,4 +18,4 @@
 # Notes
 
 * Some modules that deal with loot, such as [[Monk's Enhanced Journal]], require a character assigned so that they know where to properly send the loot.
-* [[Monk's Active Tile Triggers]'s [[MATT-Teleport|Teleport]] action requires an assigned character for cross-scene teleports to properly function and send the player to the destination scene.
+* [[Monk's Active Tile Triggers]]'s [[MATT-Teleport|Teleport]] action requires an assigned character for cross-scene teleports to properly function and send the player to the destination scene.
