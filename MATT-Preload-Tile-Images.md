@@ -1,6 +1,6 @@
 # Switch Tile Image
 
-Preloads a tile's stored [[images|Tile-Configuration-Window#images-tab]].
+Preloads a tile's stored [[images|Tile-Configuration-Window#images-tab]] when triggered.
 
 $\color{red}{\textsf{Warning}}$: Use with caution; not everyone's PCs are capable of preloading hundreds of megabytes of files, either due to limited memory or limited bandwidth.
 
