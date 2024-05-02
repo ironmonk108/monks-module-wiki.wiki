@@ -2,7 +2,7 @@
 
 Preloads a tile's stored [[images|Tile-Configuration-Window#images-tab]].
 
-# $\color{red}{\textsf{Warning}}$: Use with caution; not everyone's PCs are capable of preloading hundreds of megabytes of files.
+$\color{red}{\textsf{Warning}}$: Use with caution; not everyone's PCs are capable of preloading hundreds of megabytes of files, either due to limited memory or limited bandwidth.
 
 # [[Select Entity|MATT-Targeting#select-entity]]
 
