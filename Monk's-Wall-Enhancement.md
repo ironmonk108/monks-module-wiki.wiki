@@ -82,11 +82,11 @@ Replaces the default wall names and icons with ones intended to be more clear; `
 
 This option can enabled or disabled in the module settings.
 
-### One Way Doors
+### One-Way Doors
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/f5e621a559baf7aaf2dcf559645cebda03b28e73/Monks_Wall_Enhancement/One_Way_Door.gif]]
 
-Adds the option for one way doors. If your door has a direction on it, then players can walk through the door one way, but it becomes a wall on the way back.
+Adds the option for one-way doors. If your door has a direction on it, then players can walk through the door one way, but it becomes a wall on the way back.
 
 Please note, the direction of these one-way doors works opposite from how normal one way walls do.
 
