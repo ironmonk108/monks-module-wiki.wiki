@@ -88,6 +88,8 @@ This option can enabled or disabled in the module settings.
 
 Adds the option for one way doors. If your door has a direction on it, then players can walk through the door one way, but it becomes a wall on the way back.
 
+Please note, the direction of these one-way doors works opposite from how normal one way walls do.
+
 ### Wall Hotkeys Support
 
 Adds the option to set up hotkeys to quickly swap your currently draw-able wall type.
