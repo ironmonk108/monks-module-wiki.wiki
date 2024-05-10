@@ -2,7 +2,7 @@
 
 # Chat Message
 
-Sends a pre-written message to the chat window.
+Sends a pre-written message to the chat window. 
 
 ## Flavor 
 
@@ -31,6 +31,8 @@ Both the flavor & text fields accept HTML formatting.
 * ``<p>`` Add this to the start of a text block to have it appear on its own line.
 
 ## Speaker
+
+If no specific speaker is selected and this is triggered with no tokens, the Gamemaster will the chat message's speaker.
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
