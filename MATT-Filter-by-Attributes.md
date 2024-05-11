@@ -2,7 +2,7 @@
 
 Filters entities by attributes & flags.
 
-Use [[Check Variable|MATT-Check Variable]] to filter MATT's saved [[variables|MATT-Variables]].
+Use [[Check Variable|MATT-Check Variable]] to filter MATT's saved [[variables|MATT-Variable]].
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
