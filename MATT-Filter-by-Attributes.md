@@ -1,6 +1,8 @@
 # Filter by Attributes
 
-Filters entities by attributes.
+Filters entities by attributes & flags.
+
+Use [[Check Variable|MATT-Check Variable]] to filter MATT's saved [[variables|MATT-Variables]].
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
