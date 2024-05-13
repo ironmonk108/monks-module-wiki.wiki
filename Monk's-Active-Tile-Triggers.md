@@ -8,7 +8,7 @@ Install the module via Foundry's Add-on Modules screen.
 
 # $\color{red}{\textsf{MIDI}}$
 
-They currently do not work together. There is no ETA. Please log any issues that occur with using them both [[here|https://github.com/ironmonk88/monks-active-tiles/issues/new/choose]].
+MATT's [[Attack|MATT-Attack]] action currently does not work with MIDI's combat workflow modifications; any Attacks ran will not auto-roll damage, and possibly other issues. There is no ETA. Please log any issues that occur with using them both [[here|https://github.com/ironmonk88/monks-active-tiles/issues/new/choose]].
 
 # $\color{yellow}{\textsf{Upcoming Breaking Changes}}$
 
