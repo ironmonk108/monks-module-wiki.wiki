@@ -78,7 +78,7 @@ Used with various actions that display information or involve users in some way;
 * `Players Only`
 * `GM Only`
 * `Triggering Player`
-* `Triggering Token Owner` Any users who have ownership of the `Triggering Token`; this does not include the GM, as they automatically have ownership of anything in Foundry.
+* `Triggering Token Owner` Any users who have ownership of the `Triggering Token`; this does not include the GM, as they automatically have ownership of anything in Foundry. This can be used to trigger a tile as the GM while still involving the player who owns the token.
 * `Current Tokens Owner` As above, but the `Current Token Collection` instead of the `Triggering Token`.
 * `Current Users` The `Current Users Collection`, if one exists.
 
