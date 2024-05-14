@@ -79,7 +79,7 @@ Used with various actions; the Select Entity [[https://github.com/ironmonk88/mon
 * `GM Only`
 * `Triggering Player`
 * `Triggering Token Owner` Any users who have ownership of the `Triggering Token`; this does not include the GM, as they automatically have ownership of anything in Foundry.
-* `Current Tokens Owner` As above, but the `Current Token Collection` instead of the `Triggering Token.
+* `Current Tokens Owner` As above, but the `Current Token Collection` instead of the `Triggering Token`.
 * `Current Users` The `Current Users Collection`, if one exists.
 
 # Page Last Updated
