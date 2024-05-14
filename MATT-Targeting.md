@@ -70,7 +70,7 @@ Only used with [[Move|MATT-Move]] in conjunction with [[Stop Token Movement|MATT
 
 ## User Selector
 
-[[[MATT/MATT_Targeting/User_Selector.png](https://github.com/ironmonk88/monks-module-wiki/blob/0d023d86e290e423bbc3fd32bd94b24590db4273/MATT/MATT_Targeting/User_Selector.png)]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0d023d86e290e423bbc3fd32bd94b24590db4273/MATT/MATT_Targeting/User_Selector.png]]
 
 Used with various actions; the Select Entity [[https://github.com/ironmonk88/monks-module-wiki/blob/49d77f237239ba70a95c4126c3c8050acf21c0d8/MATT/MATT_Targeting/Select_Entity.png]] button can be used to directly select a user in the player list, or the dropdown can be used to configure which groups of users are targeted.
 
