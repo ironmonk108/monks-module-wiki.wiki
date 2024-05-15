@@ -57,9 +57,10 @@ Use this to directly target a user in the player list to see the temporary image
 ## Notes
 
 * Any change, refresh, or canvas redraw will remove the temporary image.
+* Animated images will *not* be animated.
 
 # Sample Tiles That Use This Action
 
 # Page Last Updated
 
-MATT 11.21
+MATT 11.26
