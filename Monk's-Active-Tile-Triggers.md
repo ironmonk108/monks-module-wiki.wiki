@@ -82,6 +82,8 @@ These modules don't directly add additional functions to MATT, but they can stil
 
 The action list is extremely long and can be scrolled through.
 
+Actions added by modules are grouped by module at the bottom of the action list.
+
 ## Core Actions
 
 * [[Activate/Deactivate|MATT-Activate/Deactivate]] <sup>GM</sup>
