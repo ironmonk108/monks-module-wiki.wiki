@@ -55,6 +55,7 @@ The value of the variable to be stored. Values will be stored as an integer if a
 * `_null` will delete that variable from the targeted tiles.
 * Accepts [[dice notation|Core-Dice]].
 * To set a variable to `true`, use `= true`. Otherwise it has no way to know if this is a string "true" or an actual true.
+* Accepts clamp function; `= Math.clamped(({{entity.rotation}} + 10), 150, 200)`.
 
 ### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
@@ -69,4 +70,4 @@ This field accepts handlebar expressions. If you set it to be an attribute from 
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
 
 # Page Last Updated
-MATT 11.23
+MATT 11.26
