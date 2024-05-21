@@ -106,7 +106,9 @@ $\color{red}{\textsf{Warning}}$ This setting is not compatible with Levels.
 
 ### Once Per Token
 
-Check this to have a tile only trigger once per token. Requires Tile History to be turned on. For more advanced functions, use [[Filter by Token Trigger Count|MATT-Filter by Token Trigger Count]].
+Check this to have a tile only trigger once per token. Requires Tile History to be turned on. For more advanced functions, use [[Filter by Token Trigger Count|MATT-Filter by Token Trigger Count]]. 
+
+Having this option enabled requires the user to have a token selected when triggering the tile; the tile will not trigger otherwise.
 
 ### Min. Required to Trigger
 
@@ -173,5 +175,5 @@ Clicking this will bring up the file browser; you can select any image found wit
 All the images added to the tile will be shown here.
 
 # Page Last Updated
-* MATT 11.18
+* MATT 11.26
 * Perceptive 2.9.4
