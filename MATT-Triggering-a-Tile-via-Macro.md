@@ -1,5 +1,11 @@
 # Triggering a Tile Via Macro
 
+## Quick Trigger Function
+
+```js
+game.MonksActiveTiles.triggerTile('Scene.ykdBMiSq6M7Qu1Yy.Tile.KSaaDmKLQ390bJMd')
+```
+
 ## ID Trigger
 
 ```js
@@ -88,4 +94,4 @@ Tagger.getByTag("Test Tag")[0].trigger({tokens:[canvas.tokens.controlled[0].docu
 ```
 
 # Page Last Updated
-* MATT 11.01
+* MATT 11.27
