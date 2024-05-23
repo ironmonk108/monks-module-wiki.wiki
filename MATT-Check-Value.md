@@ -23,7 +23,8 @@ The direction the triggering token was moving.
 
 ### Misc
 
-* `darkness` `< > =` operators and a range of `0` to `1` in 0.01 increments.
+* `darkness` `< > =` operators and a range of `0` to `1` in 0.01 increments. 
+* `time` `< > =` operators, and a value of minutes after midnight.
 
 ## Value
 
