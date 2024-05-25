@@ -18,7 +18,7 @@ Example of a tile that [[creates tokens|MATT-Create Token]] within itself, which
 
 ## Causing Infinite Loops
 
-[[Landings|MATT-Landing]] and any of the various logic functions that redirect the action flow to landings can cause an infinite loop if the landing is placed before the jump.
+[[Landings|MATT-Landing]] and any of the various logic functions that redirect the action flow to landings can cause an infinite loop if the landing is placed before the jump/redirect to that landing.
 
 Other ways to cause infinite loops include doing something that will trigger the tile and cause the resulting action again (these are not all possible ways to create an infinite loop, just some examples).
 * An `On Token Create` trigger that [[Creates a Token|MATT-Create Token]] within the tile.
