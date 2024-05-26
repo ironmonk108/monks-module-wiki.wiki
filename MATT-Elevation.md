@@ -16,19 +16,19 @@ Use this to directly change the elevation of an entity; the following entity typ
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
 
-Use this to select the triggering token as the action's target
+Use this to change the elevation of the triggering token.
 
 ### Tokens Within Triggering Tile
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Tokens_Within_Tile.png]]
 
-Use this to select all tokens within the triggering tile as the action's target.
+Use this to change the elevation of all tokens within the triggering tile.
 
 ### Player Tokens
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
 
-Use this to select all player tokens on the scene as the action's target.
+Use this to change the elevation of all player tokens on the triggering scene.
 
 ### Current Tokens
 
