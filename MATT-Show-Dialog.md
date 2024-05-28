@@ -54,7 +54,7 @@ This field accepts HTML that can be used to customize the dialog and display mor
 * Several examples of some HTML will be provided below.
 * If using "row" or "column", replace them with "flexrow" or "flexcol" respectively. See Example 3.
 
-The three examples below were all made to work with the 'Confirm' type. 
+The three examples below were all made to work with the `Confirm` type. 
 
 #### Example 01
 
