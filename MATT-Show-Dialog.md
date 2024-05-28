@@ -99,7 +99,7 @@ The three examples below were all made to work with the `Confirm` type, and will
 
 #### Example 03
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/c4c9f59f3ad576490c8828ada7e48108518775aa/MATT/Actions/Show_Dialog/Show_Dialog_03.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/af76780bb857368198b233e1da14d9eaafaf17de/MATT/Actions/Show_Dialog/Show_Dialog_03.png]]
 
 <details><summary>Click here to view HTML</summary>
 <p>
@@ -108,14 +108,14 @@ The three examples below were all made to work with the `Confirm` type, and will
    <form>
   Choose your favorite dessert:
 <input type="hidden" id="dialog-redirect" name="goto" />
-    <div class="flexrow">
-        <div class="flexcol" style="background-color:#FFB695;">
+        <div class="flexrow" style="background-color:#FFB695;">
   <button type="button" onclick="$('#dialog-redirect').val('Cake');">Cake</button>
   <button type="button" onclick="$('#dialog-redirect').val('Ice Cream');">Ice Cream</button>
         </div>
-        <div class="flexcol" style="background-color:#96D1CD;">
+        <div class="flexrow" style="background-color:#96D1CD;">
   <button type="button" onclick="$('#dialog-redirect').val('Pie');">Pie</button>
  <button type="button" onclick="$('#dialog-redirect').val('Cookies');">Cookies</button>
+	</div>
 </form>
 ```
 
