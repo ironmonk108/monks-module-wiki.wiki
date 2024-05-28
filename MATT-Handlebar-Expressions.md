@@ -2,6 +2,8 @@
 
 Handlebar expressions can be used to display or normalize data in actions.
 
+> Wherever you place the handlebars, it will instead be treated as the actual data; IE: `{{user.name}}` will be treated as `Gamemaster` if Gamemaster triggers that action.
+
 You may need to include `[0]` if there is an array, such as more than one current token or more than one roll table result.
 
 If your result includes special characters, use triple handlebars on each side: `{{{value.text.[0]}}}`.
