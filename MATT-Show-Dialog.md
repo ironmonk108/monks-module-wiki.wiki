@@ -54,6 +54,8 @@ This field accepts HTML that can be used to customize the dialog and display mor
 * Several examples of some HTML will be provided below.
 * If using "row" or "column", replace them with "flexrow" or "flexcol" respectively. See Example 3.
 
+The three examples below were all made to work with the 'Confirm' type. 
+
 #### Example 01
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/74fde4338081c9ba4aa4e405cfb8f13294fc3ca6/MATT/Actions/Show_Dialog/Show_Dialog_01.png]]
