@@ -156,6 +156,10 @@ Adds tabs across the top of the journal window; opening a blank tab with the `+`
 
 By dragging an actor onto a blank tab, it will add that actor to the journal window if you need to reference it during encounters.
 
+Not available in all systems.
+
+* D&D 5th Edition.
+
 ## Token Dialog
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7825b6c8d0fdd4e33ea24cabb1519a3bab427838/Monks_Enhanced_Journal/Token_Dialog/Token_Dialog_Example.gif]]
