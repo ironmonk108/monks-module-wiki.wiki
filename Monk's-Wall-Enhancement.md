@@ -8,7 +8,7 @@ Install the module via Foundry's Add-on Modules screen.
 
 ## Usage & Current Features
 
-### Drag wall points together
+### Drag Wall Points Together
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/ff589e5389aef6a7acdc011e93790a533492eaa4/Monks_Wall_Enhancement/Drag_Wall_Points.gif]]
 
