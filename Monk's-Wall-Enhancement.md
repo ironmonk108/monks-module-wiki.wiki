@@ -90,6 +90,12 @@ Adds the option for one-way doors. If your door has a direction on it, then play
 
 Please note, the direction of these one-way doors works opposite from how normal one way walls do.
 
+### See Walls on Other Layers
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/78724a5bb6b95b310fa46fd53bf854f4b6323e69/Monks_Wall_Enhancement/Toggle_Walls_Display.png]]
+
+Adds the `Toggle Walls Display` button to the wall layer; turning this on enables you to see walls while on other layers.
+
 ### Wall Hotkeys Support
 
 Adds the option to set up hotkeys to quickly swap your currently draw-able wall type.
