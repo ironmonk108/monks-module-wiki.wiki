@@ -10,13 +10,13 @@ Install the module via Foundry's Add-on Modules screen. Requires [[Chat Commande
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/5ee0b3a3bed49daa6a69759d0ccada1684456b2e/Monks_Chat_Timer/Chat_Timer_Example.gif]]
 
-Allows ``/timer`` to be used as a chat command; this will produce a countdown timer in the chat window; format as `/timer Number String (String)`.
+Allows ``/timer`` to be used as a chat command; this will produce a countdown timer in the chat window; format as `/timer 5 flavor:Flavor String followup:Follow Up String`.
 
 * ``/timer 5`` will produce a timer that counts up.
 * ``/timer -5`` will produce a timer that counts down.
-* ``/timer 5 Flavor`` will add flavor text to the timer that appears when it starts.
-* ``/timer 5 (Followup)`` will add follow up text that appears when the timer ends.
-* ``/timer 5 Flavor (Followup)`` will add both sets of text to the timer. Flavor text will appear once when the timer starts and again when the follow up appears.
+* ``/timer 5 flavor:Flavor String`` will add flavor text to the timer that appears when it starts.
+* ``/timer 5 followup:Follow Up String`` will add follow up text that appears when the timer ends.
+* ``/timer 5 flavor:Flavor String followup:Follow Up String`` will add both sets of text to the timer. Flavor text will appear once when the timer starts and again when the follow up appears.
 
 This also adds the [[Chat Timer|MATT-Chat Timer]] action to [[Monk's Active Tile Triggers]].
 
