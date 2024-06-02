@@ -5,7 +5,7 @@ Adjusts your in-world clock by the given amount of time.
 ## Time
 
 Accepts positive or negative numbers; in minutes.
-* `+` and `-` operators are accepted; [[Space is Important|MATT-Space is Important]].
+* `+` and `-` operators are accepted.
 * Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]]
 * Accepts math functions.
 
