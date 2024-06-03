@@ -113,7 +113,7 @@ If the destination is on the same scene, this will pan the canvas to the destina
 
 ## Trigger at Destination
 
-If checked, this triggers any tiles underneath the token upon arriving at it's destination.
+Teleporting into a tile **does not** trigger `enter` triggers unless this is checked, this triggers any tiles with `enter` triggers underneath the token upon arriving at it's destination.
 
 $\color{yellow}{\textsf{Warning}}$: This can cause an [[Infinite Loop|MATT-Infinite Loops]] if the destination tile also has a Teleport action with this option checked.
 
@@ -140,7 +140,7 @@ Overrides the default teleport wash color for this tile. Leave it blank to use t
 * Cross-scene teleporting requires a Gamemaster level user to be logged in.
 * Cross-scene teleporting with `Delete Source Token` is going to mess up your combat tracker initiatives if its used in-combat. Its just how Foundry works, initiative is tied to the original token, which was deleted. There is no way around it besides not deleting the token.
 * If the destination cannot be found, the token will instead continue to the original location.
-* Teleporting into a tile **does not** trigger `enter` triggers; teleporting out of a tile **does not** trigger `exit` triggers.
+* Teleporting out of a tile **does not** trigger `exit` triggers.
 * This action includes a [[Stop Token Movement|MATT-Stop Token Movement]] regardless of where in the action list it is, even if the action isn't actually ran due to various checks. Build in a [[Move|MATT-Move#original-destination]] to the original destination if the teleport isn't ran due to requirements not being met.
 * $\color{yellow}{\textsf{Important}}$ There's a glitch with this action when its triggered by entering a tile from the bottom-right; the token is moved and it's location in the token document is saved, but it isn't visually updated on the canvas until another change modifies or accesses it's token document. As far as we can tell, this is an issue with Foundry's canvas and not MATT.
 # Sample Tiles That Use This Action
