@@ -52,7 +52,7 @@ The assign XP window can also be opened with the macro ```game.MonksTokenBar.ass
 
 ## Convert to Lootable
 
-Clicking the convert button will attempt to convert your selected tokens to a loot entity; the module currently supports [[Item Piles|https://foundryvtt.com/packages/item-piles]] and [[Monk's Enhanced Journal's|Monk's Enhanced Journal]] loot journal. Converting loot can be set to occur automatically once combat has ended.
+Clicking the convert button (on the left-hand token layer tools) will convert your selected tokens to a loot entity; the module currently supports [[Item Piles|https://foundryvtt.com/packages/item-piles]] and [[Monk's Enhanced Journal's|Monk's Enhanced Journal]] loot journal. Converting loot can be set to occur automatically once combat has ended.
 
 Items of certain types such as feats and backgrounds are excluded from being added to the lootable.
 
