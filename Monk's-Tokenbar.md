@@ -56,7 +56,7 @@ Clicking the convert button will attempt to convert your selected tokens to a lo
 
 Items of certain types such as feats and backgrounds are excluded from being added to the lootable.
 
-Automatic post-combat loot conversion can be enabled in the module settings; any tokens with a disposition of `Hostile` will be converted.
+Automatic post-combat loot conversion can be enabled in the module settings; any tokens with a disposition other than `Friendly` will be converted.
 
 ## Limit Token Movement
 
