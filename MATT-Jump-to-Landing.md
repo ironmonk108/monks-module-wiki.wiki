@@ -30,7 +30,9 @@ Limits the jump to the landing to ``X`` loops, then continues down the action li
 * [[Ooze Splitter\|ST-Ooze-Splitter]]
 * [[Randomized Actions\|ST-Randomized Actions]]
 * [[Reference Player Count\|ST-Reference Player Count]]
+* [[Shifting Walls\|ST-Shifting Walls]]
 * [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 
 # Page Last Updated
-MATT 11.17
+* Foundry 12.325
+* MATT 12.01
