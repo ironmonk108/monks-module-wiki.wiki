@@ -2,7 +2,7 @@
 
 # Shifting Walls
 
-Random opens/closes whatever amount of secret doors you want; it will look like the walls are shifting to players.
+Random opens/closes whatever amount of secret doors you want; it will look like the walls are shifting to players. Requires all the doors to have a shared [[Tagger|MATT-Use Tagger]] Tag.
 
 ## Setup Required
 
