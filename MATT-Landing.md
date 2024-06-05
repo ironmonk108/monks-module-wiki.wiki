@@ -177,6 +177,7 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[Reset Scene\|ST-Reset Scene]]
 * [[Rotation Puzzle, Basic\|ST-Rotation Puzzle Basic]]
 * [[Schrödinger's Mimic\|ST-Schrodingers Mimic]]
+* [[Shifting Walls\|ST-Shifting Walls]]
 * [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 * [[Split the Party Trap\|ST-Split the Party Trap]]
 * [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]]
@@ -185,7 +186,7 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-
-* MATT 11.23
+* Foundry 12.325
+* MATT 12.01
 * Lock & Key 2.0.7
 * Perceptive 2.9.4
