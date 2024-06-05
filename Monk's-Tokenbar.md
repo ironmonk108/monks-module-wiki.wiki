@@ -14,8 +14,7 @@ Tokens will be added to the tokenbar when they are placed on the scene and certa
 
 * The originating actor is owned by a player AND the token is of friendly disposition.
 * Any token can be set to display on the tokenbar regardless using the dropdown in the token configuration window.
-
-Or the Tokenbar can be configured to pull actors from the Party sheet (PF2 only).
+* Or the Tokenbar can be configured to pull actors from the Party sheet (PF2 only).
 
 Left-clicking a token on the tokenbar will select that token and pan the canvas to it. Double left-clicking a token will open that token's sheet as the GM, and open it for players if they have sufficient permission to view it.
 * Players and the GM can `CTRL`+ left-click on a token to target it.
