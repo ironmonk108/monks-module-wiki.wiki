@@ -85,6 +85,8 @@ Use this to target walls with a Tag matching your [[Use Tagger|MATT-Use Tagger]]
 # Sample Tiles That Use This Action
 
 * [[Motion Activated Door\|ST‐Motion Activated Door]]
+* [[Shifting Walls\|ST-Shifting Walls]]
 
 # Page Last Updated
-MATT 11.12
+* Foundry 12.325
+* MATT 12.01
