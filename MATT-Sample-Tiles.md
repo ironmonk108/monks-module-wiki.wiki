@@ -100,6 +100,7 @@ Various `enter` & `exit` triggers or combination of.
 | Tile Description | Included System | Foundry Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[Rotation Puzzle, Basic\|ST-Rotation Puzzle Basic]] | | | | | ✔️ | 
+| [[Shifting Walls\|ST-Shifting Walls]] | | v12 | | | ✔️ | 
 
 ## Request Roll Variations
 
