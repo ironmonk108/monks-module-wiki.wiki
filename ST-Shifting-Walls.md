@@ -12,7 +12,7 @@ Random opens/closes whatever amount of secret doors you want; it will look like 
 
 * [[Change Wall/Door|MATT-Change Wall/Door]]
 * [[Jump to Landing|MATT-Jump to Landing]]
-  * There needs to be a limit here or you'll crash from an [[infinite loop|MATT-Infinite Loops]].
+  * There needs to be a limit here or you'll crash from an [[infinite loop|MATT-Infinite Loops]]. Loop amount should be however many doors you want toggled.
 * [[Landing|MATT-Landing]]
 * [[Position in the List|MATT-Position in the List]]
 * [[Set Active Tiles Current Collection|MATT-Set Active Tiles Current Collection]]
