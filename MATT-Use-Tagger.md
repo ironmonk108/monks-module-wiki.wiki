@@ -6,7 +6,10 @@ By having [[Tagger|https://foundryvtt.com/packages/tagger]] installed and active
 
 Targeting a Tag will add a new icon to the action list for that action, to show that it's targeting a Tag instead of directly targeting a Tagged entity. Directly targeting something will display the first Tag on that entity in the action list, instead of displaying the random ID of it.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/4f9c39d0e3470e62dd6cc77f41a52fe21b181ff1/MATT/Use_Tagger/Use_Tagger_Action_List.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/40897409ac9846d52a435c3623cdb9485f4325ae/MATT/Use_Tagger/Use_Tagger_Action_List.png]]
+* First Activate directly targets another tile that has no Tag; that tile's random ID is displayed.
+* Second Activate directly targets another tile that has the `Pressure Plate` Tag; the first Tag is displayed.
+* Third Activate targets all Entities with the `Pressure Plate Tag that can be Activated; the Tag name and Tag symbol is displayed.
 
 ### Checkbox Button
 
