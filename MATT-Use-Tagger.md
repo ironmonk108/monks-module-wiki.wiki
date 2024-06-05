@@ -8,8 +8,8 @@ Targeting a Tag will add a new icon to the action list for that action, to show 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/40897409ac9846d52a435c3623cdb9485f4325ae/MATT/Use_Tagger/Use_Tagger_Action_List.png]]
 * First Activate directly targets another tile that has no Tag; that tile's random ID is displayed.
-* Second Activate directly targets another tile that has the `Pressure Plate` Tag; the first Tag is displayed.
-* Third Activate targets all Entities with the `Pressure Plate Tag that can be Activated; the Tag name and Tag symbol is displayed.
+* Second Activate directly targets another tile that has the `Pressure Plate` Tag; the first Tag name is displayed.
+* Third Activate targets all Entities with the `Pressure Plate` Tag that can be Activated; the Tag name and Tag symbol is displayed.
 
 ### Checkbox Button
 
