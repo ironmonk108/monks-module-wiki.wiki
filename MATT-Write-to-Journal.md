@@ -57,7 +57,7 @@ The text field here accepts [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
 The text field here accepts custom HTML formatting that will be used when writing to the journal.
 
-* ``<p>`` Add this to the start of the text field to have each write be on its own line.
+* ``<p>`` `</p> Defines a paragraph. [[https://www.w3schools.com/tags/tag_p.asp]]
 
 ## Write
 
