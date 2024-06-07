@@ -28,8 +28,6 @@ Both the flavor & text fields accept handlebar expressions, which can be used to
 
 Both the flavor & text fields accept HTML formatting.
 
-* ``<p>`` Add this to the start of a text block to have it appear on its own line.
-
 ## Speaker
 
 If no specific speaker is selected and this is triggered with no tokens, the Gamemaster will the chat message's speaker.
