@@ -28,6 +28,8 @@ Both the flavor & text fields accept handlebar expressions, which can be used to
 
 Both the flavor & text fields accept HTML formatting.
 
+* ``<p>`` `</p>` Defines a paragraph. [[https://www.w3schools.com/tags/tag_p.asp]]
+
 ## Speaker
 
 If no specific speaker is selected and this is triggered with no tokens, the Gamemaster will the chat message's speaker.
