@@ -18,7 +18,7 @@ To select a location, just click a valid entity type or click a blank spot on th
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/49d77f237239ba70a95c4126c3c8050acf21c0d8/MATT/MATT_Targeting/This_Tile.png]]
 
-Used by actions that can affect tiles or some actions with destinations; it just sets the tile to target itself. 
+Used by actions that can affect tiles or some actions with destinations; it just sets the tile to target itself, or the destination to be the tile.
 
 ## Triggering Token
 
