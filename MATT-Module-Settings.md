@@ -1,5 +1,9 @@
 # MATT Module Settings
 
+## Show Imageless Tile
+
+As of Foundry V12, tiles with no image are no longer visible while on the token layer; enable this setting to keep them visible regardless.
+
 ## Default Trigger
 
 Select a type of trigger to be used as a default on newly created tiles. See [[Trigger Methods|MATT-Trigger Methods]] for descriptions.
