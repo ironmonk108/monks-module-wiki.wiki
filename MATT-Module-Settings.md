@@ -2,7 +2,7 @@
 
 ## Show Imageless Tile
 
-As of Foundry V12, tiles with no image are no longer visible while on the token layer; enable this setting to keep them visible regardless.
+As of Foundry V12, tiles with no image are no longer visible while on any non-tile layer; enable this setting to keep them visible regardless.
 
 ## Default Trigger
 
