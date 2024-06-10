@@ -8,7 +8,7 @@ Shows the tile's ID when mouse-overed; click it to copy the ID to your clipboard
 
 ## Name
 
-A name for the tile; this will be displayed in place of the tile ID if the tile is directly targeted using [[Select Entity|MATT-Select Entity]], or when using Scene Regions to trigger the tile.
+A name for the tile; this will be displayed in place of the tile ID if the tile is directly targeted using [[Select Entity|MATT-Targeting#select-entity--select-location)]], or when using Scene Regions to trigger the tile.
 
 ## Save as Template
 
