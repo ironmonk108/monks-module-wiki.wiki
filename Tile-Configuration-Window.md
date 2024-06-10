@@ -1,10 +1,14 @@
 # Tile Configuration Window
 
-## Entity ID
+## Entity ID (Core)
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7bbf3ac25834b8dcf522408a8af55a29cab39d45/MATT/Tile_Configuration_Window/Entity_ID_Button.png]]
 
 Shows the tile's ID when mouse-overed; click it to copy the ID to your clipboard. Right-click to get the tile's UUID copied to your clipboard.
+
+## Name
+
+A name for the tile; this will be displayed in place of the tile ID if the tile is directly targeted using [[Select Entity|MATT-Select Entity]], or when using Scene Regions to trigger the tile.
 
 ## Save as Template
 
@@ -12,7 +16,7 @@ Shows the tile's ID when mouse-overed; click it to copy the ID to your clipboard
 
 This button will regardless of which tab you're currently on; Click this button on the tile configuration window AFTER saving the tile and re-opening it. You will asked to name the template, and then the tile's data will be saved to the [[Tile Templates|MATT-Tile Templates]] directory.
 
-## Update Tile
+## Update Tile (Core)
 
 You need to click this button to save the tile settings. Closing the window without using this will revert it back to it's previous state.
 
@@ -175,5 +179,6 @@ Clicking this will bring up the file browser; you can select any image found wit
 All the images added to the tile will be shown here.
 
 # Page Last Updated
-* MATT 11.26
+* Foundry 12.327
+* MATT 12.01
 * Perceptive 2.9.4
