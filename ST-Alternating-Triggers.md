@@ -18,6 +18,8 @@ Optional: Add a [[Reset Tile Trigger History|MATT-Reset Tile Trigger History]] i
   * Trigger Count `% 2 == 0`
 * [[Landing|MATT-Landing]]
 
+The [[Scrolling Texts|MATT-Scrolling Text]] are for informative purposes only.
+
 ## [[Tile Template|MATT-Tile Templates]]
 
 <div>
