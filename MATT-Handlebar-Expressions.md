@@ -23,6 +23,8 @@ If your result includes special characters, use triple handlebars on each side: 
 * ~~``{{value.turn}}`` The combat turn value when triggered by the Combat Turn Start trigger.~~
 * ``{{variable.valuename}}`` References a stored [[variable|MATT-Variable]].
 
+Handlebars can also reference an entity's attributes; ``{{token.skills.prc.passive}}`, or ``{{tile.texture.src}}``. Depending on the use case, ``{{entity}}`` may need to be used in place of either `token` or `tile.
+
 ## Using Handlebar Expressions
 
 These are just examples; all actions with value or text fields accept handlebar expressions now.
