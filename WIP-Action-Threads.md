@@ -83,3 +83,5 @@ By *checking* `Stop When Reached in Code`  on the `_enter` landing, its possible
 Example below:
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/fe01e4cde1c1669c888101023123fbedc211bb79/MATT/Action_Threads/Auto_Landings_02.png]]
+
+The double-click trigger is still present, but any time the tile is triggered via this method, it will start at the top and hit the `_enter` landing, automatically stopping it before anything actually runs. `_enter` and `_exit` start at their respective landings still.
