@@ -6,7 +6,7 @@ Examples below get overly complicated in order to demonstrate various interactio
 
 ## Basic Action Thread
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/1a4b2b88235f54e77c99f6feaa68337abe6b67f6/MATT/Action_Threads/Base_Action_Thread.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/6894b21bb2427f5c69e8daa417399449cb847300/MATT/Action_Threads/Base_Action_Thread.png]]
 
 When a tile is triggered, it starts at the top of the action list (unless auto-landings are involved, more on them later). This is the base action thread, and it will run all the actions in it until some kind of logic or event causes it branch or stop.
 
@@ -27,3 +27,17 @@ With the module setting [[Show Landing Hightlight|MATT-Module-Settings#show-land
 [[https://github.com/ironmonk88/monks-module-wiki/blob/8863d3ed106e8ab87fec51f05427db553f386611/MATT/Action_Threads/Subthread_Actions_03.gif]]
 
 There is no limit to subthreads, beyond what you can work with in the UI.
+
+## Stops
+
+The action thread completely stops when it encounters one of the following:
+
+### 1. Landing
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/bc76d98cdac38b8e6715ed51b3c2c78df6f72d50/MATT/Action_Threads/Stop_01.png]]
+
+A [[Landing|MATT-Landing]] with `Stop When Reached in Code` *checked*. Having this checked will add the [[https://github.com/ironmonk88/monks-module-wiki/blob/d6942868f190b8f713cd24e7ad3e44158a40244e/MATT/Logic/Landing/Stop.png]] symbol to the end of the landing in the action list to signify that the landing is a stop. This will cause each Landing to just be the start of a brand new thread, instead of both a new thread and a subthread (more on new threads later).
+
+2. A [[Activate/Deactivate|MATT-Activate Deactivate]] that deactivates the tile itself. Any further actions in this action thread will have a red line through them to signify that they will not be run (this does not mean the actions cannot be run as part of another subthread).
+
+3. A [[Stop Remaining Actions|MATT-Stop Remaining Actions]] targeting the tile itself. 
