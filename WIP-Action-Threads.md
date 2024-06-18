@@ -78,7 +78,7 @@ A triggered event automatically start at the *first valid* auto-landing, *if one
 
 Example below:
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/56a434be44937c25a138a9a1116018dd9c931265/MATT/Action_Threads/Auto_Landings_01.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/45e88847997f1aec8f3f095692e0353aa2f0b49f/MATT/Action_Threads/Auto_Landings_01.png]]
 
 The `_enter` landing has `Stop When Reached in Code` *unchecked*. This means that any triggered event that does not meet either the `_enter` or `_exit` method requirements starts at the top. Since this tile has the `double-click` trigger as well, that means that anyone double-clicking the tile will start there and proceed to activate the light.
 
