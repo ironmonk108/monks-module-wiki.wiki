@@ -74,19 +74,15 @@ Example below of an `enter` trigger that turns a light on, and an `exit` trigger
 
 ### Auto-Landings & the Basic Action Thread
 
-A triggered event automatically start at the *first valid* auto-landing, *if one exists*. If an auto-landing that meets any of the requirements does not exist, the action flow instead starts at the Basic Action Thread like usual.
-
-Example below:
+A triggered event automatically start at the *first valid* auto-landing, *if one exists*. If an auto-landing that meets any of the requirements does not exist, the action flow instead starts at the Basic Action Thread like usual. Example below:
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/097e69f431293cbf5adaff2ca9ef180ce3976b07/MATT/Action_Threads/Auto_Landings_01.png]]
 
 The `_enter` landing has `Stop When Reached in Code` *unchecked*. This means that any triggered event that does not meet either the `_enter` or `_exit` method requirements starts at the top. Since this tile has the `double-click` trigger as well, that means that anyone double-clicking the tile will start there and proceed to activate the light.
 
-By *checking* `Stop When Reached in Code`  on the `_enter` landing, its possible to set up an action flow that prevents the tile from being run except by any event that matches the used auto-landings.
+By *checking* `Stop When Reached in Code`  on the `_enter` landing, its possible to set up an action flow that prevents the tile from being run except by any event that matches the used auto-landings. Example below:
 
-Example below:
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/fe01e4cde1c1669c888101023123fbedc211bb79/MATT/Action_Threads/Auto_Landings_02.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/a27971f7f20bb8659f48129d731649e73735c802/MATT/Action_Threads/Auto_Landings_02.png]]
 
 The double-click trigger is still present, but any time the tile is triggered via this method, it will start at the top and hit the `_enter` landing, automatically stopping it before anything actually runs. `_enter` and `_exit` start at their respective landings still.
 
