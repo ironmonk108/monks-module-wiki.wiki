@@ -32,7 +32,7 @@ There is no limit to subthreads, beyond what you can work with in the UI.
 
 The action thread completely stops when it encounters one of the following:
 
-### 1. Landing
+### 1. Landing w/ Stop When Reached in Code
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/48940c894059e44c60851c2be4f2170d77d7afa6/MATT/Action_Threads/Stop_01.png]]
 
