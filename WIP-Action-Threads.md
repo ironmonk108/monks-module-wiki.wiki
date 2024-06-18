@@ -57,3 +57,29 @@ Just like Deactivating itself, a [[Stop Remaining Actions|MATT-Stop Remaining Ac
 Example below of a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] targeting the tile itself. 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/93bdc0e30f48389b1566e9dcdbd278331867c292/MATT/Action_Threads/Stop_04.png]]
+
+## Separate Actions Threads
+
+As mentioned above, to have new action threads, use [[Landing|MATT-Landing]] with `Stop When Reached in Code` *checked*; this will add the [[https://github.com/ironmonk88/monks-module- wiki/blob/d6942868f190b8f713cd24e7ad3e44158a40244e/MATT/Logic/Landing/Stop.png]] to the end of the landing in the action display. 
+
+Action threads can be separated to keep specific actions limited to specific trigger events or specific logic results. There will be some examples of different use cases for the two options at various spots.
+
+## Auto-Landings
+
+[[Automatic Landings|MATT-Landing#automatic-landings]] can be used to run specific actions based on some criteria.
+
+### Auto-Landings & the Basic Action Thread
+
+A triggered event automatically start at the *first valid* auto-landing, *if one exists*. If an auto-landing that meets any of the requirements does not exist, the action flow instead starts at the Basic Action Thread like usual.
+
+Example below:
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/56a434be44937c25a138a9a1116018dd9c931265/MATT/Action_Threads/Auto_Landings_01.png]]
+
+The `_enter` landing has `Stop When Reached in Code` *unchecked*. This means that any triggered event that does not meet either the `_enter` or `_exit` method requirements starts at the top. Since this tile has the `double-click` trigger as well, that means that anyone double-clicking the tile will start there and proceed to activate the light.
+
+By *checking* `Stop When Reached in Code`  on the `_enter` landing, its possible to set up an action flow that prevents the tile from being run except by any event that matches the used auto-landings.
+
+Example below:
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/fe01e4cde1c1669c888101023123fbedc211bb79/MATT/Action_Threads/Auto_Landings_02.png]]
