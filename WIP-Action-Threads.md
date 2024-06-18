@@ -66,7 +66,7 @@ Action threads can be separated to keep specific actions limited to specific tri
 
 ## Auto-Landings
 
-[[Automatic Landings|MATT-Landing#automatic-landings]] can be used to run specific actions based on some criteria; this includes allowing different sets of actions for different trigger events.
+[[Automatic Landings|MATT-Landing#automatic-landings]] can be used to run specific actions based on some criteria; this includes allowing different sets of actions for different trigger events. This are effectively  new starting points in the action list.
 
 Example below of an `enter` trigger that turns a light on, and an `exit` trigger that turns the light off.
 
@@ -78,7 +78,7 @@ A triggered event automatically start at the *first valid* auto-landing, *if one
 
 Example below:
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/45e88847997f1aec8f3f095692e0353aa2f0b49f/MATT/Action_Threads/Auto_Landings_01.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/097e69f431293cbf5adaff2ca9ef180ce3976b07/MATT/Action_Threads/Auto_Landings_01.png]]
 
 The `_enter` landing has `Stop When Reached in Code` *unchecked*. This means that any triggered event that does not meet either the `_enter` or `_exit` method requirements starts at the top. Since this tile has the `double-click` trigger as well, that means that anyone double-clicking the tile will start there and proceed to activate the light.
 
