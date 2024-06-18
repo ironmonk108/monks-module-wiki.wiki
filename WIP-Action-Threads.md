@@ -36,7 +36,7 @@ The action thread completely stops when it encounters one of the following:
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/48940c894059e44c60851c2be4f2170d77d7afa6/MATT/Action_Threads/Stop_01.png]]
 
-A [[Landing|MATT-Landing]] with `Stop When Reached in Code` *checked*. Having this checked will add the [[https://github.com/ironmonk88/monks-module-wiki/blob/d6942868f190b8f713cd24e7ad3e44158a40244e/MATT/Logic/Landing/Stop.png]] symbol to the end of the landing in the action list to signify that the landing is a stop. This will cause each Landing to just be the start of a brand new thread, instead of both a new thread and a subthread (more on new threads later).
+A [[Landing|MATT-Landing]] with `Stop When Reached in Code` *checked*. Having this checked will add the ⬛ symbol to the end of the landing in the action list to signify that the landing is a stop. This will cause each Landing to just be the start of a brand new thread, instead of both a new thread and a subthread (more on new threads later).
 
 ### 2. Deactivate Itself
 
@@ -60,7 +60,7 @@ Example below of a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] target
 
 ## Separate Actions Threads
 
-As mentioned above, to have new action threads, use [[Landing|MATT-Landing]] with `Stop When Reached in Code` *checked*; this will add the [[https://github.com/ironmonk88/monks-module-wiki/blob/d6942868f190b8f713cd24e7ad3e44158a40244e/MATT/Logic/Landing/Stop.png]] to the end of the landing in the action display. 
+As mentioned above, to have new action threads, use [[Landing|MATT-Landing]] with `Stop When Reached in Code` *checked*; this will add the ⬛ to the end of the landing in the action display. 
 
 Action threads can be separated to keep specific actions limited to specific trigger events or specific logic results. There will be some examples of different use cases for the two options at various spots.
 
