@@ -14,7 +14,7 @@ There is no limit to how many actions can be in an action thread.
 
 ## Subthreads
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/afa249f26d011670529eff66a9836663837bc2af/MATT/Action_Threads/Subthread_Actions_01.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/89fc7b374648f6926253d185c235a12a780164d0/MATT/Action_Threads/Subthread_Actions_01.png]]
 
 By adding a [[Landing|MATT-Landing]] with `Stop When Reached in Code` *unchecked*, you can create Action Subthreads. Actions in a subthread will be run as part of the preceding thread, as well as any other threads that might redirect to this specific landing.
 
