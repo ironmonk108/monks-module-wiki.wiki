@@ -52,4 +52,8 @@ Example below of a Deactivate that *does not necessarily* render the following a
 
 ### 3. Stop Remaining Actions
 
-A [[Stop Remaining Actions|MATT-Stop Remaining Actions]] targeting the tile itself. 
+Just like Deactivating itself, a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] will cause the action thread to cease, and any actions following it to not run. These actions can still be from an alternate action thread.
+
+Example below of a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] targeting the tile itself. 
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/93bdc0e30f48389b1566e9dcdbd278331867c292/MATT/Action_Threads/Stop_04.png]]
