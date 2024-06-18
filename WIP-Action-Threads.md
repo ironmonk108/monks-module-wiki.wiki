@@ -38,6 +38,10 @@ The action thread completely stops when it encounters one of the following:
 
 A [[Landing|MATT-Landing]] with `Stop When Reached in Code` *checked*. Having this checked will add the [[https://github.com/ironmonk88/monks-module-wiki/blob/d6942868f190b8f713cd24e7ad3e44158a40244e/MATT/Logic/Landing/Stop.png]] symbol to the end of the landing in the action list to signify that the landing is a stop. This will cause each Landing to just be the start of a brand new thread, instead of both a new thread and a subthread (more on new threads later).
 
-2. A [[Activate/Deactivate|MATT-Activate Deactivate]] that deactivates the tile itself. Any further actions in this action thread will have a red line through them to signify that they will not be run (this does not mean the actions cannot be run as part of another subthread).
+### 2. Deactivate Itself
 
-3. A [[Stop Remaining Actions|MATT-Stop Remaining Actions]] targeting the tile itself. 
+A [[Activate/Deactivate|MATT-Activate Deactivate]] that deactivates the tile itself. Any further actions in this action thread will have a red line through them to signify that they will not be run (this does not mean the actions cannot be run as part of another subthread).
+
+### 3. Stop Remaining Actions
+
+A [[Stop Remaining Actions|MATT-Stop Remaining Actions]] targeting the tile itself. 
