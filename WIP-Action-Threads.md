@@ -82,7 +82,7 @@ The `_enter` landing has `Stop When Reached in Code` *unchecked*. This means tha
 
 By *checking* `Stop When Reached in Code`  on the `_enter` landing, its possible to set up an action flow that prevents the tile from being run except by any event that matches the used auto-landings. Example below:
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/1008f01e757c6390bcd30ad49da9b2977c1e3327/MATT/Action_Threads/Auto_Landings_02.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/78bd9301b8bacba3300a81f607f6c7a6feb955fc/MATT/Action_Threads/Auto_Landings_02.png]]
 
 The double-click trigger is still present, but any time the tile is triggered via this method, it will start at the top and hit the `_enter` landing, automatically stopping it before anything actually runs. `_enter` and `_exit` start at their respective landings still.
 
