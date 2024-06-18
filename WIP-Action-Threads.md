@@ -40,7 +40,15 @@ A [[Landing|MATT-Landing]] with `Stop When Reached in Code` *checked*. Having th
 
 ### 2. Deactivate Itself
 
+Example below of a Deactivate that renders the following actions unreachable.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/80d4327a3160b4e50d65b11ddb3cba844570933d/MATT/Action_Threads/Stop_02.png]]
+
 A [[Activate/Deactivate|MATT-Activate Deactivate]] that deactivates the tile itself. Any further actions in this action thread will have a red line through them to signify that they will not be run (this does not mean the actions cannot be run as part of another subthread).
+
+Example below of a Deactivate that *does not necessarily* render the following actions unreachable.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/80d4327a3160b4e50d65b11ddb3cba844570933d/MATT/Action_Threads/Stop_03.png]]
 
 ### 3. Stop Remaining Actions
 
