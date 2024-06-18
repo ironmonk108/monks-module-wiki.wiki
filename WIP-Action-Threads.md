@@ -46,7 +46,7 @@ Example below of a Deactivate that renders the following actions unreachable.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/80d4327a3160b4e50d65b11ddb3cba844570933d/MATT/Action_Threads/Stop_02.png]]
 
-Example below of a Deactivate that *does not necessarily* render the following actions unreachable, as the actions are still part of the subthread.
+Example below of a Deactivate that *does not necessarily* render the following actions unreachable, as the actions are still part of the subthread and could be run from a different direction.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/80d4327a3160b4e50d65b11ddb3cba844570933d/MATT/Action_Threads/Stop_03.png]]
 
