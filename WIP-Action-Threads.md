@@ -96,5 +96,4 @@ Some triggers can fulfill multiple auto-landings at once. A trigger always start
 
 In the below example, the GM will *never* trigger the `_exit` or `_dblclick` actions, as the `_gm` landing is first and takes priority for the Gamemaster. Players will start at the Basic Action Thread when they trigger it via `enter`, `_exit` when they trigger it via `exit`, and `_dblclick` when they `double-click` the tile.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/39839f9537b26ae96b835ed885c461df358f1ee5/MATT/Action_Threads/Auto_Landings_03.png]]
-
+[[https://github.com/ironmonk88/monks-module-wiki/blob/564a4f76bfd20f5e6549d4608845abab059dced9/MATT/Action_Threads/Auto_Landings_03.png]]
