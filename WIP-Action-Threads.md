@@ -6,7 +6,7 @@ Examples below get overly complicated in order to demonstrate various interactio
 
 ## Basic Action Thread
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/7c9d5bb19bced3480d8cce9e29fdfd95f92e6336/MATT/Action_Threads/Base_Action_Thread.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/89ea048b8735c21388cca220fa69315b9b66369d/MATT/Action_Threads/Base_Action_Thread.png]]
 
 When a tile is triggered, it starts at the top of the action list (unless auto-landings are involved, more on them later). This is the base action thread, and it will run all the actions in it until some kind of logic or event causes it branch or stop.
 
