@@ -124,7 +124,7 @@ Example below: The action threads will depending on whether the `shift` key was 
 
 This adds a % based chance to continue the action thread, with the remaining percentage being either to completely end the action thread, or instead go to a landing matching the `Go To` field.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/af2794a04ef0790e3e73fe58e3bcaa270d703ae1/MATT/Action_Threads/Random_Number_01.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/66b893e65d700fbaacac8c056bd2796f3394837e/MATT/Action_Threads/Random_Number_01.png]]
 
 ### Redirect Player Type
 
