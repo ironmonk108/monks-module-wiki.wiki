@@ -130,6 +130,6 @@ This adds a % based chance to continue the action thread, with the remaining per
 
 This can also be used to create `If/Then` action branching, but based on the permission levels of the triggering user. Example below:
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/4ee833d8689848f9b854b3a96360137d03ddc47d/MATT/Action_Threads/Redirect_Player_Type_01.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/4de290c6719ad49bd0bb10d6f86e80d611687726/MATT/Action_Threads/Redirect_Player_Type_01.png]]
 
 Any users who trigger the tile will be sent to `Player Enter` if they are only player level and will be hit with the [[Attack|MATT-Attack]], while any Gamemaster level users will instead be sent to `GM Enter` and be shown a [[dialog|MATT-Show Dialog]].
