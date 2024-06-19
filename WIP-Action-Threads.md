@@ -2,7 +2,7 @@
 
 Actions can be organized into different action threads using [[Landings|MATT-Landing]] and the various logic functions.
 
-Examples below may get overly complicated in order to demonstrate various interactions.
+Examples below may get increasingly overly complicated in order to demonstrate various interactions.
 
 ## Basic Action Thread
 
