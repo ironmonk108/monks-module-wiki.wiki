@@ -115,3 +115,9 @@ The various Check actions can be used to create `If/Then` action branching.
 Example below: The action threads will depending on whether the `shift` key was being held when the tile triggered. If it wasn't being held, the triggering token is hurt for 1000 damage. If they were holding the `shift` key, the triggering token is instead healed for 1000.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/1181af1253c83bb942235f750a8d613fc1d19445/MATT/Action_Threads/Check_Value_If_Then_01.png]]
+
+### Redirect Player Type
+
+This can also be used to create `If/Then` action branching, but based on the permission levels of the triggering user. Example below:
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/504f8bc99eaeb59fa4e0a2b643d6d5f74e09831b/MATT/Action_Threads/Redirect_Player_Type_01.png]]
