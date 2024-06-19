@@ -68,7 +68,7 @@ Example below of a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] target
 
 As mentioned above, to have new action threads, use [[Landing|MATT-Landing]] with `Stop When Reached in Code` *checked*; this will add the ⬛ to the end of the landing in the action display. 
 
-Action threads can be separated to keep specific actions limited to specific trigger events or specific logic results, while subthreads can be used to keep your action count by utilizing the same action for multiple threads. Example below:
+Action threads can be separated to keep specific actions limited to specific trigger events or specific logic results, while subthreads can be used to keep your action count minimized by utilizing the same action for multiple threads. Example below:
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/577c83e16d1f5f29cc642abe7279de69a638fc1c/MATT/Action_Threads/To_Stop_Or_Not_To_Stop.png]]
 
