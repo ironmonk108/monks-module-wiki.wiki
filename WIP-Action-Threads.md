@@ -58,6 +58,10 @@ Example below of a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] target
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/09bf8ab3009cb3bbbcaab8180858ae53b43f7463/MATT/Action_Threads/Stop_04.png]]
 
+### 4. Occasionally Trigger Tile
+
+[[Trigger Tile|MATT-Trigger Tile]] can also cause a stop. (Add more info later)
+
 ## Separate Actions Threads
 
 As mentioned above, to have new action threads, use [[Landing|MATT-Landing]] with `Stop When Reached in Code` *checked*; this will add the ⬛ to the end of the landing in the action display. 
@@ -134,6 +138,10 @@ This adds a % based chance to continue the action thread, with the remaining per
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7cabfe7b2285bdaf5ecc0f4c5ad5bd5888f6bf38/MATT/Action_Threads/Random_Number_01.png]]
 
+### Redirect Based on Method
+
+
+
 ### Redirect Player Type
 
 This can also be used to create `If/Then` action branching, but based on the permission levels of the triggering user. Example below:
@@ -145,3 +153,9 @@ Any users who trigger the tile will be sent to `Player Enter` if they are only p
 ## [[Infinite Loops]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e304880184807477a836b8abbdd520af3d5888ca/MATT/Action_Threads/Infinite_Loops_01.png]]
+
+[[Example 02]]
+
+
+## Loop Through Entities
+
