@@ -6,7 +6,7 @@ Action threads are generally run one a time, but there are a few ways to have si
 
 Examples below may get increasingly overly complicated in order to demonstrate various interactions.
 
-## Basic Action Thread
+# Basic Action Thread
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/6a9bed9bf95d3a01b86c270b5c27bfede4f38e77/MATT/Action_Threads/Base_Action_Thread_Dark.png]]
 
