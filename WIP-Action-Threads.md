@@ -100,4 +100,18 @@ In the below example, the GM will *never* trigger the `_exit` or `_dblclick` act
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/564a4f76bfd20f5e6549d4608845abab059dced9/MATT/Action_Threads/Auto_Landings_03.png]]
 
-## 
+## If/Then Statements
+
+### Checks
+
+The various Check actions can be used to create `If/Then` action branching.
+
+* [[Check Entity Count|MATT-Check Entity Count]]
+* [[Check Tile Trigger Count|MATT-Check Tile Trigger Count]]
+* [[Check Value|MATT-Check Value]]
+* [[Check Variable|MATT-Check Variable]]
+* [[Check Data|MATT-Check Data]]
+
+Example below: The action threads will depending on whether the `shift` key was being held when the tile triggered. If it wasn't being held, the triggering token is hurt for 1000 damage. If they were holding the `shift` key, the triggering token is instead healed for 1000.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/1181af1253c83bb942235f750a8d613fc1d19445/MATT/Action_Threads/Check_Value_If_Then_01.png]]
