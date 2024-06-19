@@ -108,7 +108,11 @@ In the below example, the GM will *never* trigger the `_exit` or `_dblclick` act
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/df58568010668c4af838650c39346b13a45db2ee/MATT/Action_Threads/Auto_Landings_03.png]]
 
-## Jump to Landing
+## Jumps, Redirects, & Branching
+
+`Jump to` & `Redirect` are the same thing and the terms can be used interchangeably. It just means "Go to a [[Landing|MATT-Landing]] whose name matches". See `Jump to Landing` below.
+
+### Jump to Landing
 
 [[Jump to Landing|MATT-Jump to Landing]] can be used to "jump" over sections of actions to continue their action thread.
 
@@ -118,7 +122,7 @@ In the example below, the [[Attack|MATT-Attack]] is never going to be ran, as th
 
 This *can* cause an [[Infinite Loop|MATT-Infinite Loop]] if your landing being jumped to precedes the actual jump. Infinite loops will have a dedicated section later.
 
-## If/Then Statements
+## If/Then Statements 
 
 Take care not to create [[Infinite Loops|MATT-Infinite Loops]].
 
