@@ -34,7 +34,7 @@ The action thread completely stops when it encounters one of the following:
 
 ### 1. New Action Thread
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/48940c894059e44c60851c2be4f2170d77d7afa6/MATT/Action_Threads/Stop_01.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/09bf8ab3009cb3bbbcaab8180858ae53b43f7463/MATT/Action_Threads/Stop_01.png]]
 
 A [[Landing|MATT-Landing]] with `Stop When Reached in Code` *checked*. Having this checked will add the ⬛ symbol to the end of the landing in the action list to signify that the landing is a stop. This will cause each Landing to just be the start of a brand new thread, instead of both a new thread and a subthread (more on new threads later).
 
@@ -44,11 +44,11 @@ An [[Activate/Deactivate|MATT-Activate Deactivate]] that deactivates the tile it
 
 Example below of a Deactivate that renders the following actions unreachable.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/80d4327a3160b4e50d65b11ddb3cba844570933d/MATT/Action_Threads/Stop_02.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/09bf8ab3009cb3bbbcaab8180858ae53b43f7463/MATT/Action_Threads/Stop_02.png]]
 
 Example below of a Deactivate that *does not necessarily* render the following actions unreachable, as the actions are still part of the subthread and could be run from a different direction.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/80d4327a3160b4e50d65b11ddb3cba844570933d/MATT/Action_Threads/Stop_03.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/09bf8ab3009cb3bbbcaab8180858ae53b43f7463/MATT/Action_Threads/Stop_03.png]]
 
 ### 3. Stop Remaining Actions
 
@@ -56,7 +56,7 @@ Just like Deactivating itself, a [[Stop Remaining Actions|MATT-Stop Remaining Ac
 
 Example below of a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] targeting the tile itself. 
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/93bdc0e30f48389b1566e9dcdbd278331867c292/MATT/Action_Threads/Stop_04.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/09bf8ab3009cb3bbbcaab8180858ae53b43f7463/MATT/Action_Threads/Stop_04.png]]
 
 ## Separate Actions Threads
 
@@ -90,7 +90,7 @@ By *checking* `Stop When Reached in Code`  on the `_enter` landing, its possible
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/df58568010668c4af838650c39346b13a45db2ee/MATT/Action_Threads/Auto_Landings_02.png]]
 
-The double-click trigger is still present, but any time the tile is triggered via this method, it will start at the top and hit the `_enter` landing, automatically stopping it before anything actually runs. `_enter` and `_exit` start at their respective landings still.
+The double-click trigger is still present, but any time the tile is triggered via this method, it will start at the top and hit the `_enter` landing, automatically stopping it before anything actually runs. `_enter` and `_exit` start at their respective auto-landings still.
 
 ### Multiple Valid Auto-Landings
 
