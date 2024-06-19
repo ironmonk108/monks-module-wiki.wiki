@@ -104,11 +104,11 @@ In the below example, the GM will *never* trigger the `_exit` or `_dblclick` act
 
 [[Jump to Landing|MATT-Jump to Landing]] can be used to "jump" over sections of actions to continue their action thread.
 
-In the example below, the [[Attack|MATT-Attack is never going to be ran, as the [[Jump to Landing|MATT-Jump to Landing]] immediately skips it by jumping to the `End` landing.
+In the example below, the [[Attack|MATT-Attack]] is never going to be ran, as the [[Jump to Landing|MATT-Jump to Landing]] immediately skips it by jumping to the `End` landing.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/2cdc29212a8975d0e4d8000b923d8f66047cd20b/MATT/Action_Threads/Jump_to_Landing_01.png]]
 
-
+This *can* cause an [[Infinite Loop|MATT-Infinite Loop]] if your landing being jumped to precedes the actual jump.
 
 ## If/Then Statements
 
@@ -139,3 +139,5 @@ This can also be used to create `If/Then` action branching, but based on the per
 [[https://github.com/ironmonk88/monks-module-wiki/blob/4de290c6719ad49bd0bb10d6f86e80d611687726/MATT/Action_Threads/Redirect_Player_Type_01.png]]
 
 Any users who trigger the tile will be sent to `Player Enter` if they are only player level and will be hit with the [[Attack|MATT-Attack]], while any Gamemaster level users will instead be sent to `GM Enter` and be shown a [[dialog|MATT-Show Dialog]].
+
+## [[Infinite Loops]]
