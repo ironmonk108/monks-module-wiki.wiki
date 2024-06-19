@@ -50,6 +50,8 @@ Example below of a Deactivate that *does not necessarily* render the following a
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/09bf8ab3009cb3bbbcaab8180858ae53b43f7463/MATT/Action_Threads/Stop_03.png]]
 
+Please note, a tile deactivating itself via [[Use Tagger|MATT-Use Tagger]] *will not* display the red strike-throughs. 
+
 ### 3. Stop Remaining Actions
 
 Just like Deactivating itself, a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] will cause the action thread to cease, and any actions following it to not run. This action does not display a red line crossing out the following actions in the same thread however. These actions can still be from an alternate action thread.
