@@ -24,7 +24,7 @@ The landing here named `Kill Mode` is the start of the subthread.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/0d38cdd8018c43a917a33a62baa9aee10a4c9de9/MATT/Action_Threads/Subthread_Actions_02.png]]
 
-With the module setting [[Show Landing Hightlight|MATT-Module-Settings#show-landing-highlight]] enabled, threads and subthreads will be color coded up to level 9, along with dotted-lines indicating subthreads and solid lines indicating new threads. Any past 10 will be grey just like 9.
+With the module setting [[Show Landing Hightlight|MATT-Module-Settings#show-landing-highlight]] enabled, threads and subthreads will be color coded up to level 8, along with dotted-lines indicating subthreads and solid lines indicating new threads. Threads 9+ will be grey.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/8863d3ed106e8ab87fec51f05427db553f386611/MATT/Action_Threads/Subthread_Actions_03.gif]]
 
