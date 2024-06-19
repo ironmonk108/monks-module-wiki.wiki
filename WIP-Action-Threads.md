@@ -140,11 +140,13 @@ Example below: The action thread ran will depending on whether the `shift` key w
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/1181af1253c83bb942235f750a8d613fc1d19445/MATT/Action_Threads/Check_Value_If_Then_01.png]]
 
-##### Create 1 Use Action Threads
+##### Create 1 Use Action Threads, or Create Gated Action Threads
 
 Checks can be used to create action threads that only will be run once, by adding some kind of action inside the thread that will disable it on future triggers.
 
-The example below uses [[Check Entity Count|MATT-Check Entity Count]] to check whether any entities with a [[Tagger|MATT-Use Tagger]] Tag (called "A Unique Tagger Tag" in the tile setup)
+The example below uses [[Check Entity Count|MATT-Check Entity Count]] to check whether any entities exist with a [[Tagger|MATT-Use Tagger]] Tag (called "A Unique Tagger Tag" in the tile setup); once it confirms that none exist, it continues down the action thread, then adds the Tag to itself, preventing this thread from continuing on future triggers.
+
+This can be utilized in reverse, to create action threads that are gated off until their requirements have been met.
 
 [[Example pic]]
 
