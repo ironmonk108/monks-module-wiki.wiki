@@ -62,7 +62,11 @@ Example below of a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] target
 
 As mentioned above, to have new action threads, use [[Landing|MATT-Landing]] with `Stop When Reached in Code` *checked*; this will add the ⬛ to the end of the landing in the action display. 
 
-Action threads can be separated to keep specific actions limited to specific trigger events or specific logic results. There will be some examples of different use cases for the two options at various spots.
+Action threads can be separated to keep specific actions limited to specific trigger events or specific logic results, while subthreads can be used to keep your action count by utilizing the same action for multiple threads. Example below:
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/577c83e16d1f5f29cc642abe7279de69a638fc1c/MATT/Action_Threads/To_Stop_Or_Not_To_Stop.png]]
+
+In this setup, we *could* duplicate the [[Active Effect|MATT-Active Effect]] that either adds or reduces frightened on crit fail/crit success restively, but we don't need to. Just uncheck `Stop When Reached in Code` on the `fail* and `crit success` landings so that they're subthreads and will be reached by continuing down the action list.
 
 ## Auto-Landings
 
@@ -95,3 +99,5 @@ Some triggers can fulfill multiple auto-landings at once. A trigger always start
 In the below example, the GM will *never* trigger the `_exit` or `_dblclick` actions, as well as never triggering the Basic Action Thread, as the `_gm` landing is first and takes priority for the Gamemaster. Players will start at the Basic Action Thread when they trigger it via `enter`, `_exit` when they trigger it via `exit`, and `_dblclick` when they `double-click` the tile.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/564a4f76bfd20f5e6549d4608845abab059dced9/MATT/Action_Threads/Auto_Landings_03.png]]
+
+## 
