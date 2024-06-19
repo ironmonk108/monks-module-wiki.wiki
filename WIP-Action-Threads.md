@@ -78,7 +78,7 @@ In this setup, we *could* duplicate the [[Active Effect|MATT-Active Effect]] tha
 
 ## Auto-Landings
 
-[[Automatic Landings|MATT-Landing#automatic-landings]] can be used to run specific actions based on some criteria; this includes allowing different sets of actions for different trigger events. This are effectively  new starting points in the action list.
+[[Automatic Landings|MATT-Landing#automatic-landings]] can be used to run specific actions based on some criteria; this includes allowing different sets of actions for different trigger events. These are effectively new starting points in the action list.
 
 Example below of an `enter` trigger that turns a light on, and an `exit` trigger that turns the light off.
 
