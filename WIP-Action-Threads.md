@@ -32,7 +32,7 @@ There is no limit to subthreads, beyond what you can work with in the UI.
 
 The action thread completely stops when it encounters one of the following:
 
-### 1. Landing w/ Stop When Reached in Code
+### 1. New Action Thread
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/48940c894059e44c60851c2be4f2170d77d7afa6/MATT/Action_Threads/Stop_01.png]]
 
@@ -108,7 +108,7 @@ In the below example, the GM will *never* trigger the `_exit` or `_dblclick` act
 
 ### Checks
 
-The various Check actions can be used to create `If/Then` action branching.
+The various Check actions can be used to create `If/Then` action branching. For all of these, the `Go To` fields can instead be intentionally left blank to trigger a hard stop if the logic is false.
 
 * [[Check Entity Count|MATT-Check Entity Count]]
 * [[Check Tile Trigger Count|MATT-Check Tile Trigger Count]]
@@ -119,6 +119,12 @@ The various Check actions can be used to create `If/Then` action branching.
 Example below: The action threads will depending on whether the `shift` key was being held when the tile triggered. If it wasn't being held, the triggering token is hurt for 1000 damage. If they were holding the `shift` key, the triggering token is instead healed for 1000.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/1181af1253c83bb942235f750a8d613fc1d19445/MATT/Action_Threads/Check_Value_If_Then_01.png]]
+
+### Random Number
+
+This adds a % based chance to continue the action thread, with the remaining percentage being either to completely end the action thread, or instead go to a landing matching the `Go To` field.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/af2794a04ef0790e3e73fe58e3bcaa270d703ae1/MATT/Action_Threads/Random_Number_01.png]]
 
 ### Redirect Player Type
 
