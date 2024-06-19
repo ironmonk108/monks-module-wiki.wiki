@@ -151,7 +151,9 @@ The example below uses [[Check Entity Count|MATT-Check Entity Count]] to check w
 You can do this in various ways:
 
 * The above method, [[Check Entity Count|MATT-Check Entity Count]] followed up by an [[Alter Tag|MATT-Alter Tag]] that modifies the Tagged entity count.
-* [[Check Variable||MATT-Check Variable]] followed up by a [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]] that modifies the variable.
+* [[Check Variable||MATT-Check Variables]] followed up by a [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]] that modifies the variable.
+* [[Filter by Items|MATT-Filter by Items in Inventory]] followed up by either [[Add Item|MATT-Add Item]] or [[Remove Item|MATT-Remove Item]].
+* Other ways exist, just get creative with it.
 
 ### Random Number
 
