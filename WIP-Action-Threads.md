@@ -54,7 +54,7 @@ Please note, a tile deactivating itself via [[Use Tagger|MATT-Use Tagger]] *will
 
 ### 3. Stop Remaining Actions
 
-Just like Deactivating itself, a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] will cause the action thread to cease, and any actions following it to not run. This action does not display a red line crossing out the following actions in the same thread however. These actions can still be from an alternate action thread.
+Just like Deactivating itself, a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] will cause the action thread to cease, and any actions following it to not run. This action does not display a red line crossing out the following actions in the subthread however. These actions can still be from an alternate action thread.
 
 Example below of a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] targeting the tile itself. 
 
