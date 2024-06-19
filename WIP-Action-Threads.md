@@ -124,7 +124,7 @@ This *can* cause an [[Infinite Loop|MATT-Infinite Loop]] if your landing being j
 
 ## If/Then Statements 
 
-Take care not to create [[Infinite Loops|MATT-Infinite Loops]].
+Take care not to create [[Infinite Loops|MATT-Infinite Loops]] with your `Go To` fields.
 
 ### Checks
 
@@ -139,6 +139,19 @@ The various Check actions can be used to create `If/Then` action branching. For 
 Example below: The action thread ran will depending on whether the `shift` key was being held when the tile triggered. If it wasn't being held, the triggering token is hurt for 1000 damage. If they were holding the `shift` key, the triggering token is instead healed for 1000.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/1181af1253c83bb942235f750a8d613fc1d19445/MATT/Action_Threads/Check_Value_If_Then_01.png]]
+
+#### Create 1 Use Action Threads
+
+Checks can be used to create action threads that only will be run once, by adding some kind of action inside the thread that will disable it on future triggers.
+
+The example below uses [[Check Entity Count|MATT-Check Entity Count]] to check whether any entities with a [[Tagger|MATT-Use Tagger]] Tag (called "A Unique Tagger Tag" in the tile setup)
+
+[[Example pic]]
+
+You can do this in various ways:
+
+* The above method, [[Check Entity Count|MATT-Check Entity Count]] followed up by an [[Alter Tag|MATT-Alter Tag]] that modifies the Tagged entity count.
+* [[Check Variable||MATT-Check Variable]] followed up by a [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]] that modifies the variable.
 
 ### Random Number
 
