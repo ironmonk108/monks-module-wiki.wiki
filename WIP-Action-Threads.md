@@ -80,7 +80,7 @@ Example below of an `enter` trigger that turns a light on, and an `exit` trigger
 
 A triggered event automatically start at the *first valid* auto-landing, *if one exists*. If an auto-landing that meets any of the requirements does not exist, the action flow instead starts at the Basic Action Thread like usual. Example below:
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/097e69f431293cbf5adaff2ca9ef180ce3976b07/MATT/Action_Threads/Auto_Landings_01.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/df58568010668c4af838650c39346b13a45db2ee/MATT/Action_Threads/Auto_Landings_01.png]]
 
 The `_enter` landing has `Stop When Reached in Code` *unchecked*. This means that any triggered event that does not meet either the `_enter` or `_exit` method requirements starts at the top. Since this tile has the `double-click` trigger as well, that means that anyone double-clicking the tile will start there and proceed to activate the light.
 
@@ -88,7 +88,7 @@ The `_enter` landing has `Stop When Reached in Code` *unchecked*. This means tha
 
 By *checking* `Stop When Reached in Code`  on the `_enter` landing, its possible to set up an action flow that prevents the tile from being run except by any event that matches the used auto-landings. Example below:
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/78bd9301b8bacba3300a81f607f6c7a6feb955fc/MATT/Action_Threads/Auto_Landings_02.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/df58568010668c4af838650c39346b13a45db2ee/MATT/Action_Threads/Auto_Landings_02.png]]
 
 The double-click trigger is still present, but any time the tile is triggered via this method, it will start at the top and hit the `_enter` landing, automatically stopping it before anything actually runs. `_enter` and `_exit` start at their respective landings still.
 
@@ -98,7 +98,7 @@ Some triggers can fulfill multiple auto-landings at once. A trigger always start
 
 In the below example, the GM will *never* trigger the `_exit` or `_dblclick` actions, as well as never triggering the Basic Action Thread, as the `_gm` landing is first and takes priority for the Gamemaster. Players will start at the Basic Action Thread when they trigger it via `enter`, `_exit` when they trigger it via `exit`, and `_dblclick` when they `double-click` the tile.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/564a4f76bfd20f5e6549d4608845abab059dced9/MATT/Action_Threads/Auto_Landings_03.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/df58568010668c4af838650c39346b13a45db2ee/MATT/Action_Threads/Auto_Landings_03.png]]
 
 ## Jump to Landing
 
