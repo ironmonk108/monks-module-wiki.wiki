@@ -2,6 +2,8 @@
 
 Actions can be organized into different action threads using [[Landings|MATT-Landing]] and the various logic functions.
 
+Action threads are generally run one a time, but there are a few ways to have simultaneous ones running at once.
+
 Examples below may get increasingly overly complicated in order to demonstrate various interactions.
 
 ## Basic Action Thread
@@ -158,7 +160,13 @@ Any users who trigger the tile will be sent to `Player Enter` if they are only p
 
 [[Example 02]]
 
-
 ## Loop Through Entities
 
 Not to be confused with Infinite Loops, above
+
+
+## Simultaneous Action Threads
+
+### Request Roll
+
+### Trigger Tile
