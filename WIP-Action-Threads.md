@@ -122,11 +122,11 @@ In the example below, the [[Attack|MATT-Attack]] is never going to be ran, as th
 
 This *can* cause an [[Infinite Loop|MATT-Infinite Loop]] if your landing being jumped to precedes the actual jump. Infinite loops will have a dedicated section later.
 
-## If/Then Statements 
+### If/Then Statements 
 
 Take care not to create [[Infinite Loops|MATT-Infinite Loops]] with your `Go To` fields.
 
-### Checks
+#### Checks
 
 The various Check actions can be used to create `If/Then` action branching. For all of these, the `Go To` fields can instead be intentionally left blank to trigger a hard stop if the logic is false.
 
@@ -140,7 +140,7 @@ Example below: The action thread ran will depending on whether the `shift` key w
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/1181af1253c83bb942235f750a8d613fc1d19445/MATT/Action_Threads/Check_Value_If_Then_01.png]]
 
-#### Create 1 Use Action Threads
+##### Create 1 Use Action Threads
 
 Checks can be used to create action threads that only will be run once, by adding some kind of action inside the thread that will disable it on future triggers.
 
@@ -151,7 +151,7 @@ The example below uses [[Check Entity Count|MATT-Check Entity Count]] to check w
 You can do this in various ways:
 
 * The above method, [[Check Entity Count|MATT-Check Entity Count]] followed up by an [[Alter Tag|MATT-Alter Tag]] that modifies the Tagged entity count.
-* [[Check Variable||MATT-Check Variables]] followed up by a [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]] that modifies the variable.
+* [[Check Variable|MATT-Check Variable]] followed up by a [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]] that modifies the variable.
 * [[Filter by Items|MATT-Filter by Items in Inventory]] followed up by either [[Add Item|MATT-Add Item]] or [[Remove Item|MATT-Remove Item]].
 * Other ways exist, just get creative with it.
 
