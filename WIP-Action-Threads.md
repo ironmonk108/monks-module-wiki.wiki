@@ -112,7 +112,7 @@ In the example below, the [[Attack|MATT-Attack]] is never going to be ran, as th
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/2cdc29212a8975d0e4d8000b923d8f66047cd20b/MATT/Action_Threads/Jump_to_Landing_01.png]]
 
-This *can* cause an [[Infinite Loop|MATT-Infinite Loop]] if your landing being jumped to precedes the actual jump.
+This *can* cause an [[Infinite Loop|MATT-Infinite Loop]] if your landing being jumped to precedes the actual jump. Infinite loops will have a dedicated section later.
 
 ## If/Then Statements
 
@@ -150,7 +150,7 @@ This can also be used to create `If/Then` action branching, but based on the per
 
 Any users who trigger the tile will be sent to `Player Enter` if they are only player level and will be hit with the [[Attack|MATT-Attack]], while any Gamemaster level users will instead be sent to `GM Enter` and be shown a [[dialog|MATT-Show Dialog]].
 
-## [[Infinite Loops]]
+## [[Infinite Loops|MATT-Infinite Loops]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e304880184807477a836b8abbdd520af3d5888ca/MATT/Action_Threads/Infinite_Loops_01.png]]
 
@@ -159,3 +159,4 @@ Any users who trigger the tile will be sent to `Player Enter` if they are only p
 
 ## Loop Through Entities
 
+Not to be confused with Infinite Loops, above
