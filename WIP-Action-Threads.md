@@ -112,6 +112,8 @@ This *can* cause an [[Infinite Loop|MATT-Infinite Loop]] if your landing being j
 
 ## If/Then Statements
 
+Take care not to create [[Infinite Loops|MATT-Infinite Loops]].
+
 ### Checks
 
 The various Check actions can be used to create `If/Then` action branching. For all of these, the `Go To` fields can instead be intentionally left blank to trigger a hard stop if the logic is false.
@@ -130,14 +132,16 @@ Example below: The action thread ran will depending on whether the `shift` key w
 
 This adds a % based chance to continue the action thread, with the remaining percentage being either to completely end the action thread, or instead go to a landing matching the `Go To` field.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/66b893e65d700fbaacac8c056bd2796f3394837e/MATT/Action_Threads/Random_Number_01.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7cabfe7b2285bdaf5ecc0f4c5ad5bd5888f6bf38/MATT/Action_Threads/Random_Number_01.png]]
 
 ### Redirect Player Type
 
 This can also be used to create `If/Then` action branching, but based on the permission levels of the triggering user. Example below:
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/4de290c6719ad49bd0bb10d6f86e80d611687726/MATT/Action_Threads/Redirect_Player_Type_01.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7cabfe7b2285bdaf5ecc0f4c5ad5bd5888f6bf38/MATT/Action_Threads/Redirect_Player_Type_01.png]]
 
 Any users who trigger the tile will be sent to `Player Enter` if they are only player level and will be hit with the [[Attack|MATT-Attack]], while any Gamemaster level users will instead be sent to `GM Enter` and be shown a [[dialog|MATT-Show Dialog]].
 
 ## [[Infinite Loops]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e304880184807477a836b8abbdd520af3d5888ca/MATT/Action_Threads/Infinite_Loops_01.png]]
