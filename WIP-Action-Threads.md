@@ -160,9 +160,19 @@ Any users who trigger the tile will be sent to `Player Enter` if they are only p
 
 ## [[Infinite Loops|MATT-Infinite Loops]]
 
+### Jump Loops
+
+[[Landings|MATT-Landing]] and any of the various logic functions that redirect the action flow to landings can cause an infinite loop if the landing is placed *before* the jump/redirect to that landing.
+
+Whether the infinite loop crashes Foundry is dependent on the speed the infinite loop tries to resolve at; the example below will crash Foundry, because there's nothing to actually slow it down.
+
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e304880184807477a836b8abbdd520af3d5888ca/MATT/Action_Threads/Infinite_Loops_01.png]]
 
 [[Example 02]]
+
+### Self-Triggering Loops
+
+
 
 ## Loop Through Entities
 
