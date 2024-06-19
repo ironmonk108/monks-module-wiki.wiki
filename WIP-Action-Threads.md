@@ -64,7 +64,7 @@ Example below of a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] target
 
 [[Trigger Tile|MATT-Trigger Tile]] can also cause a stop. (Add more info later)
 
-## Separate Actions Threads
+## Do I Use Separate Actions Threads?
 
 As mentioned above, to have new action threads, use [[Landing|MATT-Landing]] with `Stop When Reached in Code` *checked*; this will add the ⬛ to the end of the landing in the action display. 
 
