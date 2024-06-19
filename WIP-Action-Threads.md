@@ -66,7 +66,7 @@ Action threads can be separated to keep specific actions limited to specific tri
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/577c83e16d1f5f29cc642abe7279de69a638fc1c/MATT/Action_Threads/To_Stop_Or_Not_To_Stop.png]]
 
-In this setup, we *could* duplicate the [[Active Effect|MATT-Active Effect]] that either adds or reduces frightened on crit fail/crit success restively, but we don't need to. Just uncheck `Stop When Reached in Code` on the `fail* and `crit success` landings so that they're subthreads and will be reached by continuing down the action list.
+In this setup, we *could* duplicate the [[Active Effect|MATT-Active Effect]] that either adds or reduces frightened on crit fail/crit success restively, but we don't need to. Just uncheck `Stop When Reached in Code` on the `fail` and `crit success` landings so that they're subthreads and will be reached by continuing down the action list.
 
 ## Auto-Landings
 
