@@ -108,6 +108,67 @@ In the below example, the GM will *never* trigger the `_exit` or `_dblclick` act
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/df58568010668c4af838650c39346b13a45db2ee/MATT/Action_Threads/Auto_Landings_03.png]]
 
+## [[Infinite Loops|MATT-Infinite Loops]]
+
+Before covering the various ways to move around in the action flow, it will be prudent to know what *not* to do, and that is create an Infinite Loop.
+
+### $\color{red}{\textsf{Infinite Loop Warnings!}}$
+
+* Infinite loops **can** crash Foundry. 
+* Infinite loops **can** cause performance issues.
+* Infinite loops **can** cause data loss when editing embedded scene objects (editing tile action lists, among other things).
+
+**$\color{yellow}{\textsf{Do Not Do This!}}$**
+
+### Jump Loops
+
+[[Landings|MATT-Landing]] and any of the various logic functions that redirect the action flow to landings can cause an infinite loop if the landing is placed *before* the jump/redirect to that landing.
+
+Whether the infinite loop crashes Foundry is dependent on the speed the infinite loop tries to resolve at; the example below will crash Foundry, because there's nothing to actually slow it down.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/e304880184807477a836b8abbdd520af3d5888ca/MATT/Action_Threads/Infinite_Loops_01.png]]
+
+By adding actions/logic that can result in the loop eventually being broken, or simply by adding a [[Delay|MATT-Delay]], you can run infinite loops without crashing Foundry. It is still not recommended; it can cause performance issues or cause data loss when editing embedded objects on scenes.
+
+Below is an example of an infinite loop that just toggles a light on and off repeatedly. 
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/eae4e80c9ceed76b63eb68d15cf763de096d5df2/MATT/Action_Threads/Infinite_Loops_02_Example.gif]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/eae4e80c9ceed76b63eb68d15cf763de096d5df2/MATT/Action_Threads/Infinite_Loops_02.png]]
+
+### Self-Triggering Loops
+
+Despite not having any jumps, or even more than the Basic Action Thread, a tile can still cause an infinite loop.
+
+In the example below, the tile creates a token *inside* the tile, which triggers on a token being created within the tile, to create another token within the tile, and so on. This example would result in your Foundry data getting bloated up with token data and likely brick your world eventually, $\color{red}{\textsf{Do Not Do This!}}$
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/eb294f87ef3e393388c9b0ca0dc863289ff34835/MATT/Action_Threads/Infinite_Loops_Zombie_Apocalypse_Example.gif]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9847f8c96814a6d4aa241de6df95aa0f48d58e35/MATT/Action_Threads/Infinite_Loops_03.png]]
+
+Any combination of actions + their respective trigger can result in a self-triggering loop, although some might also be self-ending, such as `Movement` trigger + the [[Move|MATT-Move]] action (with `Trigger Tiles While Moving` checked); this would most likely result in the token moving, triggering the tile, moving it again, and so on, until the token is finally moved outside the tile, ending the loop. 
+
+Other examples:
+
+* An `On Token Create` trigger that [[Creates a Token|MATT-Create Token]] within the tile.
+* An `On Rotate` trigger that [[Rotates|MATT-Rotation]] a token within the tile.
+* An `On Elevation Change` trigger that change the [[Elevation|MATT-Elevation]] of a token within the tile.
+* A pair of tiles with `Enter` triggers that [[Teleport|MATT-Teleport]] (with `Trigger Tiles at Destination` checked) will result in your token teleporting back and forth for eternity.
+
+### Stopping Infinite Loops
+
+There are a few methods you can use to stop infinite loops. Deleting a tile running an infinite loop **will not** stop it!
+
+* Deactivate the tile; either by right-clicking and doing it manually, or with another tile using the [[Activate/Deactivate|MATT Activate Deactivate]] action.
+* Another tile can use [[Stop All Remaining Actions|MATT-Stop Remaining Actions]] targeting the looping tile; this may have some timing issues depending on where in the loop the stop is triggered.
+* Restart Foundry. The loop will not be running once Foundry has been restarted.
+* If you set up an infinite loop that instantly crashes Foundry upon loading in, you will need to boot Foundry up in [[safe mode|https://foundryvtt.com/article/game-worlds/]] and delete the tile. An example of a setup that will instantly crash your Foundry and require safe mode is below, $\color{red}{\textsf{Do Not Do This!}}$
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/eb294f87ef3e393388c9b0ca0dc863289ff34835/MATT/Action_Threads/Infinite_Loops_Instant_Crash.png]]
+
+
+
+
 ## Jumps, Redirects, & Branching
 
 `Jump to` & `Redirect` are the same thing and the terms can be used interchangeably. It just means "Go to a [[Landing|MATT-Landing]] whose name matches". See `Jump to Landing` below.
@@ -174,62 +235,6 @@ This can also be used to create `If/Then` action branching, but based on the per
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7cabfe7b2285bdaf5ecc0f4c5ad5bd5888f6bf38/MATT/Action_Threads/Redirect_Player_Type_01.png]]
 
 Any users who trigger the tile will be sent to `Player Enter` if they are only player level and will be hit with the [[Attack|MATT-Attack]], while any Gamemaster level users will instead be sent to `GM Enter` and be shown a [[dialog|MATT-Show Dialog]].
-
-## [[Infinite Loops|MATT-Infinite Loops]]
-
-### $\color{red}{\textsf{Infinite Loop Warnings!}}$
-
-* Infinite loops **can** crash Foundry. 
-* Infinite loops **can** cause performance issues.
-* Infinite loops **can** cause data loss when editing embedded scene objects (editing tile action lists, among other things).
-
-**$\color{yellow}{\textsf{Do Not Do This!}}$**
-
-### Jump Loops
-
-[[Landings|MATT-Landing]] and any of the various logic functions that redirect the action flow to landings can cause an infinite loop if the landing is placed *before* the jump/redirect to that landing.
-
-Whether the infinite loop crashes Foundry is dependent on the speed the infinite loop tries to resolve at; the example below will crash Foundry, because there's nothing to actually slow it down.
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/e304880184807477a836b8abbdd520af3d5888ca/MATT/Action_Threads/Infinite_Loops_01.png]]
-
-By adding actions/logic that can result in the loop eventually being broken, or simply by adding a [[Delay|MATT-Delay]], you can run infinite loops without crashing Foundry. It is still not recommended; it can cause performance issues or cause data loss when editing embedded objects on scenes.
-
-Below is an example of an infinite loop that just toggles a light on and off repeatedly. 
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/eae4e80c9ceed76b63eb68d15cf763de096d5df2/MATT/Action_Threads/Infinite_Loops_02_Example.gif]]
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/eae4e80c9ceed76b63eb68d15cf763de096d5df2/MATT/Action_Threads/Infinite_Loops_02.png]]
-
-### Self-Triggering Loops
-
-Despite not having any jumps, or even more than the Basic Action Thread, a tile can still cause an infinite loop.
-
-In the example below, the tile creates a token *inside* the tile, which triggers on a token being created within the tile, to create another token within the tile, and so on. This example would result in your Foundry data getting bloated up with token data and likely brick your world eventually, $\color{red}{\textsf{Do Not Do This!}}$
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/eb294f87ef3e393388c9b0ca0dc863289ff34835/MATT/Action_Threads/Infinite_Loops_Zombie_Apocalypse_Example.gif]]
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/9847f8c96814a6d4aa241de6df95aa0f48d58e35/MATT/Action_Threads/Infinite_Loops_03.png]]
-
-Any combination of actions + their respective trigger can result in a self-triggering loop, although some might also be self-ending, such as `Movement` trigger + the [[Move|MATT-Move]] action (with `Trigger Tiles While Moving` checked); this would most likely result in the token moving, triggering the tile, moving it again, and so on, until the token is finally moved outside the tile, ending the loop. 
-
-Other examples:
-
-* An `On Token Create` trigger that [[Creates a Token|MATT-Create Token]] within the tile.
-* An `On Rotate` trigger that [[Rotates|MATT-Rotation]] a token within the tile.
-* An `On Elevation Change` trigger that change the [[Elevation|MATT-Elevation]] of a token within the tile.
-* A pair of tiles with `Enter` triggers that [[Teleport|MATT-Teleport]] (with `Trigger Tiles at Destination` checked) will result in your token teleporting back and forth for eternity.
-
-### Stopping Infinite Loops
-
-There are a few methods you can use to stop infinite loops. Deleting a tile running an infinite loop **will not** stop it!
-
-* Deactivate the tile; either by right-clicking and doing it manually, or with another tile using the [[Activate/Deactivate|MATT Activate Deactivate]] action.
-* Another tile can use [[Stop All Remaining Actions|MATT-Stop Remaining Actions]] targeting the looping tile; this may have some timing issues depending on where in the loop the stop is triggered.
-* Restart Foundry. The loop will not be running once Foundry has been restarted.
-* If you set up an infinite loop that instantly crashes Foundry upon loading in, you will need to boot Foundry up in [[safe mode|https://foundryvtt.com/article/game-worlds/]] and delete the tile. An example of a setup that will instantly crash your Foundry and require safe mode is below, $\color{red}{\textsf{Do Not Do This!}}$
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/eb294f87ef3e393388c9b0ca0dc863289ff34835/MATT/Action_Threads/Infinite_Loops_Instant_Crash.png]]
 
 
 ## Loop Through Entities
