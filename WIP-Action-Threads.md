@@ -18,7 +18,7 @@ There is no limit to how many actions can be in an action thread.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/89fc7b374648f6926253d185c235a12a780164d0/MATT/Action_Threads/Subthread_Actions_01.png]]
 
-By adding a [[Landing|MATT-Landing]] with `Stop When Reached in Code` *unchecked*, you can create Action Subthreads. Actions in a subthread will be run as part of the preceding thread, as well as any other threads that might redirect to this specific landing.
+By adding a [[Landing|MATT-Landing]] with `Stop When Reached in Code` *unchecked* (the only checkbox available in the action configuration), you can create Action Subthreads. Actions in a subthread will be run as part of the preceding thread, as well as any other threads that might redirect to this specific landing.
 
 The landing here named `Kill Mode` is the start of the subthread.
 
