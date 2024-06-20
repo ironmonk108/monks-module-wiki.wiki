@@ -177,6 +177,12 @@ Any users who trigger the tile will be sent to `Player Enter` if they are only p
 
 ## [[Infinite Loops|MATT-Infinite Loops]]
 
+### $\color{red}{\textsf{Infinite Loop Warnings!}}$
+
+* Infinite loops **can** crash Foundry. 
+* Infinite loops **can** cause performance issues.
+* Infinite loops **can** cause data loss when editing embedded scene objects (editing tile action lists, among other things).
+
 ### Jump Loops
 
 [[Landings|MATT-Landing]] and any of the various logic functions that redirect the action flow to landings can cause an infinite loop if the landing is placed *before* the jump/redirect to that landing.
@@ -195,6 +201,29 @@ Below is an example of an infinite loop that just toggles a light on and off rep
 
 ### Self-Triggering Loops
 
+Despite not having any jumps, or even more than the Basic Action Thread, a tile can still cause an infinite loop.
+
+In the example below, the tile creates a token *inside* the tile, which triggers on a token being created within the tile, to create another token within the tile, and so on.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9b79624a8842ed3e9dbdca8690c2406b2cb29f8f/MATT/Action_Threads/Infinite_Loops_03.png]]
+
+Any combination of actions + their respective trigger can result in a self-triggering loop, although some might also be self-ending, such as `Movement` trigger + the [[Move|MATT-Move]] action (with `Trigger Tiles While Moving` checked); this would most likely result in the token moving, triggering the tile, moving it again, and so on, until the token is finally moved outside the tile, ending the loop.
+
+Other examples:
+
+* An `On Token Create` trigger that [[Creates a Token|MATT-Create Token]] within the tile.
+* An `On Rotate` trigger that [[Rotates|MATT-Rotation]] a token within the tile.
+* An `On Elevation Change` trigger that change the [[Elevation|MATT-Elevation]] of a token within the tile.
+* A pair of tiles with `Enter` triggers that [[Teleport|MATT-Teleport]] (with `Trigger Tiles at Destination` checked) will result in your token teleporting back and forth for eternity.
+
+### Stopping Infinite Loops
+
+There are a few methods you can use to stop infinite loops. Deleting a tile running an infinite loop **will not** stop it!
+
+* Deactivate the tile; either by right-clicking and doing it manually, or with another tile using the [[Activate/Deactivate|MATT Activate Deactivate]] action.
+* Another tile can use [[Stop All Remaining Actions|MATT-Stop Remaining Actions]] targeting the looping tile; this may have some timing issues depending on where in the loop the stop is triggered.
+* Restart Foundry. The loop will not be running once Foundry has been restarted.
+* If you set up an infinite loop that instantly crashes Foundry upon loading in, you will need to boot Foundry up in [[safe mode|https://foundryvtt.com/article/game-worlds/]] and delete the tile.
 
 
 ## Loop Through Entities
