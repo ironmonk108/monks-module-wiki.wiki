@@ -185,7 +185,13 @@ Whether the infinite loop crashes Foundry is dependent on the speed the infinite
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e304880184807477a836b8abbdd520af3d5888ca/MATT/Action_Threads/Infinite_Loops_01.png]]
 
-[[Example 02]]
+By adding actions/logic that can result in the loop eventually being broken, or simply by adding a [[Delay|MATT-Delay]], you can run infinite loops without crashing Foundry. It is still not recommended; it can cause performance issues or cause data loss when editing embedded objects on scenes.
+
+Below is an example of an infinite loop that just toggles a light on and off repeatedly. 
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/eae4e80c9ceed76b63eb68d15cf763de096d5df2/MATT/Action_Threads/Infinite_Loops_02_Example.gif]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/eae4e80c9ceed76b63eb68d15cf763de096d5df2/MATT/Action_Threads/Infinite_Loops_02.png]]
 
 ### Self-Triggering Loops
 
