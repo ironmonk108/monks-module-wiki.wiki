@@ -128,7 +128,7 @@ Whether the infinite loop crashes Foundry is dependent on the speed the infinite
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e304880184807477a836b8abbdd520af3d5888ca/MATT/Action_Threads/Infinite_Loops_01.png]]
 
-By adding actions/logic that can result in the loop eventually being broken, or simply by adding a [[Delay|MATT-Delay]], you can run infinite loops without crashing Foundry. It is still not recommended; it can cause performance issues or cause data loss when editing embedded objects on scenes.
+By adding actions/logic that can result in the loop eventually being broken, or simply by adding a [[Delay|MATT-Delay Actions]], you can run infinite loops without crashing Foundry. It is still not recommended; it can cause performance issues or cause data loss when editing embedded objects on scenes.
 
 Below is an example of an infinite loop that just toggles a light on and off repeatedly. 
 
@@ -206,7 +206,7 @@ The example below uses [[Check Entity Count|MATT-Check Entity Count]] to check w
 
 This can be utilized in reverse, to create action threads that are gated off until their requirements have been met.
 
-[[Example pic]]
+[[Example pic TBD]]
 
 You can do this in various ways:
 
