@@ -125,11 +125,11 @@ Before covering the various ways to move around in the action flow, it will be p
 * Infinite loops **can** cause performance issues.
 * Infinite loops **can** cause data loss when editing embedded scene objects (editing tile action lists, among other things).
 
-**$\color{yellow}{\textsf{Do Not Do This!}}$**
+
 
 ### Jump Loops
 
-[[Landings|MATT-Landing]] and any of the various logic functions that redirect the action flow to landings can cause an infinite loop if the landing is placed *before* the jump/redirect to that landing.
+[[Landings|MATT-Landing]] and any of the various logic functions that redirect the action flow to landings can cause an infinite loop if the landing is placed *before* the jump/redirect to that landing. Jump to Landing does include a limit field, if there is a value there, it only loop the specified amount of times.
 
 Whether the infinite loop crashes Foundry is dependent on the speed the infinite loop tries to resolve at; the example below will crash Foundry, because there's nothing to actually slow it down.
 
