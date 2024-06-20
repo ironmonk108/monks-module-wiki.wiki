@@ -64,7 +64,7 @@ Example below of a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] target
 
 ### 4. Occasionally Trigger Tile
 
-[[Trigger Tile|MATT-Trigger Tile]] can also cause a stop. (Add more info later)
+[[Trigger Tile|MATT-Trigger Tile]] can also cause a stop. **$\color{yellow}{\textsf{TBD}}$**
 
 ## Soft Stops
 
