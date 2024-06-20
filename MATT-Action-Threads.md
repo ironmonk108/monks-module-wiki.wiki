@@ -66,6 +66,13 @@ Example below of a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] target
 
 [[Trigger Tile|MATT-Trigger Tile]] can also cause a stop. (Add more info later)
 
+## Soft Stops
+
+Some actions create a soft stop; the action flow will pause until some kind of decision or input is dealt with.
+
+* [[Show Dialog|MATT-Show Dialog]] soft stops until the dialog has been resolved.
+* [[Request-Roll|MATT-Request Roll]] soft stops until the request has been processed and the results are known.
+
 ## Do I Use Separate Actions Threads?
 
 As mentioned above, to have new action threads, use [[Landing|MATT-Landing]] with `Stop When Reached in Code` *checked*; this will add the 🔳 to the end of the landing in the action display. 
@@ -237,6 +244,12 @@ Any users who trigger the tile will be sent to `Player Enter` if they are only p
 ## Loop Through Entities
 
 Not to be confused with Infinite Loops, above
+
+**$\color{yellow}{\textsf{TBD}}$**
+
+## Show Dialog
+
+[[Show Dialog|MATT-Show Dialog]] can create an arbitrary number of branches, or create a soft-stop.
 
 **$\color{yellow}{\textsf{TBD}}$**
 
