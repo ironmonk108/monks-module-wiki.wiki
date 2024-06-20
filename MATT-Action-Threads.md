@@ -165,7 +165,7 @@ This adds a % based chance to continue the action thread, with the remaining per
 
 ### Redirect Based on Method
 
-
+**$\color{yellow}{\textsf{TBD}}$**
 
 ### Redirect Player Type
 
@@ -179,9 +179,11 @@ Any users who trigger the tile will be sent to `Player Enter` if they are only p
 
 ### $\color{red}{\textsf{Infinite Loop Warnings!}}$
 
-* Infinite loops **can** crash Foundry. **$\color{yellow}{\textsf{Do Not Do This!}}$**
+* Infinite loops **can** crash Foundry. 
 * Infinite loops **can** cause performance issues.
 * Infinite loops **can** cause data loss when editing embedded scene objects (editing tile action lists, among other things).
+
+**$\color{yellow}{\textsf{Do Not Do This!}}$**
 
 ### Jump Loops
 
@@ -234,9 +236,16 @@ There are a few methods you can use to stop infinite loops. Deleting a tile runn
 
 Not to be confused with Infinite Loops, above
 
+**$\color{yellow}{\textsf{TBD}}$**
 
 ## Simultaneous Action Threads
 
-### Request Roll
+**$\color{yellow}{\textsf{TBD}}$**
+
+### Request Roll & Redirect Request Results
+
+**$\color{yellow}{\textsf{TBD}}$**
 
 ### Trigger Tile
+
+**$\color{yellow}{\textsf{TBD}}$**
