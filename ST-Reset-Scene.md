@@ -9,6 +9,7 @@ A button intended for the GM that will reset the scene back to its default state
 * `Reset_Trigger` is intended to be used with tile prefabs that are numbered using Tagger's Wildcard system and add or remove various numbered Tags that would be impractical to add to the global reset button; these actions are built into the tiles in their own action thread and only run when using Trigger Tile's `Landing` field.
 * `Reset_Image` at least for my scenes, I have tiles set up so that their default image is always image #1. 
 * You can add other actions to these, like [[Hurt/Heal|MATT-Hurt/Heal]] to automatically heal all tokens; this is just an example setup.
+* You can add different [[Change Wall/Door|MATT-Change Wall Door]] with matching Tags on their respective walls to turn them back to their original states.
 
 ## Setup Required
 
