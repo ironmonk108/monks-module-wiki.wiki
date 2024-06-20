@@ -207,7 +207,7 @@ In the example below, the tile creates a token *inside* the tile, which triggers
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/eb294f87ef3e393388c9b0ca0dc863289ff34835/MATT/Action_Threads/Infinite_Loops_Zombie_Apocalypse_Example.gif]]
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/9b79624a8842ed3e9dbdca8690c2406b2cb29f8f/MATT/Action_Threads/Infinite_Loops_03.png]]
+[[https://github.com/ironmonk88/monks-module-wiki/blob/9847f8c96814a6d4aa241de6df95aa0f48d58e35/MATT/Action_Threads/Infinite_Loops_03.png]]
 
 Any combination of actions + their respective trigger can result in a self-triggering loop, although some might also be self-ending, such as `Movement` trigger + the [[Move|MATT-Move]] action (with `Trigger Tiles While Moving` checked); this would most likely result in the token moving, triggering the tile, moving it again, and so on, until the token is finally moved outside the tile, ending the loop. 
 
