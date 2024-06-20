@@ -71,7 +71,7 @@ Example below of a [[Stop Remaining Actions|MATT-Stop Remaining Actions]] target
 Some actions create a soft stop; the action flow will pause until some kind of decision or input is dealt with.
 
 * [[Show Dialog|MATT-Show Dialog]] soft stops until the dialog has been resolved.
-* [[Request-Roll|MATT-Request Roll]] soft stops until the request has been processed and the results are known.
+* [[Request Roll|MATT-Request Roll]] & [[Request Contested Roll|MATT-Request Contested Roll]] soft stop until the requests have been processed and the results are known.
 
 ## Do I Use Separate Actions Threads?
 
