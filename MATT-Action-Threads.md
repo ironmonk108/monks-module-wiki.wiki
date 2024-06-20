@@ -162,12 +162,9 @@ There are a few methods you can use to stop infinite loops. Deleting a tile runn
 * Deactivate the tile; either by right-clicking and doing it manually, or with another tile using the [[Activate/Deactivate|MATT Activate Deactivate]] action.
 * Another tile can use [[Stop All Remaining Actions|MATT-Stop Remaining Actions]] targeting the looping tile; this may have some timing issues depending on where in the loop the stop is triggered.
 * Restart Foundry. The loop will not be running once Foundry has been restarted.
-* If you set up an infinite loop that instantly crashes Foundry upon loading in, you will need to boot Foundry up in [[safe mode|https://foundryvtt.com/article/game-worlds/]] and delete the tile. An example of a setup that will instantly crash your Foundry and require safe mode is below, $\color{red}{\textsf{Do Not Do This!}}$
+* If you set up an infinite loop that instantly crashes Foundry upon loading in, you will need to boot Foundry up in [[safe mode|https://foundryvtt.com/article/game-worlds/]] and delete the tile. The example below is of a setup that will instantly crash your Foundry and require safe mode, $\color{red}{\textsf{Do Not Do This!}}$
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/eb294f87ef3e393388c9b0ca0dc863289ff34835/MATT/Action_Threads/Infinite_Loops_Instant_Crash.png]]
-
-
-
 
 ## Jumps, Redirects, & Branching
 
