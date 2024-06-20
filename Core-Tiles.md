@@ -4,6 +4,8 @@ To get tile attributes, open the console with the `F12` key and type `canvas.til
 
 Example: a tile's image here would be `texture.src`.
 
+The screenshot below *will not* stay up to date, it just an example. Be sure to check the attributes in your version of Foundry.
+
 [[https://github.com/ironmonk88/monks-module-wiki/blob/6902907666176ff58d6f64b262df229b38a36bbc/Core_Foundry/Entity_Data_Paths/Console_Data_Tiles.png]]
 
 # Page Last Updated
