@@ -157,12 +157,12 @@ In the example below, the tile creates a token *inside* the tile, which triggers
 
 Any combination of actions + their respective trigger can result in a self-triggering loop, although some might also be self-ending, such as `Movement` trigger + the [[Move|MATT-Move]] action (with `Trigger Tiles While Moving` checked); this would most likely result in the token moving, triggering the tile, moving it again, and so on, until the token is finally moved outside the tile, ending the loop. 
 
-Other examples:
+Some self triggering examples:
 
 * An `On Token Create` trigger that [[Creates a Token|MATT-Create Token]] within the tile.
 * An `On Rotate` trigger that [[Rotates|MATT-Rotation]] a token within the tile.
 * An `On Elevation Change` trigger that change the [[Elevation|MATT-Elevation]] of a token within the tile.
-* A pair of tiles with `Enter` triggers that [[Teleport|MATT-Teleport]] (with `Trigger Tiles at Destination` checked) will result in your token teleporting back and forth for eternity.
+* A pair of tiles with `Enter` triggers that [[Teleport|MATT-Teleport]] (with `Trigger Tiles at Destination` checked) will result in your token teleporting back and forth repeatedly.
 
 ### Stopping Infinite Loops
 
