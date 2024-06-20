@@ -179,7 +179,7 @@ Any users who trigger the tile will be sent to `Player Enter` if they are only p
 
 ### $\color{red}{\textsf{Infinite Loop Warnings!}}$
 
-* Infinite loops **can** crash Foundry. 
+* Infinite loops **can** crash Foundry. **$\color{yellow}{\textsf{Do Not Do This!}}$**
 * Infinite loops **can** cause performance issues.
 * Infinite loops **can** cause data loss when editing embedded scene objects (editing tile action lists, among other things).
 
@@ -203,7 +203,7 @@ Below is an example of an infinite loop that just toggles a light on and off rep
 
 Despite not having any jumps, or even more than the Basic Action Thread, a tile can still cause an infinite loop.
 
-In the example below, the tile creates a token *inside* the tile, which triggers on a token being created within the tile, to create another token within the tile, and so on. This example would result in your Foundry data getting bloated up with token data and likely brick your world eventually, 
+In the example below, the tile creates a token *inside* the tile, which triggers on a token being created within the tile, to create another token within the tile, and so on. This example would result in your Foundry data getting bloated up with token data and likely brick your world eventually, $\color{red}{\textsf{Do Not Do This!}}$
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/eb294f87ef3e393388c9b0ca0dc863289ff34835/MATT/Action_Threads/Infinite_Loops_Zombie_Apocalypse_Example.gif]]
 
