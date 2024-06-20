@@ -168,7 +168,7 @@ There are a few methods you can use to stop infinite loops. Deleting a tile runn
 
 ## Jumps, Redirects, & Branching
 
-`Jump to` & `Redirect` are the same thing and the terms can be used interchangeably. It just means "Go to a [[Landing|MATT-Landing]] whose name matches". See `Jump to Landing` below.
+`Jump`, `Go to`, & `Redirect` are the same thing and the terms can be used interchangeably. It just means "Now go to a [[Landing|MATT-Landing]] whose name matches". See `Jump to Landing` below.
 
 ### Jump to Landing
 
