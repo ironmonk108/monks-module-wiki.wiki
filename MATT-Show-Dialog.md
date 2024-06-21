@@ -142,7 +142,7 @@ Use this to set the height of the dialog window in pixels.
 
 ## Buttons (Custom Dialog Type Only)
 
-Click `Add Button` to create a new button for the dialog. `Name` is the text displayed on the dialog, while `Landing` is the name of a [[Landing|MATT-Landing]] within the tile to jump to when the button is clicked.
+Click `Add Button` to create a new button for the dialog. `Name` is the text displayed on the dialog, while `Landing` is the name of a [[Landing|MATT-Landing]] within the tile to jump to when the button is clicked. The `Landing` field is optional, and can be used to create "Do Nothing" buttons.
 
 The `Name` fields here also accept HTML.
 
@@ -188,5 +188,5 @@ Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here
 * [[Tooltip (Dialog)\|ST-Tooltip Dialog]]
 
 # Page Last Updated
-
-MATT 11.27
+* Foundry 12.327
+* MATT 12.01
