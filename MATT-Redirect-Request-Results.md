@@ -18,7 +18,7 @@ This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 
 ## Continue to Landing
 
-The name of the [[Landing|MATT-Landing]]; this thread will run after the pass or failure threads are completed, Spaces, symbols, and capitalization must match.
+The name of the [[Landing|MATT-Landing]]; this thread will run with both sets of tokens after the pass or failure threads are completed; spaces, symbols, and capitalization must match.
 
 ## Notes
 * Requires [[Monk's Tokenbar]] to be installed and active.
@@ -31,6 +31,6 @@ The name of the [[Landing|MATT-Landing]]; this thread will run after the pass or
 * [[Split the Party Trap\|ST-Split the Party Trap]]
 
 # Page Last Updated
-
-* MATT 11.23
-* Tokenbar 11.17
+* Foundry 12.327
+* MATT 12.01
+* Tokenbar 12.01
