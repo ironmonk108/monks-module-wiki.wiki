@@ -46,6 +46,9 @@ The tile is triggered from a user clicking within the tile.
 
 The tile is triggered from a user right-clicking within the tile.
 
+This includes when right-clicking when trying to pan the canvas around. 
+> Don't set up a right-click trigger tile that deletes your entire combat encounter and just put it in the middle of the map like someone I know. -Crow
+
 ### Double-Click
 
 The tile is triggered from a user double-clicking within the tile.
@@ -105,6 +108,7 @@ This can be triggered in several ways. Technically it's just a trigger method wi
 * Via a [[door trigger|MATT-Triggering a Tile via Door]].
 * Via a [[journal trigger|MATT-Triggering a Tile via Journal]].
 * Via a [[macro trigger|MATT-Triggering a Tile via Macro]].
+* Via a scene region.
 
 ## Door Trigger 
 
@@ -121,4 +125,5 @@ $\color{Yellow}{\textsf{Important}}$: This will trigger for each player logged i
 This triggers whenever the world's time clock changes. You will likely need a separate module to adjust this, unless you're on PF2E, which has the world clock integrated.
 
 ## Page Last Updated
-MATT 11.23
+* Foundry 12.327
+* MATT 12.01
