@@ -275,6 +275,12 @@ This dialog type just soft stops until the dialog button is pressed, at which po
 
 ## Request Roll & Redirect Request Results
 
+[[Redirect Request Results|MATT-Redirect Request Results]] takes the token collection from the preceeding [[Request Roll|MATT-Request Roll]] action, and sends each of them to the appropriate action thread whose landing is specified in the Redirect Request Results action.
+
+The `Continue` to landing will merge the `Current Tokens` from each thread once they finish running and continue the action thread from there.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/2014c9059d23fccc9bfc9371351ab0d0de362973/MATT/Action_Threads/Redirect_Request_Results_01.png]]
+
 **$\color{yellow}{\textsf{TBD}}$**
 
 ## Trigger Tile
