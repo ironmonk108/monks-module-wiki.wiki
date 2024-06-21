@@ -230,7 +230,9 @@ This adds a % based chance to continue the action thread, with the remaining per
 
 ### Redirect Based on Method
 
-**$\color{yellow}{\textsf{TBD}}$**
+Creates an `If/Then` statement based on what trigger method was used. The chosen method continues down the action thread, while all other methods will stop, or redirect if a `Go To` is entered.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/3432987aee8daa7f3c057b653d6787e9c6ea9b1b/MATT/Action_Threads/Redirect_Based_on_Method.png]]
 
 ### Redirect Player Type
 
