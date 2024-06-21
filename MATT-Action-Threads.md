@@ -255,11 +255,11 @@ The example below loops each `Token Within Tile` through the loop
 
 ## Show Dialog
 
-[[Show Dialog|MATT-Show Dialog]] can create an arbitrary number of branches, or create a soft-stop.
+[[Show Dialog|MATT-Show Dialog]] will soft stop when the action is run, and depending on the type, can used to create an arbitrary number of branches.
 
 **$\color{yellow}{\textsf{TBD}}$**
 
-### Confirm & Custom
+### Confirm & Custom Types
 
 The `Confirm` & `Custom` dialog types can be set up to allow a choice of buttons linked to [[Landings|MATT-Landing]], that when clicked, will redirect the action flow to that particular landing & action thread.
 
@@ -267,16 +267,16 @@ The example below has four buttons, but only three matching landings. If a landi
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/3c9ffbe2259fcbc263ff31c224eb79ad51d7cfc8/MATT/Action_Threads/Show_Dialog_Custom_01.png]]
 
-### Alert
+### Alert Type
 
-## Simultaneous Action Threads
-
-**$\color{yellow}{\textsf{TBD}}$**
-
-### Request Roll & Redirect Request Results
+This dialog type just soft stops until the dialog button is pressed, at which point it continues down the thread it was in.
 
 **$\color{yellow}{\textsf{TBD}}$**
 
-### Trigger Tile
+## Request Roll & Redirect Request Results
+
+**$\color{yellow}{\textsf{TBD}}$**
+
+## Trigger Tile
 
 **$\color{yellow}{\textsf{TBD}}$**
