@@ -177,6 +177,8 @@ There are a few methods you can use to stop infinite loops. Deleting a tile runn
 
 `Jump`, `Go to`, & `Redirect` are the same thing and the terms can be used interchangeably. It just means "Now go to a [[Landing|MATT-Landing]] whose name matches". See `Jump to Landing` below.
 
+If a Jump to a landing occurs, but the landing doesn't exist, the action thread will simply stop.
+
 ### Jump to Landing
 
 [[Jump to Landing|MATT-Jump to Landing]] can be used to "jump" over sections of actions to continue their action thread.
