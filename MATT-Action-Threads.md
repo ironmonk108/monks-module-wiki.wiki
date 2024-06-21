@@ -281,8 +281,6 @@ The `Continue` to landing will merge the `Current Tokens` from each thread once 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/2014c9059d23fccc9bfc9371351ab0d0de362973/MATT/Action_Threads/Redirect_Request_Results_01.png]]
 
-**$\color{yellow}{\textsf{TBD}}$**
-
 ## Trigger Tile
 
 **$\color{yellow}{\textsf{TBD}}$**
