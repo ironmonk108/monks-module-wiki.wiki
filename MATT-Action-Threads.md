@@ -245,7 +245,11 @@ Any users who trigger the tile will be sent to `Player Enter` if they are only p
 
 ## Loop Through Entities
 
-Not to be confused with Infinite Loops, above
+Not to be confused with Infinite Loops above.
+
+[[Loop Through Entities|MATT-Loop Through Entities]] takes whatever collection of objects you given it, and runs each of them one at a time through a specific action thread. This can used used to have a random outcome for each entity, instead of having the same random outcome for the entire collection.
+
+The example below loops each `Token Within Tile` through the loop 
 
 **$\color{yellow}{\textsf{TBD}}$**
 
@@ -254,6 +258,16 @@ Not to be confused with Infinite Loops, above
 [[Show Dialog|MATT-Show Dialog]] can create an arbitrary number of branches, or create a soft-stop.
 
 **$\color{yellow}{\textsf{TBD}}$**
+
+### Confirm & Custom
+
+The `Confirm` & `Custom` dialog types can be set up to allow a choice of buttons linked to [[Landings|MATT-Landing]], that when clicked, will redirect the action flow to that particular landing & action thread.
+
+The example below has four buttons, but only three matching landings. If a landing doesn't exist, nothing happens and the action thread stops.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/3c9ffbe2259fcbc263ff31c224eb79ad51d7cfc8/MATT/Action_Threads/Show_Dialog_Custom_01.png]]
+
+### Alert
 
 ## Simultaneous Action Threads
 
