@@ -58,7 +58,7 @@ No, this feature is not able to be done using MATT.
 
 ## How Do I Remove Money From a Token?
 
-Depends on your system
+Depends on your system.
 
 * If you're on a sane system that actually uses items for physical items, [[Remove Item|MATT-Remove Item]].
 * If you're on D&D 5e, [[Alter|MATT-Alter]]; attributes `currency.gp`.
