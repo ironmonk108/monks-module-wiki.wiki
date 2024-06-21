@@ -62,7 +62,7 @@ Use this to loop all Tagged entities matching your [[Use Tagger|MATT-Use Tagger]
 
 ## Resume After Limit
 
-An optional [[Landing|MATT-Landing]]; this thread will run after the loop threads are completed, Spaces, symbols, and capitalization must match.
+An optional [[Landing|MATT-Landing]]; this thread will run after the loop thread is completed (but not any threads that may result from that loop). Spaces, symbols, and capitalization must match.
 
 This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 
@@ -75,4 +75,4 @@ This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 * [[Split the Party Trap\|ST-Split the Party Trap]]
 
 # Page Last Updated
-MATT 11.12
+MATT 12.01
