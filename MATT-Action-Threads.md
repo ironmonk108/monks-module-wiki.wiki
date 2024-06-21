@@ -161,6 +161,7 @@ Some self triggering examples:
 * An `On Rotate` trigger that [[Rotates|MATT-Rotation]] a token within the tile.
 * An `On Elevation Change` trigger that change the [[Elevation|MATT-Elevation]] of a token within the tile.
 * A pair of tiles with `Enter` triggers that [[Teleport|MATT-Teleport]] (with `Trigger Tiles at Destination` checked) will result in your token teleporting back and forth repeatedly.
+* The [[Trigger Tile|MATT-Trigger Tile]] action targeting the same tile.
 
 ### Stopping Infinite Loops
 
@@ -207,15 +208,17 @@ Example below: The action thread ran will depending on whether the `shift` key w
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/1181af1253c83bb942235f750a8d613fc1d19445/MATT/Action_Threads/Check_Value_If_Then_01.png]]
 
-##### Create 1 Use Action Threads, or Create Gated Action Threads
+#### Create 1 Use Action Threads, or Create Gated Action Threads
 
 Checks can be used to create action threads that only will be run once, by adding some kind of action inside the thread that will disable it on future triggers.
 
-The example below uses [[Check Entity Count|MATT-Check Entity Count]] to check whether any entities exist with a [[Tagger|MATT-Use Tagger]] Tag (called "A Unique Tagger Tag" in the tile setup); once it confirms that none exist, it continues down the action thread, then adds the Tag to itself, preventing this thread from continuing on future triggers.
+The example below uses [[Check Entity Count|MATT-Check Entity Count]] to check whether any entities exist with a [[Tagger|MATT-Use Tagger]] Tag (called "A Unique Tagger Tag" in the tile setup); once it confirms that none exist, it continues down the action thread, then adds the Tag to itself, preventing the `enter` thread from continuing on future triggers, while not affecting the `exit` thread at all.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0f027b6b26ca322ad94ed65bebfc7f428cbe8190/MATT/Action_Threads/Check_Count_Tagger_01.png]]
 
 This can be utilized in reverse, to create action threads that are gated off until their requirements have been met.
 
-[[Example pic TBD]]
+**$\color{yellow}{\textsf{TBD}}$**
 
 You can do this in various ways:
 
@@ -244,22 +247,17 @@ This can also be used to create `If/Then` action branching, but based on the per
 
 Any users who trigger the tile will be sent to `Player Enter` if they are only player level and will be hit with the [[Attack|MATT-Attack]], while any Gamemaster level users will instead be sent to `GM Enter` and be shown a [[dialog|MATT-Show Dialog]].
 
-
 ## Loop Through Entities
 
 Not to be confused with Infinite Loops above.
 
 [[Loop Through Entities|MATT-Loop Through Entities]] takes whatever collection of objects you given it, and runs each of them one at a time through a specific action thread. This can used used to have a random outcome for each entity, instead of having the same random outcome for the entire collection.
 
-The example below loops each `Token Within Tile` through the loop 
-
 **$\color{yellow}{\textsf{TBD}}$**
 
 ## Show Dialog
 
 [[Show Dialog|MATT-Show Dialog]] will soft stop when the action is run, and depending on the type, can used to create an arbitrary number of branches.
-
-**$\color{yellow}{\textsf{TBD}}$**
 
 ### Confirm & Custom Types
 
@@ -272,8 +270,6 @@ The example below has four buttons, but only three matching landings. If a landi
 ### Alert Type
 
 This dialog type just soft stops until the dialog button is pressed, at which point it continues down the thread it was in.
-
-**$\color{yellow}{\textsf{TBD}}$**
 
 ## Request Roll & Redirect Request Results
 
