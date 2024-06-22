@@ -4,6 +4,8 @@ Prompts the users to open a URL in a new tab.
 
 ## Notes
 
-## Page Last Updated
+* There is no way to override the prompt
 
-MATT 11.07
+## Page Last Updated
+* Foundry 12.327
+* MATT 12.01
