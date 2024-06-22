@@ -4,7 +4,7 @@ Prompts the users to open a URL in a new tab.
 
 ## Notes
 
-* There is no way to override the prompt
+* There is no way to override the prompt. It is there as a safety precaution.
 
 ## Page Last Updated
 * Foundry 12.327
