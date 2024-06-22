@@ -1,6 +1,6 @@
 # Open URL
 
-Prompts the users to open a URL in a new tab.
+Prompts the triggering user as to whether they want to open a URL in a new tab.
 
 ## Notes
 
