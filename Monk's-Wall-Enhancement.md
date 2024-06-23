@@ -90,6 +90,12 @@ Adds the option for one-way doors. If your door has a direction on it, then play
 
 Please note, the direction of these one-way doors works opposite from how normal one way walls do.
 
+### Snap to Closest Wall Point
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/3b19ed4828a974383c6e66c822857ad4e533fa97/Monks_Wall_Enhancement/Snap_to_Nearest_Wall_Point.png]]
+
+Adds a toggle that will make wall points snap to the nearest wall point.
+
 ### See Walls on Other Layers
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/78724a5bb6b95b310fa46fd53bf854f4b6323e69/Monks_Wall_Enhancement/Toggle_Walls_Display.png]]
@@ -111,6 +117,8 @@ Creates walls of your last selected type around the edges of the scene.
 #### Close All Doors
 
 Closes all the doors on the scene.
+
+This also removes the core `Close All Doors` from the Walls layer tools.
 
 # Bug Reporting
 
