@@ -6,7 +6,7 @@ Handlebar expressions can be used to display or normalize data in actions.
 
 You may need to include `[0]` if there is an array, such as more than one current token or more than one roll table result.
 
-If your result includes special characters, use triple handlebars on each side: `{{{value.text.[0]}}}`.
+If your result includes special characters, you may need to use triple handlebars on each side: `{{{value.text.[0]}}}`.
 
 * ``{{actor.name}}`` The name of the associated actor of the current token.
 * ``{{darkness}}`` The scene's darkness level.
