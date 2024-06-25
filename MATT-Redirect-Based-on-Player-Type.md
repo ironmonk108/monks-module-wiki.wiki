@@ -1,6 +1,6 @@
 # Redirect Based On Player Type
 
-Redirects the tile action based the triggering player's access level.
+Redirects the action thread based the triggering player's access level.
 
 ## GM Redirect
 
@@ -17,6 +17,8 @@ Enter the name of a [[Landing|MATT-Landing]] here that Player level users will j
 ## Notes
 
 * $\color{red}{\textsf{Warning}}$: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
+* Each specific redirect is semi-optional; you can leave one of them blank to just have it end at this action instead.
+
 
 ## Page Last Updated
 * Foundry 12.327
