@@ -95,6 +95,13 @@ Which tokens continue down the action thread.
 * Tokens That Fail
 * Tokens That Succeed
 
+## Continue If
+* Always
+* Any Passed
+* Any Failed
+* All Failed
+* All Passed
+
 ## Notes
 
 * Requires [[Monk's Tokenbar]] to be installed and active.
@@ -110,6 +117,6 @@ Which tokens continue down the action thread.
 * [[Split the Party Trap\|ST-Split the Party Trap]]
 
 # Page Last Updated
-
-* MATT 11.25
-* Tokenbar 11.17
+* Foundry 12.327
+* MATT 12.01
+* Tokenbar 12.01
