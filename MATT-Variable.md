@@ -4,7 +4,7 @@ The [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]] action allows y
 
 ## Usage Examples
 
-Here's a few examples of a variable being used; these are not the only actions that can make use of these, they're just intended as a demonstration. Most* actions with value or text fields can reference them.
+Here's a few examples of a variable being used; these are not the only actions that can make use of these, they're just intended as a demonstration. Most* actions with value or text fields can reference them. Variables can referenced using ``{{variable.VariableName}}``.
 
 ### [[Alter|MATT-Alter]]
 The Alter action can adjust attributes relative to stored variables using the handlebar expression ``{{variable.VariableName}}``, replacing `variablename` with the name entered. 
