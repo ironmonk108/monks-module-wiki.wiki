@@ -141,6 +141,10 @@ The two tiles shown below are functionally the same; the Chat Message will never
 [[https://github.com/ironmonk88/monks-module-wiki/blob/af3410cf0b41c2d094c38729a989fd65c42e57b0/MATT/Logic/Landing/Stop_When_Reached.png]]
 
 
+Having this unchecked will also create sub-threads.
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/ebff94c0871cd5805871d205b186826194c8a6af/MATT/Logic/Landing/Subthreads.png]]
+
 ## Notes
 
 * Formerly known as "anchors" prior to release 1.0.85. You may still see these in older videos & instructions.
@@ -186,7 +190,7 @@ The two tiles shown below are functionally the same; the Chat Message will never
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-* Foundry 12.325
+* Foundry 12.327
 * MATT 12.01
 * Lock & Key 2.0.7
 * Perceptive 2.9.4
