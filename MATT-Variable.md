@@ -15,7 +15,7 @@ The above example moves the token by an amount equal to their current hitpoints.
 
 ### [[Chat Message|MATT-Chat Message]]
 
-Displays the current value of the variable using the handlebar expression ``{{variableVNariableName}}``.
+Displays the current value of the variable using the handlebar expression ``{{variable.VariableName}}``.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/02f3d277a3e8d1c045ab98036b9e0c3ab3d4fa6e/MATT/Set_Variable_Examples/Set_Variable_Chat_Message_Example.gif]]
 
