@@ -182,6 +182,7 @@ Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here
 * [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]]
 * [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]]
 * [[Image Selector\|ST-Image Selector]]
+* [[Keypad\|ST-Keypad]]
 * [[Password Input (Basic)|ST-Password-Input-(Basic)]]
 * [[Phase Selector\|ST-Phase Selector]]
 * [[Random Gravestone Generator\|ST-Random Gravestone Generator]]
