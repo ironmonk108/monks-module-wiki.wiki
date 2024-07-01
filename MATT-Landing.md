@@ -165,6 +165,7 @@ Having this unchecked will also create sub-threads.
 * [[Footrints\|ST-Footprints]]
 * [[Hidden Path\|ST-Hidden Path]]
 * [[Image Selector\|ST-Image Selector]]
+* [[Keypad\|ST-Keypad]]
 * [[Lighthouse\|ST-Lighthouse]]
 * [[Motion Activated Door\|ST‐Motion Activated Door]]
 * [[Ooze Splitter\|ST-Ooze-Splitter]]
