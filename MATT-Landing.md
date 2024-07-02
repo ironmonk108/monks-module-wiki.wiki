@@ -42,7 +42,7 @@ Capitalization, spaces, symbols; all need to match any other actions referencing
 
 By naming a landing with an underscore ``_`` and certain parameters, when the tile is triggered, it will automatically go to the first automatic landing it finds that is valid and start the action thread there.
 
-For example, having ``_enter`` at the start of the tile with only an ``On enter`` trigger, with a ``_player`` landing, a player triggering the tile via enter will always start at the ``_enter`` landing in the action list and never at the ``_player`` landing (unless the tile has other trigger methods besides `enter`).
+For example, having ``_enter`` unchecked at the start of the tile with only an ``On enter`` trigger, with a ``_player`` landing, a player triggering the tile via enter will always start at the ``_enter`` landing in the action list and never at the ``_player`` landing (unless the tile has other trigger methods besides `enter`).
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/8c01dafe07e030cab2e75897929e63dc23458c88/MATT/Logic/Landing/Automatic_Landing_Example_01.png]]
 
