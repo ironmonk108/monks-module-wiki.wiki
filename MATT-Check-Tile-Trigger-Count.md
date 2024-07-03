@@ -16,7 +16,7 @@ Check this to have it count how many times it was triggered by unique tokens ins
 
 ## If No Success Go To
 
-Enter the name of a [[Landing|MATT-Landing]] within the same tile that's jumped to if the desired count isn't met.
+Optional: Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped to if the desired count isn't met. If left blank, the action thread will instead stop if the count isn't met.
 
 ## Notes
 
