@@ -59,7 +59,7 @@ This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] if your 
 
 ## Go To Landing on Fail
 
-Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped to if the desired count isn't found.
+Optional: Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped to if the desired count isn't found.
 
 ## Notes
 
