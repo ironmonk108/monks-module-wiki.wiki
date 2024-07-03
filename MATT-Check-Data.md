@@ -12,7 +12,7 @@ See [[Filter by Attributes#value|MATT-Filter-by-Attributes#value]].
 
 ## Go To Landing on Fail
 
-Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped to if the desired attribute isn't found.
+Optional: Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped to if the desired count isn't met. If left blank, the action thread will instead stop if the count isn't met.
 
 ## Notes
 
