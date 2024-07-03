@@ -94,7 +94,7 @@ The number of `Current Entities` this action needs to look for to decide whether
 
 ## If None Exist Go To
 
-Optional: Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped to if the desired count isn't found. If left blank, the action thread will instead stop.
+Optional: Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped to if the desired count isn't met. If left blank, the action thread will instead stop if the count isn't met.
 
 ## Notes
 
