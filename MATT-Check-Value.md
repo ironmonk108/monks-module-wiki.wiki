@@ -32,7 +32,7 @@ This is going to depend on the value you're using; see above.
 
 ## Go To Landing on Fail
 
-Enter the exact name of a [[Landing|MATT-Landing]] that can jumped to if the desired key wasn't pressed.
+Optional: Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped to if the desired count isn't met. If left blank, the action thread will instead stop if the count isn't met.
 
 ## Notes
 
