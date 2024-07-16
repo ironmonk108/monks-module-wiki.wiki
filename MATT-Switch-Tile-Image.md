@@ -71,6 +71,7 @@ How many times to repeat the transition effect. When using `next`, `previous`, o
 
 * There's known issues with transitions since the start of V10. 
   * They can occasionally cause a ghost image of the tile to appear on the players' screens. This will go away when the image is switched again, and then just flickers into existence briefly on subsequent triggers.
+  * Can also just cause the image to not change.
 
 ## Notes
 
