@@ -26,7 +26,7 @@ Limits the jump to the landing to ``X`` loops, then continues down the action li
 # Sample Tiles That Use This Action
 
 * [[Clock\|ST-Clock]]
-* [[Footrints\|ST-Footprints]]
+* [[Footprints\|ST-Footprints]]
 * [[Ooze Splitter\|ST-Ooze-Splitter]]
 * [[Randomized Actions\|ST-Randomized Actions]]
 * [[Reference Player Count\|ST-Reference Player Count]]
