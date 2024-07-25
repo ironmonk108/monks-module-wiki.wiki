@@ -72,7 +72,7 @@ How long it takes to fade in/out. Set to 0 for instantaneous.
 
 # Sample Tiles That Use This Action
 
-* [[Footrints\|ST-Footprints]]
+* [[Footprints\|ST-Footprints]]
 * [[Hidden Path\|ST-Hidden Path]]
 
 # Page Last Updated
