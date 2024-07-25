@@ -162,7 +162,7 @@ Having this unchecked will also create sub-threads.
 * [[Clock\|ST-Clock]]
 * [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]]
 * [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]]
-* [[Footrints\|ST-Footprints]]
+* [[Footprints\|ST-Footprints]]
 * [[Hidden Path\|ST-Hidden Path]]
 * [[Image Selector\|ST-Image Selector]]
 * [[Keypad\|ST-Keypad]]
