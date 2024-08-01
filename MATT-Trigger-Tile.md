@@ -80,7 +80,7 @@ Enter the name of a [[Landing|MATT-Landing]] here that can be used as the starti
 
 ## Use Returned Data
 
-Adds any data such as tokens or trigger method to the action thread on the triggering tile. This includes `Stop Remaining Actions`, if the triggered tile includes this action, the triggering tile will be stopped as well.
+Adds any data such as tokens or trigger method to the action thread on the triggering tile. This includes `Stop Remaining Actions` or anything else that cause a stop; if the triggered tile returns a `stop`, the triggering tile will be stopped as well.
 
 ## Allow Disabled
 
@@ -99,5 +99,5 @@ Allows the triggered tile to be triggered even when its disabled.
 * [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 
 # Page Last Updated
-
-MATT 11.12
+* Foundry 12.330
+* MATT 12.01
