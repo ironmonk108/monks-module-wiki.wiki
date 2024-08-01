@@ -61,10 +61,7 @@ Use this to rotate all entities of a valid type with a Tag matching your [[Use T
 * Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] to rotate an amount equal to a stored [[variable|MATT-Variable]]. ``+ {{variable.valuename}}`` 
 * Accepts ternary operator to toggle between two values, `10` and `20` in the following example: `= ({{entity.rotation}} || 0) == 10 ? 20 : 10`
 * Accepts clamp function; `= Math.clamped(({{entity.rotation}} + 10), 150, 200)`.
-
-[[https://github.com/ironmonk88/monks-module-wiki/blob/a396e92614b2b89f9652c4be58e04f9a370063b8/Misc/Important.png]]
-
-Foundry handles rotation by normalizing the value that gets set in rotation before it gets sent to the animation. So if your value is `180` or greater, it will instead animate the rotation in the shortest way possible; the opposite direction that you have set with the operator. A value of `360` will result in no rotation at all.
+* $\color{yellow}{\textsf{Important}}$: Foundry handles rotation by normalizing the value that gets set in rotation before it gets sent to the animation. So if your value is `180` or greater, it will instead animate the rotation in the shortest way possible; the opposite direction that you have set with the operator. A value of `360` will result in no rotation at all.
 
 ## Notes
 
