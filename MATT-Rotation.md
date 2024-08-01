@@ -64,9 +64,9 @@ Use this to rotate all entities of a valid type with a Tag matching your [[Use T
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/a396e92614b2b89f9652c4be58e04f9a370063b8/Misc/Important.png]]
 
-Foundry handles rotation by normalizing the value that gets set in rotation before it gets sent to the animation. So if your value is `181` or greater, it will instead animate the rotation in the shortest way possible; the opposite direction that you have set with the operator. A value of `360` will result in no rotation at all.
+Foundry handles rotation by normalizing the value that gets set in rotation before it gets sent to the animation. So if your value is `180` or greater, it will instead animate the rotation in the shortest way possible; the opposite direction that you have set with the operator. A value of `360` will result in no rotation at all.
 
 ## Notes
 
 # Page Last Updated
-MATT 11.21
+MATT 12.01
