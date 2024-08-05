@@ -38,7 +38,7 @@ Just like links everywhere else in Foundry, tile actions **will** break when clo
 * You can insert actions above or below another action by right-clicking.
 * Adds the `Trigger Tile` behavior to core regions.
   * $\color{green}{\textsf{New}}$ 12.02 Now passes data such as trigger method to the tile.
-* $\color{green}{\textsf{New}}$ 12.02Tile caching; instead of having to search through all tiles every time a trigger is requested, the tiles are already cached and the trigger knows exactly which tiles would apply.
+* $\color{green}{\textsf{New}}$ 12.02 Tile caching; instead of having to search through all tiles every time a trigger is requested, the tiles are already cached and the trigger knows exactly which tiles would apply.
 
 # Beginner Section
 
