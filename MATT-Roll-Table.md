@@ -14,6 +14,7 @@ The dropdown list will be populated with all the tables in your current world an
 
 How many times to roll. Leave it blank to use the table's quantity.
 
+* Accepts [[handlebar expressions|MATT-Handlebar Expressions]]
 * **Warning** Currently, when setting this to blank, it will be set back to 1 the next time this action is configured and must be set to blank again.
 
 ## Add Chat Message
@@ -45,5 +46,5 @@ Example of an [[Add Item|MATT-Add Item]] that adds the rolled currency.
 * [[Split the Party Trap\|ST-Split the Party Trap]]
 
 # Page Last Updated
-
-MATT 10.20
+* Foundry 12.330
+* MATT 12.01
