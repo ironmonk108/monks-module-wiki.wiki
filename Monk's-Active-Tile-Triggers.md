@@ -36,7 +36,9 @@ Just like links everywhere else in Foundry, tile actions **will** break when clo
 * There is no limit on the number of actions per tile; though the more you add, the more data it adds to your tile and scene. Our currently known record is 600 separate actions on one tile.
 * You can drag & drop an action from one tile to another tile.
 * You can insert actions above or below another action by right-clicking.
-* $\color{green}{\textsf{New}}$ Adds the `Trigger Tile` behavior to core regions.
+* Adds the `Trigger Tile` behavior to core regions.
+  * $\color{green}{\textsf{New}}$ 12.02 Now passes data such as trigger method to the tile.
+* $\color{green}{\textsf{New}}$ 12.02Tile caching; instead of having to search through all tiles every time a trigger is requested, the tiles are already cached and the trigger knows exactly which tiles would apply.
 
 # Beginner Section
 
