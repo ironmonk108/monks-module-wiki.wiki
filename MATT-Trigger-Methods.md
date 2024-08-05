@@ -116,14 +116,15 @@ This one is specifically used with the ``Tiles Under Door`` targeting option of 
 
 ## Lighting Change
 
-This triggers whenever the scene's global lighting value changes.
+This triggers once whenever the scene's global lighting value changes.
 
-$\color{Yellow}{\textsf{Important}}$: This will trigger for each player logged in; use a user restriction or [[Redirect Based on Player Type|MATT-Redirect Based on Player Type]] to limit it.
+## Lighting Animation
 
+This triggers whenever the scene's lighting animation changes. This will trigger multiple times per lighting change without using logic.
 ## Time Change
 
 This triggers whenever the world's time clock changes. You will likely need a separate module to adjust this, unless you're on PF2E, which has the world clock integrated.
 
 ## Page Last Updated
-* Foundry 12.327
-* MATT 12.01
+* Foundry 12.330
+* MATT 12.02
