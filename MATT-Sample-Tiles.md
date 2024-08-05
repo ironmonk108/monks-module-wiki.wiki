@@ -49,7 +49,7 @@
 | [[Tooltip (Dialog)\|ST-Tooltip Dialog]] | | | | | ✔️ | 
 | [[Tooltip (Drawing)\|ST-Tooltip Drawing]] | | | | | ✔️ | 
 | [[Trigger Happy\|ST-Trigger Happy]] | | | | | ✔️ | 
-| [[UI Button\|ST-UI Button]] | | | | | ✔️ | 
+| [[UI Button\|ST-UI Button]] | | 12.02+ | | | ✔️ | 
 
 ## Combat Scripts
 
