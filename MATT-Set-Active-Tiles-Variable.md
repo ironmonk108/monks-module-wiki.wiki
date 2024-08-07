@@ -38,6 +38,8 @@ The name of the variable to be stored in the tile and referenced. Just give it a
 
 This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] for customizable names.
 
+The variable cannot be named the same as other functions that Foundry already uses, such as `combat`.
+
 ### Wildcards
 
 Appending the name with a `*` will update all existing variables with a partial name match.
@@ -70,4 +72,5 @@ This field accepts handlebar expressions. If you set it to be an attribute from 
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
 
 # Page Last Updated
-MATT 11.26
+* Foundry 12.330
+* MATT 12.02
