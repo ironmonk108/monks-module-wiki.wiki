@@ -20,6 +20,8 @@ This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 
 The name of the [[Landing|MATT-Landing]]; this thread will run with both sets of tokens after the pass or failure threads are completed; spaces, symbols, and capitalization must match.
 
+This **will not** wait for any additional threads that may branch off of the pass or failure threads however.
+
 ## Notes
 * Requires [[Monk's Tokenbar]] to be installed and active.
 * $\color{red}{\textsf{Warning}}$: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
@@ -31,6 +33,6 @@ The name of the [[Landing|MATT-Landing]]; this thread will run with both sets of
 * [[Split the Party Trap\|ST-Split the Party Trap]]
 
 # Page Last Updated
-* Foundry 12.327
-* MATT 12.01
-* Tokenbar 12.01
+* Foundry 12.330
+* MATT 12.02
+* Tokenbar 12.02
