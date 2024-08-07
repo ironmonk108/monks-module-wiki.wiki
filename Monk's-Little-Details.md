@@ -60,6 +60,13 @@ Changes the images displayed for filepickers & compendiums to contain the image 
 
 Changes scene compendiums to match the scene directory styling; the wider image will more closely match the scene preview from the directory.
 
+### Dual Monitor
+
+Lets you choose where a new pop up window will be centered.
+* None
+* Left
+* Right
+
 ### File Browser Favorites
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/95e56310b0428c9cd5f68af9df68b54ed51aa7ae/Monks_Little_Details/File_Browser_Favorites/File_Browser_Favorites.png]]
