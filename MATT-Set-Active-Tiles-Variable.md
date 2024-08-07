@@ -58,10 +58,7 @@ The value of the variable to be stored. Values will be stored as an integer if a
 * Accepts [[dice notation|Core-Dice]].
 * To set a variable to `true`, use `= true`. Otherwise it has no way to know if this is a string "true" or an actual true.
 * Accepts clamp function; `= Math.clamped(({{entity.rotation}} + 10), 150, 200)`.
-
-### [[Handlebar Expressions|MATT-Handlebar Expressions]]
-
-This field accepts handlebar expressions. If you set it to be an attribute from an entity, you will need to include the source of the attribute in the handlebar expression; for example, setting a variable to be the triggering token's image would be ``{{token.texture.src}}``, while setting the variable to be the tile's image would be ``{{tile.texture.src}}``. Referencing an actor's stats would be ``{{actor.system.attributes.hp.value}}`` (don't change `system` to yours, just leave it as is and replace the attribute) for example.
+* Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 
 # Sample Tiles That Use This Action
 
