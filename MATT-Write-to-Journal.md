@@ -57,7 +57,7 @@ The text field here accepts [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
 The text field here accepts custom HTML formatting that will be used when writing to the journal.
 
-* ``<p>`` `</p>` Defines a paragraph. [[https://www.w3schools.com/tags/tag_p.asp]]
+* `<p>text here</p>` Defines a paragraph. [[https://www.w3schools.com/tags/tag_p.asp]]
 
 ## Write
 
@@ -84,4 +84,5 @@ Having [[Polyglot|https://foundryvtt.com/packages/polyglot]] installed and activ
 * [[Encounter Logger\|ST-Encounter Logger]]
 
 # Page Last Updated
-MATT 11.19
+* Foundry 12.331
+* MATT 12.01
