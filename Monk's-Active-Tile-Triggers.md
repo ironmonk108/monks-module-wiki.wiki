@@ -6,11 +6,11 @@ Also known MATT; a module for doing things as simple as setting up simple trigge
 
 Install the module via Foundry's Add-on Modules screen.
 
-# $\color{red}{\textsf{PF2 Users}}$
+# $\color{red}{\textsf{PF2 Users, 5.15.2 Warning}}$
 
 PF2's 5.15.2 update caused MATT's [[Remove Item|MATT-Remove Item]] action to soft brick the token and actors it triggered on; in MATT 11.27, there is a macro in the module compendium called `Remove Corrupted Conditions` that has instructions on using it to restore bricked actors.
 
-# $\color{red}{\textsf{MIDI}}$
+# $\color{red}{\textsf{MIDI Users}}$
 
 MATT's [[Attack|MATT-Attack]] action currently does not work with MIDI's combat workflow modifications; any Attacks ran will not auto-roll damage, and possibly other issues. There is no ETA. Please log any issues that occur with using them both [[here|https://github.com/ironmonk88/monks-active-tiles/issues/new/choose]].
 
