@@ -28,7 +28,7 @@ Both the flavor & text fields accept handlebar expressions, which can be used to
 
 Both the flavor & text fields accept HTML formatting.
 
-* `<p>`text here`</p>` Defines a paragraph. [[https://www.w3schools.com/tags/tag_p.asp]]
+* `<p>text here</p>` Defines a paragraph. [[https://www.w3schools.com/tags/tag_p.asp]]
 
 ## Speaker
 
