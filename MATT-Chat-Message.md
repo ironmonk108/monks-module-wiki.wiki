@@ -28,7 +28,7 @@ Both the flavor & text fields accept handlebar expressions, which can be used to
 
 Both the flavor & text fields accept HTML formatting.
 
-* ``<p>`` `</p>` Defines a paragraph. [[https://www.w3schools.com/tags/tag_p.asp]]
+* `<p>`text here`</p>` Defines a paragraph. [[https://www.w3schools.com/tags/tag_p.asp]]
 
 ## Speaker
 
@@ -106,4 +106,5 @@ Having [[Polyglot|https://foundryvtt.com/packages/polyglot]] installed and activ
 * [[Random NPC Dialog\|ST-Random NPC Dialog]]
 
 # Page Last Updated
-MATT 11.17
+* Foundry 12.331
+* MATT 12.02
