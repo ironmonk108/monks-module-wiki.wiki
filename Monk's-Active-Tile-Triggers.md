@@ -8,7 +8,7 @@ Install the module via Foundry's Add-on Modules screen.
 
 # $\color{red}{\textsf{PF2 Users}}$
 
-A recent update to PF2 caused MATT's [[Remove Item|MATT-Remove Item]] action to soft brick the token and actors it triggered on; in MATT 11.27, there is a macro in the module compendium called `Remove Corrupted Conditions` that has instructions on using it to restore bricked actors.
+PF2's 5.15.2 update caused MATT's [[Remove Item|MATT-Remove Item]] action to soft brick the token and actors it triggered on; in MATT 11.27, there is a macro in the module compendium called `Remove Corrupted Conditions` that has instructions on using it to restore bricked actors.
 
 # $\color{red}{\textsf{MIDI}}$
 
