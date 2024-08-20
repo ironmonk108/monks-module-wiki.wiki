@@ -65,6 +65,8 @@ Use this to filter all valid entities with a Tag matching your [[Use Tagger|MATT
 
 Put the **exact** name of the attribute to be used here. Capitalization matters.
 
+The various entity type links above contain instructions on finding the attributes.
+
 * The auto-fill is not complete nor always up-to-date. Just type your attribute in manually if it doesn't appear.
 * The links to the various entity types at the top of the page include instructions on finding attributes in the console.
 * MATT trims out most of the attribute path on supported systems; you just need `attribute` and not `system.actor.attribute` for example.
@@ -111,5 +113,5 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 * [[Tag Filter\|ST-Tag Filter]]
 
 # Page Last Updated
-
-MATT 11.18
+* Foundry 12.331
+* MATT 12.02
