@@ -32,7 +32,7 @@ Use this to switch the image on all tiles with a Tag matching your [[Use Tagger|
 * `last`
 * `random`
 * Accepts [[Handlebar Expression|MATT-Handlebar Expressions]] values to swap to an image whose number matches that value.
-* Accepts [[dice notation|Core-Dice]], `[[/r 1d6]]` or `[[/1d4+1]].
+* Accepts [[dice notation|Core-Dice]] and math, `[[/r 1d6]]` or `[[/1d4+1]]`.
 * Accepts a range of numbers, `3-5`; one will be randomly picked.
 * Accepts an array of numbers, `1, 2, 3, 7, 42`; one will be randomly picked.
 
