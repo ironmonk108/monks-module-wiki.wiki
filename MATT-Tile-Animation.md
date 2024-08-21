@@ -31,7 +31,7 @@ What to do with the animation.
 * Start
 * Pause
 * Stop
-* Toggle
+* Toggle (playing/paused)
 * Reset
 
 ## Offset
@@ -63,4 +63,5 @@ Use this to directly target a user in the player list to have them see the anima
 * Foundry randomizes the starting frame of tile animations when the scene is loaded. This is not a MATT issue, it is Foundry working as intended. Use the `reset` option above to deal with this.
 
 # Page Last Updated
-MATT 11.12
+* Foundry 12.331
+* MATT 12.02
