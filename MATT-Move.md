@@ -100,7 +100,7 @@ This location can be used in conjunction with [[Stop Token Movement|MATT-Stop To
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Moves the target entity to another entity with a tag matching your [[Use Tagger|MATT-Use Tagger]] settings. If there are multiple entities with identical Tags present, one is randomly selected. 
+Moves the target entity to another entity with a tag matching your [[Use Tagger|MATT-Use Tagger]] settings. If there are multiple entities with identical Tags present, one is randomly selected as the destination. 
 This option only works with ``Active Scene``; attempting to move to an off-scene tag will result in failure and errors.
 
 The following Taggable entity types may be used as a destination, attempting to use a different type as the destination will result in failure and errors.
@@ -142,5 +142,5 @@ Turn this on to have a moved token trigger further tiles along the path.
 * Moving tiles is calculated using their center point; moving tokens are calculated using upper-left corner. Adjust accordingly.
 
 # Page Last Updated
-
-MATT 11.15
+* Foundry 12.331
+* MATT 12.02
