@@ -87,7 +87,7 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Teleports the target entity to another entity with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings. If there are multiple entities with a valid Tag present, one is randomly selected. You can use the following entity types as a destination; attempting to use one not listed here as the destination will result in failure and errors.
+Teleports the target entity to another entity with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings. If there are multiple entities with a valid Tag present, one is randomly selected as the destination. You can use the following entity types as a destination; attempting to use one not listed here as the destination will result in failure and errors.
 
 * [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
@@ -148,5 +148,5 @@ Overrides the default teleport wash color for this tile. Leave it blank to use t
 * [[Split the Party Trap\|ST-Split the Party Trap]]
 
 # Page Last Updated
-
-MATT 11.27
+* Foundry 12.331
+* MATT 12.02
