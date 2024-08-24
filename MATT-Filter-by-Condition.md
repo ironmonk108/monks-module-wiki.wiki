@@ -44,7 +44,7 @@ Use this to filter all tokens with a Tag matching your [[Use Tagger|MATT-Use Tag
 
 ## Effect 
 
-The dropdown will be populated with all effects currently in you world's system.
+The dropdown will be populated with all effects currently in your world.
 
 ## Check If they
 
@@ -56,5 +56,5 @@ The dropdown will be populated with all effects currently in you world's system.
 * A section of filters must be followed in the action list by a [[Check Entity Count|MATT-Check Entity Count]].
 
 # Page Last Updated
-
-MATT 11.24
+* Foundry 12.331
+* MATT 12.02
