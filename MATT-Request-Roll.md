@@ -47,6 +47,7 @@ Use this to request a roll from all tokens with a Tag matching your [[Use Tagger
 The drop-down will be populated with a list of rolls available in your system, along with basic dice rolls.
 
 * D&D 5th Edition: Tool rolls are **not** available through the MATT UI.
+* D&D 5th Edition: Initiative is **not** available, as the system has locked that function down.
 * PF 2nd Edition: Lore rolls are **not** available through the MATT UI.
 
 ## DC
