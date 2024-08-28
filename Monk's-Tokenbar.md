@@ -82,6 +82,8 @@ The chat cards can be right-clicked to reroll with various options.
 
 You can hold `Ctrl click` dice requests increase of the number of dice requested; `Ctrl right-click` to decrease them again.
 
+* D&D 5th Edition: Initiative is **not** available, as the system has locked that function down.
+
 ### Anonymous Integration
 
 With the help of the [Anonymous](https://foundryvtt.com/packages/anonymous) module, tokenbar will hide the names of NPCs in the chat cards.
