@@ -21,9 +21,7 @@ Clicking on a scene will now navigate to it instead of opening the configuration
 
 This feature has been removed due to Foundry making this impossible in V12.
 
-~~Added permissions to individual Scenes, so you can now set which players have access to which Scenes on a more granular level. Also adds icons to the Scenes in the Scene Directory if the Scene has viewing permissions above the default.~~
-
-~~Players can also be given access to view any scenes they have permissions for in the scene directory.~~ 
+Added permissions to individual Scenes, so you can now set which players have access to which Scenes on a more granular level. Also adds icons to the Scenes in the Scene Directory if the Scene has viewing permissions above the default.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/998319b207ec7b1f6dd10dbf871a97f8b32a76a9/Monks_Scene_Navigation/Specific_Permissions.png]]
 
