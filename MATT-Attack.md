@@ -85,9 +85,13 @@ Who can see the roll.
 
 Rolls without the prompt window popping up.
 
+* PF2: does not auto-roll unless `Preview Damage Rolls` is disabled in the user configuration.
+
 ## Roll Damage
 
 Automatically rolls damage if the attack roll exceeds the target's armor class.
+
+* PF2: does not auto-roll unless `Preview Damage Rolls` is disabled in the user configuration.
 
 ## Notes
 
@@ -99,5 +103,5 @@ Automatically rolls damage if the attack roll exceeds the target's armor class.
 * [[Automated Animations|https://foundryvtt.com/packages/autoanimations]] requires a token placed on the scene for animations to function.
 
 # Page Last Updated
-
-MATT 11.22
+* Foundry 12.331
+* MATT 12.02
