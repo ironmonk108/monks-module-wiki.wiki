@@ -93,12 +93,16 @@ Automatically rolls damage if the attack roll exceeds the target's armor class.
 
 * PF2: does not auto-roll unless `Preview Damage Rolls` is disabled in the user configuration.
 
+## $\color{yellow}{\textsf{Known Issues}}$
+
+* This action may or may not work in [[Pathfinder 2E|https://foundryvtt.com/packages/pf2e]], depending on how many days its been since PF2e updated.
+* This action currently does not work with MIDI's combat workflow modifications; any Attacks ran will not auto-roll damage, and possibly other issues. There is no ETA.
+
 ## Notes
 
 * This action does not automatically apply damage on it's own; that will be up to your system or modules.
 * This action probably will not work in [[Sandbox System Builder|https://foundryvtt.com/packages/sandbox]].
 * This action does not work in the Basic Fantasy RPG system.
-* This action may or may not work in [[Pathfinder 2E|https://foundryvtt.com/packages/pf2e]], depending on how many days its been since PF2e updated.
 * If you're using D&D 5th Edition, running MIDI QoL, and this action fails, its probably because MIDI is enforcing weapon range. Disable it in MIDI's settings or place a token belonging to the attacker on the scene within the expected attack range.
 * [[Automated Animations|https://foundryvtt.com/packages/autoanimations]] requires a token placed on the scene for animations to function.
 
