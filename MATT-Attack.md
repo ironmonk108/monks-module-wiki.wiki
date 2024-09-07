@@ -85,7 +85,7 @@ Who can see the roll.
 
 Rolls without the prompt window popping up.
 
-* PF2: does not auto-roll unless `Preview Damage Rolls` is disabled in the user configuration.
+* PF2: does not auto-roll unless `Preview D20 Rolls` is disabled in the user configuration.
 
 ## Roll Damage
 
