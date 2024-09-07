@@ -4,7 +4,7 @@
 
 Performs an attack using the selected attacker.
 
-## [[Select Entity|MATT-Targeting#select-entity]] #1
+## [[Select Entity|MATT-Targeting#select-entity]] #1 (Attackee)
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
@@ -44,7 +44,7 @@ Use this to attack all tokens with a Tag matching your [[Use Tagger|MATT-Use Tag
 
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 
-## [[Select Entity|MATT-Targeting#select-entity]] #2
+## [[Select Entity|MATT-Targeting#select-entity]] #2 (Attacker)
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
