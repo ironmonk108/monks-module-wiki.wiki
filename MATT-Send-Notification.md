@@ -13,10 +13,10 @@ Type out your text here.
 The text field here accepts handlebar expressions, which can be used to customize the message based on existing data.
 
 
-* ``{{token.name}}`` Sends the name of the current token to the message.
-* ``{{actor.name}}`` Sends the name of the actor of the current token to the message.
+* ``{{token.name}}`` Sends the name of the triggering token to the message.
+* ``{{actor.name}}`` Sends the name of the actor of the triggering token to the message.
 * ``{{scene.name}}`` Sends the name of the scene to the message.
-* ``{{user.name}}`` Sends the name of the current user to the message.
+* ``{{user.name}}`` Sends the name of the triggering user to the message.
 * ``{{value.items.0.name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the message.
 
 ## Type
@@ -62,4 +62,5 @@ Use this to directly target a user in the player list to have them receive the n
 * [[Ooze Splitter\|ST-Ooze-Splitter]]
 
 # Page Last Updated
-MATT 11.17
+* Foundry 12.331
+* MATT 12.02
