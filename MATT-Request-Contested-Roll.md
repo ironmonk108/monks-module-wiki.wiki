@@ -78,8 +78,8 @@ Flavor text that appears at the top of the chat card.
 
 This text field accepts handlebar expressions, which can be used to customize the message based on existing data.
 
-* ``{{token.name}}`` Sends the name of the current token to the message.
-* ``{{user.name}}`` Sends the name of the current user to the message.
+* ``{{token.name}}`` Sends the name of the triggering token to the message.
+* ``{{user.name}}`` Sends the name of the triggering user to the message.
 
 ### Custom HTML
 
@@ -113,6 +113,6 @@ Which tokens continue down the action thread.
 * If on Pathfinder 2E, the "Preview D20 Rolls" setting can override auto roll settings from the tile for the Gamemaster. You need to uncheck it. This window is found by clicking "PF2e Player Settings" in the Game Settings tab.
 
 # Page Last Updated
-
-* MATT 11.12
-* Tokenbar 10.11
+* Foundry 12.331
+* MATT 12.02
+* Tokenbar 12.01
