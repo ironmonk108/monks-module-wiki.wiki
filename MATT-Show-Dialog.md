@@ -40,10 +40,10 @@ Text that appears in the body of the confirmation window.
 
 The text field here accepts handlebar expressions, which can be used to customize the message based on existing data.
 
-* ``{{actor.name}}`` Sends the name of the actor of the current token to the dialog.
+* ``{{actor.name}}`` Sends the name of the actor of the triggering token to the dialog.
 * ``{{scene.name}}`` Sends the name of the scene to the dialog.
-* ``{{token.name}}`` Sends the name of the current token to the dialog.
-* ``{{user.name}}`` Sends the name of the current user to the dialog.
+* ``{{token.name}}`` Sends the name of the triggering token to the dialog.
+* ``{{user.name}}`` Sends the name of the triggering user to the dialog.
 * ``{{value.items.0.name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the dialog.
 * ``{{variable.valuename}}`` References a stored [[variable|MATT-Variable]].
 
@@ -189,5 +189,5 @@ Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here
 * [[Tooltip (Dialog)\|ST-Tooltip Dialog]]
 
 # Page Last Updated
-* Foundry 12.327
-* MATT 12.01
+* Foundry 12.331
+* MATT 12.02
