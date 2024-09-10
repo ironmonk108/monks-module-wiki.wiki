@@ -18,8 +18,8 @@ Both the flavor & text fields accept handlebar expressions, which can be used to
 
 * ``{{actor.name}}`` Sends the name of the actor of the current token to the message.
 * ``{{scene.name}}`` Sends the name of the scene to the message.
-* ``{{token.name}}`` Sends the name of the current token to the message.
-* ``{{user.name}}`` Sends the name of the current user to the message.
+* ``{{token.name}}`` Sends the name of the triggering token to the message.
+* ``{{user.name}}`` Sends the name of the triggering user to the message.
 * ``{{value.items.[0].name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the message.
 * ``{{{value.text.[0]}}}`` If used following a [[Roll Table|MATT-Roll Table]] action, it will use the result if it was a text entry for the chat message; see the [[Random NPC Dialog|ST-Random-NPC-Dialog]] sample tile.
 * ``{{variable.valuename}}`` Displays a stored [[variable|MATT-Variable]].
