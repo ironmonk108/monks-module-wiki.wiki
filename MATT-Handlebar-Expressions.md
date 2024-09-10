@@ -13,8 +13,8 @@ If your result includes special characters, you may need to use triple handlebar
 * ``{{method}}`` How the tile was triggered.
 * ``{{scene.name}}`` The name of the scene the triggered tile is on.
 * ``{{time}}`` The world clock's time in minutes after midnight.
-* ``{{token.name}}`` The name of the `current token`.
-* ``{{user.name}}`` The name of the `current user`.
+* ``{{token.name}}`` The name of the `triggering token`.
+* ``{{user.name}}`` The name of the `triggering user`.
 * ``{{value.entityType.length}}`` The number of entities of that type returned by a [[Check Entity Count|MATT-Check Entity Count]].
 * ``{{value.items.[0].name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will use the item name.
 * ``{{value.round}}`` The combat round value when triggered by the Combat Round trigger.
@@ -36,5 +36,5 @@ These are just examples; all actions with value or text fields accept handlebar 
 
 # Page Last Updated
 
-* Foundry 12.327
+* Foundry 12.331
 * MATT 12.01
