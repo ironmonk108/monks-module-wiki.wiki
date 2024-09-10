@@ -44,12 +44,12 @@ The text to be added to the journal
 
 The text field here accepts [[Handlebar Expressions|MATT-Handlebar Expressions]], which can be used to customize the message based on existing data.
 
-* ``{{actor.name}}`` Sends the name of the actor of the current actor to the journal.
+* ``{{actor.name}}`` Sends the name of the actor of the triggering actor to the journal.
 * ``{{datetime}}`` Adds an in-game world timestamp to the journal. Requires [[Simple Calendar|https://foundryvtt.com/packages/foundryvtt-simple-calendar]].
 * ``{{scene.name}}`` Sends the name of the scene to the journal.
 * ``{{timestamp}}`` Adds a real-time timestamp to the journal.
-* ``{{token.name}}`` Sends the name of the current token to the journal.
-* ``{{user.name}}`` Sends the name of the current user to the journal.
+* ``{{token.name}}`` Sends the name of the triggering token to the journal.
+* ``{{user.name}}`` Sends the name of the triggering user to the journal.
 * ``{{value.items.0.name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the journal.
 * ``{{value.text.[0]}}`` Sends the results of a previous [[Roll Table|MATT-Roll Table]] action to the journal.
 
@@ -85,4 +85,4 @@ Having [[Polyglot|https://foundryvtt.com/packages/polyglot]] installed and activ
 
 # Page Last Updated
 * Foundry 12.331
-* MATT 12.01
+* MATT 12.02
