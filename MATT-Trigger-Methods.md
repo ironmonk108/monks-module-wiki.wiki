@@ -112,7 +112,7 @@ This can be triggered in several ways. Technically it's just a trigger method wi
 
 ## Door Trigger 
 
-This one is specifically used with the ``Tiles Under Door`` targeting option of [[door triggers|MATT-Triggering a Tile via Door]].
+This one is specifically used with the ``Tiles Under Door`` targeting option of [[door triggers|MATT-Triggering a Tile via Door]]. It is not required if the door triggers the tile either directly or via [[Tagger|MATT-Use Tagger]].
 
 ## Lighting Change
 
