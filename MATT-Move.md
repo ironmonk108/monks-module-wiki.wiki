@@ -1,6 +1,6 @@
 # Move
 
-Moves the selected entities.
+Moves the selected entities; this action does *not* respect walls.
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
