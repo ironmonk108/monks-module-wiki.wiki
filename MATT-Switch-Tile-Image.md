@@ -67,11 +67,11 @@ How long it takes to complete one loop of the transition effect, in seconds.
 
 How many times to repeat the transition effect. When using `next`, `previous`, or `random`, it will switch images for each loop performed.
 
-## $\color{yellow}{\textsf{Known Issues}}$
+## $\color{red}{\textsf{Known Issues}}$
 
-* There's known issues with transitions since the start of V10. 
-  * They can occasionally cause a ghost image of the tile to appear on the players' screens. This will go away when the image is switched again, and then just flickers into existence briefly on subsequent triggers.
-  * Can also just cause the image to not change.
+* There is a long list of issues with transitions since V10. [[https://github.com/ironmonk88/monks-active-tiles/issues/847]]
+
+> Seriously, just stop using transitions right now. They just cause issues. -Crow
 
 ## Notes
 
