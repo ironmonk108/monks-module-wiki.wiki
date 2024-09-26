@@ -71,7 +71,7 @@ How many times to repeat the transition effect. When using `next`, `previous`, o
 
 * There is a long list of issues with transitions since V10. [[https://github.com/ironmonk88/monks-active-tiles/issues/847]]
 
-> Seriously, just stop using transitions right now. They just cause issues. -Crow
+> Seriously, I recommend to just stop using transitions right now. They just cause issues. -Crow
 
 ## Notes
 
