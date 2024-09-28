@@ -107,7 +107,7 @@ Which tokens continue down the action thread.
 
 * Requires [[Monk's Tokenbar]] to be installed and active.
 * This action probably will not work in [[Sandbox System Builder|https://foundryvtt.com/packages/sandbox]]
-* If on Pathfinder 2E, the "Preview D20 Rolls" setting can override auto roll settings from the tile for the Gamemaster. You need to uncheck it. This window is found by clicking "PF2e Player Settings" in the Game Settings tab.
+* If on Pathfinder 2E, the "Preview D20 Rolls" setting can override auto roll settings from the tile for users. You need to uncheck it. This window is found by clicking "PF2e Player Settings" in the Game Settings tab.
 
 # Sample Tiles That Use This Action
 
