@@ -14,6 +14,8 @@ You can set up [[auto-landings|MATT-Landing#door-trigger-landings]] to have diff
 
 Clicking this button will swap you to the tile layer; from here, click the tile you wish to have triggered on the selected door changes.
 
+> Don't use this. Use Tagger or Tiles Under Door. -Crow
+
 ## [[Use Tagger|MATT-Use Tagger]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
