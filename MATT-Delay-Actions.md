@@ -18,4 +18,5 @@ Delays any following actions by the specified amount; **except** for [[Stop Toke
 * [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 
 # Page Last Updated
-MATT 11.02
+* Foundry 12.331
+* MATT 12.02
