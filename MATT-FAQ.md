@@ -67,6 +67,10 @@ Depends on your system.
 
 With a macro (not provided here).
 
+## Why do my tiles trigger regardless of token elevation when using Levels?
+
+Add an [[Elevation Filter|ST-Elevation Filter]].
+
 ## Terminology
 
 * `Entity`: A type of Foundry document that MATT is able to target.
