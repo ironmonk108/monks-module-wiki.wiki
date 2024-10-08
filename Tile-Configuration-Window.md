@@ -106,6 +106,8 @@ Requires the player to control a token that has direct vision on the tile in ord
 
 This option may have issues if the edge of the tile exactly lines up with a wall; make sure to adjust accordingly.
 
+You can use a transparent image or reduce the opacity to 0 if you need the tile unhidden but still unseen for whatever reason; see [[Hiding Tiles|Core-Hiding Tiles]].
+
 $\color{red}{\textsf{Warning}}$ This setting is not compatible with Levels.
 
 ### Once Per Token
