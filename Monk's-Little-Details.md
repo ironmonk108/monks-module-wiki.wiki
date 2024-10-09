@@ -12,11 +12,11 @@ This module contains a great many features; all of them can toggled or modified 
 
 ### Add DnD Statuses
 
-This feature adds more conditions commonly used in D&D 5th Edition to the status effects. This is available for most systems (besides PF2), but only 5e will have the statuses pre-populated.
+This feature adds more conditions commonly used in D&D 5th Edition to the status effects. This is available for most systems (besides PF2), but only 5e will have the statuses pre-populated. Effects added by this module are visual only and do not allow for modifying actor statistics.
 
 #### Custom Status Effects
 
-You can add custom effects in the module settings. Does not work in PF2.
+You can add custom effects in the module settings. Does not work in PF2. Effects added by this module are visual only and do not allow for modifying actor statistics.
 
 ### Altered Token Statuses
 
