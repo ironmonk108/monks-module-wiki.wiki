@@ -55,7 +55,7 @@ The value of the variable to be stored. Values will be stored as an integer if a
 * You can use `+` or `-` in front of the value to increment or decrement the value; [[Space is Important|MATT-Space is Important]].
 * Use `=` to set a value or string.
 * `_null` will delete that variable from the targeted tiles.
-* Accepts [[dice notation|Core-Dice]].
+* Accepts inline [[dice notation|Core-Dice]]; `[[/r 1d20]]`.
 * To set a variable to `true`, use `= true`. Otherwise it has no way to know if this is a string "true" or an actual true.
 * Accepts clamp function; `= Math.clamped(({{entity.rotation}} + 10), 150, 200)`.
 * Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
