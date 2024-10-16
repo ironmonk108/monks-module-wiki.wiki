@@ -89,7 +89,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 
 * You will need to include an operator. [[Space is Important|MATT-Space is Important]].
   * `=`, `+`, `-`, are all operators.
-* You can use ``[[1d6]]`` to do a roll for a random value.
+* Accepts inline [[dice notation|Core-Dice]]; `[[/r 1d20]]`.
 * You can do complex formula in the value field.
   * You can reference other attributes of the same entity in the formula; you will need the full datapath for the referenced attribute.
 * For arrays, enter them as ``= #,#,#,#,`` no spaces.
@@ -130,5 +130,5 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 
 
 # Page Last Updated
-
-MATT 11.21
+* FOundry 12.331
+* MATT 12.02
