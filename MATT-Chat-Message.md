@@ -12,7 +12,7 @@ Text that appears above the main body of text. Not affected by the `Language` se
 
 Main body of text to be shown.
 
-* Accepts both roll commands, `/r 1d20` and inline [[dice notation|Core-Dice]]; `[[/r 1d20]]`.
+* Accepts roll commands, `/r 1d20` and inline [[dice notation|Core-Dice]]; `[[/r 1d20]]`.
 
 ### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
