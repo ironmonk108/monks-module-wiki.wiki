@@ -70,6 +70,11 @@ How the entity is chosen from it's array.
 
 ## Notes
 
+# Sample Tiles That Use This Action
+
+* [[Shifting Walls\|ST-Shifting Walls]]
+
 # Page Last Updated
 
-MATT 11.21
+* Foundry 12.331
+* MATT 12.02
