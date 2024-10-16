@@ -5,8 +5,7 @@ Delays any following actions by the specified amount; **except** for [[Stop Toke
 ## Delay
 
 * Accepts fractional numbers. ``0.7``
-* Accepts Foundry's dice annotation and modifiers. ``2d6`` or ``2d6min6``
-  * https://foundryvtt.com/article/dice-modifiers/
+* Accepts inline [[dice notation|Core-Dice]]; `[[/r 1d20]]`.
 * Accepts a random range of numbers. ``1-5``
 * Accepts an random array of numbers. ``1, 3, 6, 13, 47``
 
