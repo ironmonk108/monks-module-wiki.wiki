@@ -76,8 +76,10 @@ When used on a tile with their corresponding [[triggers|MATT-Trigger Methods]], 
 
 #### Direction Based Landings
 
-The direction the token moving within the tile from will be tracked & will automatically start at the appropriate auto-landing. These can also be used with click triggers to have different actions depending on where they click inside the tile.
-It will use whichever autolanding it finds first in the list.
+The direction the token moving within the tile from will be tracked & will automatically start at the appropriate auto-landing. 
+
+These can also be used with click triggers to have different actions depending on where they click inside the tile.
+It will use whichever auto-landing it finds first in the list (the four combination directions work together; `up/down` and `left/right` are mutually exclusive).
 
 * ``_up-left``
 * ``_up-right``
@@ -192,6 +194,6 @@ Having this unchecked will also create sub-threads.
 
 # Page Last Updated
 * Foundry 12.327
-* MATT 12.01
+* MATT 12.02
 * Lock & Key 2.0.7
 * Perceptive 2.9.4
