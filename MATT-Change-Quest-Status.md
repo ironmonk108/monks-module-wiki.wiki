@@ -22,6 +22,7 @@ By adding this action following a [[Roll Table|MATT-Roll Table]] action, if the 
 
 * Unavailable
 * Available
+* In Progress
 * Completed
 * Failed
 
