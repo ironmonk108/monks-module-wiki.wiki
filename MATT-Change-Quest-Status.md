@@ -31,5 +31,6 @@ By adding this action following a [[Roll Table|MATT-Roll Table]] action, if the 
 * You can target non-Quest journals with this, but it won't do anything.
 
 # Page Last Updated
-* MATT 11.12
-* MEJ 10.9
+* Foundry 12.331
+* MATT 12.02
+* MEJ 12.02
