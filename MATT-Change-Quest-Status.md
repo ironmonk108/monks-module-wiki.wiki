@@ -14,7 +14,7 @@ The following entity types are able to be targeted.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-By adding this action following a [[Roll Table|MATT-Roll Table]] action, if the table's results are quest journals, they will updated.
+By adding this action following a [[Roll Table|MATT-Roll Table]] action, if the table's results are quest journals, they will have their status changed.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/8b199836f222cdbb8672443dc557308048e298ca/Monks_Enhanced_Journal/Quest/Change_Quest_Status_from_Roll_Table.png]]
 
