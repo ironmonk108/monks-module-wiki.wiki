@@ -108,10 +108,12 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 
 ### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
+This is only a few examples; check the handle expressions link above for more.
+
 * Use `"{{value.text.[0]}}"` to use the result from a previous [[Roll Table|MATT-Roll Table]] action as the value.
   * If your results contain special characters, use triple handlebars on each side like this; ``"{{{value.text.[0]}}}"``.
-* Use `{{variable.variablename}}` to use a stored [[Variable|MATT-Set Active Tiles Variable]].
-* Use `{{value.input}}` to use the input of a previous [[Show Dialog|MATT-Show Dialog]]'s input.
+* Use `{{variable.foo}}` to use a stored [[Variable|MATT-Set Active Tiles Variable]].
+* Use `{{value.foo}}` to use the input of a previous [[Show Dialog|MATT-Show Dialog]]'s input.
 
 ## Notes
 
@@ -130,5 +132,5 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 
 
 # Page Last Updated
-* FOundry 12.331
+* Foundry 12.331
 * MATT 12.02
