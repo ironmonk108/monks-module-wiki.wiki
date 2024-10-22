@@ -24,7 +24,7 @@ Bloodsplats will be disabled on a specific token if that token's sheet is curren
 
 #### Custom Bloodsplats
 
-Custom bloodsplats can be configured in the module settings. A folder of custom assets needs to be numbered, starting at `0`.
+Custom bloodsplats can be configured in the module settings. A folder of custom assets needs the filenames to be numbered, starting at `0`; `0.webp`, `1.webp`, etc.
 
 #### Type Specific Bloodsplats
 
