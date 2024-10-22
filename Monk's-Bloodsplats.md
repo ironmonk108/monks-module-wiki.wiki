@@ -30,7 +30,7 @@ Custom bloodsplats can be configured in the module settings. A folder of custom 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/5fe16f724d2a39c8bd175b3cbbb2ab7ce20bc56b/Monks_Bloodsplats/Bloodsplats_Types.png]]
 
-You can configure different images & colors for different types of creatures. If a creature has more than one type, one of them will be randomly selected.
+You can configure different images & colors for different types of creatures. If a creature has more than one type, one of them will be randomly selected. If your system is unsupported, only the default selector will be available.
 
 Supported Systems
 
