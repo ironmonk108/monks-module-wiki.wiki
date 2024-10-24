@@ -81,7 +81,7 @@ The chat cards can be right-clicked to reroll with various options.
 You can hold `Ctrl click` dice requests increase of the number of dice requested; `Ctrl right-click` to decrease them again.
 
 * D&D 5th Edition: Initiative is **not** available, as the system has locked that function down.
-* PF 2nd Edition: Please note that the user setting `Preview D20 Rolls` interferes with auto-rolling requests. It will need to be disabled for each user on in the player configuration window.
+* PF 2nd Edition: Please note that the user setting `Preview D20 Rolls` interferes with auto-rolling requests. It will need to be disabled for each user in the player configuration window.
 * PF 2nd Edition: Rolls can be re-rolled using Hero Points or fortune options by right-clicking the chat card.
 
 ### Anonymous Integration
