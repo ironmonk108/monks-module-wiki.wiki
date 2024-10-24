@@ -74,8 +74,6 @@ Tokenbar has an option for preventing all tokens or specific ones from moving wh
 
 By selecting one or more tokens and hitting the request roll button, you can send a request to the owners of the tokens asking them to roll the selected skills or saving throws.
 
-Please note that the PF 2e setting `Preview D20 Rolls` interferes with auto-rolling requests. It will need to be disabled for each user on in the player configuration window.
-
 The flavor text field in the Request Roll configuration accepts custom HTML styling.
 
 The chat cards can be right-clicked to reroll with various options.
@@ -83,6 +81,8 @@ The chat cards can be right-clicked to reroll with various options.
 You can hold `Ctrl click` dice requests increase of the number of dice requested; `Ctrl right-click` to decrease them again.
 
 * D&D 5th Edition: Initiative is **not** available, as the system has locked that function down.
+* PF 2nd Edition: Please note that the user setting `Preview D20 Rolls` interferes with auto-rolling requests. It will need to be disabled for each user on in the player configuration window.
+* PF 2nd Edition: Rolls can be re-rolled using Hero Points or fortune options by right-clicking the chat card.
 
 ### Anonymous Integration
 
