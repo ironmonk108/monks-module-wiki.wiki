@@ -18,7 +18,7 @@ Displays a message box with a check-mark that needs to be pressed before the til
 
 ### Custom
 
-Allows custom button layouts to be made without using custom HTML. This option does not include the confirmation, so users must choose their options carefully.
+Allows custom button layouts to be made without using custom HTML. This option does not include the confirmation, so users must choose their options carefully. [[MATT-Show-Dialog#buttons-custom-dialog-type-only|Buttons]] for information on adding and displaying buttons.
 
 ## ID
 
