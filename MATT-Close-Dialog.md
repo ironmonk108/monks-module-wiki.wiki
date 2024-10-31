@@ -36,10 +36,13 @@ Whether to trigger the closed confirmation dialog's yes/no landings.
 
 ## Notes
 
+* This action does not close non-MATT dialogs.
+
 # Sample Tiles That Use This Action
 
 * [[Tooltip (Dialog)\|ST-Tooltip Dialog]]
 
 # Page Last Updated
 
-MATT 11.12
+* Foundry 12.331
+* MATT 12.02
