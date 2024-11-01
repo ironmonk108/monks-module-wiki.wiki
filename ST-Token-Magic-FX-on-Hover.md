@@ -2,6 +2,8 @@
 
 # Token Magic FX on Hover
 
+$\color{red}{\textsf{Warning: Deprecated as it does not work as of v12.}}$
+
 Applies a [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] to the tile when hovered over; this requires [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] installed and active.
 
 *Not* officially supported by MATT.
@@ -163,5 +165,6 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-* MATT 10.12
-* TMFX 0.6.1.2
+* Foundry 12.3331
+* MATT 12.02
+* TMFX 0.6.9
