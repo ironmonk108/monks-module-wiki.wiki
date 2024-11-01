@@ -66,7 +66,7 @@ Tokenbar has an option for preventing all tokens or specific ones from moving wh
 * `Free Movement`: Tokens can move normally.
 * `Combat Turn`: Tokens can only move when its their turn in the combat tracker. Player controllable NPC tokens can be set in the module settings to share their owner's turn.
 * `No Movement`: Players cannot move tokens at all. The Gamemsater can `Alt+click` on a token to give that token free movement.
-  * To give a specific token movement while other tokens are locked, use the following macro. ``game.MonksTokenBar.changeMovement("free", ["AfiYRdDSaOGNFGX5"]);``  You can also use the tokens name in place of its id.
+  * To give a specific token movement while other tokens are locked, use the following macro. ``game.MonksTokenBar.changeMovement("free", ["AfiYRdDSaOGNFGX5"]);``  You can also use the tokens name in place of its id. You can also right-click individual tokens and change their movement mode.
 
 
 
