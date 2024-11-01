@@ -2,7 +2,7 @@
 
 # Token Magic FX on Hover
 
-$\color{red}{\textsf{Warning: Deprecated as it does not work as of v12.}}$
+$\color{red}{\textsf{Warning: Deprecated as it does not work as of v12 doe to various API changes.}}$
 
 Applies a [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] to the tile when hovered over; this requires [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] installed and active.
 
