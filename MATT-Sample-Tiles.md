@@ -130,4 +130,4 @@ Any sample tile pages that no longer work, are no longer needed, or have been re
 | Tile Description | Included System | MATT Versions | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[Password Input (Alter Method)\|ST-Password Input (Alter Method)]] | | V10, MATT 10.15 | | Replaced by [[Password Input (Basic)\|ST-Password Input (Basic)]] | ✔️ | 
-| [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]] | | | [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] | Died in v12. | ⛔ |
+| [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]] | | Died in v12. | [[Token Magic FX\|https://foundryvtt.com/packages/tokenmagic]] |  | ⛔ |
