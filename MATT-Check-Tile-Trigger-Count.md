@@ -4,7 +4,7 @@ A more advanced version of the `Min. Required to Trigger` field; it allows actio
 
 ## Trigger Count
 
-* `< > =` are all operators that can be used to tune your tile trigger.
+* You **need** an operator; `< > =` are all operators that can be used to tune your tile trigger.
   * `≤ ≥` Do not work, use `>=` and `<=`.
 * You **need** a space between your operators and the value.
 * You **cannot** trigger a tile and have a trigger count of `= 0` or `< 1` (unless Tile History is off, in which case, this action doesn't work anyway).
