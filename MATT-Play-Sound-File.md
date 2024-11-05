@@ -31,7 +31,7 @@ Use this to directly target a user in the player list to have them hear the soun
 
 Use the slider to adjust the volume when played. 
 
-* [[Monk's Sound Enhancements]] adds a global volume slider for sound effects, and Active Tiles will use that value for any sounds being played. Otherwise it will default back to the ambient slider.
+* [[Monk's Sound Enhancements]] adds a global volume slider for sound effects, and Active Tiles will use that value for any sounds being played. Otherwise it will default back to the `Enviroment` slider.
 
 ## Loop
 
@@ -70,4 +70,5 @@ Adds the sound playing to Foundry's playlist tab.
 * If a single instance of this action is run multiple times due to a loop or quickly being triggered again, it will cancel the previously playing sound from this action.
 
 # Page Last Updated
-MATT 11.12
+* Foundry 12.331
+* MATT 12.02
