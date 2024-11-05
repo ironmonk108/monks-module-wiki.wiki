@@ -7,7 +7,7 @@ A more advanced version of the `Min. Required to Trigger` field; it allows actio
 * `< > =` are all operators that can be used to tune your tile trigger.
   * `≤ ≥` Do not work, use `>=` and `<=`.
 * You **need** a space between your operators and the value.
-* You **cannot** trigger a tile and have a trigger count of `= 0` or `< 1`.
+* You **cannot** trigger a tile and have a trigger count of `= 0` or `< 1` (unless Tile History is off, in which case, this action doesn't work anyway).
 * Accepts the modulo operator: `% 2 == 0` which an be used to branch the action thread based on whether its an odd or even numbered trigger count. See [[Alternating Triggers|ST-Alternating Triggers]].
 * This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 
@@ -30,5 +30,5 @@ Optional: Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped
 * [[Clock\|ST-Clock]]
 
 # Page Last Updated
-
-MATT 10.12
+* Foundry 12.331
+* MATT 12.02
