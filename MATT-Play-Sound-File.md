@@ -31,7 +31,7 @@ Use this to directly target a user in the player list to have them hear the soun
 
 Use the slider to adjust the volume when played. 
 
-* [[Monk's Sound Enhancements]] adds a global volume slider for Sound Effects, and Active Tiles will use that value for any sounds being played. Otherwise it will default back to the `Enviroment` slider.
+* [[Monk's Sound Enhancements]] adds a global volume slider for `Sound Effects`, and Active Tiles will use that value for any sounds being played. Otherwise it will default back to the `Environment` slider.
 
 ## Loop
 
