@@ -80,7 +80,7 @@ Check this to allow the tile to be triggered even while the game is paused despi
 
 Check this to use the tile's image border as the trigger zone instead of the tile boundaries. This allows you to have oddly shaped tile triggers now, or even tile triggers that extend past the tile borders if you modify the tile's scale.
 
-Your results may vary depending on the complexity of the tile image. Make you sure you test it first; extremely complex images like the castle above may have some problems with this setting.
+Your results may vary depending on the complexity of the tile image. Make you sure you test it first; extremely complex images like the castle above may have some problems with this setting. Images with multiple separate parts will include the blank space between the parts.
 
 Tiles with animations for their image will not use this setting, even if it is checked.
 
