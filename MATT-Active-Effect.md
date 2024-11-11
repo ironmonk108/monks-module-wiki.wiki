@@ -56,7 +56,7 @@ Toggling an effect using Tagger on a linked actor with multiple tokens on the sc
 
 ## Effect
 
-The dropdown will be populated with all effects currently available in your current world.
+The dropdown will be populated with all conditions available in your current world.
 
 > Adding conditions to your world is going to be system specific and is not a MATT documentation topic. Check with your particular system's Discord channel or documentation. -Crow
 
@@ -69,7 +69,7 @@ The dropdown will be populated with all effects currently available in your curr
 
 ### Alter Effect 
 
-This field replaces the ``Add Effect`` dropdown if the selected effect is set up to use incrementing levels.
+This field replaces the ``Add Effect`` dropdown if the selected condition is set up to use incrementing levels.
 
 Use `+` or `-` to increase or decrease the level of the effect. [[Space is Important|MATT-Space is Important]].
 
