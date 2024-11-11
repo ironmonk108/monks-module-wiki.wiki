@@ -58,6 +58,8 @@ Toggling an effect using Tagger on a linked actor with multiple tokens on the sc
 
 The dropdown will be populated with all effects currently available in your current world.
 
+> Adding conditions to your world is going to be system specific and is not a MATT documentation topic. Check with your particular system's Discord channel or documentation. -Crow
+
 ## Add Effect
 
 * Add
@@ -74,7 +76,8 @@ Use `+` or `-` to increase or decrease the level of the effect. [[Space is Impor
 ## Notes
 
 * This action is not [[batchable|MATT-Batching]].
-* If this action is targeting an effect that gets deleted or replaced in your system, it will display as ``Unknown Effect`` in the action list & action configuration window.
 
 # Page Last Updated
-MATT 11.12
+
+* Foundry 12.331
+* MATT 12.02
