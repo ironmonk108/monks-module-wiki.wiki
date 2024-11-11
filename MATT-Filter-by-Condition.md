@@ -44,7 +44,9 @@ Use this to filter all tokens with a Tag matching your [[Use Tagger|MATT-Use Tag
 
 ## Effect 
 
-The dropdown will be populated with all effects currently in your world.
+The drop-down will be populated with all conditions that currently exist in your world.
+
+> Adding conditions to your world is going to be system specific and is not a MATT documentation topic. Check with your particular system's Discord channel or documentation. -Crow
 
 ## Check If they
 
