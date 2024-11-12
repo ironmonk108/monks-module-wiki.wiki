@@ -6,7 +6,7 @@ Trigger priority is determined by these steps, in order:
 
 1. Distance to when they were triggered.
 2. Trigger methods, in order; `elevation`, `rotation`, `movement`, `exit`, `enter`, `stop`.
-3. Z-index.
+3. Z-index (the `Sort` field on the Basic tab of tile configuration).
 
 ## Notes
 
