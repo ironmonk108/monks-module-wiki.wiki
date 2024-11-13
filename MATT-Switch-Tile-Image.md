@@ -40,8 +40,7 @@ Use this to switch the image on all tiles with a Tag matching your [[Use Tagger|
 
 An effect to be applied during the image swap. 
 
-
-$\color{yellow}{\textsf{Important}}$ See `Known Issues` below.
+$\color{red}{\textsf{Important}}$ Please stop using transitions. See `Known Issues` below.
 
 * None
 * Blur (Blur's effect extends beyond its tile border)
