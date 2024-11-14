@@ -8,7 +8,7 @@ You may need to include `[0]` if there is an array, such as more than one curren
 
 If your result includes special characters, you may need to use triple handlebars on each side: `{{{value.text.[0]}}}`.
 
-* ``{{actor.name}}`` The name of the associated actor of the triggering token.
+* ``{{actor.name}}`` The name of the associated actor of the `triggering token`.
 * ``{{darkness}}`` The scene's darkness level.
 * ``{{method}}`` How the tile was triggered.
 * ``{{scene.name}}`` The name of the scene the triggered tile is on.
