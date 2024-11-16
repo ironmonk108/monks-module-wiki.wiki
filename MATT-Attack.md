@@ -2,7 +2,7 @@
 
 # Attack
 
-Performs an attack using the selected attacker.
+Targets (as GM) then runs an attack or ability against the target(s) using the selected attacker.
 
 ## [[Select Entity|MATT-Targeting#select-entity]] #1 (Attackee)
 
