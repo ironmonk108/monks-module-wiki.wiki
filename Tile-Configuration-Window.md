@@ -36,7 +36,7 @@ Tiles are active by default; uncheck this to turn this off.
 
 ### Tile History
 
-The checkbox controls whether the tile tracks history or not. If the tile doesn't need to, this is recommended to be left off, as the history log adds data to your scene. Clicking the "View History" button brings up the History window.
+The checkbox controls whether the tile tracks history or not. If the tile doesn't need to, this is recommended to be left off if not needed, as the history log adds data to your scene. Clicking the "View History" button brings up the History window. Tile history can be reset with the [[[Reset Tile Trigger|MATT-Reset-Tile-Trigger-History]] action.
 
 #### Tile History Window
 
