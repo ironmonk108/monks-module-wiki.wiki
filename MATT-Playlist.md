@@ -6,7 +6,7 @@ Plays or stops tracks from your playlist.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
 
-Use this to target a playlist or a specific track from the directory or within a compendium.
+Use this to target a playlist or a specific track from a playlist; either can be targeted in the directory or within a compendium.
 
 ## Current Playlist Collection
 
@@ -46,4 +46,5 @@ Check this to have the track loop once it has finished.
 
 # Page Last Updated
 
-MATT 11.07
+* Foundry 12.331
+* MATT 12.02
