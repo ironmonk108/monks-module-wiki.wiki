@@ -14,7 +14,7 @@ The dropdown list will be populated with all the tables in your current world an
 
 How many times to roll. Leave it blank to use the table's quantity.
 
-* Accepts [[handlebar expressions|MATT-Handlebar Expressions]]
+* Accepts [[handlebar expressions|MATT-Handlebar Expressions]].
 * **Warning** Currently, when setting this to blank, it will be set back to 1 the next time this action is configured and must be set to blank again.
 
 ## Add Chat Message
@@ -36,7 +36,7 @@ Example of an [[Add Item|MATT-Add Item]] that adds the rolled currency.
 ## Notes
 
 * By following this action, many other actions can use ``Current Action Collection`` as their target to use the result of the roll table.
-* Many actions can use the handlebars `{{{value.text.[0]}}}` to use the text result of the rolltable as a value or string, if possible.
+* Many actions can use the [[handlebar|MATT-Handlebar Expressions]] `{{{value.text.[0]}}}` to use the text result of the rolltable as a value or string, if possible.
 * Rolltable's `Draw With Replacement` setting does not work when the table is rolled from inside a compendium. If you want to avoid duplicates, use a table inside your world.
 
 
