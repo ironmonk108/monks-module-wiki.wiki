@@ -36,7 +36,9 @@ Example of an [[Add Item|MATT-Add Item]] that adds the rolled currency.
 ## Notes
 
 * By following this action, many other actions can use ``Current Action Collection`` as their target to use the result of the roll table.
+* Many actions can use the handlebars `{{{value.text.[0]}}}` to use the text result of the rolltable as a value or string, if possible.
 * Rolltable's `Draw With Replacement` setting does not work when the table is rolled from inside a compendium. If you want to avoid duplicates, use a table inside your world.
+
 
 # Sample Tiles That Use This Action
 
@@ -46,5 +48,5 @@ Example of an [[Add Item|MATT-Add Item]] that adds the rolled currency.
 * [[Split the Party Trap\|ST-Split the Party Trap]]
 
 # Page Last Updated
-* Foundry 12.330
-* MATT 12.01
+* Foundry 12.331
+* MATT 12.02
