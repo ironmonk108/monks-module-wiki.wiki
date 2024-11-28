@@ -2,6 +2,8 @@
 
 This module is used to display a common display for all players to view, such as a TV that your in-person session can all view. You do this by setting a player to be the common display and have them log into the account that is being displayed on that TV. A handy control window allows you to specify how the screen is moved and what token to focus on.
 
+This module is **not** compatible with the Levels module.
+
 # Installation
 
 Install the module via Foundry's Add-on Modules screen.
