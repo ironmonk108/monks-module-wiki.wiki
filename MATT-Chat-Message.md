@@ -2,7 +2,7 @@
 
 # Chat Message
 
-Sends a pre-written message to the chat window. 
+Sends a pre-written message to the chat window or runs a chat command.
 
 ## Flavor 
 
