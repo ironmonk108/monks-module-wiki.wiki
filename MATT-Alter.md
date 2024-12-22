@@ -10,6 +10,7 @@ Use this to directly alter an entity; the following entity types are able to be 
 
 * [[Actors|Core-Actors]]
 * [[Drawings|Core-Drawings]]
+* [[Journals|Core-Journals]]
 * [[Lights|Core-Lights]]
 * [[Notes|Core-Notes]]
 * [[Playlists|Core-Playlists]]
