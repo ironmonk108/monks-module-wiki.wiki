@@ -11,7 +11,7 @@ The following entity types are able to be targeted.
 * [[Actors|Core-Actors]] in the directory or within a compendium
 * [[Items|Core-Items]] in the directory or within a compendium
 * [[Journals|Core-Journals]] in the directory.
-  * Journal pages within a journal.
+  * As well as individual Journal pages within a journal.
 * [[Scenes|Core-Scenes]] in the directory.
   * Requires [[Monk's Scene Navigation]] installed.
   * ``None`` or ``Observer`` levels only.
