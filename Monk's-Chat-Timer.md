@@ -10,7 +10,7 @@ Install the module via Foundry's Add-on Modules screen. Requires [[Chat Commande
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/5ee0b3a3bed49daa6a69759d0ccada1684456b2e/Monks_Chat_Timer/Chat_Timer_Example.gif]]
 
-Allows ``/timer`` to be used as a chat command; this will produce a countdown timer in the chat window; format as `/timer 5 flavor:Flavor String followup:Follow Up String`.
+Allows ``/timer`` to be used as a chat command; this will produce a countdown timer in the chat window; format as `/timer 5 flavor:Flavor String followup:Follow Up String`. Timers over 60 seconds need to formatted as `minutes:seconds`; example, six minutes and fifty-five seconds would be `/timer `6:55`.
 
 * ``/timer 5`` will produce a timer that counts up.
 * ``/timer -5`` will produce a timer that counts down.
