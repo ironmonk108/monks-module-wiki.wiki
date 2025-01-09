@@ -14,7 +14,7 @@ Allows ``/timer`` to be used as a chat command; this will produce a countdown ti
 
 * ``/timer 5`` will produce a timer that counts up to 5.
 * ``/timer -5`` will produce a timer that counts down from five.
-* ``/timer 5:55 will produce a timer that counts up to 5 minutes & 55 seconds.
+* ``/timer 5:55`` will produce a timer that counts up to 5 minutes & 55 seconds.
 * ``/timer 5 flavor:Flavor String`` will add flavor text to the timer that appears when it starts.
 * ``/timer 5 followup:Follow Up String`` will add follow up text that appears when the timer ends.
 * ``/timer 5 flavor:Flavor String followup:Follow Up String`` will add both sets of text to the timer. Flavor text will appear once when the timer starts and again when the follow up appears.
