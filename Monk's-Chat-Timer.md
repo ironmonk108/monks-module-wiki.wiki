@@ -10,10 +10,11 @@ Install the module via Foundry's Add-on Modules screen. Requires [[Chat Commande
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/5ee0b3a3bed49daa6a69759d0ccada1684456b2e/Monks_Chat_Timer/Chat_Timer_Example.gif]]
 
-Allows ``/timer`` to be used as a chat command; this will produce a countdown timer in the chat window; format as `/timer 5 flavor:Flavor String followup:Follow Up String`. Timers over 60 seconds need to formatted as `minutes:seconds`; example, six minutes and fifty-five seconds would be `/timer 6:55`.
+Allows ``/timer`` to be used as a chat command; this will produce a countdown timer in the chat window; format as `/timer time flavor:Flavor String followup:Follow Up String`. Timers over 60 seconds need to formatted as `minutes:seconds`; example, five minutes and fifty-five seconds would be `/timer 5:55`.
 
-* ``/timer 5`` will produce a timer that counts up.
-* ``/timer -5`` will produce a timer that counts down.
+* ``/timer 5`` will produce a timer that counts up to 5.
+* ``/timer -5`` will produce a timer that counts down from five.
+* ``/timer 5:55 will produce a timer that counts up to 5 minutes & 55 seconds.
 * ``/timer 5 flavor:Flavor String`` will add flavor text to the timer that appears when it starts.
 * ``/timer 5 followup:Follow Up String`` will add follow up text that appears when the timer ends.
 * ``/timer 5 flavor:Flavor String followup:Follow Up String`` will add both sets of text to the timer. Flavor text will appear once when the timer starts and again when the follow up appears.
