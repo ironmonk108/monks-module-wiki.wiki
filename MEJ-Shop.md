@@ -114,6 +114,10 @@ The rarity of the item, if your system uses it.
 
 Click the consumable button to have the item "consumed" when purchased; it will not be added to the player's inventory after they buy it. Use this for food/drinks/services/etc. 
 
+#### Quantity
+
+Number of items in stock. Delete the value to have it be infinite.
+
 #### Price
 
 Default price of the item.
@@ -131,4 +135,5 @@ See [[Relationships|MEJ-Relationships Shops and Townsfolk]].
 See [[Notes|MEJ-Notes]].
 
 # Page Last Updated
-MEJ 10.15
+* Foundry 12.331
+* MEJ 12.02
