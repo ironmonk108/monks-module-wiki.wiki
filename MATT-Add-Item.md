@@ -77,8 +77,8 @@ To do this, add this action following a [[Roll Table|MATT-Roll-Table]] action. I
 
 Set to blank to use the item's original quantity. If the item is a type that has no quantity field, such as Features or Backgrounds, this field needs to be left blank.
 
-* Accepts [[dice notation|Core-Dice]]; ``[[1d10]]``.
-* Accepts [[handlebar expressions|MATT-Handlebar Expressions]]; `variable.arbitraryAmount``.
+* Accepts [[dice notation|Core-Dice]]; `[[1d10]]`.
+* Accepts [[handlebar expressions|MATT-Handlebar Expressions]]; `variable.arbitraryAmount`.
 
 ## Distribution
 
