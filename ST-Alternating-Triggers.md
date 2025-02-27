@@ -1,6 +1,6 @@
 # Alternating Triggers
 
-Runs different action threads depending on how many times the tile has been triggered.
+Runs different action threads depending on how many times the tile has been triggered using the [[modulo operator|https://www.calculatorsoup.com/calculators/math/modulo-calculator.php]].
 
 Optional: Add a [[Reset Tile Trigger History|MATT-Reset Tile Trigger History]] in the `Even` landing thread to reset the history so it doesn't bloat up your data.
 
@@ -151,4 +151,5 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 10.12
+* Foundry 12.331
+* MATT 12.02
