@@ -95,7 +95,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
   * You can reference other attributes of the same entity in the formula; you will need the full datapath for the referenced attribute.
 * For arrays, enter them as ``= #,#,#,#,`` no spaces.
 * For strings, place them inside quotation marks; `= "Name"`.
-* `true` & `false` will be converted to boolean.
+* `0` and `1` will be converted to boolean (0 = false, 1 = true) if the attribute is a boolean; you can also just use `True` and `False`.
 * Accepts clamp function; `= Math.clamped(({{entity.rotation}} + 10), 150, 200)`
 
 ### Conditional Toggling
