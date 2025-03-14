@@ -12,7 +12,7 @@ Install the module via Foundry's Add-on Modules screen.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/3144d84c72742c3c65a52f4055dac8e3073c74e7/Monks_Sound_Enhancement/Actor_Sound/Actor_Sound.png]]
 
-Adds a new button in actor sheets & item sheets next to the name. Clicking this will bring up a new window to configure a specific sound for that entity. Once the sound is configured there, it can be played from that menu or from the right-click menu on that actor's token HUD. This also works with Foundry's Wildcard system.
+Adds a new button in actor sheets & item sheets next to the name. Clicking this will bring up a new window to configure a specific sound for that entity. Once the sound is configured there, it can be played from that menu or from the right-click menu on that actor's token HUD. This also works with Foundry's Wildcard system, `you/path/here/*`.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/ecf3ef504bcba4887e5c41782c916e498119d318/Monks_Sound_Enhancement/Actor_Sound/Actor_Sound_Token_Menu.png]]
 
