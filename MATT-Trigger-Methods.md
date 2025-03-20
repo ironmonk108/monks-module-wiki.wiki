@@ -127,6 +127,8 @@ This triggers whenever the scene's lighting animation changes. This will trigger
 
 This triggers whenever the world's time clock changes. You will likely need a separate module to adjust this, unless you're on PF2E, which has the world clock integrated.
 
+This will trigger every second if time is auto-advancing; use [[Check Value|MATT-Check Value]] to filter it.
+
 # Page Last Updated
 * Foundry 12.330
 * MATT 12.02
