@@ -20,7 +20,7 @@ Either functions as loot or spawns a mimic; you won't know until it is used.
 * [[Random Number|MATT-Random Number]]
 * [[Show/Hide|MATT-Show/Hide]]
 
-The [[Chat Message|MATT-Chat Message]] needs to be replaced with your preferred method of handling loot.
+The [[Scrolling Text|MATT-Scrolling Text]] needs to be replaced with your preferred method of handling loot.
 
 ## [[Tile Template|MATT-Tile Templates]]
 
@@ -217,4 +217,5 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 10.15
+* Foundry 12.331
+* MATT 12.02
