@@ -4,7 +4,7 @@ You can select multiple trigger methods on one tile; to have different sets of a
 
 If a tile has multiple trigger methods, any that have their requirements met will occur; this can result in double triggers. This is mainly an issue when a tile has both `enter` and `stop within tile`, or `exit` and `movement` at the same time. Pick one or the other, or use auto-landings.
 
-None of the movement triggers (Enter/Exit/Move/Stop Within/) are compatible with the module "No Token Animations". Having this enabled will prevent these triggers from running.
+None of the movement triggers (Enter/Exit/Move/Stop Within) are compatible with the module "No Token Animations". Having this enabled will prevent these triggers from running.
 
 ## Enter
 
