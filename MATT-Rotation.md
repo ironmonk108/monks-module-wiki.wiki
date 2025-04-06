@@ -63,7 +63,12 @@ Use this to rotate all entities of a valid type with a Tag matching your [[Use T
 * Accepts clamp function; `= Math.clamped(({{entity.rotation}} + 10), 150, 200)`.
 * $\color{yellow}{\textsf{Important}}$: Foundry handles rotation by normalizing the value that gets set in rotation before it gets sent to the animation. So if your value is `180` or greater, it will instead animate the rotation in the shortest way possible; the opposite direction that you have set with the operator. A value of `360` will result in no rotation at all.
 
+## Duration
+
+How long it takes to rotate.
+
 ## Notes
 
 # Page Last Updated
-MATT 12.01
+* Foundry 12.331
+* MATT 12.01
