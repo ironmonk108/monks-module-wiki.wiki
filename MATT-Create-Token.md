@@ -102,7 +102,7 @@ Prevents created tokens from stacking atop existing tokens. This can place token
 
 ## Notes
 
-* You can create multiple tokens in one action using Monk's Enhanced Journal, see [[Encounter|MEJ-Encounter#location-field]].
+* You can create multiple tokens in one action using Monk's Enhanced Journal & Tagger, see [[Encounter|MEJ-Encounter#location-field]].
 
 # Sample Tiles That Use This Action
 
