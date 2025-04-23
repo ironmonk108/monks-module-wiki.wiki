@@ -100,11 +100,16 @@ If checked, tokens will be created hidden from players.
 
 Prevents created tokens from stacking atop existing tokens. This can place tokens through walls if there is no other available space.
 
+## Notes
+
+* You can create multiple tokens in one action using Monk's Enhanced Journal, see [[Encounter|MEJ-Encounter#location-field]].
+
 # Sample Tiles That Use This Action
 
 * [[Ooze Splitter\|ST-Ooze-Splitter]]
 * [[Schrödinger's Mimic\|ST-Schrodingers Mimic]]
 
 # Page Last Updated
-
-MATT 11.17
+* Foundry 12.331
+* MATT 12.02
+* MEJ 12.02
