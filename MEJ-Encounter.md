@@ -20,7 +20,7 @@ If `Hidden` is checked, the tokens created will be hidden from players.
 
 ### Location Field
 
-Enter the name of a [[Tagger|https://foundryvtt.com/packages/tagger]] Tag; this can be used with [[Monk's Active Tile Triggers'|Monk's Active Tile Triggers]] [[Create Token|MATT-Create Token]] action to create the creatures from the encounter at a tile with that Tag. The [[Use Tagger|MATT-Use Tagger]] settings need to be on `Any Term`.
+Enter the name of a [[Tagger|https://foundryvtt.com/packages/tagger]] Tag; this can be used with [[Monk's Active Tile Triggers'|Monk's Active Tile Triggers]] [[Create Token|MATT-Create Token]] action to create the creatures from the encounter at a tile with that Tag. The [[Use Tagger|MATT-Use Tagger]] settings need to be on `Any Term` as shown in the GIF below.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7cc77febd0f8069808fca69492ee04302880fef6/MATT/Actions/Create_Token/Create_Token_from_Encounter_Location_Example.gif]]
 
