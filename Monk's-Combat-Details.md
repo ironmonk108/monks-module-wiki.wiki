@@ -90,9 +90,9 @@ This prevents prepared spells from being changed while a token is in the combat 
 
 ## Reroll Initiative
 
-Rerolls initiative every round.
+Rerolls initiative every round. 
 
-This setting is found within the Core Combat Tracker configuration.
+This setting is configurable per combat, and is found within the Core Combat Tracker configuration, **not** within the module settings.
 
 ## Set as Current Combatant
 
