@@ -60,6 +60,7 @@ The value of the variable to be stored. Values will be stored as an integer if a
 * Accepts clamp function; `= Math.clamped(({{entity.rotation}} + 10), 150, 200)`.
 * Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 * Accepts terniary operator; `= ({{variable.whatever}} || 0) == 10 ? 20 : 10`.
+  * You need to set the value initially before the terniary will work; IE, set it to `= 10`, run the tile, then change it to the terniary.
 
 # Sample Tiles That Use This Action
 
