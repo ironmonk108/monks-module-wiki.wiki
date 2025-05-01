@@ -59,6 +59,7 @@ The value of the variable to be stored. Values will be stored as an integer if a
 * To set a variable to `true`, use `= true`. Otherwise it has no way to know if this is a string "true" or an actual true.
 * Accepts clamp function; `= Math.clamped(({{entity.rotation}} + 10), 150, 200)`.
 * Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
+* Accepts terniary operator; `= ({{variable.whatever}} || 0) == 10 ? 20 : 10`.
 
 # Sample Tiles That Use This Action
 
@@ -69,5 +70,5 @@ The value of the variable to be stored. Values will be stored as an integer if a
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
 
 # Page Last Updated
-* Foundry 12.330
+* Foundry 12.331
 * MATT 12.02
