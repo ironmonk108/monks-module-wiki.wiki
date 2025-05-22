@@ -68,7 +68,7 @@ Adds the sound playing to Foundry's playlist tab.
 ## Notes
 
 * If a single instance of this action is run multiple times due to a loop or quickly being triggered again, it will cancel the previously playing sound from this action.
-* This does not include a toggle for technical reasons; you can make your own using the [[Alternating Triggers|https://github.com/ironmonk108/monks-module-wiki/wiki/ST-Alternating-Triggers]] tile and [[Stop Sound|MATT-Stop Sound]].
+* This does not include a toggle for technical reasons; you can make your own using the [[Alternating Triggers|https://github.com/ironmonk108/monks-module-wiki/wiki/ST-Alternating-Triggers]] tile and the [[Stop Sounds|MATT-Stop Sounds]] action.
 
 # Page Last Updated
 * Foundry 12.331
