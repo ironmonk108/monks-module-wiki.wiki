@@ -52,8 +52,7 @@ This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] if your 
 * You need an operator.
 * `< > =` are all operators that can be used to tune your tile trigger.
   * `≤ ≥` Do not work, use `>=` and `<=`.
-  * You need a space after the operator: `= 999`.
-* You need a space between the operators and the value.
+* You need a space between the operator and the value: `= 999`.
 * Filtering by a string requires a equals sign at the start, then use a set of quotation marks around the value to properly filter by it. Example: ``= "name"``. 
 * This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 * Accepts the modulo operator: `% 2 == 0`.
