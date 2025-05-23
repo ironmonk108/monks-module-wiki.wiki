@@ -2,6 +2,8 @@
 
 Filters tokens based on their location relative to the tile.
 
+$\color{red}{\textsf{Important:}}$ This does **not** let tokens trigger a tile via movement trigger from outside the tile borders. You need to use a bigger tile if you want "whenever a character moves within X feet of this trap".
+
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
@@ -68,12 +70,11 @@ Use this to filter all tokens with a Tag matching your [[Use Tagger|MATT-Use Tag
 ## Notes
 
 * This filter action has the `Continue If` built in, and does not need to be followed with a [[Check Entity Count|MATT-Check Entity Count]], unlike most other filters. Though if you want a "Not Close Enough" redirect for your tokens, you will still need one.
-* This does **not** let tokens trigger a tile by movement from outside the tile borders. 
 
 # Sample Tiles That Use This Action
 
 * [[Random Gravestone Generator\|ST-Random Gravestone Generator]]
 
 # Page Last Updated
-
-MATT 11.12
+* Foundry 12.331
+* MATT 12.02
