@@ -2,7 +2,7 @@
 
 Filters tokens based on their location relative to the tile.
 
-$\color{red}{\textsf{Important:}}$ This does **not** let tokens trigger a tile via movement trigger from outside the tile borders. You need to use a bigger tile if you want "whenever a character moves within X feet of this trap".
+$\color{red}{\textsf{Important:}}$ This does **not** let tokens trigger a tile via movement trigger from outside the tile borders. You need to use a bigger tile that covers the specific area if you want "whenever a character moves within X feet of this trap".
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
