@@ -10,7 +10,7 @@ Add your desired click trigger method, then add the respective [[auto-landing|ht
 
 $\color{red}{\textsf{Important}}$
 
-Versions of MATT prior to 11.12 used the `Hover Over Script` macro included in MATT's compendium for this setup; as of v12 this macro no longer works due to Foundry's canvas changes and is not being updated as the Temporary Tile Image action has supplanted it. Tiles with this setup will need to be updated.
+Versions of MATT prior to 11.12 used the `Hover Over Script` macro included in MATT's compendium for this setup; as of v12 this macro no longer works due to Foundry's canvas changes, and the macro is not being updated as the Temporary Tile Image action has supplanted it. Tiles with this setup will need to be updated.
 
 ## Setup Required
 
