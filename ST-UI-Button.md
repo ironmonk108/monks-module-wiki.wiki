@@ -2,9 +2,15 @@
 
 # UI Button
 
+
+
 Changes the image of the tile for the triggering player only. Other players will still see the original image unless they trigger the tile themselves.
 
 Add your desired click trigger method, then add the respective [[auto-landing|https://github.com/ironmonk88/monks-module-wiki/wiki/MATT-Landing#automatic-landings]] for that click trigger following the second [[Temporary Tile Image|MATT-Temporary Tile Image]] action to make it into a button; make sure the `Stop When Reached In Code` box is checked on the landing. Any actions you want running on the `click` trigger should follow the landing.
+
+$\color{red}{\textsf{Important}}$
+
+Versions of MATT prior to 11.12 used the `Hover Over Script` macro included in MATT's compendium for this setup; as of v12 this macro no longer works due to Foundry's canvas changes and is not being updated as the Temporary Tile Image action has supplanted it. Tiles with this setup will need to be updated.
 
 ## Setup Required
 
@@ -150,5 +156,5 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-* Foundry 12.330
+* Foundry 12.331
 * MATT 12.02
