@@ -8,7 +8,7 @@ You may need to include `[0]` if there is an array, such as more than one curren
 
 If your result includes special characters, you may need to use triple handlebars on each side: `{{{value.text.[0]}}}`.
 
-Expressions currently cannot be nested, e.g. `{{variable.{{actor.name}}}}` will not work.
+Expressions cannot be nested, e.g. `{{variable.{{actor.name}}}}` will not work.
 
 * ``{{actor.name}}`` The name of the associated actor of the `triggering token`.
 * ``{{darkness}}`` The scene's darkness level.
