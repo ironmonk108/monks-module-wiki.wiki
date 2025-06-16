@@ -2,7 +2,7 @@
 
 Sets the name and value of a [[variable|MATT-Variable]] that can be referenced in actions that accept handlebar notation. 
 
-The variable set can be referenced with `{{variable.valuename}}`, replacing `valuename` with the name of the variable..
+The variable set can be referenced with `{{variable.valuename}}`, replacing `valuename` with the name of the variable.
 
 ## Select Entity
 
@@ -61,6 +61,10 @@ The value of the variable to be stored. Values will be stored as an integer if a
 * Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 * Accepts terniary operator; `= ({{variable.whatever}} || 0) == 10 ? 20 : 10`.
   * You need to set the value initially before the terniary will work; IE, set it to `= 10`, run the tile, then change it to the terniary.
+
+## Notes
+
+* A non-existent variable has a value of `null`, not `0`.
 
 # Sample Tiles That Use This Action
 
