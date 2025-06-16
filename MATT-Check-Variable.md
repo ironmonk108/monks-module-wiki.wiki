@@ -57,6 +57,7 @@ This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] if your 
 * This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 * Accepts the modulo operator: `% 2 == 0`.
 * Accepts the inequality operator; `!=`.
+* A variable that does not exist on the target tile has a value of `null`, not `0`.
 
 ## Go To Landing on Fail
 
@@ -65,7 +66,6 @@ Optional: Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped
 ## Notes
 
 * $\color{red}{\textsf{Warning}}$: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
-* A non-existent variable has a value of `null`, not `0`.
 
 # Sample Tiles That Use This Action
 
