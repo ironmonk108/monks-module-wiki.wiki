@@ -92,8 +92,6 @@ Adds a hotkey (default `M`) so the Gamemaster can teleport tokens around the sce
 
 $\color{red}{\textsf{Feature has been removed due to Foundry blocking it.}}$
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/43d0299e7221aac64a78c7ddcce0340e9d4406d8/Monks_Little_Details/Hide_Unused_Cursors/Hide_Unused_Cursors.png]]
-
 ~~Hides unused cursors from any user levels that lack permission to use them. Core Foundry just sticks unused cursors in the upper left corner; this can lead to meta-gaming and players being able to figure the map size when it isn't meant to be, such as turning off Fog Exploration and using a black canvas background like the example pic.~~
 
 ### Highlight Status Effects
