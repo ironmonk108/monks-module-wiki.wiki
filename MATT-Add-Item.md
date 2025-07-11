@@ -89,7 +89,7 @@ Set to blank to use the item's original quantity. If the item is a type that has
 
 ## Use Player
 
-Routes the Add Item action through the player so they are technically the user adding the item. This can be used with [[Automated Animations|https://foundryvtt.com/packages/autoanimations]] and [[Sequencer|https://foundryvtt.com/packages/sequencer]] to apply animation macros as that player instead of as the GM.
+Routes the Add Item action through the player so they are technically the user adding the item. This can be used with [[Sequencer|https://foundryvtt.com/packages/sequencer]] macros to apply animation macros as that player instead of as the GM.
 
 ## Notes
 
