@@ -34,7 +34,7 @@ Use this to change the permission level for the Current Action Collection.
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
 Use this to change permissions for all entities of a valid type with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
-* [[Tokens|Core-Tokens]] <sup>Tagger</sup>
+* [[Tokens|Core-Tokens]] <sup>Tagger</sup> (and their originating actor)
 
 ## Change For
 
@@ -66,4 +66,5 @@ Use this to directly target a user in the player list to have their permission c
 * While Roll Tables, Decks, and Macros all have permissions levels, this action is currently not able to target them.
 
 # Page Last Updated
-MATT 11.21
+* Foundry 12.331
+* MATT 12.02
