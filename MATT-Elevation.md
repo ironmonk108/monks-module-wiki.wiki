@@ -47,6 +47,7 @@ Use this to change the elevation of entities of a valid type with a Tag matching
 ## Value
 
 * Use `+` and `-` to set or modify your elevation. [[Space is Important|MATT-Space is Important]].
+  * `+10` will set the elevation to 10, while `+ 10` will increase elevation by 10.
 
 ### Conditional Toggling
 
@@ -60,5 +61,5 @@ Toggles the attributes between the values; if the attribute is neither value whe
 ## Notes
 
 # Page Last Updated
-* Foundry 12.330
-* MATT 11.12
+* Foundry 12.331
+* MATT 12.02
