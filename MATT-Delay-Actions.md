@@ -1,6 +1,6 @@
 # Delay
 
-Delays any following actions by the specified amount; **except** for [[Stop Token Movement|MATT-Stop Token Movement]].
+Delays any following actions by the specified amount.
 
 ## Delay
 
@@ -10,6 +10,7 @@ Delays any following actions by the specified amount; **except** for [[Stop Toke
 * Accepts an random array of numbers. ``1, 3, 6, 13, 47``
 
 ## Notes
+* Previously delaying a [[Stop Token Movement|MATT-Stop Token Movement]] was not doable; now doing so will result in the token moving backwards to where it first triggered the tile.
 
 # Sample Tiles That Use This Action
 
