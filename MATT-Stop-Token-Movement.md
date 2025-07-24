@@ -17,6 +17,8 @@ Turn Snap to Grid on so the token will fully enter the square.
 * If you need to continue to lock their movement once this has been triggered, use Tokenbar's [[Change Movement Mode|MATT-Change-Movement-Mode]].
 * If you need a token to not have their movement stopped based on some kind of logic or pass/fail results, follow this up with the [[Move|MATT-Move#original-destination]]'s `Original Destination` location.
 * This action doesn't work with waypoint movement.
+* Previously [[delaying|MATT-Delay Actions]] a Stop Token Movement was not doable; now doing so will result in the token moving backwards to where it first triggered the tile.
 
 ## Page Last Updated
-MATT 11.20
+* Foundry 12.343
+* MATT 12.02
