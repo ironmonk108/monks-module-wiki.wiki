@@ -90,7 +90,7 @@ Adds a hotkey (default `M`) so the Gamemaster can teleport tokens around the sce
 
 ### ~~Hide Unused Cursors~~
 
-$\color{red}{\textsf{Feature has been removed due to Foundry locking out that option.}}$
+$\color{red}{\textsf{This feature has been removed in v13 due to Foundry locking out that option.}}$
 
 ~~Hides unused cursors from any user levels that lack permission to use them. Core Foundry just sticks unused cursors in the upper left corner; this can lead to meta-gaming and players being able to figure the map size when it isn't meant to be, such as turning off Fog Exploration and using a black canvas background like the example pic.~~
 
