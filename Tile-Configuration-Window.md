@@ -98,6 +98,8 @@ The cursor respects line of sight, and only changes if a player controls a token
 
 It respects the user level of a tile; So if it's a tile that can only be triggered by a GM, the hoverover will only show for the GM.
 
+* V13: This setting currently does not work in Call of Cthulu 7E, as they have implemented their own canvas layer & pointer that interferes with MATT's.
+
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9ab8a4c29a49af3f4c7e8bbc7caed90a480f3dd3/MATT/Tile_Configuration_Window/Hoverover_Pointer.png]]
 
 ### Token Must Have Sight to Trigger
@@ -181,6 +183,6 @@ Clicking this will bring up the file browser; you can select any image found wit
 All the images added to the tile will be shown here.
 
 # Page Last Updated
-* Foundry 12.327
-* MATT 12.01
+* Foundry 13
+* MATT 13.01
 * Perceptive 2.9.4
