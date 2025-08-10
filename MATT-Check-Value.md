@@ -37,6 +37,7 @@ Optional: Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped
 ## Notes
 
 * $\color{red}{\textsf{Warning}}$: This action can result in [[Infinite Loops|MATT-Infinite Loops]] and crash your Foundry. Use responsibly.
+* The key values default to `true` when triggering the tile via the right-click context menu.
 
 # Sample Tiles That Use This Action
 * [[Darkness Activated Tile\|ST-Darkness Activated Tile]]
