@@ -26,10 +26,11 @@ Use this to switch the image on all tiles with a Tag matching your [[Use Tagger|
 
 ## Change To
 * Any number corresponding to an image from the [[images tab|Tile-Configuration-Window#images-tab]] of the targeted tile.
-* `next`
-* `previous`
 * `first`
 * `last`
+* `next`
+* `previous`
+* `other` -Same as `random`, but it won't pick the same image twice in a row.
 * `random`
 * Accepts [[Handlebar Expression|MATT-Handlebar Expressions]] values to swap to an image whose number matches that value.
 * Accepts [[dice notation|Core-Dice]] and math, `[[/r 1d6]]` or `[[/1d4+1]]`.
@@ -85,5 +86,5 @@ How many times to repeat the transition effect. When using `next`, `previous`, o
 * [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 
 # Page Last Updated
-* Foundry 12.331
-* MATT 12.02
+* Foundry 12.347
+* MATT 13.03
