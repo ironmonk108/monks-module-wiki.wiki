@@ -142,11 +142,11 @@ Click `Add Button` to create a new button for the dialog.
 
 ### Name
 
-`Name` is the text displayed on the dialog; it also accept HTML styling.
+The text displayed on the dialog; it also accept HTML styling.
 
 ### Landing
 
-`Landing` is the name of a [[Landing|MATT-Landing]] within the tile to jump to when the button is clicked. The `Landing` field is optional, and can be used to create "Do Nothing" buttons.
+The name of a [[Landing|MATT-Landing]] within the tile to jump to when the button is clicked. The `Landing` field is optional, and can be used to create "Do Nothing" buttons.
 
 The `Name` fields
 
