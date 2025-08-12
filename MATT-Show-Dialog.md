@@ -28,10 +28,6 @@ A unique identifier for the dialog window; this is used with the [[Close Dialog|
 
 Text that displays in the header of the confirmation window.
 
-## Closing Dialog Triggers No Go To (Confirm Dialog Type Only)
-
-If checked, a player closing the window will jump the action thread to the [[landing|MATT-Landing]] specified in the `On No Go To` field.
-
 ## Content
 
 Text that appears in the body of the confirmation window.
