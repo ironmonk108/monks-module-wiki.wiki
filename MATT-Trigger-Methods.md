@@ -122,7 +122,7 @@ This triggers once whenever the scene's global lighting value changes.
 
 ## Lighting Animation
 
-This triggers whenever the scene's lighting animation changes. This will trigger multiple times per lighting change without using logic. This can be used with logic to run multiple events for each time of day that was passed through.
+This triggers whenever the scene's lighting animation changes one full percentage. This will trigger multiple times per lighting change without using logic. Logic branches can be created using [[Check Value|MATT-Check Value]] to run events for each time of day that was passed through.
 
 
 ## Time Change
@@ -132,5 +132,5 @@ This triggers whenever the world's time clock changes. You will likely need a se
 This will trigger every second if time is auto-advancing; use [[Check Value|MATT-Check Value]] to filter it.
 
 # Page Last Updated
-* Foundry 12.330
-* MATT 12.02
+* Foundry 13.347
+* MATT 13.03
