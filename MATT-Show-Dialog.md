@@ -197,6 +197,7 @@ Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here
 * This action continues to store its text information when swapped into another action, even if that action does not contain a text field. It's recommended just deleting this action instead if you need to replace it with something else to help keep data sizes down.
 * The input window doesn't resize. I suggest copying your custom HTML to another text editor, then copying it back in after editing.
 * The `Closing Triggers No` checkbox was removed in 13.03 and replaced with the `On Close Go To` field.
+* The `Content` section was removed in 13.03 and replaced with the `CSS Classes` field.
 
 # Sample Tiles That Use This Action
 
