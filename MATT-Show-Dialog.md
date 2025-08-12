@@ -178,7 +178,7 @@ Use this to directly target a user in the player list to have them see the dialo
 
 ## On Yes Go To (Confirm Dialog Type Only)
 
-Put the name of a [[landing|MATT-Landing]] within the same tile here (leave this blank if you are using custom HTML).
+Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here (leave this blank if you are using custom HTML). 
 
 ## On No Go To (Confirm Dialog Type Only)
 
