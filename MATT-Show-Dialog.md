@@ -152,7 +152,7 @@ The `Name` fields
 
 ### Icon
 
-TBD
+Accepts a [[Font Awesome|https://fontawesome.com/]] icon to be displayed in front of the name; `a fa-regular fa-house`.
 
 ### Submit
 
