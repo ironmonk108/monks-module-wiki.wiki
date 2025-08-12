@@ -128,9 +128,9 @@ Accepts an HTML file to further customize the dialog window.
 
 The yes/no buttons can be removed from the `Confirm` type dialog by excluding them from your HTML file. Make sure its wrapped in a `form` tag, and use Javascript to submit that form. MATT will listen for a submit call to the form and use that instead of a button click.
 
-## Options (Custom Dialog Type Only)
+## CSS Classes (Custom Dialog Type Only)
 
-Additional HTML options for the dialog window.
+Allows you to attach style sheets to the dialog.
 
 ## Width (Custom Dialog Type Only)
 
@@ -142,9 +142,25 @@ Use this to set the height of the dialog window in pixels.
 
 ## Buttons (Custom Dialog Type Only)
 
-Click `Add Button` to create a new button for the dialog. `Name` is the text displayed on the dialog, while `Landing` is the name of a [[Landing|MATT-Landing]] within the tile to jump to when the button is clicked. The `Landing` field is optional, and can be used to create "Do Nothing" buttons.
+Click `Add Button` to create a new button for the dialog. 
 
-The `Name` fields here also accept HTML.
+### Name
+
+`Name` is the text displayed on the dialog; it also accept HTML styling.
+
+### Landing
+
+`Landing` is the name of a [[Landing|MATT-Landing]] within the tile to jump to when the button is clicked. The `Landing` field is optional, and can be used to create "Do Nothing" buttons.
+
+The `Name` fields
+
+### Icon
+
+TBD
+
+### Submit
+
+The submit button will add any form data to the trigger data, while a regular button won't.
 
 ## For
 
@@ -172,10 +188,15 @@ Put the name of a [[landing|MATT-Landing]] within the same tile here (leave this
 
 Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here.
 
+## On Close Go To
+
+Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here that will be jumped to when the dialog window is closed.
+
 ## Notes
 
 * This action continues to store its text information when swapped into another action, even if that action does not contain a text field. It's recommended just deleting this action instead if you need to replace it with something else to help keep data sizes down.
 * The input window doesn't resize. I suggest copying your custom HTML to another text editor, then copying it back in after editing.
+* The `Closing Triggers No` checkbox was removed in 13.03 and replaced with the `On Close Go To` field.
 
 # Sample Tiles That Use This Action
 
@@ -189,5 +210,5 @@ Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here
 * [[Tooltip (Dialog)\|ST-Tooltip Dialog]]
 
 # Page Last Updated
-* Foundry 12.331
-* MATT 12.02
+* Foundry 13.347
+* MATT 13.03
