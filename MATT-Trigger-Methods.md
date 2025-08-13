@@ -131,7 +131,7 @@ This triggers whenever the world's time clock changes. You will likely need a se
 
 This will trigger every second if time is auto-advancing; use [[Check Value|MATT-Check Value]] to filter it.
 
-D&D 5E & PF2 systems both auto-advance time six seconds after each combat turn, causing this to trigger.
+$\color{yellow}{\textsf{Important}}$: D&D 5E & PF2 systems both auto-advance time six seconds after each combat turn, causing this to trigger.
 
 # Page Last Updated
 * Foundry 13.347
