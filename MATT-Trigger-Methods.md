@@ -2,11 +2,11 @@
 
 You can select multiple trigger methods on one tile; to have different sets of actions run based on what method was used to trigger the tile, see [[auto-landings|MATT-Landing#automatic-landings]].
 
-If a tile has multiple trigger methods, any that have their requirements met will occur; this can result in double triggers. This is mainly an issue when a tile has both `enter` and `stop within tile`, or `exit` and `movement` at the same time. Pick one or the other, or use auto-landings.
+If a tile has multiple trigger methods, any that have their requirements met will occur; this can result in double triggers. This is mainly an issue when a tile has both `enter` and `stop within tile`, or `exit` and `movement` at the same time. Pick one or the other, or use auto-landings. It can also occur with the various combat triggers, such `combat start`, `round start`, and `turn` all triggering when combat is started.
 
-None of the movement triggers (Enter/Exit/Move/Stop Within) are compatible with the module "No Token Animations". Having this enabled will prevent these triggers from running.
+## Token Movement Based triggers
 
-## Enter
+### Enter
 
 This triggers when a token enters the tile.
 
@@ -14,15 +14,15 @@ $\color{yellow}{\textsf{Important}}$: This does NOT include the triggering token
 
 $\color{yellow}{\textsf{Important}}$: This trigger doesn't work if the token's endpoint is adjacent to the edge of the scene canvas. The easiest fix is just leave scene padding on and don't put tiles near the edge of the scene.
 
-## Exit
+### Exit
 
 This triggers when a token exits the tile.
 
-## Movement
+### Movement
 
 This is triggered by a token starting their movement from within the tile.
 
-## Stop Within Tile
+### Stop Within Tile
 
 This is triggered when a token stops within a tile.
 
@@ -34,7 +34,7 @@ This will trigger when a token within the tile changes elevation.
 
 This will trigger when a token within the tile is rotated.
 
-## Clicks
+## Click Based Triggers
 
 You can use single-click or double-click on a tile, but not together. Using both with [[auto-landings|MATT-Landing#automatic-landings]] will result in the double-click not triggering and just triggering the click twice.
 
@@ -75,23 +75,29 @@ Any mouse-over entering triggers the tile.
 
 Any mouse-over exiting triggers the tile.
 
-## Combat Start
+## Combat Based Triggers
+
+These all trigger when a combat *linked* to the scene they are part of is occurring.
+
+$\color{yellow}{\textsf{Important}}$: As of Foundry V13, combats are *unlinked* by default.
+
+### Combat Start
 
 Combat starting on the scene triggers the tile.
 
-## Combat Round
+### Combat Round
 
 This triggers the tile every time a new combat round starts.
 
-## Combat Turn Start
+### Combat Turn Start
 
 This triggers the tile every time a new turn starts during a combat encounter.
 
-## Combat Turn End
+### Combat Turn End
 
 This triggers the tile every time a turn ends during a combat encounter.
 
-## Combat End
+### Combat End
 
 This triggers a tile after combat is ended.
 
