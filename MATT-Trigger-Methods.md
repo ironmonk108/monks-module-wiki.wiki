@@ -79,7 +79,7 @@ Any mouse-over exiting triggers the tile.
 
 These all trigger when a combat *linked* to the scene they are part of is occurring.
 
-$\color{yellow}{\textsf{Important}}$: As of Foundry V13, combats are *unlinked* by default.
+$\color{yellow}{\textsf{Important}}$: As of Foundry V13, combats are *unlinked* from any scene by default.
 
 ### Combat Start
 
