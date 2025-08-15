@@ -52,6 +52,8 @@ This field accepts HTML that can be used to customize the dialog and display mor
 
 The three examples below were all made to work with the `Confirm` type, and will not work with the other types without modification.
 
+$\color{red}{\textsf{Warning}}$: As of V13, these examples are not valid, and will updated when able.
+
 #### Example 01
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/74fde4338081c9ba4aa4e405cfb8f13294fc3ca6/MATT/Actions/Show_Dialog/Show_Dialog_01.png]]
