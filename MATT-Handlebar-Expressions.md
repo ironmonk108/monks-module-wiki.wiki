@@ -37,6 +37,9 @@ These are just examples; all actions with value or text fields accept handlebar 
 * [[Jump to Landing|MATT-Jump to Landing]] can jump to a landing whose name matches the result of the expression.
 * [[Send Notification|MATT-Send Notification]] can display any of these in the notification.
 
+## Notes
+* $\color{yellow}{\textsf{Warning}}$: If your handlebars are referencing a datapath that gets changed due to Foundry or module updates, like the Foundry V10 update that changed `img` to `texture.src`, you will sadly have to go through and fix these manually on all your tiles. 
+
 # Page Last Updated
 
 * Foundry 13.347
