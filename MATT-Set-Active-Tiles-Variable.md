@@ -38,7 +38,7 @@ The name of the variable to be stored in the tile and referenced. Just give it a
 
 This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] for customizable names.
 
-The variable cannot be named the same as other functions that Foundry already uses, such as `combat`.
+The variable cannot be named the same as other functions that Foundry already uses, such as `combat` unless you enclose it in quotes to make it a string.
 
 ### Wildcards
 
@@ -61,6 +61,8 @@ The value of the variable to be stored. Values will be stored as an integer if a
 * Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 * Accepts terniary operator; `= ({{variable.whatever}} || 0) == 10 ? 20 : 10`.
   * You need to set the value initially before the terniary will work; IE, set it to `= 10`, run the tile, then change it to the terniary.
+* The value cannot be set to another functions that Foundry already uses, such as `combat` unless you enclose it in quotes to make it a string.
+
 
 ## Notes
 
@@ -75,5 +77,5 @@ The value of the variable to be stored. Values will be stored as an integer if a
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
 
 # Page Last Updated
-* Foundry 12.331
-* MATT 12.02
+* Foundry 13.347
+* MATT 13.03
