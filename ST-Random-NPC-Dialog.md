@@ -13,7 +13,7 @@ The selected actor speaks a line of dialog at random from the Roll Table results
 ### Actions
 
 * [[Chat Message|MATT-Chat Message]]
-  * Text: `{{{value.text.[0]}}}`
+  * Text: `{{{value.results.[0].description}}}`
 * [[Roll Table|MATT-Roll Table]]
 
 
@@ -86,7 +86,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
           "action": "chatmessage",
           "data": {
             "flavor": "",
-            "text": "{{{value.text.[0]}}}",
+            "text": "{{{value.results.[0].description}}}",
             "entity": "",
             "incharacter": false,
             "chatbubble": true,
@@ -135,4 +135,5 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 10.11
+* Foundry 13.347
+* MATT 13.04
