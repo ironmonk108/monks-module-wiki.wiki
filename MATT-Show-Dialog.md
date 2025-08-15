@@ -40,7 +40,7 @@ The text field here accepts handlebar expressions, which can be used to customiz
 * ``{{scene.name}}`` Sends the name of the scene to the dialog.
 * ``{{token.name}}`` Sends the name of the triggering token to the dialog.
 * ``{{user.name}}`` Sends the name of the triggering user to the dialog.
-* ``{{value.items.0.name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the dialog.
+* ``{{{value.results.[0].name}}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the dialog.
 * ``{{variable.valuename}}`` References a stored [[variable|MATT-Variable]].
 
 ### Custom HTML
@@ -210,4 +210,4 @@ Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here
 
 # Page Last Updated
 * Foundry 13.347
-* MATT 13.03
+* MATT 13.04
