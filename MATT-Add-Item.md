@@ -78,7 +78,7 @@ To do this, add this action following a [[Roll Table|MATT-Roll-Table]] action. I
 Set to blank to use the item's original quantity. If the item is a type that has no quantity field, such as Features or Backgrounds, this field needs to be left blank.
 
 * Accepts [[dice notation|Core-Dice]]; `[[1d10]]`.
-* Accepts [[handlebar expressions|MATT-Handlebar Expressions]]; `variable.arbitraryAmount`.
+* Accepts [[handlebar expressions|MATT-Handlebar Expressions]]; `{{variable.arbitraryAmount}}`.
 
 ## Distribution
 
@@ -98,5 +98,5 @@ Routes the Add Item action through the player so they are technically the user a
 * This action isn't supported in any of the various Build-a-Systems.
 
 # Page Last Updated
-* Foundry 12.331
-* MATT 12.02
+* Foundry 13.347
+* MATT 13.04
