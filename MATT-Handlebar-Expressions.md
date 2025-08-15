@@ -20,7 +20,7 @@ Expressions cannot be nested, e.g. `{{variable.{{actor.name}}}}` will not work.
 * ``{{value.entityType.length}}`` The number of entities of that type returned by a [[Check Entity Count|MATT-Check Entity Count]]. `entityType` will need to be replaced with the type of entity you are checking, such as `token`.
 * ``{{value.items.[0].name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will use the item name.
 * ``{{value.round}}`` The combat round value when triggered by the Combat Round trigger.
-* ``{{{value.text.[0]}}}`` If used following a [[Roll Table|MATT-Roll Table]] action, it will use the result if it was a text entry; see the [[Random NPC Dialog|ST-Random-NPC-Dialog]] sample tile.
+* ``{{{value.results.[0].description}}}`` If used following a [[Roll Table|MATT-Roll Table]] action, it will use the result if it was a text entry; see the [[Random NPC Dialog|ST-Random-NPC-Dialog]] sample tile.
 * ``{{value.tokens.[0].id}}`` ID of the first token in the `current token collection`.
 * ``{{value.tokens.[0].name}}`` The name of the first token in the `current token collection`.
 * ~~``{{value.turn}}`` The combat turn value when triggered by the Combat Turn Start trigger.~~
@@ -39,5 +39,5 @@ These are just examples; all actions with value or text fields accept handlebar 
 
 # Page Last Updated
 
-* Foundry 12.331
-* MATT 12.02
+* Foundry 13.347
+* MATT 13.04
