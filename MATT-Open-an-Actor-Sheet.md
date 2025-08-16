@@ -63,9 +63,8 @@ Use this to directly target a user in the player list to have them open the acto
   * ``Limited`` Opens the sheet's background.
   * ``Observer`` Opens the full sheet. Unable to edit.
   * ``Owner`` Full permissions for the sheet.
-* $\color{yellow}{\textsf{PF2E Users}}$: The Party sheet is **not** open-able with this action.
 
 # Page Last Updated
 * Foundry 13.347
-* MATT 13.04
+* MATT 13.05
 * PF2E 7.3.1
