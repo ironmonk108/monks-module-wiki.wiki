@@ -88,6 +88,8 @@ Prompts for a confirmation if you attempt to start combat before all tokens have
 
 This prevents prepared spells from being changed while a token is in the combat tracker. Please note, this checks whether combat is started on any scene, not just the active one.
 
+This can be controlled with the macro `game.settings.set("monks-combat-details", "prevent-combat-spells", "false");`.
+
 D&D 5E only.
 
 ## Reroll Initiative
