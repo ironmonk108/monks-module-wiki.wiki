@@ -1,6 +1,6 @@
 # Filter by Attributes
 
-Filters entities by attributes & flags.
+Filters entities by stats, attributes & flags.
 
 Use [[Check Variable|MATT-Check Variable]] instead to filter MATT's saved [[variables|MATT-Variable]].
 
@@ -68,11 +68,11 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 The various entity type links above contain instructions on finding the attributes.
 
 * The auto-fill is not complete nor always up-to-date. Just type your attribute in manually if it doesn't appear.
-* MATT trims out most of the attribute path on supported systems; you just need `attribute` and not `system.actor.attribute` for example.
+* MATT trims out most of the filepath on supported systems; you just need `foo` and not `system.actor.foo` for example.
 * Flags on tokens that reference their actor do need to specify that its looking at the actor.
   * Add `actor.` to the front of the datapath for actor flags. Example: `actor.flags.tidy5e-sheet.weight`
 * To filter by a saved [[Variable|MATT-Variable]], use `flags.monks-active-tiles.variables.VariableName`.
-  * You can also instead use the [[Check Variable|MATT-Check Variable]] action.
+  * You can also instead just use the [[Check Variable|MATT-Check Variable]] action.
 
 ### D&D 5th Edition
 
