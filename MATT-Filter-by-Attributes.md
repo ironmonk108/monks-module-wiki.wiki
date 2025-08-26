@@ -69,14 +69,14 @@ The various entity type links above contain instructions on finding the attribut
 
 * The auto-fill is not complete nor always up-to-date. Just type your attribute in manually if it doesn't appear.
 * MATT trims out most of the filepath on supported systems; you just need `foo` and not `system.actor.foo` for example.
-* Flags on tokens that reference their actor do need to specify that its looking at the actor.
+* Flags on tokens that reference their actor **do** need to specify that its looking at the actor.
   * Add `actor.` to the front of the datapath for actor flags. Example: `actor.flags.tidy5e-sheet.weight`
 * To filter by a saved [[Variable|MATT-Variable]], use `flags.monks-active-tiles.variables.VariableName`.
   * You can also instead just use the [[Check Variable|MATT-Check Variable]] action.
 
 ### D&D 5th Edition
 
-* Passive perception is `skills.prc.passive`; NOT `skills.per.passive`.
+* Passive perception is `skills.prc.passive`; **not** `skills.per.passive`; that is passive performance.
 
 ## Value
 
@@ -112,5 +112,5 @@ The various entity type links above contain instructions on finding the attribut
 * [[Tag Filter\|ST-Tag Filter]]
 
 # Page Last Updated
-* Foundry 12.331
-* MATT 12.02
+* Foundry 13.347
+* MATT 13.05
