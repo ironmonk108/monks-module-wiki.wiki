@@ -51,7 +51,7 @@ The text field here accepts [[Handlebar Expressions|MATT-Handlebar Expressions]]
 * ``{{token.name}}`` Sends the name of the triggering token to the journal.
 * ``{{user.name}}`` Sends the name of the triggering user to the journal.
 * ``{{value.items.0.name}}`` If used following an [[Add Item|MATT-Add Item]] action, it will send the item name to the journal.
-* ``{{value.text.[0]}}`` Sends the results of a previous [[Roll Table|MATT-Roll Table]] action to the journal.
+* ``{{{value.results.[0].description}}}`` Sends the results of a previous [[Roll Table|MATT-Roll Table]] action to the journal.
 
 ### Custom HTML
 
@@ -84,5 +84,5 @@ Having [[Polyglot|https://foundryvtt.com/packages/polyglot]] installed and activ
 * [[Encounter Logger\|ST-Encounter Logger]]
 
 # Page Last Updated
-* Foundry 12.331
-* MATT 12.02
+* Foundry 13.347
+* MATT 13.05
