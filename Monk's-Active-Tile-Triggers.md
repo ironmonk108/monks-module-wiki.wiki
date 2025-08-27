@@ -91,7 +91,7 @@ These modules don't directly add additional functions to MATT, but they can stil
 
 # Action List
 
-Actions have been moved to [[Actions|MATT-Actions]]. This link is available in the Beginner Section as well as the sidebar, and this section will eventually be removed.
+Actions have been moved to [[Actions|MATT-Actions]]. This link is available in the Beginner Section above as well as the sidebar, and this section here will eventually be removed.
 
 # Bug Reporting
 
