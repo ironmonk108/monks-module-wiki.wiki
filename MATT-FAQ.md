@@ -75,5 +75,7 @@ Add an [[Elevation Filter|ST-Elevation Filter]].
 
 ## Terminology
 
+Some miscellaneous terms you may see scattered around here or in online tutorials.
+
 * `Entity`: A Foundry document that MATT is able to target.
 * `Prefab`: A collection entities saved using the Token Attacher module. See [[https://www.youtube.com/watch?v=b3wh5n_kMrI]].
