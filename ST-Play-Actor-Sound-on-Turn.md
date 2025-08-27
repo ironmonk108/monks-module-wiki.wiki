@@ -2,6 +2,8 @@
 
 Plays a token's associated Actor Sound on the start of their turn if they have one.
 
+Note: This setup is mostly useless now, as Sound Enhancements now has an option for this.
+
 ## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/684ea4f07bd2cbe735dc3e240f84d071172f802b/MATT/Sample_Tiles/Player_Actor_Sound_on_Turn/Player_Actor_Sound_on_Turn.png]]
@@ -107,4 +109,6 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 10.12
+* Foundry 13.347
+* MATT 13.05
+* Sound Enhancements 13.02
