@@ -2,7 +2,7 @@
 
 The action list is extremely long and can be scrolled through.
 
-Actions added by modules are grouped by module at the bottom of the action list.
+Actions added by modules are grouped by module at the bottom of the action list. Actions added by modules will be displayed as `Unknown` while that module is not active.
 
 ## Core Actions
 
