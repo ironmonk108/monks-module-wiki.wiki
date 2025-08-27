@@ -6,6 +6,11 @@ Also known MATT; a module for doing things as simple as setting up simple trigge
 
 Install the module via Foundry's Add-on Modules screen.
 
+
+# $\color{yellow}{\textsf{Missing New Action Button}}$
+
+There is currently a rare bug where some users have reported the `New Action` button to be missing; you can now click the entire header to add a new action for the time being.
+
 # $\color{red}{\textsf{MIDI Users}}$
 
 MATT's [[Attack|MATT-Attack]] action currently does not work with MIDI's combat workflow modifications; any Attacks ran will not auto-roll damage, and possibly other issues. There is no ETA. Please log any issues that occur with using them both [[here|https://github.com/ironmonk88/monks-active-tiles/issues/new/choose]].
