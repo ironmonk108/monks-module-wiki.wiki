@@ -111,7 +111,7 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 
 This is only a few examples; check the handle expressions link above for more.
 
-* Use `"{{{value.results.[0].description}}}"` to use the description from a previous [[Roll Table|MATT-Roll Table]] action as the value.
+* Use `{{{value.results.[0].description}}}` to use the description from a previous [[Roll Table|MATT-Roll Table]] action as the value.
 * Use `{{variable.variableNameHere}}` to use a stored [[Variable|MATT-Set Active Tiles Variable]].
 * Use `{{value.inputNameHere}}` to use the input of a previous [[Show Dialog|MATT-Show Dialog]]'s input.
 
