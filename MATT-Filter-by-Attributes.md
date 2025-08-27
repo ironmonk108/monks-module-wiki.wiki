@@ -66,7 +66,7 @@ Use this to filter all valid entities with a Tag matching your [[Use Tagger|MATT
 
 ## Attribute
 
-Put the **exact** datapath of the attribute/stat/flag to be used here. Capitalization matters.
+Put the **exact** datapath of the attribute/stat/flag/(whatever your system calls stuff) to be used here. Capitalization matters.
 
 The various entity type links above contain instructions on finding the datapaths.
 
