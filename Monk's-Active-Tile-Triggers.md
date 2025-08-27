@@ -45,7 +45,7 @@ Just like links everywhere else in Foundry, tile actions **will** break when clo
 3. [[Tile Templates|MATT-Tile Templates]] Monk's Active Tile Triggers adds a Tile Directory for storing your favorite tiles.
 4. [[Tile Configuration Window]] covers the various configuration options.
 5. [[Trigger Methods|MATT-Trigger Methods]]
-6. [[Actions|MATT-Actions]]
+6. [[Actions|MATT-Actions]] covers the different behaviors and logic that can be ran when triggered.
 7. [[MATT Targeting]]
 8. [[Space is Important|MATT-Space is Important]] goes over when to use or not use a space.
 9. [[Token Sizes and Tiles|MATT-Token Sizes and Tiles]]
