@@ -2,7 +2,7 @@
 * [[Breaktime]]
 * [[Enhanced Terrain Layer]]
 * [[Monk's Active Tile Triggers]]
-  * [[Actions|MATT‐Actions]]
+  * [[Actions|MATT-Actions]]
   * [[FAQ|MATT-FAQ]]
   * [[Sample Tiles|MATT-Sample Tiles]]
   * [[Trigger Methods|MATT-Trigger-Methods]]
