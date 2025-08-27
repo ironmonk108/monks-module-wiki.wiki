@@ -11,7 +11,7 @@ Use [[Check Variable|MATT-Check Variable]] instead to filter MATT's saved [[vari
 Use this to directly target an entity; the following entity types are able to be targeted.
 
 * [[Tiles|Core-Tiles]]
-* [[Tokens|Core-Tokens]] & by extension, [[Actors|Core-Actors]]
+* [[Tokens|Core-Tokens]], and by extension, [[Actors|Core-Actors]]
 * [[Walls|Core-Walls]]
 
 Please note that technically any type of entity on the canvas can be targeted with this action, but any not listed here currently won't work.
@@ -44,8 +44,11 @@ Use this to filter all player tokens on the scene.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
+* Current [[Actors|Core-Actors]] Collection
+* Current [[Items|Core-Items]] Collection
+* Current [[Journals|Core-Journals]] Collection
 * Current [[Tiles|Core-Tiles]] Collection
-* Current [[Tokens|Core-Tokens]] Collection 
+* Current [[Tokens|Core-Tokens]] Collection, and by extension, [[Actors|Core-Actors]]
 * Current [[Users|Core-Users]] Collection
 * Current [[Walls|Core-Walls]] Collection 
 
@@ -63,15 +66,15 @@ Use this to filter all valid entities with a Tag matching your [[Use Tagger|MATT
 
 ## Attribute
 
-Put the **exact** name of the attribute to be used here. Capitalization matters.
+Put the **exact** datapath of the attribute/stat/flag to be used here. Capitalization matters.
 
-The various entity type links above contain instructions on finding the attributes.
+The various entity type links above contain instructions on finding the datapaths.
 
-* The auto-fill is not complete nor always up-to-date. Just type your attribute in manually if it doesn't appear.
-* MATT trims out most of the filepath on supported systems; you just need `foo` and not `system.actor.foo` for example.
+* The auto-fill is not complete nor always up-to-date. Just type your datapath in manually if it doesn't appear.
+* MATT trims out most of the datapath on supported systems; you just need `foo` and not `system.actor.foo` for example.
 * Flags on tokens that reference their actor **do** need to specify that its looking at the actor.
   * Add `actor.` to the front of the datapath for actor flags. Example: `actor.flags.tidy5e-sheet.weight`
-* To filter by a saved [[Variable|MATT-Variable]], use `flags.monks-active-tiles.variables.VariableName`.
+* To filter by a saved [[Variable|MATT-Variable]], use `flags.monks-active-tiles.variables.foo`.
   * You can also instead just use the [[Check Variable|MATT-Check Variable]] action.
 
 ### D&D 5th Edition
