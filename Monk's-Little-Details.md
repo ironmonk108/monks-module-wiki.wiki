@@ -175,7 +175,7 @@ On the token HUD's show/hide button, this replaces core Foundry's cloaked figure
 
 Adds this button to the userconfiguration window; when it runs, it will pick the top 5 most dominant colors of that user's profile image and let you set the user's color to one of those.
 
-### View Compendium Scene
+### View Compendium Scene's Artwork
 
 Clicking the name of a scene in a compendium will open a preview window of that scene's artwork.
 
