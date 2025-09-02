@@ -2,7 +2,7 @@
 
 By going to the `Triggers` tab of a door's configuration window, you can set up that door to trigger tiles when its interacted with.
 
-$\color{yellow}{\textsf{Missing New Action Button}}$ This requries the module setting `Door Triggers` to be enabled.
+$\color{yellow}{\textsf{Important}}$: This requires the module setting `Door Triggers` to be enabled.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b7613f9fca1e74d3eaedfcb15484a05ffe4836e4/MATT/Triggering_Tile_via_Door/Door_Config_Trigger_Tab.png]]
 
