@@ -2,6 +2,8 @@
 
 By going to the `Triggers` tab of a door's configuration window, you can set up that door to trigger tiles when its interacted with.
 
+$\color{yellow}{\textsf{Missing New Action Button}}$ This requries the module setting `Door Triggers` to be enabled.
+
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b7613f9fca1e74d3eaedfcb15484a05ffe4836e4/MATT/Triggering_Tile_via_Door/Door_Config_Trigger_Tab.png]]
 
 You can set up [[auto-landings|MATT-Landing#door-trigger-landings]] to have different sets of actions for each different door trigger.
@@ -62,4 +64,5 @@ If you have [[Monk's Wall Enhancement]] installed, you can use `Ctrl + right-cli
 * The MATT setting `Allow Door Click-Through` may interfere with these triggers. As this setting was originally added as a placeholder until proper door triggers could be added, this setting can usually be left disabled.
 
 ## Page Last Updated
-* MATT 11.06
+* Foundry 13.347
+* MATT 13.05
