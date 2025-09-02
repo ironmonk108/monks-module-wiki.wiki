@@ -179,6 +179,8 @@ Adds this button to the userconfiguration window; when it runs, it will pick the
 
 Clicking the name of a scene in a compendium will open a preview window of that scene's artwork.
 
+This feature does not work if the scene does not have a background image.
+
 # Bug Reporting
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
