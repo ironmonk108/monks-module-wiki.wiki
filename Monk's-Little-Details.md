@@ -177,7 +177,7 @@ Adds this button to the userconfiguration window; when it runs, it will pick the
 
 ### View Compendium Scene's Artwork
 
-Clicking the name of a scene in a compendium will open a preview window of that scene's artwork.
+Adds an button to scenes in a compendium will open a preview window of that scene's artwork.
 
 This feature does not work if the scene does not have a background image.
 
