@@ -90,6 +90,8 @@ Adds the option for one-way doors. If your door has a direction on it, then play
 
 Please note, the direction of these one-way doors works opposite from how normal one way walls do.
 
+$\color{yellow}{\textsf{Warning}}$: This setting can cause performance issues on scenes with a high number of walls (the number of walls varies based on hardware).
+
 ### Snap to Closest Wall Point
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/3b19ed4828a974383c6e66c822857ad4e533fa97/Monks_Wall_Enhancement/Snap_to_Nearest_Wall_Point.png]]
