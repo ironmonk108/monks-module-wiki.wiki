@@ -12,9 +12,9 @@ Install the module via Foundry's Add-on Modules screen.
 
 Tokens will be added to the tokenbar when they are placed on the scene and certain requirements are met:
 
-* The originating actor is [[owned |Core-Assigning-a-User-an-Owned-Actor#1-assign-ownership-of-the-actor]] by a player **AND** the token is of friendly disposition.
-* Any token can be set to display on the tokenbar regardless using the dropdown in the token configuration window.
-* Or the module settings can be configured to pull actors from the Party sheet instead (PF2 only).
+* A: The originating actor is [[owned |Core-Assigning-a-User-an-Owned-Actor#1-assign-ownership-of-the-actor]] by a player **AND** the token is of friendly disposition.
+* B: Any token can be set to display on the tokenbar regardless using the dropdown in the token configuration window.
+* C: Or the module settings can be configured to pull actors from the Party sheet instead (PF2 only).
 
 Left-clicking a token on the tokenbar will select that token and pan the canvas to it. Double left-clicking a token will open that token's sheet as the GM, and open it for players if they have sufficient permission to view it.
 * Players and the GM can `CTRL`+ left-click on a token to target it.
