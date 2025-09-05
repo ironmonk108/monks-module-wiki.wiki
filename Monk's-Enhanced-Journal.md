@@ -34,7 +34,7 @@ The bookmarks bar can be toggled in the module settings.
 
 ## Custom Currency
 
-Modifies the currencies shown in the [[Shop|MEJ-Shop]] journals; this does not modify character sheets or system currencies, you will need to use other modules or worldscripts to do that.
+Modifies the currencies shown in the [[Shop|MEJ-Shop]] journals to match to pre-existing datapaths. Please note, this does not modify character sheets or system currencies, you will need to use either a system provided tool, another module, or a world script to actually set up the currencies in your world.
 
 ## Dynamic Fonts
 
