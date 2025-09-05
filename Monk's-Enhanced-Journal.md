@@ -36,6 +36,8 @@ The bookmarks bar can be toggled in the module settings.
 
 Modifies the currencies shown in the [[Shop|MEJ-Shop]] journals to match to pre-existing datapaths. Please note, this does not modify character sheets or system currencies, you will need to use either a system provided tool, another module, or a world script to actually set up the currencies in your world.
 
+> As of V13, I don't believe there are any current modules that allow adding custom currencies, so this feature is kind of dead in the water right now.. - Crow
+
 ## Dynamic Fonts
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/9c021548364ad3816400e1685462b8f1b1b9d8e0/Monks_Enhanced_Journal/Dynamic_Fonts/Dynamic_Fonts.png]]
