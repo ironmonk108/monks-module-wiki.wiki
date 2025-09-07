@@ -10,9 +10,9 @@ There are various types of values being passed. First code block is the value na
 
 The name of the key you want to require being held down while clicked; it accepts the following keys:
 
-* `event.shiftKey`  `true`
-* `event.ctrlKey`  `true`
-* `event.altKey`  `true`
+* `event.shiftKey`, boolean (`true` or 'false`)
+* `event.ctrlKey`, boolean (`true` or 'false`)
+* `event.altKey`, boolean (`true` or 'false`)
 
 ### Direction
 
@@ -43,5 +43,5 @@ Optional: Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped
 * [[Darkness Activated Tile\|ST-Darkness Activated Tile]]
 
 # Page Last Updated
-* Foundry 12.331
-* MATT 12.02
+* Foundry 13.348
+* MATT 13.05
