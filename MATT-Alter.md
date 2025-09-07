@@ -96,7 +96,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 * For arrays, enter them as ``= #,#,#,#,`` no spaces.
 * For strings, place them inside quotation marks; `= "Name"`.
 * `0` and `1` will be converted to boolean (0 = false, 1 = true) if the attribute is a boolean; you can also just use `True` and `False`.
-* Accepts clamp function; `= Math.clamped(({{entity.rotation}} + 10), 150, 200)`
+* Accepts clamp function; `= Math.clamped(({{entity.rotation}} + 10), 150, 200)`. This would clamp the objects rotation between 150 and 200.
 
 ### Conditional Toggling
 
