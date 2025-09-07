@@ -18,13 +18,13 @@ The name of the key you want to require being held down while clicked; it accept
 
 The direction the triggering token was moving.
 
-* `direction.x` `= "left"` or `= "right"`
-* `direction.y` `= "up"` or `= "down"`
+* `direction.x`, `= "left"` or `= "right"`
+* `direction.y`, `= "up"` or `= "down"`
 
 ### Misc
 
-* `darkness` `< > =` operators and a range of `0` to `1` in 0.01 increments. 
-* `time` `< > =` operators, and a value of minutes after midnight.
+* `darkness`, `< > =` operators and a range of `0` to `1` in 0.01 increments. 
+* `time`, `< > =` operators, and a value of minutes after midnight.
 
 ## Value
 
