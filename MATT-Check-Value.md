@@ -10,9 +10,9 @@ There are various types of values being passed. First code block is the value na
 
 The name of the key you want to require being held down while clicked; it accepts the following keys:
 
-* `event.shiftKey`, boolean (`true` or 'false`)
-* `event.ctrlKey`, boolean (`true` or 'false`)
-* `event.altKey`, boolean (`true` or 'false`)
+* `event.shiftKey`, boolean (`true` or `false`)
+* `event.ctrlKey`, boolean (`true` or `false`)
+* `event.altKey`, boolean (`true` or `false`)
 
 ### Direction
 
