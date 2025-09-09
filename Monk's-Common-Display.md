@@ -30,6 +30,9 @@ The user needs to have ownership of any tokens being tracked using Vision.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/e81469fabf2de034bada8a9786cf56bd79440df0/Monks_Common_Display/CD_Toolbar_Menu.png]]
 
+## Auto-Close Popouts
+* The slider controls how long the shown images will remain on the common display screen, after which any open images are closed. Setting the slider to 0 disables the auto-close.
+
 # Bug Reporting
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
