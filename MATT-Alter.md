@@ -93,7 +93,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 * Accepts inline [[dice notation|Core-Dice]]; `[[/r 1d20]]`.
 * You can do complex formula in the value field.
   * You can reference other attributes of the same entity in the formula; you will need the full datapath for the referenced attribute.
-* For arrays, enter them as ``= #,#,#,#,`` no spaces.
+* For arrays, enter them as ``= #,#,#,#,`` no spaces (besides the one after the operator).
 * For strings, place them inside quotation marks; `= "Name"`.
 * `0` and `1` will be converted to boolean (0 = false, 1 = true) if the attribute is a boolean; you can also just use `True` and `False`.
 * Accepts clamp function; `= Math.clamped(({{entity.rotation}} + 10), 150, 200)`. This would clamp the object's rotation between 150 and 200.
