@@ -18,6 +18,8 @@ When interacted with, it randomly generates a person from one of your roll table
 * [[Landing|MATT-Landing]]
 * [[Roll Table|MATT-Roll Table]]
 * [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]]
+  * Multiple variable names, see screenshot.
+  * = "{{{value.text.[0]}}}"
 * [[Show Dialog|MATT-Show Dialog]]
   * `Here lies {{variable.Person}}, who died from {{variable.Death}}.` or whatever you might want it to say.
 
