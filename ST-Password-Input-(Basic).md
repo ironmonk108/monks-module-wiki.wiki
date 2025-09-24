@@ -6,7 +6,8 @@ A tile that prompts the triggering player to enter a password, then depending if
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/f199d6631e54956a2a49c862e81bbfdd88e873ad/MATT/Sample_Tiles/Password_Input_Basic/Password_Input_Basic.png]]
+[[https://github.com/ironmonk108/monks-module-wiki/blob/90383e5e3677b0514dfaf1fc65fec236fd98894b/MATT/Sample_Tiles/Password_Input_Basic/Password_Input_Basic_Actions.png]]
+[[https://github.com/ironmonk108/monks-module-wiki/blob/90383e5e3677b0514dfaf1fc65fec236fd98894b/MATT/Sample_Tiles/Password_Input_Basic/Password_Input_basic_Dialog.png]]
 
 ### Actions
 
@@ -47,125 +48,155 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 
 ```
 {
-  "texture": {
-    "src": null,
-    "scaleX": 1,
-    "scaleY": 1,
-    "tint": null,
-    "offsetX": 0,
-    "offsetY": 0,
-    "rotation": 0
-  },
-  "x": 2300,
-  "y": 2600,
-  "z": 100,
-  "width": 100,
-  "height": 100,
-  "rotation": 0,
-  "alpha": 1,
-  "flags": {
-    "tagger": {
-      "tags": ""
+    "texture": {
+        "scaleX": 1,
+        "scaleY": 1,
+        "src": null,
+        "tint": "#ffffff",
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "alphaThreshold": 0.75
     },
-    "monks-active-tiles": {
-      "active": true,
-      "record": false,
-      "restriction": "all",
-      "controlled": "all",
-      "trigger": [
-        "enter"
-      ],
-      "allowpaused": false,
-      "usealpha": false,
-      "pointer": false,
-      "pertoken": false,
-      "minrequired": 0,
-      "chance": 100,
-      "fileindex": 0,
-      "actions": [
-        {
-          "action": "dialog",
-          "data": {
-            "dialogtype": "confirm",
-            "title": "",
-            "content": "<form>\nPlease enter the password.\n<input name=\"password\" />\n</form>",
-            "for": "token",
-            "yes": "{{value.password}}",
-            "no": ""
-          },
-          "id": "TQw09jmnUbbANguY"
+    "width": 100,
+    "height": 100,
+    "rotation": 0,
+    "elevation": 0,
+    "alpha": 1,
+    "flags": {
+        "tagger": {
+            "tags": ""
         },
-        {
-          "action": "anchor",
-          "data": {
-            "tag": "Password",
-            "stop": true
-          },
-          "id": "PFxeF0jeNWotO8Lb"
-        },
-        {
-          "action": "chatmessage",
-          "data": {
-            "flavor": "",
-            "text": "Success",
-            "entity": "",
-            "incharacter": false,
-            "chatbubble": "true",
-            "for": "all",
-            "language": ""
-          },
-          "id": "N2yTsIR1ytjssO65"
-        },
-        {
-          "action": "anchor",
-          "data": {
-            "tag": "_failedlanding",
-            "stop": true
-          },
-          "id": "Jtv2hC3x4k6uiWif"
-        },
-        {
-          "action": "chatmessage",
-          "data": {
-            "flavor": "",
-            "text": "Failure",
-            "entity": "",
-            "incharacter": false,
-            "chatbubble": "true",
-            "for": "all",
-            "language": ""
-          },
-          "id": "usdwNkQYsiRIG08A"
+        "monks-active-tiles": {
+            "active": true,
+            "record": false,
+            "restriction": "all",
+            "controlled": "all",
+            "trigger": [
+                "enter"
+            ],
+            "allowpaused": false,
+            "usealpha": false,
+            "pointer": false,
+            "pertoken": false,
+            "minrequired": 0,
+            "chance": 100,
+            "fileindex": 0,
+            "actions": [
+                {
+                    "action": "dialog",
+                    "data": {
+                        "dialogtype": "custom",
+                        "title": "",
+                        "content": "<form>\nPlease enter the password.\n<input name=\"password\" />\n</form>",
+                        "yes": "{{value.password}}",
+                        "no": "",
+                        "showto": "trigger",
+                        "id": "",
+                        "closeNo": true,
+                        "file": "",
+                        "options": "",
+                        "width": "",
+                        "height": "",
+                        "buttons": [
+                            {
+                                "id": "7opn0wBhoLoWLDbS",
+                                "name": "Submit password",
+                                "goto": "{{value.password}}",
+                                "icon": "",
+                                "submit": true
+                            },
+                            {
+                                "id": "h7xg5xJ1mLKIXlNU",
+                                "name": "Do nothing",
+                                "goto": "",
+                                "icon": "",
+                                "submit": false
+                            }
+                        ],
+                        "classes": "",
+                        "close": ""
+                    },
+                    "id": "TQw09jmnUbbANguY"
+                },
+                {
+                    "action": "anchor",
+                    "data": {
+                        "tag": "Hello",
+                        "stop": true
+                    },
+                    "id": "PFxeF0jeNWotO8Lb"
+                },
+                {
+                    "action": "chatmessage",
+                    "data": {
+                        "flavor": "",
+                        "text": "Success",
+                        "entity": {
+                            "id": "token",
+                            "name": "Triggering Token"
+                        },
+                        "incharacter": false,
+                        "chatbubble": "true",
+                        "language": "",
+                        "showto": "everyone"
+                    },
+                    "id": "N2yTsIR1ytjssO65"
+                },
+                {
+                    "action": "anchor",
+                    "data": {
+                        "tag": "_failedlanding",
+                        "stop": true
+                    },
+                    "id": "Jtv2hC3x4k6uiWif"
+                },
+                {
+                    "action": "chatmessage",
+                    "data": {
+                        "flavor": "",
+                        "text": "Failure",
+                        "entity": {
+                            "id": "token",
+                            "name": "Triggering Token"
+                        },
+                        "incharacter": false,
+                        "chatbubble": "true",
+                        "language": "",
+                        "showto": "everyone"
+                    },
+                    "id": "usdwNkQYsiRIG08A"
+                }
+            ],
+            "files": [],
+            "vision": false,
+            "cooldown": null,
+            "name": ""
         }
-      ],
-      "files": []
     },
-    "exportSource": {
-      "world": "module-assembly",
-      "system": "pf2e",
-      "coreVersion": "10.291",
-      "systemVersion": "4.11.2"
-    }
-  },
-  "overhead": false,
-  "roof": false,
-  "occlusion": {
-    "mode": 1,
-    "alpha": 0,
-    "radius": null
-  },
-  "video": {
-    "loop": true,
-    "autoplay": true,
-    "volume": 0
-  },
-  "hidden": false,
-  "locked": false,
-  "id": "7kcPZyjuwaqaNL9O",
-  "name": "10.16 Password Tile",
-  "visible": true,
-  "img": null,
-  "thumbnail": "modules/monks-active-tiles/img/cube.svg"
+    "occlusion": {
+        "mode": 1,
+        "alpha": 0
+    },
+    "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+    },
+    "hidden": false,
+    "locked": false,
+    "sort": 102,
+    "restrictions": {
+        "light": false,
+        "weather": false
+    },
+    "name": "Password_Input_v13.01",
+    "visible": true,
+    "img": null,
+    "thumbnail": "modules/monks-active-tiles/img/cube.svg"
 }
 ```
 
@@ -174,4 +205,5 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 10.18
+* Foundry 13.348
+* MATT 13.05
