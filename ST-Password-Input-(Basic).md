@@ -89,10 +89,10 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
                 {
                     "action": "dialog",
                     "data": {
-                        "dialogtype": "custom",
+                        "dialogtype": "confirm",
                         "title": "",
                         "content": "<form>\nPlease enter the password.\n<input name=\"password\" />\n</form>",
-                        "yes": "{{value.password}}",
+                        "yes": "",
                         "no": "",
                         "showto": "trigger",
                         "id": "",
@@ -193,7 +193,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
         "light": false,
         "weather": false
     },
-    "name": "Password_Input_v13.01",
+    "name": "Password_Input_v13.02",
     "visible": true,
     "img": null,
     "thumbnail": "modules/monks-active-tiles/img/cube.svg"
