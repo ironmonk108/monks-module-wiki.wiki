@@ -6,7 +6,7 @@ When interacted with, it randomly generates a person from one of your roll table
 
 ## Setup Required
 
-[[https://github.com/ironmonk108/monks-module-wiki/blob/18f070e6b8b373b1e63d48e91929b4f66249f0ae/MATT/Sample_Tiles/Random_Gravestone_Generator/Random_Gravestone_Generator.png]]
+[[https://github.com/ironmonk108/monks-module-wiki/blob/c1dd18aa68ee7b9ea57e6005337fe0de08d63f0a/MATT/Sample_Tiles/Random_Gravestone_Generator/Random_Gravestone_Generator.png]]
 
 ### Actions
 
@@ -22,11 +22,6 @@ When interacted with, it randomly generates a person from one of your roll table
   * = "{{{value.text.[0]}}}"
 * [[Show Dialog|MATT-Show Dialog]]
   * `Here lies {{variable.Person}}, who died from {{variable.Death}}.` or whatever you might want it to say.
-
-
-## [[Tile Template|MATT-Tile Templates]]
-
-<div>
 
 
 ## [[Tile Template|MATT-Tile Templates]]
@@ -133,9 +128,10 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
                     "action": "rolltable",
                     "data": {
                         "rolltableid": {
-                            "id": "RollTable.Compendium.monks-enhanced-journal.person-names.b1UKEsT1IZREtBqt"
+                            "id": "RollTable.NH5VriVX7bhhzzW0",
+                            "name": "Names"
                         },
-                        "quantity": 1,
+                        "quantity": "1",
                         "rollmode": "roll",
                         "chatmessage": false,
                         "reset": true,
@@ -156,9 +152,10 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
                     "action": "rolltable",
                     "data": {
                         "rolltableid": {
-                            "id": "RollTable.sY6xE9RgO5FipMkg"
+                            "id": "RollTable.svOGacUWezZhNBP3",
+                            "name": "Causes of Death"
                         },
-                        "quantity": 1,
+                        "quantity": "1",
                         "rollmode": "roll",
                         "chatmessage": false,
                         "reset": true,
@@ -224,7 +221,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
         "light": false,
         "weather": false
     },
-    "name": "Random_Gravestone_Generator_v13.01",
+    "name": "Random_Gravestone_Generator_v13.02",
     "visible": true,
     "img": null,
     "thumbnail": "modules/monks-active-tiles/img/cube.svg"
