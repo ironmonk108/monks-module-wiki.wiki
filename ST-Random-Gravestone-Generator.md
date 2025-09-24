@@ -31,206 +31,193 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 
 ```
 {
-  "texture": {
-    "src": null,
-    "scaleX": 1,
-    "scaleY": 1,
-    "tint": null,
-    "offsetX": 0,
-    "offsetY": 0,
-    "rotation": 0
-  },
-  "z": 100,
-  "width": 100,
-  "height": 100,
-  "rotation": 0,
-  "alpha": 1,
-  "flags": {
-    "tagger": {
-      "tags": [
-        "Gravestone_{#}",
-        "Gravestone"
-      ]
+    "texture": {
+        "scaleX": 1,
+        "scaleY": 1,
+        "src": null,
+        "tint": "#ffffff",
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "alphaThreshold": 0.75
     },
-    "monks-active-tiles": {
-      "active": true,
-      "record": false,
-      "restriction": "all",
-      "controlled": "all",
-      "trigger": [
-        "",
-        "dblclick"
-      ],
-      "allowpaused": false,
-      "usealpha": false,
-      "pointer": false,
-      "pertoken": false,
-      "minrequired": 0,
-      "chance": 100,
-      "fileindex": 0,
-      "actions": [
-        {
-          "action": "distance",
-          "data": {
-            "entity": "",
-            "measure": "lte",
-            "distance": {
-              "value": 1,
-              "var": "sq"
-            },
-            "from": "edge",
-            "continue": "within"
-          },
-          "id": "zn70eCYxD7A9CLFo"
+    "width": 100,
+    "height": 100,
+    "rotation": 0,
+    "elevation": 0,
+    "alpha": 1,
+    "flags": {
+        "tagger": {
+            "tags": [
+                "Gravestone_{#}",
+                "Gravestone"
+            ]
         },
-        {
-          "action": "anchor",
-          "data": {
-            "tag": "_gm",
-            "stop": false
-          },
-          "id": "JRKNygtY879NvDCN"
-        },
-        {
-          "action": "attribute",
-          "data": {
-            "entity": {
-              "id": "tile",
-              "name": "This Tile"
-            },
-            "collection": "tokens",
-            "attribute": "flags.monks-active-tiles.variables.Triggered",
-            "value": "< 1"
-          },
-          "id": "LEqw89hcHtaFxRWd"
-        },
-        {
-          "action": "exists",
-          "data": {
-            "entity": {
-              "id": "previous",
-              "name": "Current tokens"
-            },
-            "collection": "tiles",
-            "count": "> 0",
-            "none": "Inscription"
-          },
-          "id": "1CEjKNUpGfoAjChp"
-        },
-        {
-          "action": "setvariable",
-          "data": {
-            "entity": "",
-            "name": "Triggered",
-            "value": "= 1"
-          },
-          "id": "bBYoAUQBSQri3E2O"
-        },
-        {
-          "action": "rolltable",
-          "data": {
-            "rolltableid": "Compendium.monks-enhanced-journal.person-names.b1UKEsT1IZREtBqt",
-            "quantity": 1,
-            "rollmode": "roll",
-            "chatmessage": false,
-            "reset": true,
-            "roll": false
-          },
-          "id": "HTn7WuBjBTRUDHsK"
-        },
-        {
-          "action": "setvariable",
-          "data": {
-            "entity": "",
-            "name": "Person",
-            "value": "= \"{{{value.text.[0]}}}\""
-          },
-          "id": "Az7G20B0lAbJZz6L"
-        },
-        {
-          "action": "rolltable",
-          "data": {
-            "rolltableid": "RollTable.sY6xE9RgO5FipMkg",
-            "quantity": 1,
-            "rollmode": "roll",
-            "chatmessage": false,
-            "reset": true,
-            "roll": false
-          },
-          "id": "Djsm3IKFmmDkXi3r"
-        },
-        {
-          "action": "setvariable",
-          "data": {
-            "entity": "",
-            "name": "Death",
-            "value": "= \"{{{value.text.[0]}}}\""
-          },
-          "id": "hq6btzXFknOo7mWt"
-        },
-        {
-          "action": "anchor",
-          "data": {
-            "tag": "Inscription",
-            "stop": false
-          },
-          "id": "IzPEPauGjuH7HxdF"
-        },
-        {
-          "action": "dialog",
-          "data": {
-            "dialogtype": "alert",
-            "title": "",
-            "for": "token",
-            "closeNo": true,
-            "content": "Here lies {{variable.Person}}, who died from {{variable.Death}}.",
-            "file": "",
-            "options": "",
-            "width": "",
-            "height": "",
-            "yes": "",
-            "no": "",
-            "buttons": []
-          },
-          "id": "7TL8O6YSIa5Osjq0"
+        "monks-active-tiles": {
+            "active": true,
+            "record": false,
+            "restriction": "all",
+            "controlled": "all",
+            "trigger": [
+                "",
+                "dblclick"
+            ],
+            "allowpaused": false,
+            "usealpha": false,
+            "pointer": false,
+            "pertoken": false,
+            "minrequired": 0,
+            "chance": 100,
+            "fileindex": 0,
+            "actions": [
+                {
+                    "action": "distance",
+                    "data": {
+                        "entity": {
+                            "id": "token",
+                            "name": "Triggering Token"
+                        },
+                        "measure": "lte",
+                        "distance": 1,
+                        "from": "edge",
+                        "continue": "within",
+                        "unit": "sq"
+                    },
+                    "id": "zn70eCYxD7A9CLFo"
+                },
+                {
+                    "action": "anchor",
+                    "data": {
+                        "tag": "_gm",
+                        "stop": false
+                    },
+                    "id": "JRKNygtY879NvDCN"
+                },
+                {
+                    "action": "checkvariable",
+                    "data": {
+                        "entity": {
+                            "id": "tile",
+                            "name": "This Tile"
+                        },
+                        "type": "all",
+                        "name": "Triggered",
+                        "value": "< 1",
+                        "fail": "Inscription"
+                    },
+                    "id": "LSSLJOX2rk42tknv"
+                },
+                {
+                    "action": "setvariable",
+                    "data": {
+                        "entity": "",
+                        "name": "Triggered",
+                        "value": "= 1"
+                    },
+                    "id": "bBYoAUQBSQri3E2O"
+                },
+                {
+                    "action": "rolltable",
+                    "data": {
+                        "rolltableid": {
+                            "id": "RollTable.Compendium.monks-enhanced-journal.person-names.b1UKEsT1IZREtBqt"
+                        },
+                        "quantity": 1,
+                        "rollmode": "roll",
+                        "chatmessage": false,
+                        "reset": true,
+                        "roll": false
+                    },
+                    "id": "HTn7WuBjBTRUDHsK"
+                },
+                {
+                    "action": "setvariable",
+                    "data": {
+                        "entity": "",
+                        "name": "Person",
+                        "value": "= \"{{{value.text.[0]}}}\""
+                    },
+                    "id": "Az7G20B0lAbJZz6L"
+                },
+                {
+                    "action": "rolltable",
+                    "data": {
+                        "rolltableid": {
+                            "id": "RollTable.sY6xE9RgO5FipMkg"
+                        },
+                        "quantity": 1,
+                        "rollmode": "roll",
+                        "chatmessage": false,
+                        "reset": true,
+                        "roll": false
+                    },
+                    "id": "Djsm3IKFmmDkXi3r"
+                },
+                {
+                    "action": "setvariable",
+                    "data": {
+                        "entity": "",
+                        "name": "Death",
+                        "value": "= \"{{{value.text.[0]}}}\""
+                    },
+                    "id": "hq6btzXFknOo7mWt"
+                },
+                {
+                    "action": "anchor",
+                    "data": {
+                        "tag": "Inscription",
+                        "stop": false
+                    },
+                    "id": "IzPEPauGjuH7HxdF"
+                },
+                {
+                    "action": "dialog",
+                    "data": {
+                        "dialogtype": "alert",
+                        "title": "",
+                        "for": "token",
+                        "closeNo": true,
+                        "content": "Here lies {{variable.Person}}, who died from {{variable.Death}}.",
+                        "file": "",
+                        "options": "",
+                        "width": "",
+                        "height": "",
+                        "yes": "",
+                        "no": "",
+                        "buttons": []
+                    },
+                    "id": "7TL8O6YSIa5Osjq0"
+                }
+            ],
+            "files": [],
+            "cooldown": null,
+            "name": "",
+            "vision": false
         }
-      ],
-      "files": [],
-      "variables": {
-        "Triggered": 1,
-        "Person": "Hugo",
-        "Death": "an unplanned boulder"
-      },
-      "cooldown": null
     },
-    "exportSource": {
-      "world": "module-assembly",
-      "system": "pf2e",
-      "coreVersion": "11.313",
-      "systemVersion": "5.6.2"
-    }
-  },
-  "overhead": false,
-  "roof": false,
-  "occlusion": {
-    "mode": 1,
-    "alpha": 0,
-    "radius": null
-  },
-  "video": {
-    "loop": true,
-    "autoplay": true,
-    "volume": 0
-  },
-  "hidden": false,
-  "locked": false,
-  "x": 5400,
-  "y": 6200,
-  "id": "oknaAmmRAK5Jt1FV",
-  "name": "Random_Gravestone_Generator",
-  "visible": true,
-  "img": null,
-  "thumbnail": "modules/monks-active-tiles/img/cube.svg"
+    "occlusion": {
+        "mode": 1,
+        "alpha": 0
+    },
+    "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+    },
+    "hidden": false,
+    "locked": false,
+    "sort": 101,
+    "restrictions": {
+        "light": false,
+        "weather": false
+    },
+    "name": "Random_Gravestone_Generator_v13.01",
+    "visible": true,
+    "img": null,
+    "thumbnail": "modules/monks-active-tiles/img/cube.svg"
 }
 ```
 
@@ -239,4 +226,5 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 11.11
+* Foundry 13.348
+* MATT 13.05
