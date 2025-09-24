@@ -6,7 +6,7 @@ When interacted with, it randomly generates a person from one of your roll table
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/1697a5b8aba4e2f4bba5f5c116be004507818cb2/MATT/Sample_Tiles/Random_Gravestone_Generator/Random_Gravestone_Generator.png]]
+[[https://github.com/ironmonk108/monks-module-wiki/blob/18f070e6b8b373b1e63d48e91929b4f66249f0ae/MATT/Sample_Tiles/Random_Gravestone_Generator/Random_Gravestone_Generator.png]]
 
 ### Actions
 
@@ -17,6 +17,12 @@ When interacted with, it randomly generates a person from one of your roll table
 * [[Roll Table|MATT-Roll Table]]
 * [[Set Active Tiles Variable|MATT-Set Active Tiles Variable]]
 * [[Show Dialog|MATT-Show Dialog]]
+  * `Here lies {{variable.Person}}, who died from {{variable.Death}}.` or whatever you might want it to say.
+
+
+## [[Tile Template|MATT-Tile Templates]]
+
+<div>
 
 
 ## [[Tile Template|MATT-Tile Templates]]
