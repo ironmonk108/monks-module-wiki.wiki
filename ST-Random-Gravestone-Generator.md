@@ -10,8 +10,10 @@ When interacted with, it randomly generates a person from one of your roll table
 
 ### Actions
 
-* [[Check Entity Count|MATT-Check Entity Count]]
-* [[Filter by Attributes|MATT-Filter by Attributes]]
+* [[Check Variable|MATT-Check Variable]]
+  * Variable Name = `Triggered`
+  * Value = `< 1`
+  * Goto on fail = `Inscription`
 * [[Filter Tokens by Distance|MATT-Filter Tokens by Distance]]
 * [[Landing|MATT-Landing]]
 * [[Roll Table|MATT-Roll Table]]
