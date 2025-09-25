@@ -4,6 +4,8 @@
 
 A button for the GM, it prompts them to select a phase; each landing needs actions & targets setup appropriately for whatever you want to happen during each phase.
 
+Warning: Probably broken as of v13; it will be updated when able.
+
 ## Setup Required
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b2c02cae22ca6ca98fb15171a231299bfa0fe221/MATT/Sample_Tiles/Phase_Selector/PhaseSelector.png]]
@@ -240,4 +242,5 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 10.12
+* Foundry 13.348
+* MATT 13.05
