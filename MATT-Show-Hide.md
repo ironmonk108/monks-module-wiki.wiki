@@ -43,7 +43,11 @@ Use this to show or hide all player tokens on the scene.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
-Use this to show or hide the current action collection.
+Use this to show or hide the current action collection. By default this starts on `Current Tokens`. Click the button again to have the dropdown appear to select other collections.
+
+* Current [[Drawings|Core-Drawings]] Collection
+* Current [[Tiles|Core-Tiles]] Collection
+* Current [[Tokens|Core-Tokens]] Collection 
 
 ### Use Tagger
 
