@@ -83,6 +83,8 @@ Roll buttons can be added to text using the following syntax:
 * Normal roll - `@Request[perception dc:15 silent fastForward rollmode:selfroll]{flavor text}`
 * Contested roll - `@Contested[strength strength silent fastForward rollmode:selfroll]{flavor text}`
 
+`silent` skips the request dialog, while `fastForward` auto-rolls.
+
 ## Inline Link Styling
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b23b0cf7dffe625e76f01cdb3faaa30e03686df2/Monks_Enhanced_Journal/Inline_Style_Links/Inline_Style_Links.png]]
