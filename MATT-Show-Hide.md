@@ -62,7 +62,7 @@ Use this show or hide all valid entities with a Tag matching your [[Use Tagger|M
 * Toggle
 
 ## Fade
-How long it takes to fade in/out. Set to 0 for instantaneous.
+How long it takes to fade in/out. Set to 0 for instantaneous. Fade does not work on drawings/templates.
 
 ## Notes
 
@@ -76,5 +76,5 @@ How long it takes to fade in/out. Set to 0 for instantaneous.
 * [[Hidden Path\|ST-Hidden Path]]
 
 # Page Last Updated
-
-MATT 11.12
+* Foundry 13.348
+* MATT 13.05
