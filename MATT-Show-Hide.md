@@ -66,7 +66,7 @@ Use this show or hide all valid entities with a Tag matching your [[Use Tagger|M
 * Toggle
 
 ## Fade
-How long it takes to fade in/out. Set to 0 for instantaneous. Fade does not work on drawings/templates.
+How long it takes to fade in/out. Set to 0 for instantaneous.
 
 ## Notes
 
