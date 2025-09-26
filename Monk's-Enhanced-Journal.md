@@ -78,6 +78,11 @@ Adds a toggle button on a note's HUD to show or hide it from the players; it doe
 
 This feature requires [[Monk's Tokenbar]] installed and active.
 
+Roll buttons can be added to text using the following syntax:
+
+`@Request[perception dc:15 silent fastForward rollmode:selfroll]{flavor text}`
+`@Contested[strength strength silent fastForward rollmode:selfroll]{flavor text}`
+
 ## Inline Link Styling
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/b23b0cf7dffe625e76f01cdb3faaa30e03686df2/Monks_Enhanced_Journal/Inline_Style_Links/Inline_Style_Links.png]]
