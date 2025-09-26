@@ -80,8 +80,8 @@ This feature requires [[Monk's Tokenbar]] installed and active.
 
 Roll buttons can be added to text using the following syntax:
 
-`@Request[perception dc:15 silent fastForward rollmode:selfroll]{flavor text}`
-`@Contested[strength strength silent fastForward rollmode:selfroll]{flavor text}`
+* Normal roll - `@Request[perception dc:15 silent fastForward rollmode:selfroll]{flavor text}`
+* Contested roll - `@Contested[strength strength silent fastForward rollmode:selfroll]{flavor text}`
 
 ## Inline Link Styling
 
