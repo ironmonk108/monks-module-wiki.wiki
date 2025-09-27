@@ -16,7 +16,7 @@ Either functions as loot or spawns a mimic; you won't know until it is used.
 * [[Create Token|MATT-Create Token]]
 * [[Filter Tokens by Distance|MATT-Filter Tokens by Distance]]
 * [[Landing|MATT-Landing]]
-* [[Position in the List|MATT-Position in the List]]
+* [[Position in the List|MATT-Position in the List]] (`Limit` in the screenshot)
 * [[Random Number|MATT-Random Number]]
 * [[Show/Hide|MATT-Show/Hide]]
 
