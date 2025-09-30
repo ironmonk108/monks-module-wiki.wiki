@@ -77,7 +77,7 @@ You can double-click this field to bring up the location details window. You can
 
 ##### X & Y
 
-* Use ``+ 100`` etc to incrementally move the token relative to it's current position; [[Space is Important|MATT-Space is Important]].
+* Use ``+ 100`` etc to incrementally move the entity relative to it's current position; [[Space is Important|MATT-Space is Important]].
   * Both the `X` and `Y` fields need to filled out, even if its just ``+ 0``.
   * You can use dice notation to move a random amount.
   * Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
