@@ -6,7 +6,7 @@ If a tile has multiple trigger methods, any that have their requirements met wil
 
 ## Token Movement Based triggers
 
-See [[Token Sizes & Tiles|MATT-Token-Sizes-and-Tiles]] for more information.
+See [[Token Sizes & Tiles|MATT-Token-Sizes-and-Tiles]] for more information regarding the enter & exit triggers.
 
 ### Enter
 
