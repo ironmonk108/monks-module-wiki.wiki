@@ -6,6 +6,8 @@ If a tile has multiple trigger methods, any that have their requirements met wil
 
 ## Token Movement Based triggers
 
+See [[Token Sizes & Tiles|MATT-Token-Sizes-and-Tiles]] for more information.
+
 ### Enter
 
 This triggers when a token enters the tile.
