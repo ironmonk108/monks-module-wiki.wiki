@@ -32,7 +32,7 @@ Handlebars can also reference an entity's attributes; ``{{actor.system.skills.pr
 
 These are just examples; all actions with value or text fields accept handlebar expressions now.
 
-* [[Alter|MATT-Alter]] can alter an attribute by referencing a variable value; or alter a string to match a different expression.
+* [[Alter|MATT-Alter]] can alter an attribute by referencing a variable value; or alter a string to match a different expression. The various entity links on Alter's page have information on getting attribute paths.
 * [[Chat Message|MATT-Chat Message]] can display any of these in the chat message.
 * [[Jump to Landing|MATT-Jump to Landing]] can jump to a landing whose name matches the result of the expression.
 * [[Send Notification|MATT-Send Notification]] can display any of these in the notification.
