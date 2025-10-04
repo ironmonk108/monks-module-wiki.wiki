@@ -109,7 +109,7 @@ When toggling hexcodes, the letters need to be lowercase, the handlebars & codes
 
 ### [[Handlebar Expressions|MATT-Handlebar Expressions]]
 
-This is only a few examples; check the handle expressions link above for more.
+This is only a few examples; check the handlebar expressions link above for more information.
 
 * Use `{{{value.results.[0].description}}}` to use the description from a previous [[Roll Table|MATT-Roll Table]] action as the value.
 * Use `{{variable.variableNameHere}}` to use a stored [[Variable|MATT-Set Active Tiles Variable]].
