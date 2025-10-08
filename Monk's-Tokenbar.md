@@ -12,7 +12,7 @@ Install the module via Foundry's Add-on Modules screen.
 
 Tokens will be added to the tokenbar when they are placed on the scene and certain requirements are met:
 
-* A: The originating actor is [[owned |Core-Assigning-a-User-an-Owned-Actor#1-assign-ownership-of-the-actor]] by a player **AND** the token is of friendly disposition.
+* A: The originating actor is [[owned |Core-Assigning-a-User-an-Owned-Actor#1-assign-ownership-of-the-actor]] by a player **AND** the token is of friendly disposition. For the `Show Even if Not on Scene` setting, it requires the token assigned, not just owned.
 * B: Any token can be set to display on the tokenbar regardless using the dropdown in the token configuration window.
 * C: Or the module settings can be configured to pull actors from the Party sheet instead (PF2 only).
 
