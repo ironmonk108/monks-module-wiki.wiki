@@ -2,6 +2,8 @@
 
 Rolls from a table with text entries, then jumps to a [[Landing|MATT-Landing]] whose name matches the result.
 
+Example below rolls from the roll table, and jumps to the result. The only possible result in the example table is 1, so it would jump to landing `1` and create the terror bird token.
+
 ## Setup Required
 
 [[https://github.com/ironmonk108/monks-module-wiki/blob/89dd7ad8c1617a57bc5db484a850063035bca386/MATT/Sample_Tiles/Random_Actions/Random_Actions.png]]
