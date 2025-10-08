@@ -15,7 +15,7 @@ The dropdown list will be populated with all the tables in your current world an
 How many times to roll. Leave it blank to use the table's quantity.
 
 * Accepts [[handlebar expressions|MATT-Handlebar Expressions]].
-* **Warning** Currently, when setting this to blank, it will be set back to 1 the next time this action is configured and must be set to blank again.
+* $\color{yellow}{\textsf{Warning}}$: Currently, when setting this to blank, it will be set back to 1 the next time this action is configured and must be set to blank again.
 
 ## Add Chat Message
 
