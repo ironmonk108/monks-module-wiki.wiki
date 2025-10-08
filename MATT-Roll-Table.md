@@ -23,7 +23,7 @@ Creates a chat card with the roll table results.
 
 ## Reset When All Used
 
-Cleare the ``Drawn Status`` from the table's contents when all results have been used. Displays a warning if the setting is off and all results have been drawn.
+Clear the ``Drawn Status`` from the table's contents when all results have been used. Displays a warning if the setting is off and all results have been drawn.
 
 ## Roll Dice if Required
 
@@ -36,7 +36,7 @@ Example of an [[Add Item|MATT-Add Item]] that adds the rolled currency.
 ## Notes
 
 * By following this action, many other actions can use ``Current Action Collection`` as their target to use the result of the roll table.
-* Many actions can use the [[handlebar expression|MATT-Handlebar Expressions]] `{{{value.text.[0]}}}` to use the text result of a rolltable as a value or string, if possible.
+* Many actions can use the [[handlebar expression|MATT-Handlebar Expressions]] `{{{value.results.[0].name}}}` to use the name of a result of a roll table as a value or string, if possible.
 * Rolltable's `Draw With Replacement` setting does not work when the table is rolled from inside a compendium. If you want to avoid duplicates, use a table inside your world.
 
 
@@ -48,5 +48,5 @@ Example of an [[Add Item|MATT-Add Item]] that adds the rolled currency.
 * [[Split the Party Trap\|ST-Split the Party Trap]]
 
 # Page Last Updated
-* Foundry 12.331
-* MATT 12.02
+* Foundry 13.350
+* MATT 13.05
