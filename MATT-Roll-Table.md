@@ -29,9 +29,9 @@ Clear the ``Drawn Status`` from the table's contents when all results have been 
 
 Rolls any dice required in the results of a roll table roll.
 
-Example of an [[Add Item|MATT-Add Item]] that adds the rolled currency.
+Example of an [[Add Item|MATT-Add Item]] that adds the rolled currency if it is formatted properly in the result's description. `{"gp":"1d33"}` is the format for D&D 5th Edition.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/f3e7b90a5f763905df86b898d9d2da1873c65781/MATT/Actions/Add_Item/Add_Currency_From_Roll_Table.png]]
+[[https://github.com/ironmonk108/monks-module-wiki/blob/e92c38617db5d708513f436679064d67e80cab83/MATT/Actions/Add_Item/Add_Currency_From_Roll_Table.png]]
 
 ## Notes
 
