@@ -4,7 +4,7 @@ Rolls from a table with text entries, then jumps to a [[Landing|MATT-Landing]] w
 
 ## Setup Required
 
-[[MATT/Sample_Tiles/Random_Actions/Random_Actions.png]]
+[[(https://github.com/ironmonk108/monks-module-wiki/blob/89dd7ad8c1617a57bc5db484a850063035bca386/MATT/Sample_Tiles/Random_Actions/Random_Actions.png)]]
 
 ### Actions
 
