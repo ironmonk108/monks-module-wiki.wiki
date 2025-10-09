@@ -8,6 +8,8 @@ If a tile has multiple trigger methods, any that have their requirements met wil
 
 See [[Token Sizes & Tiles|MATT-Token-Sizes-and-Tiles]] for more information regarding the enter & exit triggers.
 
+The tile's Z-index does not matter when triggering tiles; it will trigger regardless of a triggering token's elevation even when the tile is in the foreground. Use an [[Elevation Filter|ST-Elevation Filter]] to control it if token elevation is important.
+
 ### Enter
 
 This triggers when a token enters the tile.
