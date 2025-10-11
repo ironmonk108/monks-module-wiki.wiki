@@ -8,7 +8,6 @@ Alters the attributes of the selected entities.
 
 Use this to directly alter an entity; the following entity types are able to be targeted.
 
-* [[Actors|Core-Actors]]
 * [[Drawings|Core-Drawings]]
 * [[Journals|Core-Journals]]
 * [[Lights|Core-Lights]]
@@ -18,7 +17,7 @@ Use this to directly alter an entity; the following entity types are able to be 
 * [[Sounds|Core-Sounds]] 
 * [[Templates|Core-Templates]]
 * [[Tiles|Core-Tiles]]
-* [[Tokens|Core-Tokens]]
+* [[Tokens|Core-Tokens]], and by extension, [[Actors|Core-Actors]]
 * [[Walls|Core-Walls]]
 
 ### This Tile
