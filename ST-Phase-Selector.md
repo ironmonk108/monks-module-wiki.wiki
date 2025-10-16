@@ -4,7 +4,7 @@
 
 A button for the GM, it prompts them to select a phase; each landing needs actions & targets setup appropriately for whatever you want to happen during each phase.
 
-Warning: Probably broken as of v13; it will be updated when able.
+Warning: The custom HTML is probably broken as of v13; it will be updated when able.
 
 ## Setup Required
 
