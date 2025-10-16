@@ -9,7 +9,9 @@ Install the module via Foundry's Add-on Modules screen.
 
 # $\color{yellow}{\textsf{Missing New Action Button}}$
 
-There is currently a rare bug where some users have reported the `New Action` button to be missing; you can now click the entire header to add a new action for the time being.
+There is currently a rare bug where some users have reported the `New Action` & `Edit Action` buttons to be missing; you can now click the entire header to add a new action for the time being.
+
+This bug is caused by having the font size set to 6+; lower it to 5 to make them reappear.
 
 # $\color{red}{\textsf{MIDI Users}}$
 
