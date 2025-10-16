@@ -15,6 +15,8 @@ Shows a dialog to the user that can be used for things such as elevators, multi-
 * [[Landing|MATT-Landing]]
 * [[Show Dialog|MATT-Show Dialog]]
 
+The [[Teleports|MATT-Teleport]] & [[Hurt/Heal|MATT-Hurt/Heal]] are for demonstration purposes only.
+
 ## [[Tile Template|MATT-Tile Templates]]
 
 <div>
