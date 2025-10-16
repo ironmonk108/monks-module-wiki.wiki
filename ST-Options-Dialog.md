@@ -14,6 +14,7 @@ Shows a dialog to the user that can be used for things such as elevators, multi-
 
 * [[Landing|MATT-Landing]]
 * [[Show Dialog|MATT-Show Dialog]]
+  * The dialog in the initial screenshot uses the `Custom` type with custom buttons set up; the button's landing fields must match your landing names in the action list.
 
 The [[Teleports|MATT-Teleport]] & [[Hurt/Heal|MATT-Hurt/Heal]] are for demonstration purposes only.
 
