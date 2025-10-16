@@ -35,8 +35,8 @@
 | [[Light Switch\|ST-Light Switch]] | | | | ✔️ | 
 | [[Ooze Splitter\|ST-Ooze Splitter]] | PF 2E | | | ✔️ | 
 | [[Open Item Pile\|ST-Open Item Pile]] | | [[Item Piles\|https://foundryvtt.com/packages/item-piles]] | | ⛔ |
+| [[Options Dialog\|ST-Options Dialog]] | | | | ✔️ | 
 | [[Password Input\|ST-Password Input (Basic)]] | | | | ✔️ | 
-| [[Phase Selector\|ST-Phase Selector]] | | | | ✔️ | 
 | [[Random Gravestone Generator\|ST-Random Gravestone Generator]] | | | | ✔️ | 
 | [[Random NPC Dialog\|ST-Random NPC Dialog]] | | | | ✔️ | 
 | [[Randomized Actions\|ST-Randomized Actions]] | | | | ✔️ | 
