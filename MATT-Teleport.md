@@ -115,7 +115,7 @@ If the destination is on the same scene, this will pan the canvas to the destina
 
 Teleporting into a tile **does not** trigger `enter` triggers unless this is checked. Enabling this will cause the token to trigger any tiles with `enter` triggers underneath the token upon arriving at it's destination *within the same scene*. Cross-scene required the `token creation` trigger instead.
 
-$\color{yellow}{\textsf{Warning}}$: This can cause an [[Infinite Loop|MATT-Infinite Loops]] if the destination tile also has an `enter` trigger with a Teleport action with this option checked.
+$\color{yellow}{\textsf{Warning}}$: This can cause an [[Infinite Loop|MATT-Infinite Loops]] if the destination tile also has an `enter` or `create` trigger with a Teleport action with this option checked.
 
 ## Delete Source Token
 
