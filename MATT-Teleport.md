@@ -113,7 +113,7 @@ If the destination is on the same scene, this will pan the canvas to the destina
 
 ## Trigger at Destination
 
-Teleporting into a tile **does not** trigger `enter` triggers unless this is checked. Enabling this will cause the token to trigger any tiles with `enter` triggers underneath the token upon arriving at it's destination.
+Teleporting into a tile **does not** trigger `enter` triggers unless this is checked. Enabling this will cause the token to trigger any tiles with `enter` triggers underneath the token upon arriving at it's destination *within the same scene*. Cross-scene required the `token creation` trigger instead.
 
 $\color{yellow}{\textsf{Warning}}$: This can cause an [[Infinite Loop|MATT-Infinite Loops]] if the destination tile also has an `enter` trigger with a Teleport action with this option checked.
 
@@ -148,5 +148,5 @@ Overrides the default teleport wash color for this tile. Leave it blank to use t
 * [[Split the Party Trap\|ST-Split the Party Trap]]
 
 # Page Last Updated
-* Foundry 12.331
-* MATT 12.02
+* Foundry 13.350
+* MATT 13.05
