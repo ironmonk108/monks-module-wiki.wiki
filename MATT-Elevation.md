@@ -59,7 +59,8 @@ Toggles the attributes between the values; if the attribute is neither value whe
 * ``{{variable.variablename}}`` Sets or modifies elevation an amount equal to a stored [[variable|MATT-Variable]].
 
 ## Notes
+* $\color{red}{\textsf{Important}}$: If this action fails and you receive a message about token collision from this action, that is the Levels module interfering, and as such, you will need to debug it with that module's documentation.
 
 # Page Last Updated
-* Foundry 12.331
-* MATT 12.02
+* Foundry 13.450
+* MATT 13.05
