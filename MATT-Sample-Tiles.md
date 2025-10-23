@@ -24,7 +24,7 @@
 | [[Chess Piece Capture\|ST-Chess Piece Capture]] | | | | ✔️ | 
 | [[Clock\|ST-Clock]] | | | <a href="https://foundryvtt.com/packages/token-attacher">Token Attacher</a> | | ✔️ | 
 | [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]] | | | | | ✔️ | 
-| [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]] | | | | ✔️ | 
+| [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]] | | | |  | 
 | [[Countdown\|ST-Countdown]] | | | | ✔️ | 
 | [[Darkness Activated Tile\|ST-Darkness Activated Tile]] | | | | ✔️ | 
 | [[Elevation Toggle\|ST-Elevation Toggle]] | | | | ✔️ | 
