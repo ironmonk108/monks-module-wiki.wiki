@@ -7,7 +7,7 @@ Also known MATT; a module for doing things as simple as setting up simple trigge
 Install the module via Foundry's Add-on Modules screen.
 
 
-# $\color{yellow}{\textsf{Missing New Action Button}}$
+# $\color{Red}{\textsf{Missing Buttons}}$
 
 There is currently a rare bug where some users have reported the `New Action` & `Edit Action` buttons to be missing; you can now click the entire header to add a new action for the time being.
 
