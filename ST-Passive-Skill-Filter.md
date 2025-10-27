@@ -9,8 +9,10 @@ Filters the triggering token based on a passive skill; the example below will on
 ### Actions
 
 * [[Check Entity Count|MATT-Check Entity Count]]
+  * 99% of the time, just leave this on the default `> 0`.
 * [[Filter by Attributes|MATT-Filter by Attributes]]
   * Attribute: `skills.prc.passive`
+  * Value: `> #` or `>= #` your desired number. The space is needed.
 
 ## [[Tile Template|MATT-Tile Templates]]
 
@@ -120,4 +122,5 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 10.15
+* Foundry 13.450
+* MATT 13.05
