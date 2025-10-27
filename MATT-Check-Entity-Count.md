@@ -30,6 +30,10 @@ Use this to directly target an entity; the following entity types are able to be
 
 Use this to check whether the triggering token exists.
 
+
+
+Selecting this will cause $\color{Red}{\textsf{a bright red warning}}$ to appear in the window because you probably should never be using this.
+
 > There's also next to no reason to ever use this. If a player triggered the tile, 99% of the time there's going to be a triggering token. It's main use cases are if you want certain actions to not run if the GM triggers a tile without a token selected, and even then, Current Token will work too. -Crow
 
 ### Tokens Within Triggering Tile
@@ -49,6 +53,8 @@ Use this to count the number of player tokens on the scene, then continue based 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
 
 Use this to check whether an entity exists; and whether the entity meets any filters preceding this action if applicable.
+
+$\color{Green}{\textsf{Missing Buttons}}$ If you're using filters before this action, this is the option you want.
 
 By default this starts on `Current Tokens`. Click the button again to have the dropdown appear to select other collections.
 
@@ -127,4 +133,5 @@ Optional: Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-MATT 11.26
+* Foundry 13.450
+* MATT 13.05
