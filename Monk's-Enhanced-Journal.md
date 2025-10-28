@@ -163,9 +163,11 @@ Adds tabs across the top of the journal window; opening a blank tab with the `+`
 
 ### Actor Tab
 
-By dragging an actor onto a blank tab, it will add that actor to the journal window if you need to reference it during encounters.
+$\color{Red}{\textsf{This feature has been removed due to v13 making it impossible to do.}}$
 
-Not available in all systems.
+~~By dragging an actor onto a blank tab, it will add that actor to the journal window if you need to reference it during encounters.~~
+
+~Not available in all systems.~
 
 * D&D 5th Edition.
 
