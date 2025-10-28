@@ -51,4 +51,5 @@ The following types of journals can be added to the relationships tab of other j
 * [[Shop|MEJ-Shop]]
 
 ## Page Last Updated
-MEJ 10.15
+* Foundry 13.450
+* MEJ 13.01
