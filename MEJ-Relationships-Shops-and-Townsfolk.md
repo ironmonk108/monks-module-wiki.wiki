@@ -12,7 +12,7 @@ Places display all `Person` journals in the Townsfolk tab, and all `Shops` in th
 
 Click the picture to bring up the picture of the related journal; clicking the name will bring up the entire journal.
 
-Note, [[Loot|MEJ-Loot]] journals can be dragged into the relationship field, but the Loot journal does not display relationships. Your NPC will have to handle breaking their unhealthy relationship with money.
+Note, [[Loot|MEJ-Loot]] journals can be dragged into the relationship field of other types, but the Loot journal does not display relationships on it's sheet. Your NPC will have to handle breaking their unhealthy relationship with money.
 
 ## Relationships Field
 
