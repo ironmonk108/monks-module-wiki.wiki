@@ -2,9 +2,9 @@
 
 To get light attributes, open the console with the `F12` key and type `canvas.scene.lights` in and hit `enter`. 
 
-Dig down until you get to the `config` section; light specific attributes will be `config.whatever`.
-
 If you have [[Mass Edit|https://foundryvtt.com/packages/multi-token-edit/]] installed, you can instead use `canvas.lighting.controlled[0]` to get the attributes from your selected light.
+
+Dig down until you get to the `config` section; light specific attributes will be `config.whatever`.
 
 Example: light color below would `config.color`.
 
