@@ -8,7 +8,7 @@ Install the module via Foundry's Add-on Modules screen.
 
 [[https://github.com/ironmonk108/monks-module-wiki/blob/8c9fc756a6b31a7fac9343f6dd8c1dc645845330/Monks_Hotbar_Expansion/Monks_Hotbar_Expansion.gif]]
 
-Provides an expanded hotbar of up to five rows; clicking the number on the right side of the hotbar will expand the extra rows. Clicking a number on any of the expanded rows will set to your current hotbar and minimize the expanded rows.
+Provides an expanded hotbar of up to five rows; clicking the arrow on the right side of the hotbar will expand the extra rows. Clicking a number on any of the expanded rows will set to your current hotbar and minimize the expanded rows.
 
 The trashcan icon allows you to quickly clear an entire row of macros.
 
