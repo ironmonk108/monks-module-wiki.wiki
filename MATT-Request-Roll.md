@@ -54,7 +54,8 @@ The drop-down will be populated with a list of rolls available in your system, a
 
 The target number the roll needs to meet or beat to succeed. This is required if this action is preceding a [[Redirect Request Results|MATT-Redirect Request Results]] action. Only the GM can see the DC.
 
-This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
+* This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
+* This field **does not** accept math; do the math in a preceding [[Set Variable|MATT-Set Variable]] action then use the variable for the DC.
 
 ## Flavor Text
 
@@ -118,6 +119,6 @@ Which tokens continue down the action thread.
 * [[Split the Party Trap\|ST-Split the Party Trap]]
 
 # Page Last Updated
-* Foundry 12.321
-* MATT 12.02
-* Tokenbar 12.01
+* Foundry 13.350
+* MATT 13.05
+* Tokenbar 13.01
