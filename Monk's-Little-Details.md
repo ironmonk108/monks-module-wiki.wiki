@@ -104,6 +104,10 @@ Highlights status effects icons in the token HUD; if you use colored status effe
 
 Hitting the `Tab` key in the macro editor will add an indent instead of tabbing to the next field.
 
+### Macro Editor Memory
+
+Saves the size & positioning of the macro editor window.
+
 ### Module Management Changes
 
 Adds coloring to denote module dependency and availability; and allows clicking on dependencies to scroll to them in the module list.
@@ -148,6 +152,10 @@ Right-clicking the actor directory will provide slightly different functionality
 [[https://github.com/ironmonk88/monks-module-wiki/blob/f03b0c1a4cb105b424c5d2ae75256462b3b1b59f/Monks_Little_Details/Scene_Palette/Scene_Palette_Example.gif]]
 
 Adds this button to the scene configuration window; when it runs, it will pick the top 5 most dominant colors of that scene and let you set the scene's background color to one of those; calculating the colors may take several seconds depending on the size of the scene.
+
+### Sidebar Memory
+
+Saved the last tab shown and the expand state of the sidebar so upon next load Foundry will restore what you were looking at.
 
 ### Sort Status Effects
 
