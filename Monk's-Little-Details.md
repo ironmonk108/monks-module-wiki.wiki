@@ -106,7 +106,7 @@ Hitting the `Tab` key in the macro editor will add an indent instead of tabbing 
 
 ### Macro Editor Memory
 
-Saves the size & positioning of the macro editor window.
+Saves the size & positioning of the macro editor window; this is per-macro.
 
 ### Module Management Changes
 
