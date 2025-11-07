@@ -11,7 +11,7 @@ If your result includes special characters, you may need to use triple handlebar
 Expressions cannot be nested, e.g. `{{variable.{{actor.name}}}}` will not work.
 
 * ``{{actor.name}}`` The name of the associated actor of the `triggering token`.
-  * In some systems, you may need to use add `.system` after `actor to reference actor attributes; `{{actor.system.name}}`.
+  * In some systems, you may need to use add `.system` after `actor` to reference actor attributes; `{{actor.system.name}}`.
 * ``{{darkness}}`` The scene's darkness level.
 * ``{{method}}`` How the tile was triggered.
 * ``{{scene.name}}`` The name of the scene the triggered tile is on.
