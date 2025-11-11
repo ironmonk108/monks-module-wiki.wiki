@@ -13,7 +13,7 @@ There is currently a rare bug where some users have reported the `New Action` & 
 
 This bug is caused by having the font size set to 6+; lower it to 5 to make them reappear.
 
-# $\color{red}{\textsf{MIDI Users}}$
+# $\color{Red}{\textsf{MIDI Users}}$
 
 MATT's [[Attack|MATT-Attack]] action currently does not work with MIDI's combat workflow modifications; any Attacks ran will not auto-roll damage, and possibly other issues. There is no ETA. Please log any issues that occur with using them both [[here|https://github.com/ironmonk88/monks-active-tiles/issues/new/choose]].
 
