@@ -166,7 +166,6 @@ Having this unchecked will also create sub-threads.
 * [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]]
 * [[Footprints\|ST-Footprints]]
 * [[Hidden Path\|ST-Hidden Path]]
-* [[Image Selector\|ST-Image Selector]]
 * [[Keypad\|ST-Keypad]]
 * [[Lighthouse\|ST-Lighthouse]]
 * [[Motion Activated Door\|ST‐Motion Activated Door]]
