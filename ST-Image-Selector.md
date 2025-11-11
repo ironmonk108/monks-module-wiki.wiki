@@ -2,7 +2,7 @@
 
 # Image Selector
 
-# $\color{Red}{\textsf{Broken}}$: As of Foundry v13, the HTML in this tile no longer works.
+$\color{Red}{\textsf{Broken}}$: As of Foundry v13, the HTML in this tile no longer works.
 
 A button that provides a Show Dialog UI that is auto-populated with the tile's saved images, allowing for easy selection.
 
