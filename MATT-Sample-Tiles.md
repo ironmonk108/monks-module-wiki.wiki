@@ -29,7 +29,6 @@
 | [[Darkness Activated Tile\|ST-Darkness Activated Tile]] | | | | ✔️ | 
 | [[Elevation Toggle\|ST-Elevation Toggle]] | | | | ✔️ | 
 | [[Footprints\|ST-Footprints]] | | | | ✔️ | 
-| [[Image Selector\|ST-Image Selector]] | | | | ✔️ | 
 | [[Keypad\|ST-Keypad]] | | | | ✔️ | 
 | [[Lighthouse\|ST-Lighthouse]] | | | | ✔️ | 
 | [[Light Switch\|ST-Light Switch]] | | | | ✔️ | 
