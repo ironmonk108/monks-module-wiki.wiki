@@ -2,6 +2,8 @@
 
 # Image Selector
 
+# $\color{Red}{\textsf{Broken}}$: As of Foundry v13, the HTML in this tile no longer works.
+
 A button that provides a Show Dialog UI that is auto-populated with the tile's saved images, allowing for easy selection.
 
 ## Setup Required
@@ -809,4 +811,5 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-MATT 11.21
+* Foundry 13.350
+* MATT 13.05
