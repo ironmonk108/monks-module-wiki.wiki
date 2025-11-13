@@ -66,7 +66,7 @@ The dropdown list will be populated with a list of all valid items on the actor 
 
 Different use options for the item; which option to use depends on your system and modules.
 
-$\color{Yellow}{\textsf{D&D 5e 5.x}}$ Use `Use` and not `Attack`.
+$\color{Yellow}{\textsf{DnD 5e 5.x}}$ Use `Use` and not `Attack`. 
 
 * Chat Card
   * Just displays the chat card for the attack.
