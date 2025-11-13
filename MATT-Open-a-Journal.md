@@ -62,11 +62,14 @@ If the journal is just an image, it attempts to show it as just an image window 
 
 How you want to handle permission level regarding the journal being opened.
 
+
+
 * Check Permission: checks whether the selected users have permission to view the sheet, and limits the action to only those with with permission.
 * Ignore Permissions: opens the journal for the users regardless of permission level.
+  * This action overrides permissions on the selected journal; this currently does not apply to any pages in the journal when selecting a multi-page journal.
 * Assign Limited Permission
 * Assign Observer Permission
-* assign Owner Permission
+* Assign Owner Permission
 
 [[https://foundryvtt.com/article/users/]] More information on permission levels here.
 
@@ -76,7 +79,6 @@ If the journal is of a type added by [[Monk's Enhanced Journal]], check this box
 
 ## Notes
 
-* This action overrides permissions on the selected journal; this currently does not apply to any pages in the journal when selecting a multi-page journal.
 * There is no way to Close Journal windows.
 
 # Page Last Updated
