@@ -66,6 +66,8 @@ The dropdown list will be populated with a list of all valid items on the actor 
 
 Different use options for the item; which option to use depends on your system and modules.
 
+$\color{Yellow}{\textsf{D&D 5e 5.x}}$ Use `Use` and not `Attack`.
+
 * Chat Card
   * Just displays the chat card for the attack.
 * Attack
@@ -107,5 +109,5 @@ Automatically rolls damage if the attack roll exceeds the target's armor class.
 * [[Automated Animations|https://foundryvtt.com/packages/autoanimations]] requires a token placed on the scene for animations to function.
 
 # Page Last Updated
-* Foundry 12.331
-* MATT 12.02
+* Foundry 13.350
+* MATT 13.05
