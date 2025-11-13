@@ -72,6 +72,7 @@ $\color{Yellow}{\textsf{DnD 5e 5.x}}$ Use `Use` and not `Attack`.
   * Just displays the chat card for the attack.
 * Attack
   * Runs the item as an attack.
+  * $\color{Yellow}{\textsf{DnD 5e 5.x}}$ Use `Use` and not `Attack`. This option just creates a chat card thanks to 5e's changes now.
 * Use
   * Uses the item. Select this if using MIDI.
 
