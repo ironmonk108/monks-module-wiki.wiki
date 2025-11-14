@@ -1,4 +1,4 @@
-# Reference Player Count
+# Randomized Actions
 
 Rolls from a table with text entries, then jumps to a [[Landing|MATT-Landing]] whose name matches the result.
 
