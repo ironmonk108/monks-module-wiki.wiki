@@ -140,7 +140,7 @@ Turn this on to have a moved token trigger further tiles along the path.
 * Subsequent actions run automatically after the movement is triggered. If you need them to wait until the token reaches their destination, follow this action with a [[Delay Actions|MATT-Delay Actions]].
 * Moving a tile with enter, exit, or movement triggers onto stationary tokens will **not** trigger the tile being moved. The tile is entering their space, they aren't interacting with it.
 * Moving tiles is calculated using their center point; moving tokens are calculated using upper-left corner. Adjust accordingly.
-* Prior to V13, this action did not respect walls, as the GM moving tokens by hand also did not. As of V13, Foundry has added the default option of having GM movement respect walls, and it was decided this action also would follow this, to prevent unintentional spoiling of things meant to be behind the fog of war. You can use multiple move actions separated by a [[Delay|MATT-Delay]] to follow the path to the destination, or use [[Teleport|MATT-Teleport]].
+* Prior to V13, this action did not respect walls, as the GM moving tokens by hand also did not. As of V13, Foundry has added the default option of having GM movement respect walls, and it was decided this action also would follow this, to prevent unintentional spoiling of things meant to be behind the fog of war. You can use multiple move actions separated by a [[Delay|MATT-Delay Actions]] to follow the path to the destination, or use [[Teleport|MATT-Teleport]].
 
 # Page Last Updated
 * Foundry 13.450
