@@ -186,6 +186,15 @@ These all require their respective module to be installed and active in order to
 * [[Unmount|MATT-Unmount]]
 * [[Unmount Riders|MATT-Unmount Riders]]
 
+### [[Flash Token Bar 5e|https://foundryvtt.com/packages/flash-rolls-5e]]
+* [[Heal All|FTB5E-Heal All]]
+* [[Kill All|FTB5E-Heal All]]
+* [[Open Character Sheets|FTB5E-Open Character Sheets]]
+* [[Request Roll|FTB5E-Request Roll]]
+* [[Teleport Tokens|FTB5E-Teleport Tokens]]
+* [[Toggle Movement|FTB5E-Toggle Movement]]
+* [[Transform Actors|FTB5E-Transform Actors]]
+
 # Bug Reporting
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
@@ -195,6 +204,7 @@ If submitting a ticket, the proper place to log it will depend on what the issue
 * Integrated modules issues: varies depending on the module.
   * If the issue is with an action provided by one of Monk's modules, that should be logged on that module's GitHub.
   * If the issue is with an action provided by one of Saibot's modules, that should be logged on that module's GitHub.
+  * If the issue is with an actor provided by one of Crlngn's modules, that should be logged on that module's GitHub.
   * If the issue is with an action provided by any other module, that should be logged on MATT's GitHub [[here|https://github.com/ironmonk88/monks-active-tiles/issues]].
 
 
