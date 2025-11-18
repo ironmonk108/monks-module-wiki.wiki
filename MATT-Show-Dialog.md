@@ -201,6 +201,7 @@ Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here
 
 * [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]]
 * [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]]
+* [[Image Selector\|ST-Image Selector]]
 * [[Keypad\|ST-Keypad]]
 * [[Options Dialog\|ST-Options Dialog]] 
 * [[Password Input (Basic)|ST-Password-Input-(Basic)]]
@@ -209,4 +210,4 @@ Optionally, put the name of a [[landing|MATT-Landing]] within the same tile here
 
 # Page Last Updated
 * Foundry 13.350
-* MATT 13.05
+* MATT 13.06
