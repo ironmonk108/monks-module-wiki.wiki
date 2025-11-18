@@ -2,8 +2,6 @@
 
 # Image Selector
 
-$\color{Red}{\textsf{Broken}}$: As of Foundry v13, the HTML in this tile no longer works.
-
 A button that provides a Show Dialog UI that is auto-populated with the tile's saved images, allowing for easy selection.
 
 ## Setup Required
@@ -32,16 +30,13 @@ Copy & paste the code block into the Show Dialog's content field.
 	overflow-x: clip;
 	justify-content: center;
 	align-items: center;
-	position: absolute;
-	height: calc( 100% - 79px );
+	max-height: 200px; 
 	width: 100%;
 }
 
 .imgItem { 
-	flex: 1;
-	min-width: 79px; 
-	max-width: 79px;
-	max-height: 79px;
+	flex: 0 0 79px;
+	height: 79px;
 	margin: 1px;
 } 
 
@@ -51,6 +46,8 @@ Copy & paste the code block into the Show Dialog's content field.
 	display: flex;
 	justify-content: center;
 	align-items: center;
+	width: 100%;
+	height: 100%;
 }
 
 .imgBtn.imgBtnActive {
@@ -73,7 +70,7 @@ $( '.imgBtn' ).on( 'click', function() {
 	<input type="hidden" id="imgNum" name="img" />
 	{{#each tile.flags.monks-active-tiles.files }}
 		<div class="imgItem"> 
-			<button class="imgBtn imgBtnInactive" id="btn{{ @index }}" onclick="$( '#imgNum' ).val( {{ @index}} + 1)">
+			<button type="button" class="imgBtn imgBtnInactive" id="btn{{ @index }}" onclick="$( '#imgNum' ).val( {{ @index}} + 1)">
 				<img class="btnImg" src="{{ name }}">
 			</button>
 		</div> 
@@ -102,22 +99,35 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
   "height": 100,
   "texture": {
     "src": "icons/weapons/swords/greatsword-blue.webp",
-    "scaleX": 1,
-    "scaleY": 1,
-    "tint": null,
+    "anchorX": 0.5,
+    "anchorY": 0.5,
     "offsetX": 0,
     "offsetY": 0,
-    "rotation": 0
+    "fit": "fill",
+    "scaleX": 1,
+    "scaleY": 1,
+    "rotation": 0,
+    "tint": null,
+    "alphaThreshold": 0.75
   },
-  "z": 100,
+  "elevation": 0,
   "rotation": 0,
   "alpha": 1,
-  "overhead": false,
-  "roof": false,
+  "hidden": false,
+  "locked": false,
+  "restrictions": {
+    "light": false,
+    "weather": false
+  },
   "occlusion": {
     "mode": 1,
     "alpha": 0,
     "radius": null
+  },
+  "video": {
+    "loop": true,
+    "autoplay": true,
+    "volume": 0
   },
   "flags": {
     "monks-active-tiles": {
@@ -147,36 +157,41 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
             "title": "Image Selector",
             "showto": "trigger",
             "closeNo": true,
-            "content": "<style>\n.imgSelector {\n\tdisplay: flex;\n\tflex-wrap: wrap; \n\toverflow-y: scroll;\n\toverflow-x: clip;\n\tjustify-content: center;\n\talign-items: center;\n\tposition: absolute;\n\theight: calc( 100% - 79px );\n\twidth: 100%;\n}\n\n.imgItem { \n\tflex: 1;\n\tmin-width: 79px; \n\tmax-width: 79px;\n\tmax-height: 79px;\n\tmargin: 1px;\n} \n\n.imgBtn {\n\tborder: none;\n\tbackground: rgb(0,0,0,0);\n\tdisplay: flex;\n\tjustify-content: center;\n\talign-items: center;\n}\n\n.imgBtn.imgBtnActive {\n\tborder: 2px solid orange;\n}\n\n.btnImg {\n\tborder: none;\n\t\n}\n</style>\n<script>\n$( '.imgBtn' ).on( 'click', function() {\n\t$( '.imgBtn' ).removeClass( 'imgBtnActive' );\n\t$( this ).addClass( 'imgBtnActive' );\n});\n</script>\n<form>\n<div class=\"imgSelector\">\n\t<input type=\"hidden\" id=\"imgNum\" name=\"img\" />\n\t{{#each tile.flags.monks-active-tiles.files }}\n\t\t<div class=\"imgItem\"> \n\t\t\t<button class=\"imgBtn imgBtnInactive\" id=\"btn{{ @index }}\" onclick=\"$( '#imgNum' ).val( {{ @index}} + 1)\">\n\t\t\t\t<img class=\"btnImg\" src=\"{{ name }}\">\n\t\t\t</button>\n\t\t</div> \n\t{{/each}}\n</div>\n</form>",
+            "content": "<style>\n.imgSelector {\n\tdisplay: flex;\n\tflex-wrap: wrap; \n\toverflow-y: scroll;\n\toverflow-x: clip;\n\tjustify-content: center;\n\talign-items: center;\n\tmax-height: 200px; \n\twidth: 100%;\n}\n\n.imgItem { \n\tflex: 0 0 79px;\n\theight: 79px;\n\tmargin: 1px;\n} \n\n.imgBtn {\n\tborder: none;\n\tbackground: rgb(0,0,0,0);\n\tdisplay: flex;\n\tjustify-content: center;\n\talign-items: center;\n\twidth: 100%;\n\theight: 100%;\n}\n\n.imgBtn.imgBtnActive {\n\tborder: 2px solid orange;\n}\n\n.btnImg {\n\tborder: none;\n\t\n}\n</style>\n<script>\n$( '.imgBtn' ).on( 'click', function() {\n\t$( '.imgBtn' ).removeClass( 'imgBtnActive' );\n\t$( this ).addClass( 'imgBtnActive' );\n});\n</script>\n<form>\n<div class=\"imgSelector\">\n\t<input type=\"hidden\" id=\"imgNum\" name=\"img\" />\n\t{{#each tile.flags.monks-active-tiles.files }}\n\t\t<div class=\"imgItem\"> \n\t\t\t<button type=\"button\" class=\"imgBtn imgBtnInactive\" id=\"btn{{ @index }}\" onclick=\"$( '#imgNum' ).val( {{ @index}} + 1)\">\n\t\t\t\t<img class=\"btnImg\" src=\"{{ name }}\">\n\t\t\t</button>\n\t\t</div> \n\t{{/each}}\n</div>\n</form>",
             "file": "",
             "options": "",
-            "width": "425",
+            "width": "450",
             "height": "325",
             "buttons": [
               {
                 "id": "D6Amw2mnvaY4E6nQ",
                 "name": "First",
-                "goto": "first"
+                "goto": "first",
+                "type": "submit"
               },
               {
                 "id": "2W9CWK5YzV7Z85Zx",
                 "name": "Previous",
-                "goto": "previous"
+                "goto": "previous",
+                "type": "submit"
               },
               {
                 "id": "fq4F48lx03UoEmkP",
                 "name": "Selected",
-                "goto": "selected"
+                "goto": "selected",
+                "type": "submit"
               },
               {
                 "id": "L3lXcb3D0yJNy33K",
                 "name": "Next",
-                "goto": "next"
+                "goto": "next",
+                "type": "submit"
               },
               {
                 "id": "EHazaIVknm7YCWVd",
                 "name": "Last",
-                "goto": "last"
+                "goto": "last",
+                "type": "submit"
               }
             ],
             "yes": "dynamic",
@@ -785,24 +800,20 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     },
     "tagger": {},
     "exportSource": {
-      "world": "module-assembly",
-      "system": "pf2e",
-      "coreVersion": "11.315",
-      "systemVersion": "5.13.3"
+      "world": "test-dnd5e",
+      "system": "dnd5e",
+      "coreVersion": "13.350",
+      "systemVersion": "5.1.10"
     }
   },
-  "hidden": false,
-  "locked": false,
-  "video": {
-    "loop": true,
-    "autoplay": true,
-    "volume": 0
-  },
-  "id": "S36xkTjK8GFJ0G18",
-  "name": "Image_Selector",
+  "id": "BBXNcE8BCCuMU85Q",
+  "name": "ST Image picker",
   "visible": true,
   "img": "icons/weapons/swords/greatsword-blue.webp",
-  "thumbnail": "icons/weapons/swords/greatsword-blue.webp"
+  "thumbnail": "icons/weapons/swords/greatsword-blue.webp",
+  "z": 100,
+  "overhead": false,
+  "roof": false
 }
 ```
 
@@ -811,5 +822,5 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-* Foundry 13.350
-* MATT 13.05
+* Foundry 13.351
+* MATT 13.06
