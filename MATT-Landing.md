@@ -166,6 +166,7 @@ Having this unchecked will also create sub-threads.
 * [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]]
 * [[Footprints\|ST-Footprints]]
 * [[Hidden Path\|ST-Hidden Path]]
+* [[Image Selector\|ST-Image Selector]]
 * [[Keypad\|ST-Keypad]]
 * [[Lighthouse\|ST-Lighthouse]]
 * [[Motion Activated Door\|ST‐Motion Activated Door]]
@@ -192,7 +193,7 @@ Having this unchecked will also create sub-threads.
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-* Foundry 13.350
-* MATT 13.05
+* Foundry 13.351
+* MATT 13.06
 * Lock & Key 2.0.7
 * Perceptive 2.9.4
