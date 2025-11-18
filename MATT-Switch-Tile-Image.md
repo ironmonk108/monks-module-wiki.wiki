@@ -82,8 +82,9 @@ How many times to repeat the transition effect. When using `next`, `previous`, o
 
 # Sample Tiles That Use This Action
 
+* [[Image Selector\|ST-Image Selector]]
 * [[Slot Machine (Basic)\|ST-Slot Machine Basic]]
 
 # Page Last Updated
-* Foundry 13.350
-* MATT 13.05
+* Foundry 13.351
+* MATT 13.06
