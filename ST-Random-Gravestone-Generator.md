@@ -187,7 +187,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
                         "title": "",
                         "for": "token",
                         "closeNo": true,
-                        "content": "Here lies {{variable.Person}}, who died from {{variable.Death}}.",
+                        "content": "<p>Here lies {{variable.Person}}, who died from {{variable.Death}}.</p>",
                         "file": "",
                         "options": "",
                         "width": "",
@@ -233,5 +233,5 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 </div>
 
 # Page Last Updated
-* Foundry 13.348
-* MATT 13.05
+* Foundry 13.351
+* MATT 13.06
