@@ -21,7 +21,7 @@ When interacted with, it randomly generates a person from one of your roll table
   * Multiple variable names, see screenshot.
   * = "{{{value.text.[0]}}}"
 * [[Show Dialog|MATT-Show Dialog]]
-  * `Here lies {{variable.Person}}, who died from {{variable.Death}}.` or whatever you might want it to say.
+  * `<p>Here lies {{variable.Person}}, who died from {{variable.Death}}.</p>` or whatever you might want it to say.
 
 
 ## [[Tile Template|MATT-Tile Templates]]
