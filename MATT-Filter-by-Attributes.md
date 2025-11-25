@@ -111,7 +111,6 @@ The various entity type links above contain instructions on finding the datapath
 * [[Name Filter\|ST-Name Filter]]
 * [[Ooze Splitter\|ST-Ooze-Splitter]]
 * [[Passive Skill Filter\|ST-Passive Skill Filter]]
-* [[Random Gravestone Generator\|ST-Random Gravestone Generator]]
 * [[Rotation Puzzle, Basic\|ST-Rotation Puzzle Basic]]
 * [[Tag Filter\|ST-Tag Filter]]
 
