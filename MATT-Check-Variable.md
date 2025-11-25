@@ -69,6 +69,8 @@ Optional: Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped
 
 # Sample Tiles That Use This Action
 
+* [[Request Roll, Count Success & Failures|ST-Request-Roll-Count-Success-and-Failures]]
+
 # Page Last Updated
-* Foundry 12.331
-* MATT 12.02
+* Foundry 13.351
+* MATT 13.06
