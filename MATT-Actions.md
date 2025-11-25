@@ -186,7 +186,7 @@ These all require their respective module to be installed and active in order to
 * [[Unmount|MATT-Unmount]]
 * [[Unmount Riders|MATT-Unmount Riders]]
 
-### [[Flash Token Bar 5e|https://foundryvtt.com/packages/flash-rolls-5e]]
+### [[Flash Token Bar 5e|https://foundryvtt.com/packages/flash-rolls-5e]] Additions
 * [[Heal All|FTB5E-Heal All]]
 * [[Kill All|FTB5E-Heal All]]
 * [[Request Roll|FTB5E-Request Roll]]
@@ -217,5 +217,5 @@ This work is licensed under Foundry Virtual Tabletop [EULA - Limited License Agr
 
 # Page Last Updated
 
-* Foundry 13.347
-* MATT 13.05
+* Foundry 13.351
+* MATT 13.06
