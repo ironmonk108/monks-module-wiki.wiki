@@ -122,7 +122,6 @@ Optional: Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped
 * [[Ooze Splitter\|ST-Ooze-Splitter]]
 * [[Passive Skill Filter\|ST-Passive Skill Filter]]
 * [[Random Gravestone Generator\|ST-Random Gravestone Generator]]
-* [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
 * [[Reset Scene\|ST-Reset Scene]]
 * [[Rotation Puzzle, Basic\|ST-Rotation Puzzle Basic]]
 * [[Tag Filter\|ST-Tag Filter]]
