@@ -50,13 +50,13 @@ This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] if your 
 ## Value
 
 * You need an operator.
-* `< > =` are all operators that can be used to tune your tile trigger.
-  * `≤ ≥` Do not work, use `>=` and `<=`.
+* `< > =` are all operators that can be used to tune your tile trigger: `> 10`.
+  * `≤ ≥` Do not work, use `>=` and `<=`: `<= 10`.
 * You need a space between the operator and the value: `= 999`.
 * Filtering by a string requires a equals sign at the start, then use a set of quotation marks around the value to properly filter by it. Example: ``= "name"``. 
-* This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
+* This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]]: `= {{variable.foo}}`.
 * Accepts the modulo operator: `% 2 == 0`.
-* Accepts the inequality operator; `!=`.
+* Accepts the inequality operator: `!= 10`.
 * A variable that does not exist on the target tile has a value of `null`, not `0`.
 
 ## Go To Landing on Fail
