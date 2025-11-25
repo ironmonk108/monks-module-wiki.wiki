@@ -202,8 +202,8 @@ If submitting a ticket, the proper place to log it will depend on what the issue
 * Core actions, functions, and UI: please do so on MATT's GitHub [[here|https://github.com/ironmonk88/monks-active-tiles/issues]].
 * Integrated modules issues: varies depending on the module.
   * If the issue is with an action provided by one of Monk's modules, that should be logged on that module's GitHub.
-  * If the issue is with an action provided by one of Saibot's modules, that should be logged on that module's GitHub.
-  * If the issue is with an actor provided by one of Crlngn's modules, that should be logged on that module's GitHub.
+  * If the issue is with an action provided by one of Saibot's modules (Rideable, Lock & Key), that should be logged on that module's GitHub.
+  * If the issue is with an action provided by one of Crlngn's modules (Flash Token Bar 5E), that should be logged on that module's GitHub.
   * If the issue is with an action provided by any other module, that should be logged on MATT's GitHub [[here|https://github.com/ironmonk88/monks-active-tiles/issues]].
 
 
