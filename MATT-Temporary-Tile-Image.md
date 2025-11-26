@@ -58,7 +58,7 @@ Use this to directly target a user in the player list to see the temporary image
 
 * Any change, refresh, or canvas redraw will remove the temporary image.
 * Swapping to an animated image will *not* be animated, regardless of the tile's Animation tab settings.
-* Use a fully transparent image as the base if you only want one user to see the transformed image.
+* Use a fully transparent image as the base if you only want specific users to see the transformed image.
 
 # Sample Tiles That Use This Action
 
