@@ -82,7 +82,8 @@ Enter the name of a [[Landing|MATT-Landing]] here that can be used as the starti
 
 Adds any data such as tokens or trigger method to the action thread on the triggering tile. This includes `Stop Remaining Actions` or anything else that cause a stop; if the triggered tile returns a `stop`, the triggering tile will be stopped as well.
 
-$\color{Yellow}{\textsf{Tip}}$: > If your tile just randomly stops at this action, just turn this setting off. -Crow
+$\color{Green}{\textsf{Tip}}$: 
+> If your tile just randomly stops at this action and won't run anything past it, just turn this setting off. -Crow
 
 ## Allow Disabled
 
