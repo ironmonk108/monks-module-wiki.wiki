@@ -18,7 +18,7 @@ Use this following a [[Roll Table|MATT-Roll Table]] action to run the result if 
 
 ## Args
 
-Arguments (variables) for the macro.
+Arguments (variables) for the macro. This field is only accessible if the module setting [[Use Core Macro Execute|MATT-Module-Settings#use-core-macro-execute]] is disabled.
 
 Separate arguments by spaces; if using an argument with multiple words, put it in quotation marks, ``"Like so"``.
 
@@ -44,5 +44,5 @@ See [[MATT Macro Arguments|https://github.com/ironmonk88/monks-module-wiki/wiki/
 * [[Token Magic FX on Hover\|ST-Token Magic FX on Hover]]
 
 # Page Last Updated
-* Foundry 12.330
-* MATT 12.02
+* Foundry 13.351
+* MATT 13.06
