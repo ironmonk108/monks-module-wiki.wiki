@@ -89,9 +89,9 @@ Use this to count the number of entities that exist with this Tag according to y
 The number of `Current Entities` this action needs to look for to decide whether to continue or not.
 
 * You need an operator.
-* `< > =` are all operators that can be used to tune your tile trigger.
-  * `≤ ≥` Do not work, use `>=` and `<=`.
-  * `!=` works here.
+* `< > =` are all operators that can be used to tune your tile trigger: `= 10` or `< 10`.
+  * `≤ ≥` Do not work, use `>=` and `<=`: `<= 10`.
+  * `!=` The inequality operator works here: `!= 10`.
 * You **need** a space between your operators and the value.
 * `{{value.text.[0]}}` can be used with this action following a [[Roll Table|MATT-Roll Table]] action, then continues depending on the result.
 * `{{value.totalPlayers}}` can be used with this action and a macro to continue depending on the player count, see [[Reference Player Count|ST-Reference Player Count]].
@@ -131,5 +131,5 @@ Optional: Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-* Foundry 13.450
-* MATT 13.05
+* Foundry 13.351
+* MATT 13.06
