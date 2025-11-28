@@ -88,6 +88,7 @@ Use this to count the number of entities that exist with this Tag according to y
 
 The number of `Current Entities` this action needs to look for to decide whether to continue or not.
 
+* You need an operator.
 * `< > =` are all operators that can be used to tune your tile trigger.
   * `≤ ≥` Do not work, use `>=` and `<=`.
   * `!=` works here.
