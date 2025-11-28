@@ -83,7 +83,7 @@ Any mouse-over exiting triggers the tile.
 
 These all trigger when a combat *linked* to the scene they are part of is occurring.
 
-$\color{yellow}{\textsf{Important}}$: As of Foundry V13, combats are *unlinked* from any scene by default.
+$\color{Yellow}{\textsf{Important}}$: As of Foundry V13, combats are *unlinked* from any scene by default.
 
 ### Combat Start
 
@@ -109,7 +109,7 @@ This triggers a tile after combat is ended.
 
 Runs the tile actions when the scene is loaded by a player. If the scene is activated, it will trigger for each player loading in without any extra filtering.
 
-$\color{red}{\textsf{Warning}}$: I personally recommend against having this trigger on any tile that runs an [[infinite loop|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash, you may be in trouble.
+$\color{Red}{\textsf{Warning}}$: I personally recommend against having this trigger on any tile that runs an [[infinite loop|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash, you may be in trouble.
 
 ## Manually Activate
 
@@ -141,7 +141,7 @@ This triggers whenever the world's time clock changes. You will likely need a se
 
 This will trigger every second if time is auto-advancing; use [[Check Value|MATT-Check Value]] to filter it.
 
-$\color{yellow}{\textsf{Important}}$: D&D 5E & PF2 systems both auto-advance time six seconds after each combat turn, causing this to trigger.
+$\color{Yellow}{\textsf{Important}}$: D&D 5E & PF2 systems both auto-advance time six seconds after each combat turn, causing this to trigger.
 
 # Page Last Updated
 * Foundry 13.347
