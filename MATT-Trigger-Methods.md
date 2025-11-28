@@ -40,7 +40,7 @@ This will trigger when a token within the tile is rotated.
 
 ## Click Based Triggers
 
-You can use single-click or double-click on a tile, but not together. Using both with [[auto-landings|MATT-Landing#automatic-landings]] will result in the double-click not triggering and just triggering the click twice.
+You can use single-click or double-click on a tile, but not together. Using both with [[auto-landings|MATT-Landing#automatic-landings]] will result in the double-click not triggering and just triggering the click twice. This also applies Same for right-click/double right-click.
 
 None of the various click triggers can be triggered by clicking a tile beneath a token; clicking the token takes priority.
 
