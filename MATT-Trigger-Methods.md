@@ -40,7 +40,7 @@ This will trigger when a token within the tile is rotated.
 
 ## Click Based Triggers
 
-You can use single-click or double-click on a tile, but not together. Using both with [[auto-landings|MATT-Landing#automatic-landings]] will result in the double-click not triggering and just triggering the click twice. This also applies Same for right-click/double right-click.
+You can use single-click or double-click on a tile, but not together. Using both with [[auto-landings|MATT-Landing#automatic-landings]] will result in the double-click not triggering and just triggering the click twice. This also applies for right-click/double right-click.
 
 None of the various click triggers can be triggered by clicking a tile beneath a token; clicking the token takes priority.
 
@@ -67,9 +67,9 @@ The tile is triggered from a user double right-clicking within the tile.
 
 The tile is triggered whenever a token is created within the tile.
 
-$\color{yellow}{\textsf{Important}}$: This trigger method doesn't respect the game paused settings, and can be triggered regardless of whether its allowed.
+$\color{Yellow}{\textsf{Important}}$: This trigger method doesn't respect the game paused settings, and can be triggered regardless of whether its allowed.
 
-$\color{red}{\textsf{Warning}}$: I personally recommend against having this trigger on any tile that creates tokens. See [[infinite loops|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash and bloats your world with token data, you may be in trouble.
+$\color{Red}{\textsf{Warning}}$: I personally recommend against having this trigger on any tile that creates tokens. See [[infinite loops|MATT-Infinite Loops]]. If your loop results in an instantaneous Foundry crash and bloats your world with token data, you may be in trouble.
 
 ## Hover In
 
