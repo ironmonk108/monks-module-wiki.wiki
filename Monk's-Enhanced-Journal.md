@@ -36,7 +36,7 @@ The bookmarks bar can be toggled in the module settings.
 
 Modifies the currencies shown in the [[Shop|MEJ-Shop]] journals to match to pre-existing datapaths. Please note, this does not modify character sheets or system currencies, you will need to use either a system provided tool, another module, or a world script to actually set up the currencies in your world.
 
-> As of V13, this is the only module I know of that can handle modifying currencies. [[https://foundryvtt.com/packages/financial-system]]. I can't tell you if it works with MEJ, as I'm not paying for it. - Crow
+* [[Custom D&D 5E|https://foundryvtt.com/packages/custom-dnd5e]] is one module that allows the modification of currency.
 
 ## Dynamic Fonts
 
