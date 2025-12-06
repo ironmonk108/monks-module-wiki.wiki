@@ -1,6 +1,6 @@
 # Custom Toggle, Variable Method
 
-Runs different action threads depending on how many times the tile has been triggered using the [[modulo operator|https://www.calculatorsoup.com/calculators/math/modulo-calculator.php]]. This method uses [[variables|MATT-Variables]]; you can also use trigger history, see [[Custom Toggle, History Method|ST Custom Toggle History]]
+Runs different action threads depending on how many times the tile has been triggered using the [[modulo operator|https://www.calculatorsoup.com/calculators/math/modulo-calculator.php]]. This method uses [[variables|MATT-Variable]]; you can also use trigger history, see [[Custom Toggle, History Method|ST Custom Toggle History]]
 
 ## Setup Required
 
