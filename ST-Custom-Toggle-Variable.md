@@ -1,10 +1,10 @@
 # Custom Toggle, Variable Method
 
-Runs different action threads depending on how many times the tile has been triggered using the [[modulo operator|https://www.calculatorsoup.com/calculators/math/modulo-calculator.php]]. This method uses [[variables|MATT-Variables]]; you can also use tile history 
+Runs different action threads depending on how many times the tile has been triggered using the [[modulo operator|https://www.calculatorsoup.com/calculators/math/modulo-calculator.php]]. This method uses [[variables|MATT-Variables]]; you can also use trigger history, see [[Custom Toggle, History Method|ST Custom Toggle History]]
 
 ## Setup Required
 
-[[https://github.com/ironmonk108/monks-module-wiki/blob/1905cfcdb3a2e5b0da89bdea41efc7d01f6499ee/MATT/Sample_Tiles/Custom_Toggle_History/Custom_Toggle_History_v13_01.png]]
+[[https://github.com/ironmonk108/monks-module-wiki/blob/1905cfcdb3a2e5b0da89bdea41efc7d01f6499ee/MATT/Sample_Tiles/Custom_Toggle_Variable/Custom_Toggle_Variable_v13_03.png]]
 
 ### Actions
 
