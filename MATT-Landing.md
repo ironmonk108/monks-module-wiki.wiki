@@ -155,8 +155,9 @@ Having this unchecked will also create sub-threads.
 
 # Sample Tiles That Use This Action
 
-* [[Alternating Triggers\|ST-Alternating Triggers]]
+
 * [[Boss Music\|ST-Boss Music]]
+* [[Custom Toggle, History Method|ST-Custom Toggle History]]
 * [[Don't Break the Ice\|ST-Don't-Break-the-Ice]]
 * [[Door w/ Open and Closed Images\|ST-Door with Open and Closed Images]]
 * [[Door w/ Open, Closed, and Secret Images\|ST-Door with Open, Closed, and Secret Images]]
