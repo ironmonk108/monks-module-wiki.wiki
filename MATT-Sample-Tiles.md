@@ -19,7 +19,6 @@
 
 | Tile Description | Included System | Additional Modules | Notes | Supported | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[Alternating Triggers\|ST-Alternating Triggers]] | | | | ✔️ | 
 | [[Boss Music\|ST-Boss Music]] | | | | ✔️ | 
 | [[Chess Piece Capture\|ST-Chess Piece Capture]] | | | | ✔️ | 
 | [[Clock\|ST-Clock]] | | | <a href="https://foundryvtt.com/packages/token-attacher">Token Attacher</a> | | ✔️ | 
