@@ -21,16 +21,16 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[Boss Music\|ST-Boss Music]] | | | | ✔️ | 
 | [[Chess Piece Capture\|ST-Chess Piece Capture]] | | | | ✔️ | 
-| [[Clock\|ST-Clock]] | | | <a href="https://foundryvtt.com/packages/token-attacher">Token Attacher</a> | | ✔️ | 
-| [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]] | | | | | ✔️ | 
-| [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]] | | | |  | 
+| [[Clock\|ST-Clock]] | | | <a href="https://foundryvtt.com/packages/token-attacher">Token Attacher</a> | ⛔ |
+| [[Color Selector (Color Picker)\|ST-Color Selector (Color Picker)]] | | | | ⛔ | 
+| [[Color Selector (Hexcode)\|ST-Color Selector (Hexcode)]] | | | | ⛔ | 
 | [[Countdown\|ST-Countdown]] | | | | ✔️ | 
 | [[Custom Toggle, History Method\|ST-Custom Toggle History]] | | | | ✔️ |
 | [[Custom Toggle, Variable Method\|ST-Custom Toggle Variable]] | | | | ✔️ | 
 | [[Darkness Activated Tile\|ST-Darkness Activated Tile]] | | | | ✔️ | 
 | [[Elevation Toggle\|ST-Elevation Toggle]] | | | | ✔️ | 
 | [[Footprints\|ST-Footprints]] | | | | ✔️ | 
-| [[Image Selector\|ST-Image Selector]] | | | | ✔️ | 
+| [[Image Selector\|ST-Image Selector]] | | | | ⛔ | 
 | [[Keypad\|ST-Keypad]] | | | | ✔️ | 
 | [[Lighthouse\|ST-Lighthouse]] | | | | ✔️ | 
 | [[Light Switch\|ST-Light Switch]] | | | | ✔️ | 
