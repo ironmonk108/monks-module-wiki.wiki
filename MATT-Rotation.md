@@ -69,6 +69,8 @@ How long it takes to rotate.
 
 ## Notes
 
+* [[Alter|MATT-Alter]] can also be used to rotate an entity without a rotation animation.
+
 # Page Last Updated
 * Foundry 12.331
 * MATT 12.01
