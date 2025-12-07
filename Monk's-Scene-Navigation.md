@@ -33,9 +33,18 @@ The scenes are now contained to one line at the top.  This makes it easier to pl
 
 The navigation bar will now also use the folder structure set up in the Scenes Directory.  So if your adventure has multiple chapters, you can now reduce the number of scenes that are shown while playing.  This is only visible to the GM, players will only see available Scenes on one line.
 
+### Preview Scenes in Compendiums
+
+Adds a button to preview the scene as a full image inside compendiums; this requires the scene to actually have a background image set, tile only scenes will not work.
+
 ### Pull Players to Scene
 
 Adds a right-click context menu option to the nav bar to pull players to a scene without needing to activate the scene.
+
+### Share Scene Image
+
+
+Adds a right-click context option to scenes to preview the scene as a full image; this requires the scene to actually have a background image set, tile only scenes will not work.
 
 ### Smaller Directory List
 
