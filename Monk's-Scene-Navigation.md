@@ -33,6 +33,10 @@ The scenes are now contained to one line at the top.  This makes it easier to pl
 
 The navigation bar will now also use the folder structure set up in the Scenes Directory.  So if your adventure has multiple chapters, you can now reduce the number of scenes that are shown while playing.  This is only visible to the GM, players will only see available Scenes on one line.
 
+### Pull Players to Scene
+
+Adds a right-click context menu option to the nav bar to pull players to a scene without needing to activate the scene.
+
 ### Smaller Directory List
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/998319b207ec7b1f6dd10dbf871a97f8b32a76a9/Monks_Scene_Navigation/Condensed_Scenes.png]]
