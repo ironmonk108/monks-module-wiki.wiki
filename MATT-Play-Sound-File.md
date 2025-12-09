@@ -65,7 +65,7 @@ Prevents following actions from playing until the sound has finished. This only 
 
 Adds the sound playing to Foundry's playlist tab.
 
-## Requires [[Monk's Sound Enhancements|Monk's-Sound-Enhancements]] installed and active.
+This option requires [[Monk's Sound Enhancements|Monk's-Sound-Enhancements]] installed and active.
 
 ## Notes
 
