@@ -92,7 +92,7 @@ The number of `Current Entities` this action needs to look for to decide whether
 * `< > =` are all operators that can be used to tune your tile trigger: `= 10` or `< 10`.
   * `≤ ≥` Do not work, use `>=` and `<=`: `<= 10`.
   * `!=` The inequality operator works here: `!= 10`.
-* You **need** a space between your operators and the value.
+* You **need** a space between your operators and the value: : `= 10`.
 * `{{value.text.[0]}}` can be used with this action following a [[Roll Table|MATT-Roll Table]] action, then continues depending on the result.
 * `{{value.totalPlayers}}` can be used with this action and a macro to continue depending on the player count, see [[Reference Player Count|ST-Reference Player Count]].
 * `{{variable.name}}` to reference a MATT [[Variable|MATT-Variable]].
