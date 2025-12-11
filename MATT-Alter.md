@@ -83,7 +83,6 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
   * For example, you don't need to use `tile.data.document.rotation` to rotate a tile; just use `rotation`.
   * Pathfinder 2E: You need to include `system.` at the start; `system.attributes.hp.value` for example.
 * The auto-fill may not always be up-to-date or include all possible attributes. You can just manually type other attributes in.
-* The links to the various entity types at the top of the page include instructions on finding attributes in the console.
 
 ## Value
 
