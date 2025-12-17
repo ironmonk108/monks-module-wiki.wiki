@@ -185,19 +185,27 @@ Monk's Enhanced Journals adds the following types of journals; these are in addi
 
 These journal types can be converted to another type by clicking the clipboard icon in the upper-right; any shared fields will have their data transferred, and unshared data will remain but will be hidden.
 
-### [[Encounter|MEJ-Encounter]]
-### [[Event|MEJ-Event]]
-### [[Journal Entry|MEJ-Journal Entry]] (Single page)
-### [[List|MEJ-List]]
-### [[Loot|MEJ-Loot]]
-### [[Organization|MEJ-Organization]]
-### [[Person|MEJ-Person]]
-### [[Picture|MEJ-Picture]]
-### [[Place|MEJ-Place]]
-### [[Point of Interest|MEJ-Point of Interest]]
-### [[Quest|MEJ-Quest]]
-### [[Shop|MEJ-Shop]]
-### [[Slideshow|MEJ-Slideshow]]
+### Single Sheet
+
+* [[Encounter|MEJ-Encounter]]
+* [[Event|MEJ-Event]]
+* [[Journal Entry|MEJ-Journal Entry]] (Single page)
+* [[Loot|MEJ-Loot]]
+* [[Organization|MEJ-Organization]]
+* [[Person|MEJ-Person]]
+* [[Picture|MEJ-Picture]]
+* [[Place|MEJ-Place]]
+* [[Point of Interest|MEJ-Point of Interest]]
+* [[Quest|MEJ-Quest]]
+* [[Shop|MEJ-Shop]]
+* [[Slideshow|MEJ-Slideshow]]
+
+### Lists
+
+* [[List|MEJ-List]]
+* [[Checklist|MEJ-Checklist]]
+* [[Progress|MEJ-Progress]]
+* [[Poll|MEJ-Poll]]
 
 ### Enhanced Journal Tabs
 
