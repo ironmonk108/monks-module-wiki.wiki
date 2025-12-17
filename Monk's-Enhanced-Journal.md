@@ -210,12 +210,11 @@ These journal types can be converted to another type by clicking the clipboard i
 ### Enhanced Journal Tabs
 
 These additional tabs are available for various journal types.
-
-#### [[Description|MEJ-Description]]
-#### [[Details|MEJ-Details]]
-#### [[Notes|MEJ-Notes]]
-#### [[Offerings|MEJ-Offerings]]
-#### [[Relationships, Shops, and Townsfolk|MEJ-Relationships Shops and Townsfolk]]
+* [[Description|MEJ-Description]]
+* [[Details|MEJ-Details]]
+* [[Notes|MEJ-Notes]]
+* [[Offerings|MEJ-Offerings]]
+* [[Relationships, Shops, and Townsfolk|MEJ-Relationships Shops and Townsfolk]]
 
 ## Misc Notes
 
