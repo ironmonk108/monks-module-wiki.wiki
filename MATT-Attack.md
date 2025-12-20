@@ -61,6 +61,7 @@ You can also drag & drop an actor to this field.
 The dropdown list will be populated with a list of all valid items on the actor or token.
 
 * D&D 5th Edition: The action must be one of the following types: ``Weapon``, ``Spell``, or ``Consumable``.
+  * This **does not** include any `Feature` types that also happen to have a description calling them weapons; only things on the **Inventory** tab of the sheet are counted.
 
 ## Type of Action
 
