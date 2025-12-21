@@ -135,6 +135,8 @@ Only works when your destination is a tile; it attempts to prevents token from s
 
 Overrides the default teleport wash color for this tile. Leave it blank to use the default. Enter ``transparent`` to hide the wash entirely.
 
+This can also be disabled globally in the module settings.
+
 ## Notes
 
 * Cross-scene teleporting requires a Gamemaster level user to be logged in.
