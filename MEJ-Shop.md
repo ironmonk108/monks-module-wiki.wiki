@@ -4,7 +4,7 @@
 
 A journal for selling items to players, or for them to be able to sell their stock of ill-gotten loot. Purchased or sold items will automatically be added or removed from their [[assigned actor|Core-Assigning a User an Owned Actor|]], as well as having currency added or subtracted.
 
-A player needs to have `Observer` level permissions to the shop to be able to access the shop journal. Buying/selling requires an [[assigned actor|Core-Assigning a User an Owned Actor|]], and a Gamemaster level user needs to be logged in in for for players to do so.
+A player needs to have `Observer` level permissions to the shop to be able to access the shop journal. Buying/selling requires an [[assigned actor|Core-Assigning a User an Owned Actor|]], and a Gamemaster level user needs to be logged in in for for players to do so. $\color{Red}{\textsf{Important}}$: Owning an actor is **not** the same as being assigned an actor, see the previous link.
 
 ## Generate Name
 
