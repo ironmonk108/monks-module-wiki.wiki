@@ -1,5 +1,7 @@
-The Wiki Details Tab is available in Person and Place and are fully Customizable from the settings tab in core. 
+The Details Tab is available in [[Person|MEJ-Person]] and [[Place|MEJ-Place]] journals and is fully customizable from the settings tab in the module settings. 
+
 The Details Tab provides a list of characteristics you may fill out for each character.
+
 ### Setting Custom Fields
 1. Go to the Settings Tab on Core Foundry
 
