@@ -95,7 +95,7 @@ Automatically rolls damage if the attack roll exceeds the target's armor class.
 
 * PF2: does not auto-roll unless `Preview Damage Rolls` is disabled in the user configuration.
 
-## $\color{yellow}{\textsf{Known Issues}}$
+## $\color{Yellow}{\textsf{Known Issues}}$
 
 * This action may or may not work in [[Pathfinder 2E|https://foundryvtt.com/packages/pf2e]], depending on how many days its been since PF2e updated.
 * This action currently does not work with MIDI's combat workflow modifications; any Attacks ran will not auto-roll damage, and possibly other issues. There is no ETA.
