@@ -10,6 +10,7 @@ Use [[Check Variable|MATT-Check Variable]] instead to filter MATT's saved [[vari
 
 Use this to directly target an entity; the following entity types are able to be targeted.
 
+* [[Drawings|Core-Drawings]]
 * [[Tiles|Core-Tiles]]
 * [[Tokens|Core-Tokens]], and by extension, [[Actors|Core-Actors]]
 * [[Walls|Core-Walls]]
@@ -60,6 +61,7 @@ Use this to filter the `current action collection`.
 
 Use this to filter all valid entities with a Tag matching your [[Use Tagger|MATT-Use Tagger]] settings.
 
+* [[Drawings|Core-Drawings]]
 * [[Tiles|Core-Tiles]] <sup>Tagger</sup>
 * [[Tokens|Core-Tokens]] <sup>Tagger</sup>
 * [[Walls|Core-Walls]] <sup>Tagger</sup>
