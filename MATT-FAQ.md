@@ -15,7 +15,7 @@ The best way is to make use of either your system or another module.
 
 ## How do I have different actions on the same tile for different trigger methods?
 
-See [[auto-landings|MATT-Landing#automatic-landings]].
+See [[auto-landings|MATT-Landing#automatic-landings]] or [[Redirect Based on Method|MATT-Redirect Based on Method]].
 
 ## How do I have different actions on the same tile for different players?
 
