@@ -94,6 +94,7 @@ Which tokens continue down the action thread.
 
 * All Tokens
   * By using this action with this setting and following it with a [[Redirect Request Results|MATT-Redirect Request Results]] action, you can set up one action thread for tokens that succeed and another action thread for tokens that fail.
+    * If you need more than just a binary pass/fail, see the Sample Tiles section at the bottom of this page.
 * Tokens That Fail
 * Tokens That Succeed
 
