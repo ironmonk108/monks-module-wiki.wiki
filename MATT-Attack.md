@@ -71,9 +71,9 @@ Different use options for the item; which option to use depends on your system a
   * Just displays the chat card for the attack.
 * Attack
   * Runs the item as an attack.
-  * $\color{Yellow}{\textsf{DnD 5e 5.x}}$ Use `Use` and not `Attack`. This option just creates a chat card thanks to 5e's changes now.
+  * $\color{Yellow}{\textsf{DnD 5e 5.x}}$ Use `Use` and not `Attack`. This option just creates a chat card thanks to 5e's changes for now.
 * Use
-  * Uses the item.
+  * Uses the item. $\color{Yellow}{\textsf{DnD 5e 5.x}}$ Currently attacks need to use this option instead of Attack; this was not intended by Monk and is the result of 5e's changes.
 
 ## Show Chat Card
 
@@ -93,7 +93,8 @@ Rolls without the prompt window popping up.
 
 Automatically rolls damage if the attack roll exceeds the target's armor class.
 
-* PF2: does not auto-roll unless `Preview Damage Rolls` is disabled in the user configuration.
+* D&D 5E: this currently does nothing due to 5e's changes. 
+* PF 2E: does not auto-roll unless `Preview Damage Rolls` is disabled in the user configuration.
 
 ## $\color{Yellow}{\textsf{Known Issues}}$
 
