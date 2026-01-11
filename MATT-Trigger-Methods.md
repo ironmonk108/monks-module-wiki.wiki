@@ -10,13 +10,15 @@ See [[Token Sizes & Tiles|MATT-Token-Sizes-and-Tiles]] for more information rega
 
 The tile's Z-index does not matter when triggering tiles; it will trigger regardless of a triggering token's elevation even when the tile is in the foreground. Use an [[Elevation Filter|ST-Elevation Filter]] to control it if token elevation is important.
 
+$\color{Yellow}{\textsf{D&D 5E Info}}$: The 5E system now adjusts the token's animation based on actor speed, but not the token's actual detection box. This can lead to slower than usual characters triggering a tile before they reach it visually.
+
 ### Enter
 
 This triggers when a token enters the tile.
 
-$\color{yellow}{\textsf{Important}}$: This does NOT include the triggering token when used with "Tokens Within Tile" as your first action's target unless you add a small [[delay|MATT-Delay Actions]] before the first action. The token _is_ entering, the tile triggers, and it hasn't fully finished entering yet without the delay.
+$\color{Yellow}{\textsf{Important}}$: This does NOT include the triggering token when used with "Tokens Within Tile" as your first action's target unless you add a small [[delay|MATT-Delay Actions]] before the first action. The token _is_ entering, the tile triggers, and it hasn't fully finished entering yet without the delay.
 
-$\color{yellow}{\textsf{Important}}$: This trigger doesn't work if the token's endpoint is adjacent to the edge of the scene canvas. The easiest fix is just leave scene padding on and don't put tiles near the edge of the scene.
+$\color{Yellow}{\textsf{Important}}$: This trigger doesn't work if the token's endpoint is adjacent to the edge of the scene canvas. The easiest fix is just leave scene padding on and don't put tiles near the edge of the scene.
 
 ### Exit
 
@@ -146,5 +148,6 @@ This will trigger every second if time is auto-advancing; use [[Check Value|MATT
 $\color{Yellow}{\textsf{Important}}$: D&D 5E & PF2 systems both auto-advance time six seconds after each combat turn, causing this to trigger.
 
 # Page Last Updated
-* Foundry 13.347
-* MATT 13.03
+* Foundry 13.351
+* MATT 13.06
+* D&D 5E 5.2.4
