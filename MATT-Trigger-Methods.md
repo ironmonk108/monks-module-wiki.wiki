@@ -10,7 +10,7 @@ See [[Token Sizes & Tiles|MATT-Token-Sizes-and-Tiles]] for more information rega
 
 The tile's Z-index does not matter when triggering tiles; it will trigger regardless of a triggering token's elevation even when the tile is in the foreground. Use an [[Elevation Filter|ST-Elevation Filter]] to control it if token elevation is important.
 
-$\color{Yellow}{\textsf{D&D 5E Info}}$: The 5E system now adjusts the token's animation based on actor speed, but not the token's actual detection box. This can lead to slower than usual characters triggering a tile before they reach it visually.
+$\color{Yellow}{\textsf{Important}}$: The 5E system now adjusts the token's animation based on actor speed, but not the token's actual detection box. This can lead to slower than usual characters triggering a tile before they reach it visually.
 
 ### Enter
 
