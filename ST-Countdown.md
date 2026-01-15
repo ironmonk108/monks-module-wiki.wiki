@@ -15,7 +15,7 @@ If
 * [[Alter|MATT-Alter]]
   * Attribute: `text`
     * Value: `+` or `-` a number.
-      * If you need text in the drawing in addition to the number, use this in the value to append the number; `="Text Here " + (Number("{{entity.text}}".match(/\d+/)[0]) + 1)`.
+      * If you need text in the drawing in addition to the number, use this in the value to append the number; `= "Text Here " + (Number("{{entity.text}}".match(/\d+/)[0]) + 1)`.
 
 
 ## [[Tile Template|MATT-Tile Templates]]
