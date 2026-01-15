@@ -70,11 +70,11 @@ Whether to create a chat message with the roll result. Only visible if dice nota
 
 Who can see the chat message and roll. Only visible if dice notation has been used in the value.
 
-This setting is overridden by the triggering user's personal roll mode selector.
+This setting is overridden by the Gamemaster's personal roll mode selector.
 
 ## Notes
 * There is currently no way to use damage types. I recommend following [[Tyreal74's guide|https://github.com/Tyreal74/FoundryStuff/wiki/Creating-Traps-with-Monks-Active-Tile-Triggers]] on setting up a Trap NPC Actor with a properly set up [[Attack action|MATT-Attack]] if you need damage types.
 
 # Page Last Updated
-* Foundry 11.315
-* MATT 11.25
+* Foundry 13.351
+* MATT 13.06
