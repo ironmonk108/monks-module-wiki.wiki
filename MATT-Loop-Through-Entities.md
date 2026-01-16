@@ -64,6 +64,8 @@ Use this to loop all Tagged entities matching your [[Use Tagger|MATT-Use Tagger]
 
 An optional [[Landing|MATT-Landing]]; this thread will run after the loop thread is completed (but not any new threads that may result from that loop). Spaces, symbols, and capitalization must match.
 
+If this field is blank, the action thread simply stops here when the loop has finished running.
+
 This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 
 ## Notes
