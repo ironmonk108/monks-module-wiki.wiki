@@ -22,7 +22,7 @@ This requires two tokens; they are Tagged `Small_Hand` and `Large_Hand` in the s
 * [[Delay Actions|MATT-Delay Actions]]
 * [[Jump to Landing|MATT-Jump to Landing]]
 * [[Landing|MATT-Landing]]
-* [[Set Variable|MATT-Set Variable]]
+* [[Set Active Tiles Variable|MATT-Set-Active-Tiles-Variable]]
 
 
 ## [[Tile Template|MATT-Tile Templates]]
