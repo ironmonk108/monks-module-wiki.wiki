@@ -6,13 +6,13 @@ $\color{red}{\textsf{Warning}}$ This tile contains an [[infinite loop|MATT-Infin
 
 A "mostly accurate" clock that will track tile trigger history via the tokens the hands are attached to; I chose this method instead of just a simple loop so that it stays consistent & doesn't go off-course across server restarts.
 
-This requires two tokens; they are Tagged `Small_Hand` and `Large_Hand` in the setup below. Each token is attached to a tile (using the Token Attacher module) with their respective hand images. You could avoid this step if you don't care if the hand images are above the glass image and just assign the hand images to the token.
+This requires two tiles; they are Tagged `Small_Hand` and `Large_Hand` in the setup below. 
 
 You could use the [[Rotation|MATT-Rotation]] action instead of Alter, but that has the rewinding behavior when going over 360 degrees; see Rotation's notes section.
 
 ## Setup Required
 
-[[https://github.com/ironmonk108/monks-module-wiki/blob/00a3b7fc1cbf36fe102e1ebe3e3d6f6c5b78e963/MATT/Sample_Tiles/Clock/clock_example_v13_01.png]]
+[[https://github.com/ironmonk108/monks-module-wiki/blob/3d7ad99e98967e41f6ef4728d5b9e0cd7f365c54/MATT/Sample_Tiles/Clock/clock_example_v13_02.png]]
 
 ### Actions
 
@@ -46,7 +46,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
     "sort": 100008,
     "flags": {
         "monks-active-tiles": {
-            "name": "Clock v13.01",
+            "name": "Clock v13.02",
             "active": false,
             "record": false,
             "restriction": "all",
@@ -158,6 +158,16 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
                         "value": "= 0"
                     },
                     "id": "cX0Ukv6c9FohmWoM"
+                },
+                {
+                    "action": "goto",
+                    "data": {
+                        "tag": "Seconds",
+                        "limit": "",
+                        "rollmode": "roll",
+                        "resume": false
+                    },
+                    "id": "OU9Dj2xo3ehgFyXf"
                 }
             ],
             "files": [],
@@ -196,7 +206,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
         "autoplay": true,
         "volume": 0
     },
-    "name": "Clock v13.01",
+    "name": "Clock v13.02",
     "visible": true,
     "img": "icons/vtt-512.png",
     "thumbnail": "icons/vtt-512.png"
