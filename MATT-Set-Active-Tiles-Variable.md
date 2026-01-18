@@ -71,6 +71,7 @@ The value of the variable to be stored. Values will be stored as an integer if a
 # Sample Tiles That Use This Action
 
 * [[Boss Music\|ST-Boss Music]]
+* [[Clock|ST-Clock]]
 * [[Don't Break the Ice\|ST-Don't-Break-the-Ice]]
 * [[Ooze Splitter\|ST-Ooze-Splitter]]
 * [[Random Gravestone Generator\|ST-Random Gravestone Generator]]
