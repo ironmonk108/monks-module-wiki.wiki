@@ -4,7 +4,7 @@
 
 $\color{red}{\textsf{Warning}}$ This tile contains an [[infinite loop|MATT-Infinite Loops]].
 
-A "mostly accurate" clock that will track tile trigger history via the tokens the hands are attached to; I chose this method instead of just a simple loop so that it stays consistent & doesn't go off-course across server restarts.
+A "mostly accurate" clock; I chose this method instead of just a simple loop so that it stays consistent & doesn't go off-course across server restarts.
 
 This requires two tiles; they are Tagged `Small_Hand` and `Large_Hand` in the setup below. 
 
