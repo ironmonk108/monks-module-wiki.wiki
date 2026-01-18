@@ -8,6 +8,8 @@ A "mostly accurate" clock that will track tile trigger history via the tokens th
 
 This requires two tokens; they are Tagged `Small_Hand` and `Large_Hand` in the setup below. Each token is attached to a tile (using the Token Attacher module) with their respective hand images. You could avoid this step if you don't care if the hand images are above the glass image and just assign the hand images to the token.
 
+You could use the [[Rotation|MATT-Rotation]] action instead of Alter, but that has the rewinding behavior when going over 360 degrees; see Rotation's notes section.
+
 ## Setup Required
 
 [[https://github.com/ironmonk108/monks-module-wiki/blob/00a3b7fc1cbf36fe102e1ebe3e3d6f6c5b78e963/MATT/Sample_Tiles/Clock/clock_example_v13_01.png]]
