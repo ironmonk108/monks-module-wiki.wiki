@@ -6,7 +6,7 @@ $\color{red}{\textsf{Warning}}$ This tile contains an [[infinite loop|MATT-Infin
 
 A "mostly accurate" clock that will track tile trigger history via the tokens the hands are attached to; I chose this method instead of just a simple loop so that it stays consistent & doesn't go off-course across server restarts.
 
-This requires two tokens; they are Tagged `Small_Hand` and `Large_Hand` in the setup below. Each token is attached to a tile with their respective hand images. You could avoid this step if you don't care if the hand images are above the glass image and just assign the hand images to the token.
+This requires two tokens; they are Tagged `Small_Hand` and `Large_Hand` in the setup below. Each token is attached to a tile (using the Token Attacher module) with their respective hand images. You could avoid this step if you don't care if the hand images are above the glass image and just assign the hand images to the token.
 
 ## Setup Required
 
