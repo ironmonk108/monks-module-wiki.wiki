@@ -69,7 +69,7 @@ Use this to filter all tokens with a Tag matching your [[Use Tagger|MATT-Use Tag
 
 ## Notes
 
-* This filter action has the `Continue If` built in, and does not need to be followed with a [[Check Entity Count|MATT-Check Entity Count]], unlike most other filters. Though if you want a "Not Close Enough" redirect for your tokens, you will still need one.
+* This filter action has the `Continue If` built in, and does not need to be followed with a [[Check Entity Count|MATT-Check Entity Count]], unlike most other filters. Though if you want a "Not Close Enough" redirect for your tokens, you will still need one, as well as setting `Continue If` to `Always`.
 
 # Sample Tiles That Use This Action
 
