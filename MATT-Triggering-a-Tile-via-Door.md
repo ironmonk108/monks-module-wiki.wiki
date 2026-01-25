@@ -58,6 +58,10 @@ Whenever the door is changed to or from the "Secret" state, the tile will trigge
 
 If you have [[Monk's Wall Enhancement]] installed, you can use `Ctrl + right-click` on a closed door to toggle a door between secret and not secret if you have that option enabled.
 
+## $\color{red}{\textsf{Known Issues}}$
+
+* Secret doors currently do not trigger when the door is closed, *unless* you have a `_doorsecret` auto-landing, which is intended to run when the door becomes secret/becomes public, not when the door is closed. See [[https://github.com/ironmonk108/monks-active-tiles/issues/828]].
+
 ## Notes
 
 * The core setting `Left-Click to Release Objects` may interfere with these triggers.
