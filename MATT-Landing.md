@@ -111,6 +111,8 @@ These are used with Door triggers for different actions based on how the door wa
 * ``_doorchecklock`` Whenever the locked door has an attempt to open it, run the code from this point.
   * Always place this in the action list after `_doorlock`, or it will go to this one first.
 
+$\color{red}{\textsf{Important}}$ There are some issues when using secret doors. See `Known Issues` below.
+
 #### Special Auto Landings
 
 * ``_failedlanding`` If you have a call to a landing and that landing doesn't exist, then it will jump to ``_failedlanding``. See [[Password Input (Basic)|ST-Password-Input-(Basic)]] for an example of this in use.
@@ -146,6 +148,14 @@ The two tiles shown below are functionally the same; the Chat Message will never
 Having this unchecked will also create sub-threads.
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/ebff94c0871cd5805871d205b186826194c8a6af/MATT/Logic/Landing/Subthreads.png]]
+
+
+
+## $\color{red}{\textsf{Known Issues}}$
+
+
+* Secret doors currently do not trigger when the door is closed, *unless* you have a `_doorsecret` auto-landing, which is intended to run when the door becomes secret/becomes public, not when the door is closed. See [[https://github.com/ironmonk108/monks-active-tiles/issues/828]].
+
 
 ## Notes
 
