@@ -84,12 +84,12 @@ Using this action following a [[Roll Table|MATT-Roll Table]] action, if the tabl
 
 ## Notes
 
-* Unlike the default [[MATT Teleport|MATT-Teleport]], this action does not work cross-scenes.
 * Requires [[Flash Token Bar 5E|https://foundryvtt.com/packages/flash-rolls-5e]] to be installed and active.
 * Any issues with this action should be logged with [[Flash Token Bar 5E|https://foundryvtt.com/packages/flash-rolls-5e]].
 * This does not have Tagger integration.
 * Teleporting into a tile **does not** trigger `enter` triggers.
 * Teleporting out of a tile **does not** trigger `exit` triggers.
+* Unlike the default [[MATT Teleport|MATT-Teleport]], this action does not work cross-scenes.
 
 # Page Last Updated
 * Foundry 13.351
