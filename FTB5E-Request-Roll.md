@@ -68,9 +68,10 @@ If this is checked, it skips the system's dialog prompt.
 ## Notes
 
 * Requires [[Flash Token Bar 5E|https://foundryvtt.com/packages/flash-rolls-5e]] to be installed and active.
-* This does not currently have Tagger integration; you will need to request that feature be added from the FTB5E module.
+* This does not have Tagger integration.
+* This does not work with Monk's Tokenbar's [[Redirect Request Results|MATT-Redirect Request Results]].
 
 # Page Last Updated
-* Foundry 13.350
+* Foundry 13.351
 * MATT 13.05
 * Flash Token Bar 5E 1.22.3
