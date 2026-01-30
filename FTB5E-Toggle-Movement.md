@@ -37,6 +37,7 @@ Use this to toggle locked state on the `current token collection`.
 ## Notes
 
 * Requires [[Flash Token Bar 5E|https://foundryvtt.com/packages/flash-rolls-5e]] to be installed and active.
+* Any issues with this action should be logged with [[Flash Token Bar 5E|https://foundryvtt.com/packages/flash-rolls-5e]].
 * This does not have Tagger integration.
 
 # Page Last Updated
