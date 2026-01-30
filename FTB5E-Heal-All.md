@@ -1,0 +1,48 @@
+# Heal All
+
+Fully heals the targeted tokens.
+
+## [[Select Entity|MATT-Targeting#select-entity]]
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
+
+Use this to fully heal a specific token.
+
+* [[Tokens|Core-Tokens]]
+
+### Triggering Token
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Triggering_Token.png]]
+
+Use this to fully heal the triggering token.
+
+### Tokens Within Triggering Tile
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Tokens_Within_Tile.png]]
+
+Use this to fully heal all tokens within the triggering tile.
+
+### Player Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/0cf04e6b6c281d71bdb8aa4a8dfc2670b6f6e046/MATT/MATT_Targeting/Use_Player_Tokens.png]]
+
+Use this to fully heal all player tokens on the scene.
+
+### Current Tokens
+
+[[https://github.com/ironmonk88/monks-module-wiki/blob/994f704a34f4f1fa099eca4ff73eced1f1b01b75/MATT/MATT_Targeting/Use_Current_Action_Collection.png]]
+
+Use this to fully heal the `current token collection`.
+
+## Notes
+
+* Requires [[Flash Token Bar 5E|https://foundryvtt.com/packages/flash-rolls-5e]] to be installed and active.
+* Any issues with this action should be logged with [[Flash Token Bar 5E|https://foundryvtt.com/packages/flash-rolls-5e]].
+* This does not have Tagger integration.
+* This does not work with Monk's Tokenbar's [[Redirect Request Results|MATT-Redirect Request Results]].
+* This does not accept [[handlebars|MATT-Handlebar Expressions]].
+
+# Page Last Updated
+* Foundry 13.351
+* MATT 13.05
+* Flash Token Bar 5E 1.22.3
