@@ -65,12 +65,12 @@ Accepts an integer modifier to applied to the roll.
 
 If this is checked, it skips the system's dialog prompt.
 
-
 ## Notes
 
-* Requires [[Flash Token Bar 5e|https://foundryvtt.com/packages/flash-rolls-5e]] to be installed and active.
+* Requires [[Flash Token Bar 5E|https://foundryvtt.com/packages/flash-rolls-5e]] to be installed and active.
+* This does not currently have Tagger integration; you will need to request that feature be added from the FTB5E module.
 
 # Page Last Updated
 * Foundry 13.350
 * MATT 13.05
-* Flash Token Bar 5E 1.19.1
+* Flash Token Bar 5E 1.22.3
