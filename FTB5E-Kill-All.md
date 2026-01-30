@@ -1,4 +1,4 @@
-# Heal All
+# Kill All
 
 Kills the targeted tokens by setting their HP to 0.
 
