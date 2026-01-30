@@ -1,4 +1,4 @@
-# Request Roll
+# Toggle Movement
 
 Toggles movement locking on the selected tokens using Flash Token Bar 5E's movement lock.
 
