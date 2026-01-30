@@ -188,7 +188,7 @@ These all require their respective module to be installed and active in order to
 
 ### [[Flash Token Bar 5e|https://foundryvtt.com/packages/flash-rolls-5e]] Additions
 * [[Heal All|FTB5E-Heal All]]
-* [[Kill All|FTB5E-Heal All]]
+* [[Kill All|FTB5E-Kill All]]
 * [[Request Roll|FTB5E-Request Roll]]
 * [[Teleport Tokens|FTB5E-Teleport Tokens]]
 * [[Toggle Movement|FTB5E-Toggle Movement]]
