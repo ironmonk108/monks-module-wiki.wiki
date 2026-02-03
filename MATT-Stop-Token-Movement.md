@@ -17,7 +17,7 @@ Turn Snap to Grid on so the token will fully enter the square.
 * This action only works with `Enter` and `Exit` trigger methods, not `On Movement`; otherwise the token would never be able to move.
 * If you need to continue to lock their movement once this has been triggered, use Tokenbar's [[Change Movement Mode|MATT-Change-Movement-Mode]].
 * If you need a token to not have their movement stopped based on some kind of logic or pass/fail results, follow this up with the [[Move|MATT-Move#original-destination]]'s `Original Destination` location.
-* This action doesn't work with waypoint movement.
+* This action doesn't stop waypoint movement due to a Foundry limitation.
 
 
 ## Page Last Updated
