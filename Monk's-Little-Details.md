@@ -16,7 +16,9 @@ This feature adds more conditions commonly used in D&D 5th Edition to the status
 
 #### Custom Status Effects
 
-You can add custom effects in the module settings. Does not work in PF2. Effects added by this module are visual only and do not allow for modifying actor statistics.
+You can add custom effects in the module settings. Effects added by this module are visual only and do not allow for modifying actor statistics.
+
+* $\color{red}{\textsf{PF 2E:}}$ This feature does not work in this system.
 
 ### Altered Token Statuses
 
