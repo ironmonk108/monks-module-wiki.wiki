@@ -2,6 +2,8 @@
 
 Plays the selected sound file when triggered.
 
+The sound can be stopped via the tile configuration window, [[Stop Sound|MATT-Stop Sound]] action, or the playlist tab (with Monk's Sound Enhancements installed).
+
 ## Sound File
 
 Use the file browser to select a sound file from within your Foundry directory.
