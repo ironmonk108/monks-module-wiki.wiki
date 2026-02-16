@@ -2,7 +2,7 @@
 
 Plays the selected sound file when triggered.
 
-The sound can be stopped via the tile configuration window, [[Stop Sound|MATT-Stop Sound]] action, or the playlist tab (with Monk's Sound Enhancements installed).
+The sound can be stopped via the tile configuration window, [[Stop Sounds|MATT-Stop Sounds]] action, or the playlist tab (with Monk's Sound Enhancements installed).
 
 ## Sound File
 
