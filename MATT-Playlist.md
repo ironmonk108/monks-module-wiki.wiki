@@ -2,6 +2,10 @@
 
 Plays or stops tracks from your playlist.
 
+Use [[Activate/Deactivate|MATT-Activate Deactivate]] to stop ambient sounds.
+
+Use [[Stop Sounds|MATT-Stop Sounds]] to top sounds being played by a tile's [[Play Sound File|MATT-Play Sound File]] action.
+
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Select_Entity.png]] 
