@@ -2,7 +2,11 @@
 
 # Activate/Deactivate
 
-This action is used to turn on/turn off [[lights|Core-Lights]], [[sounds|Core-Sounds]], and [[tiles|Core-Tiles]].
+This action is used to turn on/turn off [[lights|Core-Lights]], [[ambient sounds|Core-Sounds]], and [[tiles|Core-Tiles]].
+
+Use [[Playlist|MATT-Playlist]] to stop sounds from playlists.
+
+Use [[Stop Sounds|MATT-Stop Sounds]] to stop sounds being played by a tile's [[Play Sound File|MATT-Play Sound File]] action.
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
