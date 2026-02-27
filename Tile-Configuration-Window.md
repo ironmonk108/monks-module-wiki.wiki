@@ -182,7 +182,9 @@ Clicking this will bring up the file browser; you can select any image found wit
 
 All the images added to the tile will be shown here.
 
+Images can be drag & dropped to reorder them.
+
 # Page Last Updated
-* Foundry 13
+* Foundry 13.351
 * MATT 13.01
 * Perceptive 2.9.4
