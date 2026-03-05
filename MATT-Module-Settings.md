@@ -51,7 +51,7 @@ Allows for state changes of [[doors|MATT-Triggering a Tile via Door]] to trigger
 
 Auto-fills attribute fields in some actions like [[Alter|MATT-Alter]].
 
-> The attribute lists are extremely out of date and not current in any version past Foundry V9. Don't bother using them. -Crow
+> The attribute lists are extremely out of date and will likely be incorrect in Foundry V10 or newer. Don't bother using them.
 
 ## Show Teleport Wash
 
