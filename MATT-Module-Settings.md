@@ -53,7 +53,7 @@ Auto-fills attribute fields in some actions like [[Alter|MATT-Alter]].
 
 > The attribute lists are extremely out of date and will likely be incorrect in Foundry V10 or newer. Don't bother using them.
 
-Instructions for finding entity attributes can found on the individual pages in [Core|Core-Foundry]].
+Instructions for finding entity attributes can found on the individual pages in [[Core|Core-Foundry]].
 
 ## Show Teleport Wash
 
