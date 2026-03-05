@@ -47,6 +47,12 @@ Allows for scenes to be dragged onto the canvas; this will create an interactive
 
 Allows for state changes of [[doors|MATT-Triggering a Tile via Door]] to trigger a tile.
 
+## Show Hints
+
+Auto-fills attribute fields in some actions like [[Alter|MATT-Alter]].
+
+> The attribute lists are extremely out of date and not current in any version past Foundry V9. Don't bother using them. -Crow
+
 ## Show Teleport Wash
 
 Adds a wash screen for when a token is teleporting from one area to another. You can adjust the color of the screen. Useful if a player has photo-sensitivity to a certain color. Type in ``transparent`` to have it invisible.
