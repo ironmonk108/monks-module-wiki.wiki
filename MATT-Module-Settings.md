@@ -49,7 +49,7 @@ Allows for state changes of [[doors|MATT-Triggering a Tile via Door]] to trigger
 
 ## Show Hints
 
-Auto-suggests certain fields in some actions like [[Alter|MATT-Alter]] (attribute paths) or [[Landings|MATT-Landings]] (auto-landing names).
+Auto-suggests certain fields in some actions like [[Alter|MATT-Alter]] (attribute paths) or [[Landings|MATT-Landing]] (auto-landing names).
 
 > The attribute lists are extremely out of date and will likely be incorrect in Foundry V10 or newer. Don't bother using them.
 
