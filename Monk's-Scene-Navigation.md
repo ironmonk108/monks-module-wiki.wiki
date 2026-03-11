@@ -17,7 +17,7 @@ Clicking on a scene will now navigate to it instead of opening the configuration
 
 ### Double-Click to Activate
 
-Allows double-clicking a scene in the navigation bar to activate it.
+Allows double-clicking a scene in the navigation bar to activate it (this only applies to the nav bar; double-clicking a scene in the scene directory does not apply).
 
 ### ~~Individual Permissions~~ 
 
