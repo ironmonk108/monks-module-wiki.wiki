@@ -15,6 +15,10 @@ An icon is added to the currently active scene in the scene directory.
 Clicking on a scene will now navigate to it instead of opening the configuration dialog.
 
 
+### Double-Click to Activate
+
+Allows double-clicking a scene in the navigation bar to activate it.
+
 ### ~~Individual Permissions~~ 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/998319b207ec7b1f6dd10dbf871a97f8b32a76a9/Monks_Scene_Navigation/Default_Permissions.png]]
