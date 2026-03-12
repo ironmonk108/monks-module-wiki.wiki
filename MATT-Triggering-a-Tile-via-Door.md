@@ -22,7 +22,7 @@ Clicking this button will swap you to the tile layer; from here, click the tile 
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7da96cb66320223f9269a355f3b95f89e1819d8e/MATT/MATT_Targeting/Use_Tagger.png]]
 
-Enter the name of a Tag as the target; it works with Tagger's Wildcard system for prefabs.
+Enter the name of a [[Tag|MATT-Use Tagger]] as the target; it works with Tagger's Wildcard system for prefabs.
 
 ## Use Tiles Under Door
 
