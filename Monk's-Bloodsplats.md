@@ -22,6 +22,8 @@ Bloodsplat color can adjusted globally in the module settings, and individually 
 
 Bloodsplats will be disabled on a specific token if that token's sheet is currently configured to be an [[Item Pile|https://foundryvtt.com/packages/item-piles]] or a [[Merchant Sheet|https://foundryvtt.com/packages/merchantsheetnpc]].
 
+Bloodsplats are removed by removing the dead/defeated condition from the token.
+
 #### Custom Bloodsplats
 
 Custom bloodsplats can be configured in the module settings. A folder of custom assets (WEBp format only) needs the filenames to be numbered, starting at `0`; `0.webp`, `1.webp`, etc.
