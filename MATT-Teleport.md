@@ -140,7 +140,8 @@ This can also be disabled globally in the module settings.
 ## Notes
 
 * Cross-scene teleporting requires a Gamemaster level user to be logged in.
-* Cross-scene teleporting with `Delete Source Token` is going to mess up your combat tracker initiatives if its used in-combat. Its just how Foundry works, initiative is tied to the original token, which was deleted. There is no way around it besides not deleting the token or using combat unlinked from a scene.
+* Cross-scene teleporting with `Delete Source Token` is going to mess up your combat tracker initiatives if its used in-combat when that combat is linked to a scene.
+  * As of V13, combats are created unlinked from specific scenes.
 * If the destination cannot be found, the token will instead continue to the original location.
 * Teleporting out of a tile **does not** trigger `exit` triggers.
 * $\color{yellow}{\textsf{Important}}$ There's a glitch with this action when its triggered by entering a tile from the bottom-right; the token is moved and it's location in the token document is saved, but it isn't visually updated on the canvas until another change modifies or accesses it's token document. As far as we can tell, this is an issue with Foundry's canvas and not MATT.
