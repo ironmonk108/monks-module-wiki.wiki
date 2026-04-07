@@ -70,7 +70,7 @@ Required number of that item. This counts the number of the specified item in in
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/952f3b1b501f77318339a8ac21589a26a44e6f63/MATT/Filters/Filter_by_Items_in_Inventory/Filter_by_Items_Item_Quantity.png]]
 
-Required quantity of that item in the quantity field.
+Optional; a required quantity of that item in the quantity field (i.e. a stack of 10).
 
 * `< > =` are all operators that can be used to tune your tile trigger.
   * `≤ ≥` Do not work, use `>=` and `<=`.
@@ -89,5 +89,5 @@ Required quantity of that item in the quantity field.
 * [[Item Filter\|ST-Item Filter]]
 
 # Page Last Updated
-
-MATT 11.12
+* Foundry 13.351
+* MATT 13.06
