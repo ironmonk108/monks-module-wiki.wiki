@@ -15,7 +15,7 @@ A tile that prompts the triggering player to enter a password, then depending if
   * Name: `_failedlanding` Use this for any actions meant to run if they get the password wrong, otherwise you can leave it out.
   * The `Hello` landing needs to be renamed to whatever your desired password is.
 * [[Show Dialog|MATT-Show Dialog]]
-  * On Yes Goto: `{{value.password}}`
+  * Custom Button Go To: `{{value.password}}`
   * Leave the HTML alone, `password` doesn't need to be replaced in it; if replaced for whatever reason, `value.password` in the button needs to be updated to match.
 
 <div>
