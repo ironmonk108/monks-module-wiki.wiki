@@ -72,7 +72,7 @@ This option requires [[Monk's Sound Enhancements|Monk's-Sound-Enhancements]] ins
 ## Notes
 
 * If a single instance of this action is run multiple times due to a loop or quickly being triggered again, it will cancel the previously playing sound from this action.
-* This does not include a toggle for technical reasons; you can make your own using a [[Custom Toggle, History Method|ST-Custom-Toggle-History]] or [[Custom Toggle, Variable Method|ST-Custom-Toggle-Variable]]tile and the [[Stop Sounds|MATT-Stop Sounds]] action.
+* This does not include a toggle for technical reasons; you can make your own using a [[Custom Toggle, History Method|ST-Custom-Toggle-History]] or [[Custom Toggle, Variable Method|ST-Custom-Toggle-Variable]] tile and the [[Stop Sounds|MATT-Stop Sounds]] action.
 
 # Page Last Updated
 * Foundry 13.351
