@@ -24,6 +24,8 @@ Use this to target all Tagged tiles.
 
 ## Notes
 
+* Running this from a tile running an infinite loop via another method/action thread will not work; you need to target the looping tile from an external tile with this action. Or just deactivate the looping tile. 
+
 ## Page Last Updated
 
 * Foundry 13.351
