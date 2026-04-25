@@ -24,8 +24,7 @@ Use this to target all Tagged tiles.
 
 ## Notes
 
-* As mentioned on it's page, [[Stop Token Movement|MATT-Stop Token Movement]] occurs regardless of where its located in the tile action list.
-
 ## Page Last Updated
 
-MATT 10.11
+* Foundry 13.351
+* MATT 13.06
