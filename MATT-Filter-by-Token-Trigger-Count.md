@@ -52,7 +52,7 @@ The number of times the token triggers the tile.
 ## Notes
 
 * This action requires the `Tile History` setting to be active.
-* A section of filters must be following in the action list by a [[Check Entity Count|MATT-Check Entity Count]].
+* A section of filters must be followed in the action list by a [[Check Entity Count|MATT-Check Entity Count]] if you want it to stop/branch action flow based on the results on the check.
 
 # Page Last Updated
 
