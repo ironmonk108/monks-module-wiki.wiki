@@ -55,7 +55,7 @@ The drop-down will be populated with all conditions that currently exist in your
 
 ## Notes
 
-* A section of filters must be followed in the action list by a [[Check Entity Count|MATT-Check Entity Count]].
+* A section of filters must be followed in the action list by a [[Check Entity Count|MATT-Check Entity Count]] if you want it to stop/branch action flow based on the results on the check.
 
 # Page Last Updated
 * Foundry 12.331
