@@ -120,11 +120,13 @@ $\color{Red}{\textsf{Warning}}$: I personally recommend against having this trig
 This can be triggered in several ways. Technically it's just a trigger method with no hook event; it can still have other trigger methods as well. It's recommended to use this if you just need it to be triggered by one of the following:
 
 * By right-clicking the tile and clicking the button that looks like a power button.
+  * Deactivated tiles can be triggered via this method for testing purposes.
 * Via another tile's [[Trigger Tile|MATT-Trigger Tile]] action.
 * Via a [[door trigger|MATT-Triggering a Tile via Door]].
 * Via a [[journal trigger|MATT-Triggering a Tile via Journal]].
 * Via a [[macro trigger|MATT-Triggering a Tile via Macro]].
 * Via a scene region.
+
 
 ## Door Trigger 
 
