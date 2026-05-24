@@ -46,6 +46,8 @@ You can use single-click or double-click on a tile, but not together. Using both
 
 None of the various click triggers can be triggered by clicking a tile beneath a token; clicking the token takes priority.
 
+You can use [[Check Value|MATT-Check-Value]] to add in logic based on `alt`, `ctrl`, or `shift` was held while clicked.
+
 ### Click
 
 The tile is triggered from a user clicking within the tile.
