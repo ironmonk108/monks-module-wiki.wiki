@@ -1,6 +1,6 @@
 # Check Value
 
-Checks to see if a value was met while triggering, such as checking whether a key was pressed while the tile was triggered by a click trigger.
+Checks to see if a value was met while triggering, such as checking whether a key was pressed while the tile was triggered.
 
 ## Value Name
 
@@ -43,5 +43,5 @@ Optional: Enter the exact name of a [[Landing|MATT-Landing]] that will be jumped
 * [[Darkness Activated Tile\|ST-Darkness Activated Tile]]
 
 # Page Last Updated
-* Foundry 13.348
-* MATT 13.05
+* Foundry 13.351
+* MATT 13.06
