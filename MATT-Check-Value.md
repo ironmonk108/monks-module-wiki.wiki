@@ -1,6 +1,6 @@
 # Check Value
 
-Checks to see if a value was met while triggering, such as checking whether a key was pressed while the tile was triggered.
+Checks to see if a value was met while triggering, such as checking whether a key was pressed while the tile was triggered by one of the click based triggers.
 
 ## Value Name
 
