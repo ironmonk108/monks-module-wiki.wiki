@@ -53,7 +53,7 @@ Fade duration. This action always includes a `0.25` second fade.
 
 ## Restrict to Scene
 
-Check this to restrict the sound to only play for users currently viewing the scene it was triggered on.
+Check this to restrict the sound to only play for users currently viewing the scene it was triggered on. This only checks at trigger time, it does not stop any playing sounds if a user changes scenes.
 
 ## Prevent Sound From Starting if Already Playing
 
