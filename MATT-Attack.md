@@ -73,7 +73,7 @@ Different use options for the item; which option to use depends on your system a
   * Runs the item as an attack.
   * $\color{Yellow}{\textsf{DnD 5e 5.x}}$ Use `Use` and not `Attack`. This option just creates a chat card thanks to 5e's changes for now.
 * Use
-  * Uses the item. $\color{Yellow}{\textsf{DnD 5e 5.x}}$ Currently attacks need to use this option instead of Attack; this was not intended by Monk and is the result of 5e's changes.
+  * Uses the item. $\color{Yellow}{\textsf{DnD 5e 5.x}}$ Currently attacks need to use this option instead of Attack; this was not intended by Monk and is the result of 5e's changes. May be changed in the future depending on the fix. 
 
 ## Show Chat Card
 
