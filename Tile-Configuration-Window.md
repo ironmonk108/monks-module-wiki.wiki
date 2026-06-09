@@ -108,8 +108,7 @@ Requires the the triggering player to be controlling a token that has a direct l
 * This does not apply to the GM.
 * The `hidden` state of the tile is not factored into this. <sup>I previously had this incorrect and stated it did apply; I apologize if I mislead anyone. -Crow</sup>
 * This option may have issues if the edge of the tile exactly lines up with a wall; make sure to adjust accordingly.
-
-$\color{red}{\textsf{Warning}}$ This setting is not compatible with Levels.
+* $\color{red}{\textsf{Warning}}$ This setting is not compatible with the Levels module.
 
 ### Once Per Token
 
