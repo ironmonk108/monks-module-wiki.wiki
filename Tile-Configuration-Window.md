@@ -104,11 +104,10 @@ It respects the user level of a tile; So if it's a tile that can only be trigger
 
 ### Token Must Have Sight to Trigger
 
-Requires the player to control a token that has direct vision on the tile in order to trigger it. Does nothing for the GM.
-
-This option may have issues if the edge of the tile exactly lines up with a wall; make sure to adjust accordingly.
-
-You can use a transparent image or reduce the opacity to 0 if you need the tile unhidden but still unseen for whatever reason; see [[Hiding Tiles|Core-Hiding Tiles]].
+Requires the the triggering player to be controlling a token that has a direct line of sight to the tile.
+* This does not apply to the GM.
+* The `hidden` state of the tile is not factored into this. <sup>I previously had this incorrect and stated it did apply; I apologize if I mislead anyone. -Crow</sup>
+* This option may have issues if the edge of the tile exactly lines up with a wall; make sure to adjust accordingly.
 
 $\color{red}{\textsf{Warning}}$ This setting is not compatible with Levels.
 
