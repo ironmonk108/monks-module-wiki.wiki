@@ -36,6 +36,8 @@ Filepath to the temporary image.
 
 This field accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 
+Leaving this field empty will restore the original tile image.
+
 ## For
 
 Which users see the temporary image.
@@ -65,5 +67,5 @@ Use this to directly target a user in the player list to see the temporary image
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-* Foundry 12.330
-* MATT 12.02
+* Foundry 13.351
+* MATT 13.06
