@@ -37,6 +37,7 @@ Having infinite loops running can impact your Foundry performance.
 
 * Deactivate the tile; either by right-clicking and doing it manually, or with another tile using the [[Activate/Deactivate|MATT Activate Deactivate]] action.
 * Another tile can use [[Stop All Remaining Actions|MATT-Stop Remaining Actions]] targeting the looping tile; this may have some timing issues depending on where in the loop the stop is triggered.
+* Making the loop conditional based on a [[variable|MATT-Variable]] or [Tag|MATT-Use Tagger]].
 
 ## Page Last Updated
 
