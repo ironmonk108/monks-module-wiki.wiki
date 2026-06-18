@@ -122,7 +122,7 @@ How many times the tile has to be triggered before it runs through its actions. 
 
 ### Cooldown
 
-Prevents the tile from being triggered again until the entered time has elapsed.
+Prevents the tile from being triggered again until the entered IRL time has elapsed.
 
 ### % Chance to Trigger
 
