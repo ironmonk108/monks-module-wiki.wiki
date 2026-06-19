@@ -82,7 +82,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 * On supported systems, for basic operations, you don't need to include the full datapath; the attribute name is enough. 
   * For example, you don't need to use `tile.data.document.rotation` to rotate a tile; just use `rotation`.
   * Pathfinder 2E: You need to include `system.` at the start; `system.attributes.hp.value` for example.
-* The auto-fill is provided by your system, and may not be correct or up to date.
+* The auto-fill is provided by your system, and may not be correct or up to date. Just manually type it in if it doesn't appear.
 
 ## Value
 
