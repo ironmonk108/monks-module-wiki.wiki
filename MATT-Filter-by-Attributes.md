@@ -72,7 +72,7 @@ Put the **exact** datapath of the attribute/stat/flag/(whatever your system call
 
 The various entity type links above contain instructions on finding the datapaths.
 
-* The auto-fill is not complete nor always up-to-date. Just type your datapath in manually if it doesn't appear.
+* The auto-fill is provided by your system, and may not be correct or up to date. Just manually type it in if it doesn't appear.
 * MATT trims out most of the datapath on supported systems; you just need `foo` and not `system.actor.foo` for example.
   * D&D 5e example: normally you would reference passive perception with `system.actor.skills.prc.passive`; with it trimmed it would just be `skills.prc.passive`.
 * Flags on tokens that reference their actor **do** need to specify that its looking at the actor.
