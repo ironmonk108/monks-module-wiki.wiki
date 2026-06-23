@@ -106,10 +106,12 @@ These are used with Door triggers for different actions based on how the door wa
 
 * ``_dooropen`` Whenever the door state is changed to opened, run the code from this point.
 * ``_doorclose`` Whenever the door state is changed to closed, run the code from this point.
-* ``_doorlock`` Whenever the door state is changed to locked, run the code from this point.
+* ``_doorlock`` Whenever the door state is changed to a locked state, run the code from this point.
 * ``_doorsecret`` Whenever the door state is changed to or from secret, run the code from this point.
 * ``_doorchecklock`` Whenever the locked door has an attempt to open it, run the code from this point.
   * Always place this in the action list after `_doorlock`, or it will go to this one first.
+* ``_doorunlock`` Whenever the door state is changed to an unlocked state, run the code from this point.
+  * Same as _doorchecklock, place this in the action list after `_doorlock`, or it will go to this one first.
 
 $\color{red}{\textsf{Important}}$ There are some issues when using secret doors. See `Known Issues` below.
 
@@ -204,7 +206,7 @@ Having this unchecked will also create sub-threads.
 * [[UI Button\|ST-UI Button]]
 
 # Page Last Updated
-* Foundry 13.351
-* MATT 13.06
+* Foundry 14.364
+* MATT 14.01
 * Lock & Key 2.0.7
 * Perceptive 2.9.4
