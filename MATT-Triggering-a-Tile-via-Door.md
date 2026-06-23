@@ -48,6 +48,10 @@ The tile will trigger whenever the door is closed.
 
 The tile will trigger whenever the door is locked.
 
+### On Unlock Door
+
+The tile will trigger whenever the door is unlocked.
+
 ### On Check Lock
 
 The tile will trigger whenever an attempt is made to open the door while locked.
@@ -66,7 +70,8 @@ If you have [[Monk's Wall Enhancement]] installed, you can use `Ctrl + right-cli
 
 * The core setting `Left-Click to Release Objects` may interfere with these triggers.
 * The MATT setting `Allow Door Click-Through` may interfere with these triggers. As this setting was originally added as a placeholder until proper door triggers could be added, this setting can usually be left disabled.
+* `Lock` & `Secret` will be triggered simultaneously if both are enabled on the door.
 
 ## Page Last Updated
-* Foundry 13.347
-* MATT 13.05
+* Foundry 14.364
+* MATT 14.01
