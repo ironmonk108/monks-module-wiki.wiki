@@ -6,10 +6,6 @@
 
 Shows the tile's ID when mouse-overed; click it to copy the ID to your clipboard. Right-click to get the tile's UUID copied to your clipboard.
 
-## Name
-
-A name for the tile; this will be displayed in place of the tile ID if the tile is directly targeted using [[Select Entity|MATT-Targeting#select-entity--select-location)]], or when using Scene Regions to trigger the tile.
-
 ## Save as Template
 
 [[https://github.com/ironmonk88/monks-module-wiki/blob/7bbf3ac25834b8dcf522408a8af55a29cab39d45/MATT/Tile_Templates_Guide/Tile_Config_Template_Button.png]]
@@ -183,6 +179,6 @@ All the images added to the tile will be shown here.
 Images can be drag & dropped to reorder them.
 
 # Page Last Updated
-* Foundry 13.351
-* MATT 13.01
+* Foundry 14.364
+* MATT 14.01
 * Perceptive 2.9.4
