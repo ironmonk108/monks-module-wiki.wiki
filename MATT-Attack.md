@@ -98,7 +98,7 @@ Automatically rolls damage if the attack roll exceeds the target's armor class.
 
 ## $\color{Yellow}{\textsf{Known Issues}}$
 
-* This action may or may not work in [[Pathfinder 2E|https://foundryvtt.com/packages/pf2e]], depending on how many days its been since PF2e updated.
+* This action currently does not work in [[Pathfinder 2E|https://foundryvtt.com/packages/pf2e]].
 * This action currently does not work with MIDI's combat workflow modifications; any Attacks ran will not auto-roll damage, and possibly other issues. There is no ETA.
 
 ## Notes
@@ -110,5 +110,5 @@ Automatically rolls damage if the attack roll exceeds the target's armor class.
 * [[Automated Animations|https://foundryvtt.com/packages/autoanimations]] requires a token placed on the scene for animations to function.
 
 # Page Last Updated
-* Foundry 13.350
-* MATT 13.05
+* Foundry 14.01
+* MATT 14.01
