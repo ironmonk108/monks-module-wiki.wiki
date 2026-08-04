@@ -57,7 +57,7 @@ The value of the variable to be stored. Values will be stored as an integer if a
 * `_null` will delete that variable from the targeted tiles.
 * Accepts inline [[dice notation|Core-Dice]]; `[[/r 1d20]]`.
 * To set a variable to `true`, use `= true`. Otherwise it has no way to know if this is a string "true" or an actual true.
-* Accepts clamp function; `= Math.clamped(({{entity.rotation}} + 10), 150, 200)`.
+* Accepts clamp function; `= Math.clamp(({{entity.rotation}} + 10), 150, 200)`.
 * Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
 * Accepts terniary operator; `= ({{variable.whatever}} || 0) == 10 ? 20 : 10`.
   * You need to set the value initially before the terniary will work; IE, set it to `= 10`, run the tile, then change it to the terniary.
@@ -78,5 +78,5 @@ The value of the variable to be stored. Values will be stored as an integer if a
 * [[Request Roll, Count Success & Failures\|ST-Request Roll Count Success and Failures]]
 
 # Page Last Updated
-* Foundry 13.347
-* MATT 13.03
+* Foundry 14.364
+* MATT 14.01
