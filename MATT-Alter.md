@@ -94,7 +94,7 @@ Put the **exact** name of the attribute to be used here. Capitalization matters.
 * For arrays, enter them as ``= #,#,#,#,`` no spaces (besides the one after the operator).
 * For strings, place them inside quotation marks; `= "Name"`.
 * `0` and `1` will be converted to boolean (0 = false, 1 = true) if the attribute is a boolean; you can also just use `True` and `False`.
-* Accepts clamp function; `= Math.clamped(({{entity.rotation}} + 10), 150, 200)`. This would clamp the object's rotation between 150 and 200.
+* Accepts clamp function; `= Math.clamp(({{entity.rotation}} + 10), 150, 200)`. This would clamp the object's rotation between 150 and 200.
 
 ### Conditional Toggling
 
@@ -130,5 +130,5 @@ This is only a few examples; check the handlebar expressions link above for more
 
 
 # Page Last Updated
-* Foundry 13.347
-* MATT 13.05
+* Foundry 14.364
+* MATT 14.01
