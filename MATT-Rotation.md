@@ -60,7 +60,7 @@ Use this to rotate all entities of a valid type with a Tag matching your [[Use T
 * Accepts [[Dice Notation|Core-Dice]] to rotate a random amount. `+ [[1d6]]`
 * Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]] to rotate an amount equal to a stored [[variable|MATT-Variable]]. ``+ {{variable.valuename}}`` 
 * Accepts ternary operator to toggle between two values, `10` and `20` in the following example: `= ({{entity.rotation}} || 0) == 10 ? 20 : 10`
-* Accepts clamp function; `= Math.clamped(({{entity.rotation}} + 10), 150, 200)`.
+* Accepts clamp function; `= Math.clamp(({{entity.rotation}} + 10), 150, 200)`.
 * $\color{yellow}{\textsf{Important}}$: Foundry handles rotation by normalizing the value that gets set in rotation before it gets sent to the animation. So if your value is `180` or greater, it will instead animate the rotation in the shortest way possible; the opposite direction that you have set with the operator. A value of `360` will result in no rotation at all.
 
 ## Duration
@@ -72,5 +72,5 @@ How long it takes to rotate.
 * [[Alter|MATT-Alter]] can also be used to rotate an entity without a rotation animation.
 
 # Page Last Updated
-* Foundry 12.331
-* MATT 12.01
+* Foundry 14.364
+* MATT 14.01
