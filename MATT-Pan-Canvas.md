@@ -86,6 +86,8 @@ Use this to directly target a user in the player list to have them have their ca
 
 ## Notes
 
-# Page Last Updated
+* Core Foundry automatically plans player level users to one of their owned tokens when they enter a new scene; this overrides the `Initial View Position` in the scene configuration.
 
-MATT 11.12
+# Page Last Updated
+* Foundry 14.365
+* MATT 14.01
