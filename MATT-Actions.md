@@ -194,6 +194,22 @@ These all require their respective module to be installed and active in order to
 * [[Toggle Movement|FTB5E-Toggle Movement]]
 * [[Transform Actors|FTB5E-Transform Actors]]
 
+### [[FoundryFan Utilities|https://github.com/FlyingFree333/FoundryFan-Utilities]] Additions
+* [[Damage Tokens|FFU-Damage Tokens]]
+* [[Region Behavior Control|FFU-Region Behavior Control]]
+* [[Rotate Tile|FFU-Rotate Tile]]
+* [[Store Roll Result|FFU-Store Roll Result]]
+* [[Trigger Random Tile|FFU-Trigger Random Tile]]
+* [[Select Tokens|FFU-Select Tokens]]
+* [[Get Time|FFU-Get Time]]
+* [[TokenMagic FX|FFU-TokenMagic FX]]
+* [[Sequencer FX|FFU-Sequencer FX]]
+* [[Filter Multiple Attributes|FFU-Filter Multiple Attributes]]
+* [[Get Attribute|FFU-Get Attribute]]
+* [[Copy Variable|FFU-Copy Variable]]
+
+
+
 # Bug Reporting
 
 Please feel free to contact me on Discord if you have any questions or concerns. ironmonk88#4075
@@ -204,6 +220,7 @@ If submitting a ticket, the proper place to log it will depend on what the issue
   * If the issue is with an action provided by one of Monk's modules, that should be logged on that module's GitHub.
   * If the issue is with an action provided by one of Saibot's modules (Rideable, Lock & Key), that should be logged on that module's GitHub.
   * If the issue is with an action provided by one of Carolingian's modules (Flash Token Bar 5E), that should be logged on that module's GitHub.
+  * If the issue is with an action provided by one of FoundryFan's modules (FoundryFan Utilities), that should be logged on that module's GitHub.
   * If the issue is with an action provided by any other module, that should be logged on MATT's GitHub [[here|https://github.com/ironmonk88/monks-active-tiles/issues]].
 
 
