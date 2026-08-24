@@ -58,6 +58,7 @@ Use this to target all entities that have a Tag matching your [[Use Tagger|MATT-
 Choose the TokenMagic filter preset to apply or remove:
 
 * **All**: Targets all supported presets (useful for bulk removal).
+  * **$\color{Red}{\textsf{Warning}}$** Adding all FX to one or more entities can lead to lag and/or bricking the scene. Only use this with Remove Filter enabled.
 * **Presets**: Includes a wide library of built-in presets:
   * *Adjustment*, *Air-Field*, *Annihilating Rays*, *Anti-Aura*, *Bevel*, *Bloomed Texture*, *Bloom*, *Blue-Rays*, *Blurred Texture*, *Blur*, *Bulge*, *Bulging Out*, *Chaos-Images*, *Chromatic-Field*, *Classic Rays*, *Clover*, *Color-Field*, *Distortion*, *Drift-In-Plans*, *Dropshadow*, *Earth-Field*, *Earth-Field-Top*, *Electric*, *Evil-Field*, *Fire*, *Fire-Aura*, *Fire-Field*, *Flames*, *Flood*, *Fumes*, *Glacial-Aura*, *Glow*, *Glowing Outline*, *Grid-Field*, *Hexa-Field*, *Images*, *Magic-Field*, *Mantle-Of-Madness*, *Oldfilm*, *Outline*, *Pixelate*, *Protoplasm*, *Pure-Fire-Aura*, *Pure-Fire-Aura-2*, *Pure-Ice-Aura*, *Rays*, *Scan*, *Shock*, *Shockwave*, *Smoke*, *Smoke Filaments*, *Smoke-Field*, *Smoky Area*, *Spectral-Body*, *Spectral-Images*, *Spider Web 1*, *Spider Web 2*, *Sunburst*, *Thick Fog*, *Twist*, *Warp-Field*, *Water-Field*, *Watery Surface*, *Watery Surface 2*, *Waves*, *Waves 2*, *Waves 3*, *Wild Magic*, *Zapshadow*, *Zone : Blizzard*, *Zone : Electricity*, *Zone : Fire*, *Zoomblur*.
 
