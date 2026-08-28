@@ -52,7 +52,7 @@ Enter a static number or roll formula for the damage.
 
 * Examples: `5`, `1d6+5`, or `[[1d6+1]]`.
 * Accepts [[handlebar expressions|MATT-Handlebar Expressions]].
-* Accepts [[variables|MATT-Variables]].
+* Accepts [[variables|MATT-Variable]].
 
 ## Damage Type
 
