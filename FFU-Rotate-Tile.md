@@ -4,7 +4,7 @@
 
 Rotates one or more tiles to an absolute angle or by a relative amount, featuring smooth animation across the 0°/360° boundary.
 
-> This is FoundryFan's fix for the rotation bug that occurs with the normal [[Rotate|MATT-Rotate]] action. -Crow
+> This is FoundryFan's fix for the rotation bug that occurs with the normal [[Rotation|MATT-Rotation]] action. -Crow
 
 ## [[Select Entity|MATT-Targeting#select-entity]]
 
