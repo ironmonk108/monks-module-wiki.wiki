@@ -1,6 +1,4 @@
-[[https://github.com/ironmonk88/monks-module-wiki/blob/20616dbcacc36c08d73523ed68fb1827a8a7f4dc/MATT/Actions/Rotation/Rotation_Example.gif]]
-
-# Rotation
+# Rotate Tile
 
 Rotates one or more tiles to an absolute angle or by a relative amount, featuring smooth animation across the 0°/360° boundary.
 
