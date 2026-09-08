@@ -4,13 +4,13 @@ Filters the triggering token based on whether they know a specific language; the
 
 ## Setup Required
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/3884595568c9d08ce041117027e230c0869d1a86/MATT/Sample_Tiles/Language_Filter/Language_Filter_PF2.png]]
+[[https://github.com/ironmonk108/monks-module-wiki/blob/2d27ff0bcd9cffe41ad67ef77d4b9df60fd9faab/MATT/Sample_Tiles/Language_Filter/Language_Filter_PF2.png]]
 
 ### Actions
 
 * [[Check Entity Count|MATT-Check Entity Count]]
 * [[Filter by Attributes|MATT-Filter by Attributes]]
-  * Attribute: `traits.languages.value`
+  * Attribute: `system.details.languages.value`
     * Value: Unlike most filters, this is an array, so don't use an operator, just enclose the language in quotation marks. `"goblin"`
 
 ## [[Tile Template|MATT-Tile Templates]]
@@ -69,7 +69,7 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
               "name": "Triggering Token"
             },
             "collection": "tokens",
-            "attribute": "traits.languages.value",
+            "attribute": "system.details.languages.value",
             "value": "\"goblin\""
           },
           "id": "pzg7hE2l0bYtWXi0"
@@ -125,5 +125,6 @@ Copy & paste this into Notepad and save it as a `.JSON` file. Then import it usi
 
 # Page Last Updated
 
-* MATT 10.12
-* PF2 4.8.3
+* Foundry 14.364
+* MATT 14.01
+* PF2 8.5.0
