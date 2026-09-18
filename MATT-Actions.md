@@ -195,7 +195,7 @@ These all require their respective module to be installed and active in order to
 * [[Transform Actors|FTB5E-Transform Actors]]
 
 ### [[FoundryFan Utilities|https://github.com/FlyingFree333/FoundryFan-Utilities]] Additions
-* [[FFU Alter Token Selection|FFU-FFU Alter Token Selection]]
+* [[FFU Alter Token Selection|FFU-Alter Token Selection]]
 * [[Damage Tokens|FFU-Damage Tokens]]
 * [[Region Behavior Control|FFU-Region Behavior Control]]
 * [[Rotate Tile|FFU-Rotate Tile]]
