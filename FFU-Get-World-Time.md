@@ -16,7 +16,7 @@ Select how the world time should be formatted:
 The name of the tile variable to store the formatted time string into.
 
 * Defaults to `myGameTime`.
-* Can be referenced in subsequent actions using MATT [[variable|MATT-Variable]] notation (e.g., `{{variable.myGameTime}}`).
+* Can be referenced in subsequent actions using MATT [[handlebar|MATT-Handlebar Expressions]] notation (e.g., `{{variable.myGameTime}}`).
 
 ## Notes
 
