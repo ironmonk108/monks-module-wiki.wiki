@@ -64,7 +64,6 @@ Choose how the target tokens should modify the user's active canvas selection:
 ## Notes
 
 * Requires [[FoundryFan Utilities|https://github.com/FlyingFree333/FoundryFan-Utilities]] to be installed and active.
-* Requires [[Token Magic FX|https://foundryvtt.com/packages/tokenmagic/]] to be installed and active.
 * Any issues with this action should be logged with [[FoundryFan Utilities|https://github.com/FlyingFree333/FoundryFan-Utilities]].
 * This action directly updates canvas token control (`canvas.tokens`) and does not overwrite MATT's internal entity collections.
 
