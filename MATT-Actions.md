@@ -195,16 +195,16 @@ These all require their respective module to be installed and active in order to
 * [[Transform Actors|FTB5E-Transform Actors]]
 
 ### [[FoundryFan Utilities|https://github.com/FlyingFree333/FoundryFan-Utilities]] Additions
+* [[FFU Alter Token Selection|FFU-FFU Alter Token Selection]]
 * [[Damage Tokens|FFU-Damage Tokens]]
 * [[Region Behavior Control|FFU-Region Behavior Control]]
 * [[Rotate Tile|FFU-Rotate Tile]]
 * [[Store Roll Result|FFU-Store Roll Result]]
 * [[Trigger Random Tile|FFU-Trigger Random Tile]]
-* [[Select Tokens|FFU-Select Tokens]]
 * [[Get Time|FFU-Get Time]]
 * [[TokenMagic FX|FFU-TokenMagic FX]]
 * [[Sequencer FX|FFU-Sequencer FX]]
-* [[Filter Multiple Attributes|FFU-Filter Multiple Attributes]]
+* [[Filter Multiple Attributes|FFU-Filter Multiple Attributes]] (this is located in the "Filters" section despite being added by this module)
 * [[Get Attribute|FFU-Get Attribute]]
 * [[Copy Variable|FFU-Copy Variable]]
 
