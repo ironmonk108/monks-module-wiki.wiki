@@ -201,7 +201,7 @@ These all require their respective module to be installed and active in order to
 * [[Rotate Tile|FFU-Rotate Tile]]
 * [[Store Roll Result|FFU-Store Roll Result]]
 * [[Trigger Random Tile|FFU-Trigger Random Tile]]
-* [[Get Time|FFU-Get Time]]
+* [[Get World Time|FFU-Get World Time]]
 * [[TokenMagic FX|FFU-TokenMagic FX]]
 * [[Sequencer FX|FFU-Sequencer FX]]
 * [[Filter Multiple Attributes|FFU-Filter Multiple Attributes]] (this is located in the "Filters" section despite being added by this module)
