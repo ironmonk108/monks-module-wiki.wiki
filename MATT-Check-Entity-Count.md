@@ -59,9 +59,13 @@ By default this starts on `Current Tokens`. Click the button again to have the d
 * Current [[Actors|Core-Actors]] Collection
 * Current [[Drawings|Core-Drawings]] Collection
 * Current [[Items|Core-Items]] Collection
+  * The only use case for this parameter in this action is if it follows a [[Roll Table|MATT-Roll Table]] action and you want to check if it rolled an item.
 * Current [[Journals|Core-Journals]] Collection
+  * The only use case for this parameter in this action is if it follows a [[Roll Table|MATT-Roll Table]] action and you want to check if it rolled a journal.
 * Current [[Macros|Core-Macros]] Collection
+  * The only use case for this parameter in this action is if it follows a [[Roll Table|MATT-Roll Table]] action and you want to check if it rolled a macro.
 * Current [[Scenes|Core-Scenes]] Collection
+  * The only use case for this parameter in this action is if it follows a [[Roll Table|MATT-Roll Table]] action and you want to check if it rolled a scene.
 * Current [[Tiles|Core-Tiles]] Collection
   * Use this if you're [[filtering an attribute|MATT-Filter by Attributes]] on tiles.
 * Current [[Tokens|Core-Tokens]] Collection 
