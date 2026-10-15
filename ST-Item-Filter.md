@@ -9,7 +9,7 @@ Filters the triggering token based on whether they have a specific item in their
 ### Actions
 
 * [[Check Entity Count|MATT-Check Entity Count]]
-  * `This needs to be `Current Token`, **not** `Current Item`. You're seeing if a token exists that meets the preceding filter; the Filter by Items has already checked the token for the item.
+  * This needs to be `Current Token`, **not** `Current Item`. You're seeing if a token exists that meets the preceding filter; the Filter by Items has already checked the token for the item.
 * [[Filter by Items in Inventory|MATT-Filter by Items in Inventory]]
 
 ## [[Tile Template|MATT-Tile Templates]]
