@@ -72,7 +72,7 @@ By default this starts on `Current Tokens`. Click the button again to have the d
   * 95% of the time, ``Current Tokens`` is what you'll want to leave this on.
 * Current [[Users|Core-Users]] Collection
 * Current [[Walls|Core-Walls]] Collection 
-  * This one can be used with [[door triggers|MATT-Triggering a Tile via Door]] for various effects.
+  * This one can be used with [[Filter by Attributes|MATT-Filter by Attributes]] & [[door triggers|MATT-Triggering a Tile via Door]] for various effects.
 
 ### Use Tagger
 
