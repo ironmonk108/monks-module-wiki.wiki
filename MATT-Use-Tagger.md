@@ -25,7 +25,7 @@ Type your tags here; separate multiples using commas. Tag names need to match *e
 
 ### Handlebar Expressions
 
-Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]].
+~~Accepts [[Handlebar Expressions|MATT-Handlebar Expressions]]~~.
 
 ## Match
 
@@ -53,6 +53,6 @@ It will attempt to search all scenes for entities that match your input.
 * If you're frequently using this cross-scene, it would be wise to keep a list of your frequently used Tags.
 
 # Page Last Updated
-* Foundry 11.315
-* MATT 11.26
+* Foundry 14.365
+* MATT 14.01
 * Tagger 1.4.5
