@@ -1,10 +1,10 @@
 # Triggering a Tile Via Door
 
-By going to the `Triggers` tab of a door's configuration window, you can set up that door to trigger tiles when its interacted with.
+By going to the `Triggers` section of a door's configuration window, you can set up that door to trigger tiles when its interacted with.
 
 $\color{yellow}{\textsf{Important}}$: This requires the module setting `Door Triggers` to be enabled.
 
-[[https://github.com/ironmonk88/monks-module-wiki/blob/b7613f9fca1e74d3eaedfcb15484a05ffe4836e4/MATT/Triggering_Tile_via_Door/Door_Config_Trigger_Tab.png]]
+[[https://github.com/ironmonk108/monks-module-wiki/blob/9df59cc7b3bb8e20bbf73b3ff283424966a133c8/MATT/Triggering_Tile_via_Door/Door_Config_Trigger_Section.png]]
 
 You can set up [[auto-landings|MATT-Landing#door-trigger-landings]] to have different sets of actions for each different door trigger.
 
